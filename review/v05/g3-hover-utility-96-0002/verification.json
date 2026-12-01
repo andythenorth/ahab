@@ -1,0 +1,90 @@
+[
+  {
+    "heading": "NW",
+    "bounds": [
+      45,
+      57,
+      83,
+      112
+    ],
+    "windows": 45,
+    "cargo": 178
+  },
+  {
+    "heading": "N",
+    "bounds": [
+      26,
+      62,
+      102,
+      107
+    ],
+    "windows": 37,
+    "cargo": 158
+  },
+  {
+    "heading": "NE",
+    "bounds": [
+      16,
+      62,
+      112,
+      98
+    ],
+    "windows": 22,
+    "cargo": 252
+  },
+  {
+    "heading": "E",
+    "bounds": [
+      26,
+      53,
+      102,
+      107
+    ],
+    "windows": 47,
+    "cargo": 206
+  },
+  {
+    "heading": "SE",
+    "bounds": [
+      45,
+      49,
+      83,
+      112
+    ],
+    "windows": 70,
+    "cargo": 242
+  },
+  {
+    "heading": "S",
+    "bounds": [
+      26,
+      53,
+      102,
+      107
+    ],
+    "windows": 47,
+    "cargo": 206
+  },
+  {
+    "heading": "SW",
+    "bounds": [
+      16,
+      62,
+      112,
+      98
+    ],
+    "windows": 22,
+    "cargo": 252
+  },
+  {
+    "heading": "W",
+    "bounds": [
+      26,
+      62,
+      102,
+      107
+    ],
+    "windows": 34,
+    "cargo": 158
+  }
+]

@@ -1,0 +1,998 @@
+{
+  "deck_equipment": {
+    "g3-trawler-80-0000-equipment-9/P-adaptive": {
+      "hatches": [
+        {
+          "name": "cover-0-0",
+          "box": [
+            11.0,
+            24.7,
+            3.3685811856114993,
+            17.6314188143885,
+            10.219999999999999,
+            14.049999999999999
+          ],
+          "ch": 0.35,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-seam",
+          "box": [
+            17.35,
+            18.35,
+            3.3685811856114993,
+            17.6314188143885,
+            13.999999999999998,
+            14.499999999999998
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "cover-1-0",
+          "box": [
+            57.5,
+            71.7,
+            2.9399999999999995,
+            18.060000000000002,
+            10.219999999999999,
+            11.933691241197181
+          ],
+          "ch": 0.35,
+          "window": false
+        },
+        {
+          "name": "coaming-1-0-seam",
+          "box": [
+            64.1,
+            65.1,
+            2.9399999999999995,
+            18.060000000000002,
+            11.88369124119718,
+            12.38369124119718
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            8.4,
+            7.0,
+            12.7
+          ],
+          [
+            8.4,
+            7.0,
+            23.65
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            8.4,
+            14.0,
+            12.7
+          ],
+          [
+            8.4,
+            14.0,
+            23.65
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            8.4,
+            7.0,
+            23.65
+          ],
+          [
+            8.4,
+            14.0,
+            23.65
+          ],
+          1,
+          64
+        ],
+        [
+          [
+            54.9,
+            7.0,
+            10.399999999999999
+          ],
+          [
+            54.9,
+            7.0,
+            21.349999999999998
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            54.9,
+            14.0,
+            10.399999999999999
+          ],
+          [
+            54.9,
+            14.0,
+            21.349999999999998
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            54.9,
+            7.0,
+            21.349999999999998
+          ],
+          [
+            54.9,
+            14.0,
+            21.349999999999998
+          ],
+          1,
+          64
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            29.5,
+            10.5,
+            20.06
+          ],
+          [
+            29.5,
+            10.5,
+            26.16
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            29.5,
+            9.0,
+            24.54
+          ],
+          [
+            29.5,
+            12.0,
+            24.54
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            29.5,
+            10.5,
+            26.16
+          ],
+          [
+            16.25,
+            10.5,
+            10.432738321520617
+          ],
+          1,
+          63
+        ]
+      ],
+      "styles": [
+        "covered",
+        "gallows",
+        "covered",
+        "gallows"
+      ]
+    },
+    "g3-trawler-80-0000-equipment-primitives-4/P-adaptive": {
+      "hatches": [
+        {
+          "name": "cover-0-0",
+          "box": [
+            11.0,
+            24.7,
+            3.3685811856114993,
+            17.6314188143885,
+            10.219999999999999,
+            14.049999999999999
+          ],
+          "ch": 0.35,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-seam",
+          "box": [
+            17.35,
+            18.35,
+            3.3685811856114993,
+            17.6314188143885,
+            13.999999999999998,
+            14.499999999999998
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "cover-1-0",
+          "box": [
+            57.5,
+            71.7,
+            2.9399999999999995,
+            18.060000000000002,
+            10.219999999999999,
+            11.933691241197181
+          ],
+          "ch": 0.35,
+          "window": false
+        },
+        {
+          "name": "coaming-1-0-seam",
+          "box": [
+            64.1,
+            65.1,
+            2.9399999999999995,
+            18.060000000000002,
+            11.88369124119718,
+            12.38369124119718
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            8.4,
+            7.0,
+            12.7
+          ],
+          [
+            8.4,
+            7.0,
+            27.7
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            8.4,
+            14.0,
+            12.7
+          ],
+          [
+            8.4,
+            14.0,
+            27.7
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            8.4,
+            7.0,
+            27.7
+          ],
+          [
+            8.4,
+            14.0,
+            27.7
+          ],
+          1,
+          64
+        ],
+        [
+          [
+            8.4,
+            7.0,
+            19.9
+          ],
+          [
+            20.795,
+            4.8,
+            26.5
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            8.4,
+            14.0,
+            19.9
+          ],
+          [
+            20.795,
+            16.2,
+            26.5
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            54.9,
+            7.0,
+            10.399999999999999
+          ],
+          [
+            54.9,
+            7.0,
+            25.4
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            54.9,
+            14.0,
+            10.399999999999999
+          ],
+          [
+            54.9,
+            14.0,
+            25.4
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            54.9,
+            7.0,
+            25.4
+          ],
+          [
+            54.9,
+            14.0,
+            25.4
+          ],
+          1,
+          64
+        ],
+        [
+          [
+            54.9,
+            7.0,
+            17.599999999999998
+          ],
+          [
+            67.63,
+            4.8,
+            24.2
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            54.9,
+            14.0,
+            17.599999999999998
+          ],
+          [
+            67.63,
+            16.2,
+            24.2
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [],
+      "styles": [
+        "covered",
+        "trawl-boom",
+        "covered",
+        "trawl-boom"
+      ]
+    }
+  },
+  "generation": 3,
+  "hull": {
+    "name": "trawler-g3-80-v1",
+    "length_px": 80,
+    "beam": 0.328125,
+    "draft": 0.071875,
+    "deck_z": 0.16249999999999998,
+    "bow_rake_ratio": 0.007,
+    "stern_overhang_ratio": 0.009,
+    "stations": [
+      [
+        0,
+        0.01,
+        0.025,
+        0.05,
+        0.09,
+        0.55,
+        0.38
+      ],
+      [
+        0.018,
+        0.1,
+        0.2,
+        0.36,
+        0.46,
+        0.53,
+        0.3
+      ],
+      [
+        0.042,
+        0.23,
+        0.39,
+        0.6,
+        0.71,
+        0.5,
+        0.22
+      ],
+      [
+        0.08,
+        0.4,
+        0.62,
+        0.82,
+        0.91,
+        0.5,
+        0.11
+      ],
+      [
+        0.14,
+        0.55,
+        0.79,
+        0.97,
+        1,
+        0.5,
+        0.03
+      ],
+      [
+        0.16,
+        0.57,
+        0.81,
+        0.98,
+        1,
+        0.5,
+        0.02
+      ],
+      [
+        0.18,
+        0.6,
+        0.84,
+        1,
+        1,
+        0.04,
+        0
+      ],
+      [
+        0.22,
+        0.62,
+        0.86,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0.62,
+        0.62,
+        0.86,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0.73,
+        0.55,
+        0.8,
+        0.98,
+        1,
+        0,
+        0.05
+      ],
+      [
+        0.83,
+        0.42,
+        0.7418518518518518,
+        1,
+        1,
+        0.022000000000000002,
+        0.15
+      ],
+      [
+        0.91,
+        0.29,
+        0.6433333333333334,
+        0.9633333333333334,
+        1,
+        0.044000000000000004,
+        0.27
+      ],
+      [
+        0.96,
+        0.17,
+        0.4892592592592593,
+        0.7992592592592593,
+        0.8992592592592593,
+        0.060500000000000005,
+        0.39
+      ],
+      [
+        0.99,
+        0.05,
+        0.28481481481481485,
+        0.4848148148148148,
+        0.5848148148148149,
+        0.066,
+        0.48
+      ],
+      [
+        1,
+        0.012,
+        0.185,
+        0.28,
+        0.33,
+        0.066,
+        0.52
+      ]
+    ],
+    "type": "Squat motor fishing hull",
+    "era": "1950\u20131970",
+    "reference": "0.3 agent-authored trial naval grammar; no inverse fitting of Sam pixels",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.32,
+        0.035
+      ],
+      [
+        0.6,
+        0.18
+      ],
+      [
+        0.83,
+        0.52
+      ],
+      [
+        0.97,
+        0.86
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 3,
+    "deck_profile": "trawler"
+  },
+  "length": 80,
+  "geometry": {
+    "g3-trawler-80-0000-equipment-9/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          27.0,
+          52.0,
+          1.7850000000000001,
+          19.215,
+          10.149999999999999,
+          15.399999999999999
+        ],
+        "ch": 0.55,
+        "window": "saloon"
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          27.0,
+          32.0,
+          1.2599999999999998,
+          19.740000000000002,
+          15.28,
+          16.78
+        ],
+        "ch": 0.55,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          27.650000000000002,
+          31.35,
+          2.5199999999999996,
+          18.48,
+          16.66,
+          20.16
+        ],
+        "ch": 0.5179999999999999,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-3",
+        "cylinder": [
+          42.0,
+          10.5,
+          15.299999999999999,
+          2.0,
+          8
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g3-trawler-80-0000-equipment-primitives-4/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          27.0,
+          52.0,
+          1.7850000000000001,
+          19.215,
+          10.149999999999999,
+          15.399999999999999
+        ],
+        "ch": 0.55,
+        "window": "saloon"
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          27.0,
+          32.0,
+          1.2599999999999998,
+          19.740000000000002,
+          15.28,
+          16.78
+        ],
+        "ch": 0.55,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          27.650000000000002,
+          31.35,
+          2.5199999999999996,
+          18.48,
+          16.66,
+          20.16
+        ],
+        "ch": 0.5179999999999999,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-3",
+        "cylinder": [
+          42.0,
+          10.5,
+          15.299999999999999,
+          2.0,
+          8
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-9",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-SE.png",
+      "window_pixels": 38,
+      "funnel_pixels": 32,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 332,
+      "hatch_pixels": 216,
+      "gear_pixels": 46,
+      "mast_pixels": 19,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-SE"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-primitives-4",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-SE.png",
+      "window_pixels": 38,
+      "funnel_pixels": 32,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 332,
+      "hatch_pixels": 216,
+      "gear_pixels": 104,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-SE"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-9",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-N.png",
+      "window_pixels": 31,
+      "funnel_pixels": 34,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 320,
+      "hatch_pixels": 165,
+      "gear_pixels": 52,
+      "mast_pixels": 17,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-N"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-primitives-4",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-N.png",
+      "window_pixels": 31,
+      "funnel_pixels": 34,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 320,
+      "hatch_pixels": 165,
+      "gear_pixels": 99,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-N"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-9",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-NE.png",
+      "window_pixels": 18,
+      "funnel_pixels": 32,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 351,
+      "hatch_pixels": 266,
+      "gear_pixels": 28,
+      "mast_pixels": 20,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-NE"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-primitives-4",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-NE.png",
+      "window_pixels": 18,
+      "funnel_pixels": 32,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 351,
+      "hatch_pixels": 266,
+      "gear_pixels": 100,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-NE"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-9",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-E.png",
+      "window_pixels": 34,
+      "funnel_pixels": 36,
+      "funnel_top_pixels": 8,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 295,
+      "hatch_pixels": 195,
+      "gear_pixels": 45,
+      "mast_pixels": 22,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-E"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-primitives-4",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-E.png",
+      "window_pixels": 34,
+      "funnel_pixels": 36,
+      "funnel_top_pixels": 8,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 295,
+      "hatch_pixels": 195,
+      "gear_pixels": 110,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-E"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-9",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-NW.png",
+      "window_pixels": 38,
+      "funnel_pixels": 32,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 372,
+      "hatch_pixels": 170,
+      "gear_pixels": 52,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-NW"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-primitives-4",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-NW.png",
+      "window_pixels": 38,
+      "funnel_pixels": 32,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 372,
+      "hatch_pixels": 170,
+      "gear_pixels": 78,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-NW"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-9",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-S.png",
+      "window_pixels": 35,
+      "funnel_pixels": 36,
+      "funnel_top_pixels": 8,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 295,
+      "hatch_pixels": 195,
+      "gear_pixels": 45,
+      "mast_pixels": 22,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-S"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-primitives-4",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-S.png",
+      "window_pixels": 35,
+      "funnel_pixels": 36,
+      "funnel_top_pixels": 8,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 295,
+      "hatch_pixels": 195,
+      "gear_pixels": 110,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-S"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-9",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-SW.png",
+      "window_pixels": 18,
+      "funnel_pixels": 32,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 351,
+      "hatch_pixels": 266,
+      "gear_pixels": 28,
+      "mast_pixels": 20,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-SW"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-primitives-4",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-SW.png",
+      "window_pixels": 18,
+      "funnel_pixels": 32,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 351,
+      "hatch_pixels": 266,
+      "gear_pixels": 100,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-SW"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-9",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-W.png",
+      "window_pixels": 33,
+      "funnel_pixels": 34,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 320,
+      "hatch_pixels": 165,
+      "gear_pixels": 52,
+      "mast_pixels": 17,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-9-80-W"
+    },
+    {
+      "size": 80,
+      "cls": "g3-trawler-80-0000-equipment-primitives-4",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-W.png",
+      "window_pixels": 33,
+      "funnel_pixels": 34,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 320,
+      "hatch_pixels": 165,
+      "gear_pixels": 99,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-trawler-80-0000-equipment-primitives-4-80-W"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "g3-freight-112-elevated-aft-bridge",
+  "L": 112,
+  "B": 44,
+  "corner": 0.19,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 2,
+  "D": 12,
+  "fh": 9.3,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 112,
+  "hull_id": "hover-g3-112-channel",
+  "hull_selection": "hover-g3-112-channel",
+  "seed": 0,
+  "ordinal": 2,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 6,
+  "architecture": "elevated aft bridge",
+  "label": "elevated aft bridge / long-pilot / twin-deep",
+  "assembly": [
+    [
+      "aft-machine-house",
+      0.4937957875457875,
+      0.7080815018315018,
+      0,
+      0.68,
+      0.25,
+      8.5,
+      1.4,
+      1.4,
+      0
+    ],
+    [
+      "pilot",
+      0.565224358974359,
+      0.690224358974359,
+      0,
+      0.46,
+      8.75,
+      6.4,
+      3.8,
+      1.6,
+      0.65
+    ]
+  ],
+  "fan_positions": [
+    [
+      94.1,
+      -11.0
+    ],
+    [
+      94.1,
+      11.0
+    ]
+  ],
+  "fan_depth": 8.5,
+  "window_style": "wraparound",
+  "cargo_zone": [
+    13,
+    54.3051282051282,
+    0,
+    0.66
+  ],
+  "primitive_ids": {
+    "cockpit": "long-pilot",
+    "propulsion": "twin-deep",
+    "machinery_deck": "24px / 8.5px raised"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

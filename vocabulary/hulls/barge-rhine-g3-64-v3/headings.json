@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.042272835969925,
+      "bounds": [
+        56,
+        65,
+        72,
+        102
+      ],
+      "width": 16,
+      "height": 37,
+      "file": "rhine-64-v2/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        44,
+        71,
+        82,
+        97
+      ],
+      "width": 38,
+      "height": 26,
+      "file": "rhine-64-v2/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        32,
+        76,
+        96,
+        91
+      ],
+      "width": 64,
+      "height": 15,
+      "file": "rhine-64-v2/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        44,
+        72,
+        82,
+        95
+      ],
+      "width": 38,
+      "height": 23,
+      "file": "rhine-64-v2/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0196659862995148,
+      "bounds": [
+        56,
+        63,
+        72,
+        103
+      ],
+      "width": 16,
+      "height": 40,
+      "file": "rhine-64-v2/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        46,
+        72,
+        84,
+        95
+      ],
+      "width": 38,
+      "height": 23,
+      "file": "rhine-64-v2/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        32,
+        76,
+        96,
+        91
+      ],
+      "width": 64,
+      "height": 15,
+      "file": "rhine-64-v2/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        46,
+        71,
+        84,
+        97
+      ],
+      "width": 38,
+      "height": 26,
+      "file": "rhine-64-v2/W.png"
+    }
+  ]
+}

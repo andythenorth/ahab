@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.0679137408733368,
+      "bounds": [
+        52,
+        46,
+        76,
+        118
+      ],
+      "width": 24,
+      "height": 72,
+      "file": "barge-rhine-g3-128-v3/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        22,
+        58,
+        103,
+        107
+      ],
+      "width": 81,
+      "height": 49,
+      "file": "barge-rhine-g3-128-v3/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        0,
+        71,
+        128,
+        93
+      ],
+      "width": 128,
+      "height": 22,
+      "file": "barge-rhine-g3-128-v3/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        22,
+        59,
+        103,
+        104
+      ],
+      "width": 81,
+      "height": 45,
+      "file": "barge-rhine-g3-128-v3/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0638153851032257,
+      "bounds": [
+        52,
+        43,
+        76,
+        120
+      ],
+      "width": 24,
+      "height": 77,
+      "file": "barge-rhine-g3-128-v3/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        25,
+        59,
+        106,
+        104
+      ],
+      "width": 81,
+      "height": 45,
+      "file": "barge-rhine-g3-128-v3/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        0,
+        71,
+        128,
+        93
+      ],
+      "width": 128,
+      "height": 22,
+      "file": "barge-rhine-g3-128-v3/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        25,
+        58,
+        106,
+        107
+      ],
+      "width": 81,
+      "height": 49,
+      "file": "barge-rhine-g3-128-v3/W.png"
+    }
+  ]
+}

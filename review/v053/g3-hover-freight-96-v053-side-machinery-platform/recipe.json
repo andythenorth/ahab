@@ -1,0 +1,102 @@
+{
+  "id": "g3-hover-freight-96-v053-side-machinery-platform",
+  "L": 96,
+  "B": 38,
+  "corner": 0.12,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 4,
+  "D": 13,
+  "fh": 11.8,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 96,
+  "hull_id": "hover-g3-96-platform",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 3,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 5,
+  "architecture": "side machinery platform",
+  "label": "side machinery platform / industrial-cab / quad-heavy",
+  "assembly": [
+    [
+      "pilot",
+      0.5208333333333334,
+      0.7083333333333334,
+      0,
+      0.3357894736842105,
+      0.25,
+      5.8,
+      2,
+      1.4,
+      0
+    ],
+    [
+      "machine-house",
+      0.5120726495726495,
+      0.677857905982906,
+      -0.33,
+      0.18,
+      0.25,
+      3.8,
+      1.2,
+      1.2,
+      0
+    ],
+    [
+      "machine-house",
+      0.5120726495726495,
+      0.677857905982906,
+      0.33,
+      0.18,
+      0.25,
+      3.8,
+      1.2,
+      1.2,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      80.6,
+      -13.68
+    ],
+    [
+      80.6,
+      13.68
+    ],
+    [
+      40.3,
+      -13.68
+    ],
+    [
+      40.3,
+      13.68
+    ]
+  ],
+  "fan_depth": 9.0,
+  "window_style": "wraparound",
+  "cargo_zone": [
+    12,
+    49,
+    0,
+    0.3357894736842105
+  ],
+  "primitive_ids": {
+    "cockpit": "industrial-cab",
+    "propulsion": "quad-heavy"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

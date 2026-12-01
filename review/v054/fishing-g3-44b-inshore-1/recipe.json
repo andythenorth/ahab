@@ -1,0 +1,60 @@
+{
+  "id": "fishing-g3-44b-inshore-1",
+  "gen": 3,
+  "L": 44,
+  "B": 18,
+  "free": 6.1,
+  "profile": "full",
+  "fore": 0.18,
+  "fore_h": 2.8,
+  "house": [
+    9,
+    23,
+    13,
+    3.1
+  ],
+  "helm": [
+    10,
+    20,
+    12,
+    4.7
+  ],
+  "stack": [
+    22,
+    3.2,
+    5.5
+  ],
+  "gear": "drum",
+  "work": [
+    27,
+    39
+  ],
+  "helm_front": 0.8,
+  "roof_front": 0.8,
+  "window_style": "wide",
+  "enclosed_forecastle": false,
+  "anchor": "44B-inshore",
+  "generation": 3,
+  "family": "trawler",
+  "length_px": 44,
+  "hull_id": "fishing-g3-44b-inshore",
+  "hull_selection": "fishing-g3-44b-inshore",
+  "seed": 0,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 1,
+  "architecture": "inshore motor boat",
+  "label": "inshore motor boat / square-front",
+  "primitive_ids": {
+    "house": "44B-inshore-anchor",
+    "helm": "square-front",
+    "gear": "drum"
+  },
+  "fishing": true,
+  "overlays": {
+    "hatches": true,
+    "gear": true,
+    "masts": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "fishing-g3-80c-seiner-1",
+  "gen": 3,
+  "L": 80,
+  "B": 25,
+  "free": 9.100000000000001,
+  "profile": "full",
+  "fore": 0.2,
+  "fore_h": 3.1,
+  "house": [
+    15,
+    38,
+    19,
+    5.1
+  ],
+  "helm": [
+    16,
+    28,
+    16,
+    5.4
+  ],
+  "stack": [
+    34,
+    4.5,
+    7.8
+  ],
+  "gear": "seine",
+  "work": [
+    40,
+    72
+  ],
+  "helm_front": 0.8,
+  "roof_front": 0.8,
+  "window_style": "panes",
+  "enclosed_forecastle": false,
+  "anchor": "80C-seiner",
+  "generation": 3,
+  "family": "trawler",
+  "length_px": 80,
+  "hull_id": "fishing-g3-80c-seiner",
+  "hull_selection": "fishing-g3-80c-seiner",
+  "seed": 0,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 1,
+  "architecture": "coastal seiner",
+  "label": "coastal seiner / square-front",
+  "primitive_ids": {
+    "house": "80C-seiner-anchor",
+    "helm": "square-front",
+    "gear": "seine"
+  },
+  "fishing": true,
+  "overlays": {
+    "hatches": true,
+    "gear": true,
+    "masts": true
+  }
+}

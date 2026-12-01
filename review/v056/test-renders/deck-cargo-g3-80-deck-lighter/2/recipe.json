@@ -1,0 +1,58 @@
+{
+  "id": "g3-deck-cargo-80-0002",
+  "gen": 3,
+  "L": 80,
+  "B": 26,
+  "deck": 5.5,
+  "profile": "rounded-carrier",
+  "fore_end": 0,
+  "fore_h": 0,
+  "house": [
+    12,
+    35,
+    20,
+    3.4
+  ],
+  "upper": null,
+  "helm": [
+    24,
+    31,
+    12.5,
+    4.8
+  ],
+  "stack": [
+    17,
+    4.4,
+    5.8,
+    1
+  ],
+  "rail": 1.0,
+  "gear": "winch",
+  "form": "traditional",
+  "anchor": "g3-80-deck-lighter",
+  "deck_cargo": true,
+  "generation": 3,
+  "family": "deck-cargo",
+  "length_px": 80,
+  "hull_id": "deck-cargo-g3-80-deck-lighter",
+  "hull_selection": "deck-cargo-g3-80-deck-lighter",
+  "seed": 1024,
+  "ordinal": 2,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 1,
+  "architecture": "Low deck lighter",
+  "label": "Low deck lighter / traditional",
+  "window_style": "wide",
+  "cargo_style": "pipes",
+  "primitive_ids": {
+    "house": "g3-80-deck-lighter-alternate",
+    "gear": "none"
+  },
+  "overlays": {
+    "gear": true,
+    "hatches": true,
+    "masts": false
+  },
+  "deck_colour": "warm"
+}

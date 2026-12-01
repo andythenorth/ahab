@@ -1,0 +1,43 @@
+{
+  "deck_cargo_base": {
+    "id": "g3-112-project",
+    "gen": 3,
+    "L": 112,
+    "B": 28,
+    "deck": 7.8,
+    "profile": "carrier",
+    "fore_end": 34,
+    "fore_h": 3.0,
+    "house": [
+      15,
+      43,
+      21,
+      5.0
+    ],
+    "upper": [
+      17,
+      34,
+      17,
+      2.6
+    ],
+    "helm": [
+      17,
+      31,
+      21.5,
+      4.8
+    ],
+    "stack": [
+      38,
+      5.4,
+      9.2,
+      1
+    ],
+    "rail": 1.7,
+    "gear": "crane",
+    "form": "stepped"
+  },
+  "generation": 3,
+  "length_px": 112,
+  "beam_px": 28,
+  "geometry": "frozen deck cargo study v2"
+}

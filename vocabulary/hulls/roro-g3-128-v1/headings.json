@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.0679137408733368,
+      "bounds": [
+        52,
+        44,
+        76,
+        120
+      ],
+      "width": 24,
+      "height": 76,
+      "file": "roro-g3-128-v1/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        21,
+        58,
+        103,
+        105
+      ],
+      "width": 82,
+      "height": 47,
+      "file": "roro-g3-128-v1/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        0,
+        72,
+        128,
+        92
+      ],
+      "width": 128,
+      "height": 20,
+      "file": "roro-g3-128-v1/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        21,
+        56,
+        103,
+        104
+      ],
+      "width": 82,
+      "height": 48,
+      "file": "roro-g3-128-v1/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0638153851032257,
+      "bounds": [
+        52,
+        43,
+        76,
+        120
+      ],
+      "width": 24,
+      "height": 77,
+      "file": "roro-g3-128-v1/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        25,
+        56,
+        107,
+        104
+      ],
+      "width": 82,
+      "height": 48,
+      "file": "roro-g3-128-v1/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        0,
+        72,
+        128,
+        92
+      ],
+      "width": 128,
+      "height": 20,
+      "file": "roro-g3-128-v1/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        25,
+        58,
+        107,
+        105
+      ],
+      "width": 82,
+      "height": 47,
+      "file": "roro-g3-128-v1/W.png"
+    }
+  ]
+}

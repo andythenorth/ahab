@@ -1,0 +1,666 @@
+{
+  "deck_equipment": {
+    "g2-bulker-96-0000-equipment-2/P-adaptive": {
+      "hatches": [
+        {
+          "name": "hold-0-0",
+          "box": [
+            14.0,
+            32.7,
+            3.884272346317032,
+            13.115727653682967,
+            8.42,
+            10.055617170550882
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-port",
+          "box": [
+            13.0,
+            33.7,
+            2.884272346317032,
+            3.884272346317032,
+            8.42,
+            11.325617170550881
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-starboard",
+          "box": [
+            13.0,
+            33.7,
+            13.115727653682967,
+            14.115727653682967,
+            8.42,
+            11.325617170550881
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-fore",
+          "box": [
+            13.0,
+            14.0,
+            3.884272346317032,
+            13.115727653682967,
+            8.42,
+            11.325617170550881
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-aft",
+          "box": [
+            32.7,
+            33.7,
+            3.884272346317032,
+            13.115727653682967,
+            8.42,
+            11.325617170550881
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "hold-1-0",
+          "box": [
+            54.5,
+            63.7,
+            3.379999999999999,
+            13.620000000000001,
+            8.42,
+            8.68
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-0-port",
+          "box": [
+            53.5,
+            64.7,
+            2.379999999999999,
+            3.379999999999999,
+            8.42,
+            9.95
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-0-starboard",
+          "box": [
+            53.5,
+            64.7,
+            13.620000000000001,
+            14.620000000000001,
+            8.42,
+            9.95
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-0-fore",
+          "box": [
+            53.5,
+            54.5,
+            3.379999999999999,
+            13.620000000000001,
+            8.42,
+            9.95
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-0-aft",
+          "box": [
+            63.7,
+            64.7,
+            3.379999999999999,
+            13.620000000000001,
+            8.42,
+            9.95
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            10.4,
+            8.5,
+            10.260613047910141
+          ],
+          [
+            10.4,
+            8.5,
+            25.26061304791014
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            10.4,
+            8.5,
+            12.260613047910141
+          ],
+          [
+            24.4,
+            8.5,
+            21.960613047910144
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            50.9,
+            8.5,
+            8.6
+          ],
+          [
+            50.9,
+            8.5,
+            22.6
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            50.9,
+            8.5,
+            10.6
+          ],
+          [
+            61.62,
+            8.5,
+            19.52
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            38.5,
+            8.5,
+            17.759999999999998
+          ],
+          [
+            38.5,
+            8.5,
+            23.86
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            38.5,
+            7.0,
+            22.24
+          ],
+          [
+            38.5,
+            10.0,
+            22.24
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            38.5,
+            8.5,
+            23.86
+          ],
+          [
+            21.75,
+            8.5,
+            8.6
+          ],
+          1,
+          63
+        ]
+      ],
+      "styles": [
+        "open",
+        "derrick",
+        "open",
+        "derrick"
+      ]
+    }
+  },
+  "generation": 2,
+  "hull": {
+    "name": "g2-rh-96",
+    "length_px": 96,
+    "beam": 0.265625,
+    "draft": 0.0640625,
+    "deck_z": 0.134375,
+    "bow_rake_ratio": 0.018,
+    "stern_overhang_ratio": 0.0172,
+    "stations": [
+      [
+        0.0,
+        0.00368,
+        0.01002,
+        0.01942,
+        0.0318,
+        0.516,
+        0.484
+      ],
+      [
+        0.008,
+        0.0235,
+        0.0503,
+        0.1072,
+        0.1606,
+        0.516,
+        0.3938
+      ],
+      [
+        0.025,
+        0.0906,
+        0.2008,
+        0.3644,
+        0.4846,
+        0.5092,
+        0.2502
+      ],
+      [
+        0.055,
+        0.2276,
+        0.4212,
+        0.6378,
+        0.7644,
+        0.4888,
+        0.12
+      ],
+      [
+        0.09,
+        0.3444,
+        0.5946,
+        0.8176,
+        0.9074,
+        0.4446,
+        0.04
+      ],
+      [
+        0.14,
+        0.451,
+        0.7344,
+        0.9404,
+        0.9736,
+        0.3242,
+        0.0
+      ],
+      [
+        0.155,
+        0.451,
+        0.7344,
+        0.9404,
+        0.9736,
+        0.29178,
+        0.0
+      ],
+      [
+        0.18,
+        0.5274,
+        0.834,
+        0.9934,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.7,
+        0.5274,
+        0.8406,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.77,
+        0.51,
+        0.86,
+        0.99,
+        1.0,
+        0.0536,
+        0.008645
+      ],
+      [
+        0.82,
+        0.48,
+        0.84,
+        0.99,
+        1.0,
+        0.418,
+        0.03029
+      ],
+      [
+        0.88,
+        0.43,
+        0.79,
+        0.98,
+        0.99,
+        0.4848,
+        0.08216
+      ],
+      [
+        0.93,
+        0.36,
+        0.7,
+        0.94,
+        0.97,
+        0.4848,
+        0.14495
+      ],
+      [
+        0.965,
+        0.25,
+        0.56,
+        0.83,
+        0.88,
+        0.4848,
+        0.20774
+      ],
+      [
+        0.985,
+        0.15,
+        0.38,
+        0.64,
+        0.73,
+        0.4848,
+        0.25974
+      ],
+      [
+        0.997,
+        0.055,
+        0.17,
+        0.34,
+        0.43,
+        0.4848,
+        0.28574
+      ],
+      [
+        1.0,
+        0.018,
+        0.055,
+        0.14,
+        0.2,
+        0.4848,
+        0.29445
+      ]
+    ],
+    "type": "Coastal steamer",
+    "era": "1900\u20131930 British coastal steam",
+    "reference": "Gen 2 rear-house working sheets; 112 px anchor; experimental; v2 fuller stern, reduced rake and keel rise",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.32,
+        0.035
+      ],
+      [
+        0.6,
+        0.18
+      ],
+      [
+        0.83,
+        0.52
+      ],
+      [
+        0.97,
+        0.86
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 2
+  },
+  "length": 96,
+  "geometry": {
+    "g2-bulker-96-0000-equipment-2/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          36.0,
+          48.0,
+          1.1900000000000004,
+          15.809999999999999,
+          8.35,
+          13.1
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          36.0,
+          41.0,
+          1.1900000000000004,
+          15.809999999999999,
+          12.98,
+          14.48
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          36.65,
+          40.349999999999994,
+          3.0599999999999996,
+          13.940000000000001,
+          14.360000000000001,
+          17.86
+        ],
+        "ch": 0.5179999999999995,
+        "window": "bridge"
+      },
+      {
+        "name": "aft-casing",
+        "box": [
+          67.0,
+          86.0,
+          1.6149999999999993,
+          15.385000000000002,
+          8.35,
+          15.587679999999999
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          76.0,
+          8.5,
+          15.48768,
+          1.5,
+          7
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 96,
+      "cls": "g2-bulker-96-0000-equipment-2",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-SE.png",
+      "window_pixels": 8,
+      "funnel_pixels": 21,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 381,
+      "hatch_pixels": 216,
+      "gear_pixels": 55,
+      "mast_pixels": 14,
+      "layer_dir": "layers/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-SE"
+    },
+    {
+      "size": 96,
+      "cls": "g2-bulker-96-0000-equipment-2",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-N.png",
+      "window_pixels": 8,
+      "funnel_pixels": 22,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 367,
+      "hatch_pixels": 138,
+      "gear_pixels": 72,
+      "mast_pixels": 20,
+      "layer_dir": "layers/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-N"
+    },
+    {
+      "size": 96,
+      "cls": "g2-bulker-96-0000-equipment-2",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-NE.png",
+      "window_pixels": 3,
+      "funnel_pixels": 21,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 380,
+      "hatch_pixels": 249,
+      "gear_pixels": 90,
+      "mast_pixels": 27,
+      "layer_dir": "layers/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-NE"
+    },
+    {
+      "size": 96,
+      "cls": "g2-bulker-96-0000-equipment-2",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-E.png",
+      "window_pixels": 9,
+      "funnel_pixels": 21,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 353,
+      "hatch_pixels": 184,
+      "gear_pixels": 77,
+      "mast_pixels": 25,
+      "layer_dir": "layers/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-E"
+    },
+    {
+      "size": 96,
+      "cls": "g2-bulker-96-0000-equipment-2",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-NW.png",
+      "window_pixels": 8,
+      "funnel_pixels": 24,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 398,
+      "hatch_pixels": 96,
+      "gear_pixels": 62,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-NW"
+    },
+    {
+      "size": 96,
+      "cls": "g2-bulker-96-0000-equipment-2",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-S.png",
+      "window_pixels": 8,
+      "funnel_pixels": 21,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 353,
+      "hatch_pixels": 184,
+      "gear_pixels": 74,
+      "mast_pixels": 25,
+      "layer_dir": "layers/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-S"
+    },
+    {
+      "size": 96,
+      "cls": "g2-bulker-96-0000-equipment-2",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-SW.png",
+      "window_pixels": 3,
+      "funnel_pixels": 21,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 380,
+      "hatch_pixels": 249,
+      "gear_pixels": 87,
+      "mast_pixels": 27,
+      "layer_dir": "layers/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-SW"
+    },
+    {
+      "size": 96,
+      "cls": "g2-bulker-96-0000-equipment-2",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-W.png",
+      "window_pixels": 7,
+      "funnel_pixels": 22,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 367,
+      "hatch_pixels": 138,
+      "gear_pixels": 70,
+      "mast_pixels": 20,
+      "layer_dir": "layers/g2/P-adaptive/g2-bulker-96-0000-equipment-2-96-W"
+    }
+  ]
+}

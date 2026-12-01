@@ -1,0 +1,1 @@
+"""Ahab hull sprite renderer."""

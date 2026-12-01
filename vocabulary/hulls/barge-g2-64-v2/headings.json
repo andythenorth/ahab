@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.042272835969925,
+      "bounds": [
+        56,
+        66,
+        72,
+        103
+      ],
+      "width": 16,
+      "height": 37,
+      "file": "barge-g2-64-v2/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        45,
+        74,
+        82,
+        96
+      ],
+      "width": 37,
+      "height": 22,
+      "file": "barge-g2-64-v2/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        32,
+        79,
+        96,
+        91
+      ],
+      "width": 64,
+      "height": 12,
+      "file": "barge-g2-64-v2/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        45,
+        73,
+        82,
+        96
+      ],
+      "width": 37,
+      "height": 23,
+      "file": "barge-g2-64-v2/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0196659862995148,
+      "bounds": [
+        56,
+        66,
+        72,
+        103
+      ],
+      "width": 16,
+      "height": 37,
+      "file": "barge-g2-64-v2/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        46,
+        73,
+        83,
+        96
+      ],
+      "width": 37,
+      "height": 23,
+      "file": "barge-g2-64-v2/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        32,
+        79,
+        96,
+        91
+      ],
+      "width": 64,
+      "height": 12,
+      "file": "barge-g2-64-v2/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        46,
+        74,
+        83,
+        96
+      ],
+      "width": 37,
+      "height": 22,
+      "file": "barge-g2-64-v2/W.png"
+    }
+  ]
+}

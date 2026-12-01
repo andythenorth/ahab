@@ -1,0 +1,38 @@
+{
+  "deck_cargo_base": {
+    "id": "g3-44-gulf",
+    "gen": 3,
+    "L": 44,
+    "B": 18,
+    "deck": 5.4,
+    "profile": "work",
+    "fore_end": 0,
+    "fore_h": 0,
+    "house": [
+      8,
+      24,
+      12,
+      3.2
+    ],
+    "upper": null,
+    "helm": [
+      8,
+      16,
+      11.5,
+      4.1
+    ],
+    "stack": [
+      20,
+      3.5,
+      6.0,
+      1
+    ],
+    "rail": 1.5,
+    "gear": "none",
+    "form": "traditional"
+  },
+  "generation": 3,
+  "length_px": 44,
+  "beam_px": 18,
+  "geometry": "frozen deck cargo study v2"
+}

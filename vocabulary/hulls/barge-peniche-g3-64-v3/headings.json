@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.042272835969925,
+      "bounds": [
+        55,
+        66,
+        73,
+        103
+      ],
+      "width": 18,
+      "height": 37,
+      "file": "peniche-64-v2/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        44,
+        71,
+        84,
+        97
+      ],
+      "width": 40,
+      "height": 26,
+      "file": "peniche-64-v2/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        32,
+        76,
+        96,
+        92
+      ],
+      "width": 64,
+      "height": 16,
+      "file": "peniche-64-v2/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        44,
+        72,
+        84,
+        97
+      ],
+      "width": 40,
+      "height": 25,
+      "file": "peniche-64-v2/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0196659862995148,
+      "bounds": [
+        55,
+        64,
+        73,
+        103
+      ],
+      "width": 18,
+      "height": 39,
+      "file": "peniche-64-v2/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        44,
+        72,
+        84,
+        97
+      ],
+      "width": 40,
+      "height": 25,
+      "file": "peniche-64-v2/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        32,
+        76,
+        96,
+        92
+      ],
+      "width": 64,
+      "height": 16,
+      "file": "peniche-64-v2/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7086427509784698,
+      "bounds": [
+        44,
+        71,
+        84,
+        97
+      ],
+      "width": 40,
+      "height": 26,
+      "file": "peniche-64-v2/W.png"
+    }
+  ]
+}

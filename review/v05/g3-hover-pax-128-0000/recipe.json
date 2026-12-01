@@ -1,0 +1,78 @@
+{
+  "id": "g3-hover-pax-128-0000",
+  "L": 128,
+  "B": 48,
+  "corner": 0.19,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 2,
+  "D": 12,
+  "fh": 9.3,
+  "generation": 3,
+  "family": "hover-pax",
+  "length_px": 128,
+  "hull_id": "hover-g3-128-channel",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 0,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "integrated saloon",
+  "label": "integrated saloon / long-pilot / twin-deep",
+  "assembly": [
+    [
+      "pilot",
+      0.1171875,
+      0.2265625,
+      0,
+      0.66,
+      0.25,
+      5.8,
+      3.8,
+      1.6,
+      0.65
+    ],
+    [
+      "cabin",
+      0.21875,
+      0.734375,
+      0,
+      0.76,
+      0.25,
+      5.7,
+      3.5,
+      4.2,
+      0.65
+    ]
+  ],
+  "fan_positions": [
+    [
+      107.5,
+      -12.0
+    ],
+    [
+      107.5,
+      12.0
+    ]
+  ],
+  "fan_depth": 8.5,
+  "window_style": "ribbon",
+  "cargo_zone": null,
+  "primitive_ids": {
+    "cockpit": "long-pilot",
+    "propulsion": "twin-deep",
+    "cabin": "large"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

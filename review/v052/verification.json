@@ -1,0 +1,3236 @@
+{
+  "counts": {
+    "recipes": 9216,
+    "working quad recipes": 817,
+    "negative clearance tests": 1,
+    "compiled assemblies": 18,
+    "heading renders": 144
+  },
+  "candidates": [
+    {
+      "recipe": {
+        "id": "g3-hover-freight-96-quad-04",
+        "L": 96,
+        "B": 38,
+        "corner": 0.12,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-freight",
+        "length_px": 96,
+        "hull_id": "hover-g3-96-platform",
+        "hull_selection": "hover-g3-96-platform",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "covered freight",
+        "label": "covered freight / large-pilot / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.125,
+            0.2916666666666667,
+            0,
+            0.3357894736842105,
+            0.25,
+            6.2,
+            4,
+            1.8,
+            0.65
+          ],
+          [
+            "freight-shed",
+            0.28125,
+            0.7083333333333334,
+            0,
+            0.3357894736842105,
+            0.25,
+            4.4,
+            1.2,
+            2.2,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            80.6,
+            -13.68
+          ],
+          [
+            80.6,
+            13.68
+          ],
+          [
+            40.3,
+            -13.68
+          ],
+          [
+            40.3,
+            13.68
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "small-panes",
+        "cargo_zone": null,
+        "primitive_ids": {
+          "cockpit": "large-pilot",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            44,
+            57,
+            84,
+            112
+          ],
+          "windows": 0,
+          "cargo": 0
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            26,
+            56,
+            102,
+            107
+          ],
+          "windows": 0,
+          "cargo": 0
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            57,
+            112,
+            98
+          ],
+          "windows": 6,
+          "cargo": 0
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            26,
+            49,
+            102,
+            107
+          ],
+          "windows": 10,
+          "cargo": 0
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            44,
+            46,
+            84,
+            112
+          ],
+          "windows": 6,
+          "cargo": 0
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            26,
+            49,
+            102,
+            107
+          ],
+          "windows": 8,
+          "cargo": 0
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            57,
+            112,
+            98
+          ],
+          "windows": 6,
+          "cargo": 0
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            26,
+            56,
+            102,
+            107
+          ],
+          "windows": 0,
+          "cargo": 0
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-freight-96-quad-05",
+        "L": 96,
+        "B": 38,
+        "corner": 0.12,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 11,
+        "fh": 10.5,
+        "generation": 3,
+        "family": "hover-freight",
+        "length_px": 96,
+        "hull_id": "hover-g3-96-platform",
+        "hull_selection": "hover-g3-96-platform",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "flatdeck carrier",
+        "label": "flatdeck carrier / long-pilot / quad",
+        "assembly": [
+          [
+            "pilot",
+            0.5833333333333334,
+            0.7291666666666666,
+            0,
+            0.38842105263157894,
+            0.25,
+            5.8,
+            3.8,
+            1.6,
+            0.65
+          ]
+        ],
+        "fan_positions": [
+          [
+            80.6,
+            -13.68
+          ],
+          [
+            80.6,
+            13.68
+          ],
+          [
+            40.3,
+            -13.68
+          ],
+          [
+            40.3,
+            13.68
+          ]
+        ],
+        "fan_depth": 7.8,
+        "window_style": "divided",
+        "cargo_zone": [
+          12,
+          55,
+          0,
+          0.38842105263157894
+        ],
+        "primitive_ids": {
+          "cockpit": "long-pilot",
+          "propulsion": "quad"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            45,
+            57,
+            83,
+            112
+          ],
+          "windows": 16,
+          "cargo": 270
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            26,
+            58,
+            102,
+            107
+          ],
+          "windows": 6,
+          "cargo": 142
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            59,
+            112,
+            98
+          ],
+          "windows": 15,
+          "cargo": 253
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            26,
+            51,
+            102,
+            107
+          ],
+          "windows": 8,
+          "cargo": 218
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            45,
+            48,
+            83,
+            112
+          ],
+          "windows": 23,
+          "cargo": 308
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            26,
+            51,
+            102,
+            107
+          ],
+          "windows": 8,
+          "cargo": 218
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            59,
+            112,
+            98
+          ],
+          "windows": 15,
+          "cargo": 253
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            26,
+            58,
+            102,
+            107
+          ],
+          "windows": 6,
+          "cargo": 142
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-freight-96-quad-03",
+        "L": 96,
+        "B": 38,
+        "corner": 0.12,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-freight",
+        "length_px": 96,
+        "hull_id": "hover-g3-96-platform",
+        "hull_selection": "hover-g3-96-platform",
+        "seed": 0,
+        "ordinal": 5,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "side machinery platform",
+        "label": "side machinery platform / industrial-cab / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.5208333333333334,
+            0.7083333333333334,
+            0,
+            0.3357894736842105,
+            0.25,
+            5.8,
+            2,
+            1.4,
+            0
+          ],
+          [
+            "machine-house",
+            0.5120726495726495,
+            0.677857905982906,
+            -0.33,
+            0.18,
+            0.25,
+            3.8,
+            1.2,
+            1.2,
+            0
+          ],
+          [
+            "machine-house",
+            0.5120726495726495,
+            0.677857905982906,
+            0.33,
+            0.18,
+            0.25,
+            3.8,
+            1.2,
+            1.2,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            80.6,
+            -13.68
+          ],
+          [
+            80.6,
+            13.68
+          ],
+          [
+            40.3,
+            -13.68
+          ],
+          [
+            40.3,
+            13.68
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "wraparound",
+        "cargo_zone": [
+          12,
+          49,
+          0,
+          0.3357894736842105
+        ],
+        "primitive_ids": {
+          "cockpit": "industrial-cab",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            44,
+            57,
+            84,
+            112
+          ],
+          "windows": 12,
+          "cargo": 182
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            26,
+            56,
+            102,
+            107
+          ],
+          "windows": 6,
+          "cargo": 56
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            57,
+            112,
+            98
+          ],
+          "windows": 36,
+          "cargo": 156
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            26,
+            49,
+            102,
+            107
+          ],
+          "windows": 3,
+          "cargo": 167
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            44,
+            46,
+            84,
+            112
+          ],
+          "windows": 22,
+          "cargo": 228
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            26,
+            49,
+            102,
+            107
+          ],
+          "windows": 3,
+          "cargo": 167
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            57,
+            112,
+            98
+          ],
+          "windows": 36,
+          "cargo": 156
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            26,
+            56,
+            102,
+            107
+          ],
+          "windows": 6,
+          "cargo": 56
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-freight-112-quad-10",
+        "L": 112,
+        "B": 44,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-freight",
+        "length_px": 112,
+        "hull_id": "hover-g3-112-channel",
+        "hull_selection": "hover-g3-112-channel",
+        "seed": 0,
+        "ordinal": 4,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "covered freight",
+        "label": "covered freight / wide / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.11607142857142858,
+            0.22321428571428573,
+            0,
+            0.38818181818181813,
+            0.25,
+            5.2,
+            3.8,
+            1.4,
+            0.65
+          ],
+          [
+            "freight-shed",
+            0.21428571428571427,
+            0.7232142857142857,
+            0,
+            0.38818181818181813,
+            0.25,
+            4.4,
+            1.2,
+            2.2,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            94.1,
+            -15.84
+          ],
+          [
+            94.1,
+            15.84
+          ],
+          [
+            47.0,
+            -15.84
+          ],
+          [
+            47.0,
+            15.84
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "wraparound",
+        "cargo_zone": null,
+        "primitive_ids": {
+          "cockpit": "wide",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            42,
+            53,
+            86,
+            116
+          ],
+          "windows": 0,
+          "cargo": 0
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 7,
+          "cargo": 0
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 18,
+          "cargo": 0
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 36,
+          "cargo": 0
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            42,
+            43,
+            86,
+            116
+          ],
+          "windows": 30,
+          "cargo": 0
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 36,
+          "cargo": 0
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 18,
+          "cargo": 0
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 7,
+          "cargo": 0
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-freight-112-quad-11",
+        "L": 112,
+        "B": 44,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-freight",
+        "length_px": 112,
+        "hull_id": "hover-g3-112-channel",
+        "hull_selection": "hover-g3-112-channel",
+        "seed": 4,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "flatdeck carrier",
+        "label": "flatdeck carrier / large-pilot / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.5803571428571429,
+            0.7232142857142857,
+            0,
+            0.38818181818181813,
+            0.25,
+            6.2,
+            4,
+            1.8,
+            0.65
+          ]
+        ],
+        "fan_positions": [
+          [
+            94.1,
+            -15.84
+          ],
+          [
+            94.1,
+            15.84
+          ],
+          [
+            47.0,
+            -15.84
+          ],
+          [
+            47.0,
+            15.84
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "wraparound",
+        "cargo_zone": [
+          13,
+          64,
+          0,
+          0.38818181818181813
+        ],
+        "primitive_ids": {
+          "cockpit": "large-pilot",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            42,
+            53,
+            86,
+            116
+          ],
+          "windows": 24,
+          "cargo": 404
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 9,
+          "cargo": 180
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 22,
+          "cargo": 335
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 15,
+          "cargo": 283
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            42,
+            43,
+            86,
+            116
+          ],
+          "windows": 38,
+          "cargo": 482
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 15,
+          "cargo": 283
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 22,
+          "cargo": 335
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 9,
+          "cargo": 180
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-freight-112-quad-09",
+        "L": 112,
+        "B": 44,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-freight",
+        "length_px": 112,
+        "hull_id": "hover-g3-112-channel",
+        "hull_selection": "hover-g3-112-channel",
+        "seed": 0,
+        "ordinal": 3,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "side machinery platform",
+        "label": "side machinery platform / industrial-cab / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.5625,
+            0.7232142857142857,
+            0,
+            0.36,
+            0.25,
+            5.8,
+            2,
+            1.4,
+            0
+          ],
+          [
+            "machine-house",
+            0.4987408424908425,
+            0.7015567765567765,
+            -0.33,
+            0.18,
+            0.25,
+            3.8,
+            1.2,
+            1.2,
+            0
+          ],
+          [
+            "machine-house",
+            0.4987408424908425,
+            0.7015567765567765,
+            0.33,
+            0.18,
+            0.25,
+            3.8,
+            1.2,
+            1.2,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            94.1,
+            -15.84
+          ],
+          [
+            94.1,
+            15.84
+          ],
+          [
+            47.0,
+            -15.84
+          ],
+          [
+            47.0,
+            15.84
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "wraparound",
+        "cargo_zone": [
+          13,
+          62,
+          0,
+          0.36
+        ],
+        "primitive_ids": {
+          "cockpit": "industrial-cab",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            42,
+            53,
+            86,
+            116
+          ],
+          "windows": 27,
+          "cargo": 338
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 11,
+          "cargo": 148
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 25,
+          "cargo": 306
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 15,
+          "cargo": 273
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            42,
+            43,
+            86,
+            116
+          ],
+          "windows": 36,
+          "cargo": 416
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 15,
+          "cargo": 273
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 25,
+          "cargo": 306
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 11,
+          "cargo": 148
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-freight-128-quad-16",
+        "L": 128,
+        "B": 48,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-freight",
+        "length_px": 128,
+        "hull_id": "hover-g3-128-channel",
+        "hull_selection": "hover-g3-128-channel",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "covered freight",
+        "label": "covered freight / long-pilot / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.1171875,
+            0.2265625,
+            0,
+            0.41583333333333333,
+            0.25,
+            5.8,
+            3.8,
+            1.6,
+            0.65
+          ],
+          [
+            "freight-shed",
+            0.21875,
+            0.7421875,
+            0,
+            0.41583333333333333,
+            0.25,
+            4.4,
+            1.2,
+            2.2,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            107.5,
+            -17.28
+          ],
+          [
+            107.5,
+            17.28
+          ],
+          [
+            53.8,
+            -17.28
+          ],
+          [
+            53.8,
+            17.28
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "wraparound",
+        "cargo_zone": null,
+        "primitive_ids": {
+          "cockpit": "long-pilot",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            40,
+            49,
+            88,
+            120
+          ],
+          "windows": 9,
+          "cargo": 0
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 13,
+          "cargo": 0
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 18,
+          "cargo": 0
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 39,
+          "cargo": 0
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            40,
+            41,
+            88,
+            120
+          ],
+          "windows": 46,
+          "cargo": 0
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 39,
+          "cargo": 0
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 18,
+          "cargo": 0
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 13,
+          "cargo": 0
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-freight-128-quad-17",
+        "L": 128,
+        "B": 48,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-freight",
+        "length_px": 128,
+        "hull_id": "hover-g3-128-channel",
+        "hull_selection": "hover-g3-128-channel",
+        "seed": 4,
+        "ordinal": 3,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "flatdeck carrier",
+        "label": "flatdeck carrier / wide / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.6484375,
+            0.7421875,
+            0,
+            0.41583333333333333,
+            0.25,
+            5.2,
+            3.8,
+            1.4,
+            0.65
+          ]
+        ],
+        "fan_positions": [
+          [
+            107.5,
+            -17.28
+          ],
+          [
+            107.5,
+            17.28
+          ],
+          [
+            53.8,
+            -17.28
+          ],
+          [
+            53.8,
+            17.28
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "wraparound",
+        "cargo_zone": [
+          15,
+          82,
+          0,
+          0.41583333333333333
+        ],
+        "primitive_ids": {
+          "cockpit": "wide",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            40,
+            49,
+            88,
+            120
+          ],
+          "windows": 22,
+          "cargo": 624
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 8,
+          "cargo": 350
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 22,
+          "cargo": 596
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 34,
+          "cargo": 397
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            40,
+            41,
+            88,
+            120
+          ],
+          "windows": 34,
+          "cargo": 700
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 34,
+          "cargo": 397
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 22,
+          "cargo": 596
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 3,
+          "cargo": 350
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-freight-128-quad-15",
+        "L": 128,
+        "B": 48,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-freight",
+        "length_px": 128,
+        "hull_id": "hover-g3-128-channel",
+        "hull_selection": "hover-g3-128-channel",
+        "seed": 2,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "side machinery platform",
+        "label": "side machinery platform / industrial-cab / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.6015625,
+            0.7421875,
+            0,
+            0.36,
+            0.25,
+            5.8,
+            2,
+            1.4,
+            0
+          ],
+          [
+            "machine-house",
+            0.48952323717948715,
+            0.7185496794871795,
+            -0.33,
+            0.18,
+            0.25,
+            3.8,
+            1.2,
+            1.2,
+            0
+          ],
+          [
+            "machine-house",
+            0.48952323717948715,
+            0.7185496794871795,
+            0.33,
+            0.18,
+            0.25,
+            3.8,
+            1.2,
+            1.2,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            107.5,
+            -17.28
+          ],
+          [
+            107.5,
+            17.28
+          ],
+          [
+            53.8,
+            -17.28
+          ],
+          [
+            53.8,
+            17.28
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "small-panes",
+        "cargo_zone": [
+          15,
+          76,
+          0,
+          0.36
+        ],
+        "primitive_ids": {
+          "cockpit": "industrial-cab",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            40,
+            49,
+            88,
+            120
+          ],
+          "windows": 14,
+          "cargo": 488
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 4,
+          "cargo": 258
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 7,
+          "cargo": 418
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 6,
+          "cargo": 346
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            40,
+            41,
+            88,
+            120
+          ],
+          "windows": 15,
+          "cargo": 574
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 6,
+          "cargo": 346
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 9,
+          "cargo": 418
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 4,
+          "cargo": 258
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-utility-96-quad-02",
+        "L": 96,
+        "B": 38,
+        "corner": 0.12,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 11,
+        "fh": 10.5,
+        "generation": 3,
+        "family": "hover-utility",
+        "length_px": 96,
+        "hull_id": "hover-g3-96-platform",
+        "hull_selection": "hover-g3-96-platform",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "aft working deck",
+        "label": "aft working deck / large-pilot / quad",
+        "assembly": [
+          [
+            "pilot",
+            0.125,
+            0.2916666666666667,
+            0,
+            0.38842105263157894,
+            0.25,
+            6.2,
+            4,
+            1.8,
+            0.65
+          ],
+          [
+            "cabin-tail",
+            0.2916666666666667,
+            0.4166666666666667,
+            0,
+            0.38842105263157894,
+            0.25,
+            3.5,
+            1.5,
+            1.5,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            80.6,
+            -13.68
+          ],
+          [
+            80.6,
+            13.68
+          ],
+          [
+            40.3,
+            -13.68
+          ],
+          [
+            40.3,
+            13.68
+          ]
+        ],
+        "fan_depth": 7.8,
+        "window_style": "wraparound",
+        "cargo_zone": [
+          41,
+          70,
+          0,
+          0.38842105263157894
+        ],
+        "primitive_ids": {
+          "cockpit": "large-pilot",
+          "propulsion": "quad"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            45,
+            57,
+            83,
+            112
+          ],
+          "windows": 6,
+          "cargo": 210
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            26,
+            58,
+            102,
+            107
+          ],
+          "windows": 10,
+          "cargo": 102
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            59,
+            112,
+            98
+          ],
+          "windows": 30,
+          "cargo": 204
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            26,
+            51,
+            102,
+            107
+          ],
+          "windows": 36,
+          "cargo": 57
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            45,
+            48,
+            83,
+            112
+          ],
+          "windows": 24,
+          "cargo": 184
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            26,
+            51,
+            102,
+            107
+          ],
+          "windows": 36,
+          "cargo": 57
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            59,
+            112,
+            98
+          ],
+          "windows": 30,
+          "cargo": 204
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            26,
+            58,
+            102,
+            107
+          ],
+          "windows": 9,
+          "cargo": 102
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-utility-96-quad-01",
+        "L": 96,
+        "B": 38,
+        "corner": 0.12,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 11,
+        "fh": 10.5,
+        "generation": 3,
+        "family": "hover-utility",
+        "length_px": 96,
+        "hull_id": "hover-g3-96-platform",
+        "hull_selection": "hover-g3-96-platform",
+        "seed": 0,
+        "ordinal": 5,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "central cabin",
+        "label": "central cabin / faceted / quad",
+        "assembly": [
+          [
+            "pilot",
+            0.375,
+            0.4791666666666667,
+            0,
+            0.38842105263157894,
+            0.25,
+            5.6,
+            3.0,
+            1.2,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            80.6,
+            -13.68
+          ],
+          [
+            80.6,
+            13.68
+          ],
+          [
+            40.3,
+            -13.68
+          ],
+          [
+            40.3,
+            13.68
+          ]
+        ],
+        "fan_depth": 7.8,
+        "window_style": "wraparound",
+        "cargo_zone": [
+          12,
+          35,
+          0,
+          0.38842105263157894
+        ],
+        "primitive_ids": {
+          "cockpit": "faceted",
+          "propulsion": "quad"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            45,
+            57,
+            83,
+            112
+          ],
+          "windows": 18,
+          "cargo": 116
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            26,
+            58,
+            102,
+            107
+          ],
+          "windows": 16,
+          "cargo": 29
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            59,
+            112,
+            98
+          ],
+          "windows": 0,
+          "cargo": 167
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            26,
+            51,
+            102,
+            107
+          ],
+          "windows": 17,
+          "cargo": 155
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            45,
+            48,
+            83,
+            112
+          ],
+          "windows": 34,
+          "cargo": 168
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            26,
+            51,
+            102,
+            107
+          ],
+          "windows": 17,
+          "cargo": 155
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            59,
+            112,
+            98
+          ],
+          "windows": 0,
+          "cargo": 167
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            26,
+            58,
+            102,
+            107
+          ],
+          "windows": 17,
+          "cargo": 29
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-utility-96-quad-00",
+        "L": 96,
+        "B": 38,
+        "corner": 0.12,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-utility",
+        "length_px": 96,
+        "hull_id": "hover-g3-96-platform",
+        "hull_selection": "hover-g3-96-platform",
+        "seed": 1,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "forward working deck",
+        "label": "forward working deck / faceted / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.6041666666666666,
+            0.7083333333333334,
+            0,
+            0.3357894736842105,
+            0.25,
+            5.6,
+            3.0,
+            1.2,
+            0
+          ],
+          [
+            "cabin-tail",
+            0.4791666666666667,
+            0.59375,
+            0,
+            0.3357894736842105,
+            0.25,
+            3.4,
+            1.2,
+            1.8,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            80.6,
+            -13.68
+          ],
+          [
+            80.6,
+            13.68
+          ],
+          [
+            40.3,
+            -13.68
+          ],
+          [
+            40.3,
+            13.68
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "divided",
+        "cargo_zone": [
+          12,
+          45,
+          0,
+          0.3357894736842105
+        ],
+        "primitive_ids": {
+          "cockpit": "faceted",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            44,
+            57,
+            84,
+            112
+          ],
+          "windows": 21,
+          "cargo": 180
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            26,
+            56,
+            102,
+            107
+          ],
+          "windows": 4,
+          "cargo": 43
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            57,
+            112,
+            98
+          ],
+          "windows": 17,
+          "cargo": 133
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            26,
+            49,
+            102,
+            107
+          ],
+          "windows": 8,
+          "cargo": 161
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            44,
+            46,
+            84,
+            112
+          ],
+          "windows": 31,
+          "cargo": 204
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            26,
+            49,
+            102,
+            107
+          ],
+          "windows": 8,
+          "cargo": 161
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            57,
+            112,
+            98
+          ],
+          "windows": 22,
+          "cargo": 133
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            26,
+            56,
+            102,
+            107
+          ],
+          "windows": 4,
+          "cargo": 43
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-utility-112-quad-06",
+        "L": 112,
+        "B": 44,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-utility",
+        "length_px": 112,
+        "hull_id": "hover-g3-112-channel",
+        "hull_selection": "hover-g3-112-channel",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "aft working deck",
+        "label": "aft working deck / industrial-cab / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.11607142857142858,
+            0.2767857142857143,
+            0,
+            0.38818181818181813,
+            0.25,
+            5.8,
+            2,
+            1.4,
+            0
+          ],
+          [
+            "cabin-tail",
+            0.2767857142857143,
+            0.41964285714285715,
+            0,
+            0.38818181818181813,
+            0.25,
+            3.5,
+            1.5,
+            1.5,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            94.1,
+            -15.84
+          ],
+          [
+            94.1,
+            15.84
+          ],
+          [
+            47.0,
+            -15.84
+          ],
+          [
+            47.0,
+            15.84
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "divided",
+        "cargo_zone": [
+          48,
+          81,
+          0,
+          0.38818181818181813
+        ],
+        "primitive_ids": {
+          "cockpit": "industrial-cab",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            42,
+            53,
+            86,
+            116
+          ],
+          "windows": 36,
+          "cargo": 320
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 20,
+          "cargo": 123
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 36,
+          "cargo": 256
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 33,
+          "cargo": 65
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            42,
+            43,
+            86,
+            116
+          ],
+          "windows": 31,
+          "cargo": 270
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 38,
+          "cargo": 65
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 36,
+          "cargo": 256
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 21,
+          "cargo": 123
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-utility-112-quad-07",
+        "L": 112,
+        "B": 44,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-utility",
+        "length_px": 112,
+        "hull_id": "hover-g3-112-channel",
+        "hull_selection": "hover-g3-112-channel",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "central cabin",
+        "label": "central cabin / long-pilot / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.35714285714285715,
+            0.48214285714285715,
+            0,
+            0.38818181818181813,
+            0.25,
+            5.8,
+            3.8,
+            1.6,
+            0.65
+          ]
+        ],
+        "fan_positions": [
+          [
+            94.1,
+            -15.84
+          ],
+          [
+            94.1,
+            15.84
+          ],
+          [
+            47.0,
+            -15.84
+          ],
+          [
+            47.0,
+            15.84
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "divided",
+        "cargo_zone": [
+          13,
+          39,
+          0,
+          0.38818181818181813
+        ],
+        "primitive_ids": {
+          "cockpit": "long-pilot",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            42,
+            53,
+            86,
+            116
+          ],
+          "windows": 18,
+          "cargo": 188
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 20,
+          "cargo": 40
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 0,
+          "cargo": 222
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 20,
+          "cargo": 193
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            42,
+            43,
+            86,
+            116
+          ],
+          "windows": 23,
+          "cargo": 250
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 17,
+          "cargo": 193
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 0,
+          "cargo": 222
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 17,
+          "cargo": 40
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-utility-112-quad-08",
+        "L": 112,
+        "B": 44,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-utility",
+        "length_px": 112,
+        "hull_id": "hover-g3-112-channel",
+        "hull_selection": "hover-g3-112-channel",
+        "seed": 0,
+        "ordinal": 5,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "forward working deck",
+        "label": "forward working deck / wide / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.6160714285714286,
+            0.7232142857142857,
+            0,
+            0.38818181818181813,
+            0.25,
+            5.2,
+            3.8,
+            1.4,
+            0.65
+          ],
+          [
+            "cabin-tail",
+            0.5089285714285714,
+            0.6071428571428571,
+            0,
+            0.38818181818181813,
+            0.25,
+            3.4,
+            1.2,
+            1.8,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            94.1,
+            -15.84
+          ],
+          [
+            94.1,
+            15.84
+          ],
+          [
+            47.0,
+            -15.84
+          ],
+          [
+            47.0,
+            15.84
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "small-panes",
+        "cargo_zone": [
+          13,
+          56,
+          0,
+          0.38818181818181813
+        ],
+        "primitive_ids": {
+          "cockpit": "wide",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            42,
+            53,
+            86,
+            116
+          ],
+          "windows": 7,
+          "cargo": 360
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 6,
+          "cargo": 136
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 9,
+          "cargo": 263
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 4,
+          "cargo": 271
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            42,
+            43,
+            86,
+            116
+          ],
+          "windows": 22,
+          "cargo": 410
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            21,
+            47,
+            107,
+            110
+          ],
+          "windows": 3,
+          "cargo": 271
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            8,
+            56,
+            120,
+            99
+          ],
+          "windows": 9,
+          "cargo": 263
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            21,
+            55,
+            107,
+            110
+          ],
+          "windows": 7,
+          "cargo": 136
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-utility-128-quad-14",
+        "L": 128,
+        "B": 48,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-utility",
+        "length_px": 128,
+        "hull_id": "hover-g3-128-channel",
+        "hull_selection": "hover-g3-128-channel",
+        "seed": 2,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "aft working deck",
+        "label": "aft working deck / long-pilot / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.1171875,
+            0.2265625,
+            0,
+            0.41583333333333333,
+            0.25,
+            5.8,
+            3.8,
+            1.6,
+            0.65
+          ],
+          [
+            "cabin-tail",
+            0.2265625,
+            0.3515625,
+            0,
+            0.41583333333333333,
+            0.25,
+            3.5,
+            1.5,
+            1.5,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            107.5,
+            -17.28
+          ],
+          [
+            107.5,
+            17.28
+          ],
+          [
+            53.8,
+            -17.28
+          ],
+          [
+            53.8,
+            17.28
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "small-panes",
+        "cargo_zone": [
+          46,
+          95,
+          0,
+          0.41583333333333333
+        ],
+        "primitive_ids": {
+          "cockpit": "long-pilot",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            40,
+            49,
+            88,
+            120
+          ],
+          "windows": 32,
+          "cargo": 520
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 7,
+          "cargo": 269
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 11,
+          "cargo": 413
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 12,
+          "cargo": 214
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            40,
+            41,
+            88,
+            120
+          ],
+          "windows": 16,
+          "cargo": 460
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 12,
+          "cargo": 214
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 12,
+          "cargo": 413
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 8,
+          "cargo": 269
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-utility-128-quad-12",
+        "L": 128,
+        "B": 48,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-utility",
+        "length_px": 128,
+        "hull_id": "hover-g3-128-channel",
+        "hull_selection": "hover-g3-128-channel",
+        "seed": 5,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "central cabin",
+        "label": "central cabin / wide / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.3828125,
+            0.4765625,
+            0,
+            0.41583333333333333,
+            0.25,
+            5.2,
+            3.8,
+            1.4,
+            0.65
+          ]
+        ],
+        "fan_positions": [
+          [
+            107.5,
+            -17.28
+          ],
+          [
+            107.5,
+            17.28
+          ],
+          [
+            53.8,
+            -17.28
+          ],
+          [
+            53.8,
+            17.28
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "divided",
+        "cargo_zone": [
+          15,
+          48,
+          0,
+          0.41583333333333333
+        ],
+        "primitive_ids": {
+          "cockpit": "wide",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            40,
+            49,
+            88,
+            120
+          ],
+          "windows": 22,
+          "cargo": 284
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 24,
+          "cargo": 103
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 0,
+          "cargo": 336
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 19,
+          "cargo": 275
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            40,
+            41,
+            88,
+            120
+          ],
+          "windows": 24,
+          "cargo": 360
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 18,
+          "cargo": 275
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 0,
+          "cargo": 336
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 27,
+          "cargo": 103
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "g3-hover-utility-128-quad-13",
+        "L": 128,
+        "B": 48,
+        "corner": 0.19,
+        "ca": 0.12,
+        "cb": 0.66,
+        "cw": 0.72,
+        "ch": 4.5,
+        "pa": 0.15,
+        "pb": 0.39,
+        "ph": 2,
+        "fans": 4,
+        "D": 13,
+        "fh": 11.8,
+        "generation": 3,
+        "family": "hover-utility",
+        "length_px": 128,
+        "hull_id": "hover-g3-128-channel",
+        "hull_selection": "hover-g3-128-channel",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 4,
+        "architecture": "forward working deck",
+        "label": "forward working deck / long-pilot / quad-heavy",
+        "assembly": [
+          [
+            "pilot",
+            0.6328125,
+            0.7421875,
+            0,
+            0.41583333333333333,
+            0.25,
+            5.8,
+            3.8,
+            1.6,
+            0.65
+          ],
+          [
+            "cabin-tail",
+            0.5390625,
+            0.625,
+            0,
+            0.41583333333333333,
+            0.25,
+            3.4,
+            1.2,
+            1.8,
+            0
+          ]
+        ],
+        "fan_positions": [
+          [
+            107.5,
+            -17.28
+          ],
+          [
+            107.5,
+            17.28
+          ],
+          [
+            53.8,
+            -17.28
+          ],
+          [
+            53.8,
+            17.28
+          ]
+        ],
+        "fan_depth": 9.0,
+        "window_style": "divided",
+        "cargo_zone": [
+          15,
+          68,
+          0,
+          0.41583333333333333
+        ],
+        "primitive_ids": {
+          "cockpit": "long-pilot",
+          "propulsion": "quad-heavy"
+        },
+        "hover": true,
+        "overlays": {
+          "hatches": true,
+          "gear": false,
+          "masts": false
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            40,
+            49,
+            88,
+            120
+          ],
+          "windows": 30,
+          "cargo": 500
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 16,
+          "cargo": 253
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 25,
+          "cargo": 442
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 20,
+          "cargo": 371
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            40,
+            41,
+            88,
+            120
+          ],
+          "windows": 45,
+          "cargo": 560
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            15,
+            45,
+            113,
+            112
+          ],
+          "windows": 21,
+          "cargo": 371
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            0,
+            55,
+            128,
+            100
+          ],
+          "windows": 21,
+          "cargo": 442
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            15,
+            54,
+            113,
+            112
+          ],
+          "windows": 18,
+          "cargo": 253
+        }
+      ]
+    }
+  ]
+}

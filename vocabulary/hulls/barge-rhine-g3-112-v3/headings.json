@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.0655909478664398,
+      "bounds": [
+        53,
+        51,
+        75,
+        114
+      ],
+      "width": 22,
+      "height": 63,
+      "file": "rhine-112-v2/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7766672074794769,
+      "bounds": [
+        28,
+        61,
+        98,
+        105
+      ],
+      "width": 70,
+      "height": 44,
+      "file": "rhine-112-v2/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        8,
+        72,
+        120,
+        93
+      ],
+      "width": 112,
+      "height": 21,
+      "file": "rhine-112-v2/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7766672074794769,
+      "bounds": [
+        28,
+        62,
+        98,
+        102
+      ],
+      "width": 70,
+      "height": 40,
+      "file": "rhine-112-v2/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0561130344867706,
+      "bounds": [
+        53,
+        48,
+        75,
+        116
+      ],
+      "width": 22,
+      "height": 68,
+      "file": "rhine-112-v2/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7766672074794769,
+      "bounds": [
+        30,
+        62,
+        100,
+        102
+      ],
+      "width": 70,
+      "height": 40,
+      "file": "rhine-112-v2/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        8,
+        72,
+        120,
+        93
+      ],
+      "width": 112,
+      "height": 21,
+      "file": "rhine-112-v2/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7766672074794769,
+      "bounds": [
+        30,
+        61,
+        100,
+        105
+      ],
+      "width": 70,
+      "height": 44,
+      "file": "rhine-112-v2/W.png"
+    }
+  ]
+}

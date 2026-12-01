@@ -1,0 +1,22 @@
+{
+  "hover_base": {
+    "id": "64B-utility",
+    "L": 64,
+    "B": 28,
+    "corner": 0.19,
+    "ca": 0.14,
+    "cb": 0.46,
+    "cw": 0.76,
+    "ch": 5.5,
+    "pa": 0.16,
+    "pb": 0.37,
+    "ph": 2.4,
+    "fans": 2,
+    "D": 10,
+    "fh": 7.5
+  },
+  "length_px": 64,
+  "beam_px": 28,
+  "geometry": "horizontal contours, frozen skirt/rigid hull/deck",
+  "generation": 3
+}

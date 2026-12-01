@@ -1,0 +1,74 @@
+{
+  "id": "g3-hover-pax-64-0001",
+  "L": 64,
+  "B": 28,
+  "corner": 0.19,
+  "ca": 0.14,
+  "cb": 0.46,
+  "cw": 0.76,
+  "ch": 5.5,
+  "pa": 0.16,
+  "pb": 0.37,
+  "ph": 2.4,
+  "fans": 1,
+  "D": 11,
+  "fh": 8.3,
+  "generation": 3,
+  "family": "hover-pax",
+  "length_px": 64,
+  "hull_id": "hover-g3-64b-utility",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "integrated saloon",
+  "label": "integrated saloon / low-pilot / single-large",
+  "assembly": [
+    [
+      "pilot",
+      0.125,
+      0.296875,
+      0,
+      0.62,
+      0.25,
+      4.3,
+      2.5,
+      1.2,
+      0
+    ],
+    [
+      "cabin",
+      0.28125,
+      0.65625,
+      0,
+      0.75,
+      0.25,
+      4.8,
+      2.2,
+      3,
+      0.65
+    ]
+  ],
+  "fan_positions": [
+    [
+      53.8,
+      0
+    ]
+  ],
+  "fan_depth": 7.4,
+  "window_style": "small-panes",
+  "cargo_zone": null,
+  "primitive_ids": {
+    "cockpit": "low-pilot",
+    "propulsion": "single-large",
+    "cabin": "island"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

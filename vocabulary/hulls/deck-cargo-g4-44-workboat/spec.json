@@ -1,0 +1,38 @@
+{
+  "deck_cargo_base": {
+    "id": "g4-44-workboat",
+    "gen": 4,
+    "L": 44,
+    "B": 20,
+    "deck": 5.4,
+    "profile": "work",
+    "fore_end": 15,
+    "fore_h": 1.6,
+    "house": [
+      7,
+      21,
+      13.5,
+      3.5
+    ],
+    "upper": null,
+    "helm": [
+      8,
+      16,
+      15,
+      4.2
+    ],
+    "stack": [
+      19,
+      2.7,
+      5.3,
+      2
+    ],
+    "rail": 1.8,
+    "gear": "none",
+    "form": "integrated"
+  },
+  "generation": 4,
+  "length_px": 44,
+  "beam_px": 20,
+  "geometry": "frozen deck cargo 0.5.7 size extension"
+}

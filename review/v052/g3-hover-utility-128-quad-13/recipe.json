@@ -1,0 +1,90 @@
+{
+  "id": "g3-hover-utility-128-quad-13",
+  "L": 128,
+  "B": 48,
+  "corner": 0.19,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 4,
+  "D": 13,
+  "fh": 11.8,
+  "generation": 3,
+  "family": "hover-utility",
+  "length_px": 128,
+  "hull_id": "hover-g3-128-channel",
+  "hull_selection": "hover-g3-128-channel",
+  "seed": 0,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "forward working deck",
+  "label": "forward working deck / long-pilot / quad-heavy",
+  "assembly": [
+    [
+      "pilot",
+      0.6328125,
+      0.7421875,
+      0,
+      0.41583333333333333,
+      0.25,
+      5.8,
+      3.8,
+      1.6,
+      0.65
+    ],
+    [
+      "cabin-tail",
+      0.5390625,
+      0.625,
+      0,
+      0.41583333333333333,
+      0.25,
+      3.4,
+      1.2,
+      1.8,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      107.5,
+      -17.28
+    ],
+    [
+      107.5,
+      17.28
+    ],
+    [
+      53.8,
+      -17.28
+    ],
+    [
+      53.8,
+      17.28
+    ]
+  ],
+  "fan_depth": 9.0,
+  "window_style": "divided",
+  "cargo_zone": [
+    15,
+    68,
+    0,
+    0.41583333333333333
+  ],
+  "primitive_ids": {
+    "cockpit": "long-pilot",
+    "propulsion": "quad-heavy"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

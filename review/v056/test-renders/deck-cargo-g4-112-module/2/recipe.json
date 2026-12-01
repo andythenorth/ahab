@@ -1,0 +1,63 @@
+{
+  "id": "g4-deck-cargo-112-0002",
+  "gen": 4,
+  "L": 112,
+  "B": 28,
+  "deck": 6.3,
+  "profile": "rounded-carrier",
+  "fore_end": 0,
+  "fore_h": 0,
+  "house": [
+    13,
+    43,
+    22,
+    4.4
+  ],
+  "upper": [
+    18,
+    37,
+    17,
+    3.2
+  ],
+  "helm": [
+    21,
+    33,
+    20,
+    4.4
+  ],
+  "stack": [
+    38,
+    4.6,
+    7.8,
+    2
+  ],
+  "rail": 1.0,
+  "gear": "heavy-crane",
+  "form": "setback",
+  "anchor": "g4-112-module",
+  "deck_cargo": true,
+  "generation": 4,
+  "family": "deck-cargo",
+  "length_px": 112,
+  "hull_id": "deck-cargo-g4-112-module",
+  "hull_selection": "deck-cargo-g4-112-module",
+  "seed": 1024,
+  "ordinal": 2,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 1,
+  "architecture": "Module carrier",
+  "label": "Module carrier / setback",
+  "window_style": "wide",
+  "cargo_style": "pipes",
+  "primitive_ids": {
+    "house": "g4-112-module-anchor",
+    "gear": "none"
+  },
+  "overlays": {
+    "gear": true,
+    "hatches": true,
+    "masts": false
+  },
+  "deck_colour": "warm"
+}

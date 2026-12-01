@@ -1,0 +1,38 @@
+{
+  "fishing_base": {
+    "id": "96B-stern-trawler",
+    "gen": 3,
+    "L": 96,
+    "B": 27,
+    "free": 10.8,
+    "profile": "transom",
+    "fore": 0.2,
+    "fore_h": 4.7,
+    "house": [
+      19,
+      46,
+      21,
+      8.6
+    ],
+    "helm": [
+      21,
+      37,
+      20,
+      6.7
+    ],
+    "stack": [
+      42,
+      5.1,
+      10.2
+    ],
+    "gear": "portal",
+    "work": [
+      49,
+      88
+    ]
+  },
+  "generation": 3,
+  "length_px": 96,
+  "beam_px": 27,
+  "geometry": "frozen revised fishing hull; level raised bulwark"
+}

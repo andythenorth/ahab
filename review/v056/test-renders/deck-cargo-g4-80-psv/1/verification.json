@@ -1,0 +1,82 @@
+[
+  {
+    "heading": "NW",
+    "bounds": [
+      50,
+      53,
+      78,
+      108
+    ],
+    "window_pixels": 20
+  },
+  {
+    "heading": "N",
+    "bounds": [
+      34,
+      55,
+      89,
+      102
+    ],
+    "window_pixels": 22
+  },
+  {
+    "heading": "NE",
+    "bounds": [
+      24,
+      57,
+      104,
+      94
+    ],
+    "window_pixels": 33
+  },
+  {
+    "heading": "E",
+    "bounds": [
+      34,
+      60,
+      89,
+      100
+    ],
+    "window_pixels": 36
+  },
+  {
+    "heading": "SE",
+    "bounds": [
+      50,
+      60,
+      78,
+      107
+    ],
+    "window_pixels": 46
+  },
+  {
+    "heading": "S",
+    "bounds": [
+      39,
+      60,
+      94,
+      100
+    ],
+    "window_pixels": 36
+  },
+  {
+    "heading": "SW",
+    "bounds": [
+      24,
+      57,
+      104,
+      94
+    ],
+    "window_pixels": 32
+  },
+  {
+    "heading": "W",
+    "bounds": [
+      39,
+      55,
+      94,
+      102
+    ],
+    "window_pixels": 26
+  }
+]

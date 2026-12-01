@@ -1,0 +1,1799 @@
+{
+  "deck_equipment": {
+    "g2-gcv-128-0000/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            13.4,
+            10.0,
+            12.972298537234042
+          ],
+          [
+            13.4,
+            10.0,
+            29.972298537234042
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            13.4,
+            10.0,
+            14.972298537234042
+          ],
+          [
+            27.4,
+            10.0,
+            26.232298537234044
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            84.9,
+            10.0,
+            10.4
+          ],
+          [
+            84.9,
+            10.0,
+            27.4
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            84.9,
+            10.0,
+            12.4
+          ],
+          [
+            98.9,
+            10.0,
+            23.66
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            49.5,
+            10.0,
+            23.939999999999998
+          ],
+          [
+            49.5,
+            10.0,
+            30.04
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            49.5,
+            8.5,
+            28.419999999999998
+          ],
+          [
+            49.5,
+            11.5,
+            28.419999999999998
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "derrick",
+        "derrick"
+      ]
+    },
+    "g2-gcv-128-0001/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            13.4,
+            10.0,
+            12.972298537234042
+          ],
+          [
+            13.4,
+            10.0,
+            29.972298537234042
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            13.4,
+            10.0,
+            14.972298537234042
+          ],
+          [
+            27.4,
+            10.0,
+            26.232298537234044
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            54.9,
+            10.0,
+            10.4
+          ],
+          [
+            54.9,
+            10.0,
+            25.4
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            54.9,
+            10.0,
+            12.4
+          ],
+          [
+            68.9,
+            10.0,
+            22.1
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            108.9,
+            10.0,
+            13.109831220691676
+          ],
+          [
+            108.9,
+            10.0,
+            30.109831220691675
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            108.9,
+            10.0,
+            15.109831220691676
+          ],
+          [
+            115.60000000000001,
+            10.0,
+            26.369831220691676
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            40.5,
+            10.0,
+            20.56
+          ],
+          [
+            40.5,
+            10.0,
+            26.66
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            40.5,
+            8.5,
+            25.04
+          ],
+          [
+            40.5,
+            11.5,
+            25.04
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "derrick",
+        "derrick",
+        "derrick"
+      ]
+    },
+    "g2-gcv-128-0002/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            44.9,
+            10.0,
+            10.4
+          ],
+          [
+            44.9,
+            10.0,
+            26.4
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            44.9,
+            10.0,
+            12.4
+          ],
+          [
+            58.9,
+            10.0,
+            22.880000000000003
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            27.5,
+            10.0,
+            21.02382475369458
+          ],
+          [
+            27.5,
+            10.0,
+            27.12382475369458
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            27.5,
+            8.5,
+            25.50382475369458
+          ],
+          [
+            27.5,
+            11.5,
+            25.50382475369458
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "derrick"
+      ]
+    },
+    "g2-gcv-128-0003/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            13.4,
+            10.0,
+            12.972298537234042
+          ],
+          [
+            13.4,
+            10.0,
+            28.972298537234042
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            13.4,
+            10.0,
+            14.972298537234042
+          ],
+          [
+            27.4,
+            10.0,
+            25.452298537234043
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            80.9,
+            10.0,
+            10.4
+          ],
+          [
+            80.9,
+            10.0,
+            25.4
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            80.9,
+            10.0,
+            12.4
+          ],
+          [
+            94.9,
+            10.0,
+            22.1
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            53.5,
+            10.0,
+            21.56
+          ],
+          [
+            53.5,
+            10.0,
+            30.66
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            53.5,
+            8.5,
+            28.23
+          ],
+          [
+            53.5,
+            11.5,
+            28.23
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "derrick",
+        "derrick"
+      ]
+    },
+    "g2-gcv-128-0004/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            13.4,
+            10.0,
+            12.972298537234042
+          ],
+          [
+            13.4,
+            10.0,
+            27.972298537234042
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            13.4,
+            10.0,
+            14.972298537234042
+          ],
+          [
+            27.4,
+            10.0,
+            24.67229853723404
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            54.9,
+            10.0,
+            10.4
+          ],
+          [
+            54.9,
+            10.0,
+            25.4
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            54.9,
+            10.0,
+            12.4
+          ],
+          [
+            68.9,
+            10.0,
+            22.1
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            40.5,
+            10.0,
+            24.939999999999998
+          ],
+          [
+            40.5,
+            10.0,
+            34.04
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            40.5,
+            8.5,
+            31.61
+          ],
+          [
+            40.5,
+            11.5,
+            31.61
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "derrick",
+        "derrick"
+      ]
+    },
+    "g2-gcv-128-0005/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            13.4,
+            10.0,
+            12.972298537234042
+          ],
+          [
+            13.4,
+            10.0,
+            27.972298537234042
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            13.4,
+            10.0,
+            14.972298537234042
+          ],
+          [
+            20.435000000000002,
+            10.0,
+            24.67229853723404
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            42.9,
+            10.0,
+            10.4
+          ],
+          [
+            42.9,
+            10.0,
+            26.4
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            42.9,
+            10.0,
+            12.4
+          ],
+          [
+            56.9,
+            10.0,
+            22.880000000000003
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            29.5,
+            10.0,
+            21.56
+          ],
+          [
+            29.5,
+            10.0,
+            30.66
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            29.5,
+            8.5,
+            28.23
+          ],
+          [
+            29.5,
+            11.5,
+            28.23
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "derrick",
+        "derrick"
+      ]
+    },
+    "g2-gcv-128-0006/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            13.4,
+            10.0,
+            12.972298537234042
+          ],
+          [
+            13.4,
+            10.0,
+            27.972298537234042
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            13.4,
+            10.0,
+            14.972298537234042
+          ],
+          [
+            27.4,
+            10.0,
+            24.67229853723404
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            80.9,
+            10.0,
+            10.4
+          ],
+          [
+            80.9,
+            10.0,
+            25.4
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            80.9,
+            10.0,
+            12.4
+          ],
+          [
+            94.9,
+            10.0,
+            22.1
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            50.5,
+            10.0,
+            20.56
+          ],
+          [
+            50.5,
+            10.0,
+            26.66
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            50.5,
+            8.5,
+            25.04
+          ],
+          [
+            50.5,
+            11.5,
+            25.04
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "derrick",
+        "derrick"
+      ]
+    },
+    "g2-gcv-128-0007/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            13.4,
+            10.0,
+            12.972298537234042
+          ],
+          [
+            13.4,
+            10.0,
+            29.972298537234042
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            13.4,
+            10.0,
+            14.972298537234042
+          ],
+          [
+            27.4,
+            10.0,
+            26.232298537234044
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            54.9,
+            10.0,
+            10.4
+          ],
+          [
+            54.9,
+            10.0,
+            27.4
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            54.9,
+            10.0,
+            12.4
+          ],
+          [
+            68.9,
+            10.0,
+            23.66
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            38.5,
+            10.0,
+            19.56
+          ],
+          [
+            38.5,
+            10.0,
+            27.66
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            38.5,
+            8.5,
+            25.5
+          ],
+          [
+            38.5,
+            11.5,
+            25.5
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "derrick",
+        "derrick"
+      ]
+    }
+  },
+  "generation": 2,
+  "hull": {
+    "name": "g2-rh-128",
+    "length_px": 128,
+    "beam": 0.3125,
+    "draft": 0.075,
+    "deck_z": 0.1625,
+    "bow_rake_ratio": 0.016,
+    "stern_overhang_ratio": 0.019200000000000002,
+    "stations": [
+      [
+        0.0,
+        0.003,
+        0.009,
+        0.015,
+        0.025,
+        0.55,
+        0.45
+      ],
+      [
+        0.008,
+        0.015,
+        0.035,
+        0.08,
+        0.13,
+        0.55,
+        0.37
+      ],
+      [
+        0.025,
+        0.06,
+        0.16,
+        0.31,
+        0.42,
+        0.55,
+        0.24
+      ],
+      [
+        0.055,
+        0.18,
+        0.36,
+        0.58,
+        0.71,
+        0.55,
+        0.12
+      ],
+      [
+        0.09,
+        0.29,
+        0.53,
+        0.77,
+        0.87,
+        0.55,
+        0.04
+      ],
+      [
+        0.14,
+        0.4,
+        0.68,
+        0.92,
+        0.96,
+        0.45,
+        0.0
+      ],
+      [
+        0.155,
+        0.4,
+        0.68,
+        0.92,
+        0.96,
+        0.405,
+        0.0
+      ],
+      [
+        0.18,
+        0.49,
+        0.8,
+        0.99,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.7,
+        0.49,
+        0.81,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.77,
+        0.51,
+        0.86,
+        0.99,
+        1.0,
+        0.04,
+        0.00975
+      ],
+      [
+        0.82,
+        0.48,
+        0.84,
+        0.99,
+        1.0,
+        0.52,
+        0.0325
+      ],
+      [
+        0.88,
+        0.43,
+        0.79,
+        0.98,
+        0.99,
+        0.58,
+        0.091
+      ],
+      [
+        0.93,
+        0.36,
+        0.7,
+        0.94,
+        0.97,
+        0.58,
+        0.156
+      ],
+      [
+        0.965,
+        0.25,
+        0.56,
+        0.83,
+        0.88,
+        0.58,
+        0.221
+      ],
+      [
+        0.985,
+        0.15,
+        0.38,
+        0.64,
+        0.73,
+        0.58,
+        0.273
+      ],
+      [
+        0.997,
+        0.055,
+        0.17,
+        0.34,
+        0.43,
+        0.58,
+        0.299
+      ],
+      [
+        1.0,
+        0.018,
+        0.055,
+        0.14,
+        0.2,
+        0.58,
+        0.3055
+      ]
+    ],
+    "type": "Large coastal collier",
+    "era": "1900\u20131930 British coastal steam",
+    "reference": "Gen 2 rear-house working sheets; 112 px anchor; experimental; v2 fuller stern, reduced rake and keel rise",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.32,
+        0.035
+      ],
+      [
+        0.6,
+        0.18
+      ],
+      [
+        0.83,
+        0.52
+      ],
+      [
+        0.97,
+        0.86
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 2
+  },
+  "length": 128,
+  "geometry": {
+    "g2-gcv-128-0000/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          44.0,
+          82.0,
+          1.4000000000000004,
+          18.6,
+          10.15,
+          14.9
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "upper-saloon",
+        "box": [
+          45.0,
+          67.0,
+          3.1000000000000005,
+          16.9,
+          14.780000000000001,
+          18.28
+        ],
+        "ch": 0.65,
+        "window": "saloon"
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          45.0,
+          54.0,
+          1.8000000000000007,
+          18.2,
+          18.16,
+          19.66
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          46.17,
+          52.83,
+          2.1999999999999993,
+          17.8,
+          19.54,
+          24.04
+        ],
+        "ch": 0.65,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          74.0,
+          10.0,
+          14.8,
+          1.5,
+          10
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g2-gcv-128-0001/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          36.0,
+          52.0,
+          1.4000000000000004,
+          18.6,
+          10.15,
+          14.9
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          36.0,
+          45.0,
+          1.8000000000000007,
+          18.2,
+          14.780000000000001,
+          16.28
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          37.17,
+          43.83,
+          2.1999999999999993,
+          17.8,
+          16.16,
+          20.66
+        ],
+        "ch": 0.65,
+        "window": "bridge"
+      },
+      {
+        "name": "aft-casing",
+        "box": [
+          99.0,
+          106.0,
+          3.0,
+          17.0,
+          10.445785514260049,
+          16.46111239742087
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          102.0,
+          10.0,
+          16.361112397420868,
+          2.5,
+          7
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g2-gcv-128-0002/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          22.0,
+          42.0,
+          1.4000000000000004,
+          18.6,
+          10.15,
+          15.36382475369458
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          22.0,
+          33.0,
+          0.6975250000000006,
+          19.302475,
+          15.24382475369458,
+          17.243824753694582
+        ],
+        "ch": 1,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          23.43,
+          31.57,
+          4.0,
+          16.0,
+          17.12382475369458,
+          21.12382475369458
+        ],
+        "ch": 1,
+        "window": "bridge"
+      },
+      {
+        "name": "aft-casing",
+        "box": [
+          93.0,
+          112.0,
+          1.8999999999999986,
+          18.1,
+          10.18088507175687,
+          18.177356389214538
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          102.0,
+          10.0,
+          18.077356389214536,
+          2.5,
+          13
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g2-gcv-128-0003/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          48.0,
+          78.0,
+          2.0999999999999996,
+          17.9,
+          10.15,
+          15.9
+        ],
+        "ch": 1.0,
+        "window": false
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          48.0,
+          59.0,
+          1.8000000000000007,
+          18.2,
+          15.780000000000001,
+          17.28
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          49.43,
+          57.57,
+          2.1999999999999993,
+          17.8,
+          17.16,
+          21.66
+        ],
+        "ch": 0.65,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-3",
+        "cylinder": [
+          68.0,
+          10.0,
+          15.8,
+          2.5,
+          7
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g2-gcv-128-0004/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          36.0,
+          52.0,
+          2.0999999999999996,
+          17.9,
+          10.15,
+          15.9
+        ],
+        "ch": 1.0,
+        "window": false
+      },
+      {
+        "name": "upper-saloon",
+        "box": [
+          37.0,
+          49.0,
+          3.1000000000000005,
+          16.9,
+          15.780000000000001,
+          19.28
+        ],
+        "ch": 0.65,
+        "window": "saloon"
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          37.0,
+          44.0,
+          1.8000000000000007,
+          18.2,
+          19.16,
+          20.66
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          37.91,
+          43.09,
+          2.1999999999999993,
+          17.8,
+          20.54,
+          25.04
+        ],
+        "ch": 0.65,
+        "window": "bridge"
+      },
+      {
+        "name": "aft-casing",
+        "box": [
+          95.0,
+          109.0,
+          1.8999999999999986,
+          18.1,
+          10.223007339836789,
+          18.11281132766706
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "funnel-5",
+        "cylinder": [
+          102.0,
+          10.0,
+          18.01281132766706,
+          1.5,
+          13
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g2-gcv-128-0005/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          24.0,
+          40.0,
+          2.0999999999999996,
+          17.9,
+          10.15,
+          15.9
+        ],
+        "ch": 1.0,
+        "window": false
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          24.0,
+          35.0,
+          1.8000000000000007,
+          18.2,
+          15.780000000000001,
+          17.28
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          25.43,
+          33.57,
+          2.1999999999999993,
+          17.8,
+          17.16,
+          21.66
+        ],
+        "ch": 0.65,
+        "window": "bridge"
+      },
+      {
+        "name": "aft-casing",
+        "box": [
+          95.0,
+          109.0,
+          1.8999999999999986,
+          18.1,
+          10.223007339836789,
+          18.11281132766706
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          102.0,
+          10.0,
+          18.01281132766706,
+          2.5,
+          13
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g2-gcv-128-0006/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          48.0,
+          78.0,
+          2.0999999999999996,
+          17.9,
+          10.15,
+          15.9
+        ],
+        "ch": 1.0,
+        "window": false
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          48.0,
+          53.0,
+          1.4000000000000004,
+          18.6,
+          15.780000000000001,
+          17.28
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          48.65,
+          52.35,
+          3.5999999999999996,
+          16.4,
+          17.16,
+          20.66
+        ],
+        "ch": 0.5180000000000005,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-3",
+        "cylinder": [
+          66.0,
+          10.0,
+          15.8,
+          1.5,
+          13
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g2-gcv-128-0007/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          36.0,
+          52.0,
+          1.4000000000000004,
+          18.6,
+          10.15,
+          14.9
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          36.0,
+          41.0,
+          1.4000000000000004,
+          18.6,
+          14.780000000000001,
+          16.28
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          36.65,
+          40.35,
+          3.5999999999999996,
+          16.4,
+          16.16,
+          19.66
+        ],
+        "ch": 0.5180000000000005,
+        "window": "bridge"
+      },
+      {
+        "name": "aft-casing",
+        "box": [
+          93.0,
+          112.0,
+          1.8999999999999986,
+          18.1,
+          10.18088507175687,
+          18.177356389214538
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          102.0,
+          10.0,
+          18.077356389214536,
+          2.0,
+          13
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0000",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0000-128-S.png",
+      "window_pixels": 32,
+      "funnel_pixels": 30,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 458,
+      "hatch_pixels": 0,
+      "gear_pixels": 90,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0000-128-S"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0001",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0001-128-S.png",
+      "window_pixels": 15,
+      "funnel_pixels": 40,
+      "funnel_top_pixels": 10,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 341,
+      "hatch_pixels": 0,
+      "gear_pixels": 119,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0001-128-S"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0002",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0002-128-S.png",
+      "window_pixels": 13,
+      "funnel_pixels": 66,
+      "funnel_top_pixels": 9,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 521,
+      "hatch_pixels": 0,
+      "gear_pixels": 39,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0002-128-S"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0003",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0003-128-S.png",
+      "window_pixels": 16,
+      "funnel_pixels": 39,
+      "funnel_top_pixels": 10,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 356,
+      "hatch_pixels": 0,
+      "gear_pixels": 81,
+      "mast_pixels": 11,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0003-128-S"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0004",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0004-128-S.png",
+      "window_pixels": 30,
+      "funnel_pixels": 36,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 481,
+      "hatch_pixels": 0,
+      "gear_pixels": 77,
+      "mast_pixels": 11,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0004-128-S"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0005",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0005-128-S.png",
+      "window_pixels": 17,
+      "funnel_pixels": 66,
+      "funnel_top_pixels": 11,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 477,
+      "hatch_pixels": 0,
+      "gear_pixels": 76,
+      "mast_pixels": 11,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0005-128-S"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0006",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0006-128-S.png",
+      "window_pixels": 11,
+      "funnel_pixels": 36,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 343,
+      "hatch_pixels": 0,
+      "gear_pixels": 79,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0006-128-S"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0007",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0007-128-S.png",
+      "window_pixels": 10,
+      "funnel_pixels": 50,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 469,
+      "hatch_pixels": 0,
+      "gear_pixels": 89,
+      "mast_pixels": 10,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0007-128-S"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0000",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0000-128-SW.png",
+      "window_pixels": 28,
+      "funnel_pixels": 28,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 561,
+      "hatch_pixels": 0,
+      "gear_pixels": 99,
+      "mast_pixels": 6,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0000-128-SW"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0001",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0001-128-SW.png",
+      "window_pixels": 8,
+      "funnel_pixels": 41,
+      "funnel_top_pixels": 11,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 323,
+      "hatch_pixels": 0,
+      "gear_pixels": 145,
+      "mast_pixels": 6,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0001-128-SW"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0002",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0002-128-SW.png",
+      "window_pixels": 12,
+      "funnel_pixels": 65,
+      "funnel_top_pixels": 10,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 592,
+      "hatch_pixels": 0,
+      "gear_pixels": 49,
+      "mast_pixels": 6,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0002-128-SW"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0003",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0003-128-SW.png",
+      "window_pixels": 6,
+      "funnel_pixels": 40,
+      "funnel_top_pixels": 10,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 452,
+      "hatch_pixels": 0,
+      "gear_pixels": 95,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0003-128-SW"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0004",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0004-128-SW.png",
+      "window_pixels": 14,
+      "funnel_pixels": 39,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 483,
+      "hatch_pixels": 0,
+      "gear_pixels": 93,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0004-128-SW"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0005",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0005-128-SW.png",
+      "window_pixels": 6,
+      "funnel_pixels": 65,
+      "funnel_top_pixels": 10,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 488,
+      "hatch_pixels": 0,
+      "gear_pixels": 88,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0005-128-SW"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0006",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0006-128-SW.png",
+      "window_pixels": 3,
+      "funnel_pixels": 39,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 425,
+      "hatch_pixels": 0,
+      "gear_pixels": 93,
+      "mast_pixels": 6,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0006-128-SW"
+    },
+    {
+      "size": 128,
+      "cls": "g2-gcv-128-0007",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-128-0007-128-SW.png",
+      "window_pixels": 3,
+      "funnel_pixels": 52,
+      "funnel_top_pixels": 8,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 496,
+      "hatch_pixels": 0,
+      "gear_pixels": 99,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-128-0007-128-SW"
+    }
+  ]
+}

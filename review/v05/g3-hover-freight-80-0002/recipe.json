@@ -1,0 +1,66 @@
+{
+  "id": "g3-hover-freight-80-0002",
+  "L": 80,
+  "B": 34,
+  "corner": 0.13,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 1,
+  "D": 11,
+  "fh": 8.3,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 80,
+  "hull_id": "hover-g3-80-platform",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 2,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "flatdeck carrier",
+  "label": "flatdeck carrier / faceted / single-large",
+  "assembly": [
+    [
+      "pilot",
+      0.575,
+      0.7,
+      0,
+      0.62,
+      0.25,
+      5.6,
+      3.0,
+      1.2,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      67.2,
+      0
+    ]
+  ],
+  "fan_depth": 7.4,
+  "window_style": "divided",
+  "cargo_zone": [
+    10,
+    45,
+    0,
+    0.7
+  ],
+  "primitive_ids": {
+    "cockpit": "faceted",
+    "propulsion": "single-large"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

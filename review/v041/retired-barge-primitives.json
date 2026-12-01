@@ -1,0 +1,173 @@
+[
+  {
+    "id": "special-barge-house-9",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "length": 9,
+    "width": 0.84,
+    "height": 3.2,
+    "chamfer": 0.5,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "special-barge-house-12",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "length": 12,
+    "width": 0.84,
+    "height": 3.2,
+    "chamfer": 0.5,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "special-barge-house-16",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "length": 16,
+    "width": 0.84,
+    "height": 3.8,
+    "chamfer": 0.5,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "special-barge-house-20",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "length": 20,
+    "width": 0.84,
+    "height": 3.8,
+    "chamfer": 0.5,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "special-barge-house-25",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "length": 25,
+    "width": 0.84,
+    "height": 3.8,
+    "chamfer": 0.5,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "special-barge-house-30",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "length": 30,
+    "width": 0.84,
+    "height": 3.8,
+    "chamfer": 0.5,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "special-barge-bridge-5",
+    "role": "bridge",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "length": 5,
+    "width": 0.76,
+    "wing_width": 0.83,
+    "height": 3.2,
+    "wing_height": 1.1,
+    "chamfer": 0.4,
+    "style": "low wheelhouse"
+  },
+  {
+    "id": "special-barge-bridge-7",
+    "role": "bridge",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "length": 7,
+    "width": 0.76,
+    "wing_width": 0.83,
+    "height": 3.2,
+    "wing_height": 1.1,
+    "chamfer": 0.4,
+    "style": "low wheelhouse"
+  },
+  {
+    "id": "special-barge-bridge-9",
+    "role": "bridge",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "length": 9,
+    "width": 0.76,
+    "wing_width": 0.83,
+    "height": 3.2,
+    "wing_height": 1.1,
+    "chamfer": 0.4,
+    "style": "low wheelhouse"
+  },
+  {
+    "id": "special-barge-exhaust-g2-2x3",
+    "role": "funnel",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "diameter": 2,
+    "height": 3,
+    "style": "short motor exhaust"
+  },
+  {
+    "id": "special-barge-exhaust-g2-3x4",
+    "role": "funnel",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "diameter": 3,
+    "height": 4,
+    "style": "short motor exhaust"
+  },
+  {
+    "id": "special-barge-exhaust-g3-2x3",
+    "role": "funnel",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "diameter": 2,
+    "height": 3,
+    "style": "short motor exhaust"
+  },
+  {
+    "id": "special-barge-exhaust-g3-3x4",
+    "role": "funnel",
+    "status": "experimental",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "diameter": 3,
+    "height": 4,
+    "style": "short motor exhaust"
+  }
+]

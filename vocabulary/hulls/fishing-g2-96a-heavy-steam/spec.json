@@ -1,0 +1,38 @@
+{
+  "fishing_base": {
+    "id": "96A-heavy-steam",
+    "gen": 2,
+    "L": 96,
+    "B": 26,
+    "free": 9.3,
+    "profile": "round",
+    "fore": 0.19,
+    "fore_h": 4.5,
+    "house": [
+      47,
+      79,
+      21,
+      5.9
+    ],
+    "helm": [
+      48,
+      62,
+      18,
+      6
+    ],
+    "stack": [
+      71,
+      6.0,
+      14.2
+    ],
+    "gear": "gallows",
+    "work": [
+      20,
+      44
+    ]
+  },
+  "generation": 2,
+  "length_px": 96,
+  "beam_px": 26,
+  "geometry": "frozen revised fishing hull; level raised bulwark"
+}

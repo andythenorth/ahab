@@ -1,0 +1,554 @@
+{
+  "deck_equipment": {
+    "g2-gcv-96-0000/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            34.9,
+            8.5,
+            8.6
+          ],
+          [
+            34.9,
+            8.5,
+            23.6
+          ],
+          2,
+          66
+        ],
+        [
+          [
+            34.9,
+            8.5,
+            10.6
+          ],
+          [
+            48.9,
+            8.5,
+            20.3
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            21.5,
+            8.5,
+            19.36804448633005
+          ],
+          [
+            21.5,
+            8.5,
+            25.46804448633005
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            21.5,
+            7.0,
+            23.84804448633005
+          ],
+          [
+            21.5,
+            10.0,
+            23.84804448633005
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "derrick"
+      ]
+    }
+  },
+  "generation": 2,
+  "hull": {
+    "name": "g2-rh-96",
+    "length_px": 96,
+    "beam": 0.265625,
+    "draft": 0.0640625,
+    "deck_z": 0.134375,
+    "bow_rake_ratio": 0.018,
+    "stern_overhang_ratio": 0.0172,
+    "stations": [
+      [
+        0.0,
+        0.00368,
+        0.01002,
+        0.01942,
+        0.0318,
+        0.516,
+        0.484
+      ],
+      [
+        0.008,
+        0.0235,
+        0.0503,
+        0.1072,
+        0.1606,
+        0.516,
+        0.3938
+      ],
+      [
+        0.025,
+        0.0906,
+        0.2008,
+        0.3644,
+        0.4846,
+        0.5092,
+        0.2502
+      ],
+      [
+        0.055,
+        0.2276,
+        0.4212,
+        0.6378,
+        0.7644,
+        0.4888,
+        0.12
+      ],
+      [
+        0.09,
+        0.3444,
+        0.5946,
+        0.8176,
+        0.9074,
+        0.4446,
+        0.04
+      ],
+      [
+        0.14,
+        0.451,
+        0.7344,
+        0.9404,
+        0.9736,
+        0.3242,
+        0.0
+      ],
+      [
+        0.155,
+        0.451,
+        0.7344,
+        0.9404,
+        0.9736,
+        0.29178,
+        0.0
+      ],
+      [
+        0.18,
+        0.5274,
+        0.834,
+        0.9934,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.7,
+        0.5274,
+        0.8406,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.77,
+        0.51,
+        0.86,
+        0.99,
+        1.0,
+        0.0536,
+        0.008645
+      ],
+      [
+        0.82,
+        0.48,
+        0.84,
+        0.99,
+        1.0,
+        0.418,
+        0.03029
+      ],
+      [
+        0.88,
+        0.43,
+        0.79,
+        0.98,
+        0.99,
+        0.4848,
+        0.08216
+      ],
+      [
+        0.93,
+        0.36,
+        0.7,
+        0.94,
+        0.97,
+        0.4848,
+        0.14495
+      ],
+      [
+        0.965,
+        0.25,
+        0.56,
+        0.83,
+        0.88,
+        0.4848,
+        0.20774
+      ],
+      [
+        0.985,
+        0.15,
+        0.38,
+        0.64,
+        0.73,
+        0.4848,
+        0.25974
+      ],
+      [
+        0.997,
+        0.055,
+        0.17,
+        0.34,
+        0.43,
+        0.4848,
+        0.28574
+      ],
+      [
+        1.0,
+        0.018,
+        0.055,
+        0.14,
+        0.2,
+        0.4848,
+        0.29445
+      ]
+    ],
+    "type": "Coastal steamer",
+    "era": "1900\u20131930 British coastal steam",
+    "reference": "Gen 2 rear-house working sheets; 112 px anchor; experimental; v2 fuller stern, reduced rake and keel rise",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.32,
+        0.035
+      ],
+      [
+        0.6,
+        0.18
+      ],
+      [
+        0.83,
+        0.52
+      ],
+      [
+        0.97,
+        0.86
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 2
+  },
+  "length": 96,
+  "geometry": {
+    "g2-gcv-96-0000/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          16.0,
+          32.0,
+          1.1900000000000004,
+          15.809999999999999,
+          8.35,
+          13.708044486330047
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          16.0,
+          27.0,
+          0.6251359000000019,
+          16.374864099999996,
+          13.588044486330048,
+          15.588044486330048
+        ],
+        "ch": 1,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          17.43,
+          25.57,
+          3.4000000000000004,
+          13.6,
+          15.468044486330049,
+          19.46804448633005
+        ],
+        "ch": 1,
+        "window": "bridge"
+      },
+      {
+        "name": "aft-casing",
+        "box": [
+          70.0,
+          84.0,
+          1.6149999999999993,
+          15.385000000000002,
+          8.393486003152026,
+          15.581009096057425
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          77.0,
+          8.5,
+          15.481009096057425,
+          1.5,
+          13
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 96,
+      "cls": "g2-gcv-96-0000",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g2/P-adaptive/g2-gcv-96-0000-96-SE.png",
+      "window_pixels": 6,
+      "funnel_pixels": 37,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 426,
+      "hatch_pixels": 0,
+      "gear_pixels": 23,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-96-0000-96-SE",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/g2-gcv-96-0000-96-SE/pixel-hints/SE.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/g2-gcv-96-0000-96-SE.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/g2-gcv-96-0000-96-SE/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/g2-gcv-96-0000-96-SE/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 556,
+      "pixel_hints_included": false
+    },
+    {
+      "size": 96,
+      "cls": "g2-gcv-96-0000",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g2/P-adaptive/g2-gcv-96-0000-96-N.png",
+      "window_pixels": 11,
+      "funnel_pixels": 39,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 393,
+      "hatch_pixels": 0,
+      "gear_pixels": 39,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-96-0000-96-N",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/g2-gcv-96-0000-96-N/pixel-hints/N.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/g2-gcv-96-0000-96-N.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/g2-gcv-96-0000-96-N/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/g2-gcv-96-0000-96-N/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 671,
+      "pixel_hints_included": false
+    },
+    {
+      "size": 96,
+      "cls": "g2-gcv-96-0000",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g2/P-adaptive/g2-gcv-96-0000-96-NE.png",
+      "window_pixels": 12,
+      "funnel_pixels": 37,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 420,
+      "hatch_pixels": 0,
+      "gear_pixels": 47,
+      "mast_pixels": 6,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-96-0000-96-NE",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/g2-gcv-96-0000-96-NE/pixel-hints/NE.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/g2-gcv-96-0000-96-NE.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/g2-gcv-96-0000-96-NE/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/g2-gcv-96-0000-96-NE/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 1177,
+      "pixel_hints_included": false
+    },
+    {
+      "size": 96,
+      "cls": "g2-gcv-96-0000",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g2/P-adaptive/g2-gcv-96-0000-96-E.png",
+      "window_pixels": 9,
+      "funnel_pixels": 36,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 383,
+      "hatch_pixels": 0,
+      "gear_pixels": 37,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-96-0000-96-E",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/g2-gcv-96-0000-96-E/pixel-hints/E.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/g2-gcv-96-0000-96-E.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/g2-gcv-96-0000-96-E/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/g2-gcv-96-0000-96-E/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 684,
+      "pixel_hints_included": false
+    },
+    {
+      "size": 96,
+      "cls": "g2-gcv-96-0000",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-96-0000-96-NW.png",
+      "window_pixels": 6,
+      "funnel_pixels": 36,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 430,
+      "hatch_pixels": 0,
+      "gear_pixels": 36,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-96-0000-96-NW",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/g2-gcv-96-0000-96-NW/pixel-hints/NW.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/g2-gcv-96-0000-96-NW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/g2-gcv-96-0000-96-NW/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/g2-gcv-96-0000-96-NW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 533,
+      "pixel_hints_included": false
+    },
+    {
+      "size": 96,
+      "cls": "g2-gcv-96-0000",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-gcv-96-0000-96-S.png",
+      "window_pixels": 8,
+      "funnel_pixels": 36,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 383,
+      "hatch_pixels": 0,
+      "gear_pixels": 37,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-96-0000-96-S",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/g2-gcv-96-0000-96-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/g2-gcv-96-0000-96-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/g2-gcv-96-0000-96-S/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/g2-gcv-96-0000-96-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 658,
+      "pixel_hints_included": false
+    },
+    {
+      "size": 96,
+      "cls": "g2-gcv-96-0000",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-96-0000-96-SW.png",
+      "window_pixels": 12,
+      "funnel_pixels": 37,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 420,
+      "hatch_pixels": 0,
+      "gear_pixels": 46,
+      "mast_pixels": 6,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-96-0000-96-SW",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/g2-gcv-96-0000-96-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/g2-gcv-96-0000-96-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/g2-gcv-96-0000-96-SW/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/g2-gcv-96-0000-96-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 1178,
+      "pixel_hints_included": false
+    },
+    {
+      "size": 96,
+      "cls": "g2-gcv-96-0000",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g2/P-adaptive/g2-gcv-96-0000-96-W.png",
+      "window_pixels": 12,
+      "funnel_pixels": 39,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 393,
+      "hatch_pixels": 0,
+      "gear_pixels": 38,
+      "mast_pixels": 8,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-96-0000-96-W",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/g2-gcv-96-0000-96-W/pixel-hints/W.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/g2-gcv-96-0000-96-W.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/g2-gcv-96-0000-96-W/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/g2-gcv-96-0000-96-W/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 697,
+      "pixel_hints_included": false
+    }
+  ]
+}

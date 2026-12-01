@@ -1,0 +1,115 @@
+{
+  "id": "g3-freight-96-side-wheelhouses-rooms",
+  "L": 96,
+  "B": 38,
+  "corner": 0.12,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 4,
+  "D": 11,
+  "fh": 10.5,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 96,
+  "hull_id": "hover-g3-96-platform",
+  "hull_selection": "hover-g3-96-platform",
+  "seed": 1,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 6,
+  "architecture": "side wheelhouses",
+  "label": "side wheelhouses / compact / quad",
+  "assembly": [
+    [
+      "pilot-port",
+      0.18875534188034185,
+      0.2720886752136752,
+      -0.28,
+      0.2,
+      0.25,
+      4.6,
+      2.1,
+      0.8,
+      0
+    ],
+    [
+      "pilot-starboard",
+      0.18875534188034185,
+      0.2720886752136752,
+      0.28,
+      0.2,
+      0.25,
+      4.6,
+      2.1,
+      0.8,
+      0
+    ],
+    [
+      "machine-house",
+      0.5734241452991453,
+      0.6984241452991453,
+      -0.32,
+      0.22,
+      0.25,
+      4.5,
+      1.4,
+      1.4,
+      0
+    ],
+    [
+      "machine-house",
+      0.5734241452991453,
+      0.6984241452991453,
+      0.32,
+      0.22,
+      0.25,
+      4.5,
+      1.4,
+      1.4,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      80.6,
+      -13.68
+    ],
+    [
+      80.6,
+      13.68
+    ],
+    [
+      40.3,
+      -13.68
+    ],
+    [
+      40.3,
+      13.68
+    ]
+  ],
+  "fan_depth": 7.8,
+  "window_style": "small-panes",
+  "cargo_zone": [
+    12,
+    67.04871794871795,
+    0,
+    0.3
+  ],
+  "primitive_ids": {
+    "cockpit": "compact",
+    "propulsion": "quad",
+    "side_machinery": "paired inter-fan rooms"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

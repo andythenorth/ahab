@@ -1,0 +1,22 @@
+{
+  "hover_base": {
+    "id": "80A-island",
+    "L": 80,
+    "B": 28,
+    "corner": 0.32,
+    "ca": 0.1,
+    "cb": 0.74,
+    "cw": 0.77,
+    "ch": 6.2,
+    "pa": 0.12,
+    "pb": 0.3,
+    "ph": 2.5,
+    "fans": 2,
+    "D": 10,
+    "fh": 8.6
+  },
+  "length_px": 80,
+  "beam_px": 28,
+  "geometry": "horizontal contours, frozen skirt/rigid hull/deck",
+  "generation": 3
+}

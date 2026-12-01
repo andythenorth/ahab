@@ -1,0 +1,78 @@
+{
+  "id": "g3-hover-freight-96-quad-05",
+  "L": 96,
+  "B": 38,
+  "corner": 0.12,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 4,
+  "D": 11,
+  "fh": 10.5,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 96,
+  "hull_id": "hover-g3-96-platform",
+  "hull_selection": "hover-g3-96-platform",
+  "seed": 0,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "flatdeck carrier",
+  "label": "flatdeck carrier / long-pilot / quad",
+  "assembly": [
+    [
+      "pilot",
+      0.5833333333333334,
+      0.7291666666666666,
+      0,
+      0.38842105263157894,
+      0.25,
+      5.8,
+      3.8,
+      1.6,
+      0.65
+    ]
+  ],
+  "fan_positions": [
+    [
+      80.6,
+      -13.68
+    ],
+    [
+      80.6,
+      13.68
+    ],
+    [
+      40.3,
+      -13.68
+    ],
+    [
+      40.3,
+      13.68
+    ]
+  ],
+  "fan_depth": 7.8,
+  "window_style": "divided",
+  "cargo_zone": [
+    12,
+    55,
+    0,
+    0.38842105263157894
+  ],
+  "primitive_ids": {
+    "cockpit": "long-pilot",
+    "propulsion": "quad"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

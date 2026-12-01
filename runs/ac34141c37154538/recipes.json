@@ -1,0 +1,77 @@
+[
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward bridge split house / winged",
+    "main": [
+      0.16666666666666666,
+      0.3333333333333333,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.16666666666666666,
+      0.28125,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.8020833333333334,
+        "extra",
+        3,
+        13
+      ]
+    ],
+    "extra": [
+      0.7291666666666666,
+      0.875,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-low",
+      "bridge": "bridge-11-winged",
+      "casing": "casing-14-broad",
+      "funnels": [
+        "funnel-g2-3x13"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward bridge split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-96-0000",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 96,
+    "hull_id": "coastal-g2-96-v1",
+    "seed": 827628091,
+    "ordinal": 0,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0,
+    "_render_pixel_hints": "semantic"
+  }
+]

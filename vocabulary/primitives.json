@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "house-9-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 9,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-9-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 9,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "house-12-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 12,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-12-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 12,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "house-16-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 16,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-16-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 16,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "house-20-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 20,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-20-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 20,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "house-25-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 25,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-25-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 25,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "house-30-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 30,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-30-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 30,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "house-38-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 38,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-38-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 38,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "house-46-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 46,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-46-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 46,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "house-55-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 55,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-55-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 55,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "house-66-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 66,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-66-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 66,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "house-78-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 78,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-78-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 78,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "house-90-low",
+    "role": "main",
+    "status": "experimental",
+    "length": 90,
+    "width": 0.86,
+    "height": 4.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "house-90-raised",
+    "role": "main",
+    "status": "experimental",
+    "length": 90,
+    "width": 0.79,
+    "height": 5.5,
+    "chamfer": 1.0,
+    "style": "raised"
+  },
+  {
+    "id": "saloon-8-promenade",
+    "role": "upper",
+    "status": "experimental",
+    "length": 8,
+    "width": 0.69,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "promenade"
+  },
+  {
+    "id": "saloon-8-inset",
+    "role": "upper",
+    "status": "experimental",
+    "length": 8,
+    "width": 0.6,
+    "height": 4.5,
+    "chamfer": 1.0,
+    "style": "inset"
+  },
+  {
+    "id": "saloon-12-promenade",
+    "role": "upper",
+    "status": "experimental",
+    "length": 12,
+    "width": 0.69,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "promenade"
+  },
+  {
+    "id": "saloon-12-inset",
+    "role": "upper",
+    "status": "experimental",
+    "length": 12,
+    "width": 0.6,
+    "height": 4.5,
+    "chamfer": 1.0,
+    "style": "inset"
+  },
+  {
+    "id": "saloon-16-promenade",
+    "role": "upper",
+    "status": "experimental",
+    "length": 16,
+    "width": 0.69,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "promenade"
+  },
+  {
+    "id": "saloon-16-inset",
+    "role": "upper",
+    "status": "experimental",
+    "length": 16,
+    "width": 0.6,
+    "height": 4.5,
+    "chamfer": 1.0,
+    "style": "inset"
+  },
+  {
+    "id": "saloon-22-promenade",
+    "role": "upper",
+    "status": "experimental",
+    "length": 22,
+    "width": 0.69,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "promenade"
+  },
+  {
+    "id": "saloon-22-inset",
+    "role": "upper",
+    "status": "experimental",
+    "length": 22,
+    "width": 0.6,
+    "height": 4.5,
+    "chamfer": 1.0,
+    "style": "inset"
+  },
+  {
+    "id": "saloon-30-promenade",
+    "role": "upper",
+    "status": "experimental",
+    "length": 30,
+    "width": 0.69,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "promenade"
+  },
+  {
+    "id": "saloon-30-inset",
+    "role": "upper",
+    "status": "experimental",
+    "length": 30,
+    "width": 0.6,
+    "height": 4.5,
+    "chamfer": 1.0,
+    "style": "inset"
+  },
+  {
+    "id": "saloon-40-promenade",
+    "role": "upper",
+    "status": "experimental",
+    "length": 40,
+    "width": 0.69,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "promenade"
+  },
+  {
+    "id": "saloon-40-inset",
+    "role": "upper",
+    "status": "experimental",
+    "length": 40,
+    "width": 0.6,
+    "height": 4.5,
+    "chamfer": 1.0,
+    "style": "inset"
+  },
+  {
+    "id": "saloon-52-promenade",
+    "role": "upper",
+    "status": "experimental",
+    "length": 52,
+    "width": 0.69,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "promenade"
+  },
+  {
+    "id": "saloon-52-inset",
+    "role": "upper",
+    "status": "experimental",
+    "length": 52,
+    "width": 0.6,
+    "height": 4.5,
+    "chamfer": 1.0,
+    "style": "inset"
+  },
+  {
+    "id": "saloon-64-promenade",
+    "role": "upper",
+    "status": "experimental",
+    "length": 64,
+    "width": 0.69,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "promenade"
+  },
+  {
+    "id": "saloon-64-inset",
+    "role": "upper",
+    "status": "experimental",
+    "length": 64,
+    "width": 0.6,
+    "height": 4.5,
+    "chamfer": 1.0,
+    "style": "inset"
+  },
+  {
+    "id": "bridge-5-inset",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 5,
+    "width": 0.64,
+    "wing_width": 0.86,
+    "height": 3.5,
+    "wing_height": 1.5,
+    "chamfer": 0.65,
+    "style": "inset"
+  },
+  {
+    "id": "bridge-5-winged",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 5,
+    "width": 0.6,
+    "wing_width": 0.94,
+    "height": 4.0,
+    "wing_height": 2,
+    "chamfer": 1,
+    "style": "winged"
+  },
+  {
+    "id": "bridge-5-enclosed",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 5,
+    "width": 0.78,
+    "wing_width": 0.82,
+    "height": 4.5,
+    "wing_height": 1.5,
+    "chamfer": 0.65,
+    "style": "enclosed"
+  },
+  {
+    "id": "bridge-7-inset",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 7,
+    "width": 0.64,
+    "wing_width": 0.86,
+    "height": 3.5,
+    "wing_height": 1.5,
+    "chamfer": 0.65,
+    "style": "inset"
+  },
+  {
+    "id": "bridge-7-winged",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 7,
+    "width": 0.6,
+    "wing_width": 0.94,
+    "height": 4.0,
+    "wing_height": 2,
+    "chamfer": 1,
+    "style": "winged"
+  },
+  {
+    "id": "bridge-7-enclosed",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 7,
+    "width": 0.78,
+    "wing_width": 0.82,
+    "height": 4.5,
+    "wing_height": 1.5,
+    "chamfer": 0.65,
+    "style": "enclosed"
+  },
+  {
+    "id": "bridge-9-inset",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 9,
+    "width": 0.64,
+    "wing_width": 0.86,
+    "height": 3.5,
+    "wing_height": 1.5,
+    "chamfer": 0.65,
+    "style": "inset"
+  },
+  {
+    "id": "bridge-9-winged",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 9,
+    "width": 0.6,
+    "wing_width": 0.94,
+    "height": 4.0,
+    "wing_height": 2,
+    "chamfer": 1,
+    "style": "winged"
+  },
+  {
+    "id": "bridge-9-enclosed",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 9,
+    "width": 0.78,
+    "wing_width": 0.82,
+    "height": 4.5,
+    "wing_height": 1.5,
+    "chamfer": 0.65,
+    "style": "enclosed"
+  },
+  {
+    "id": "bridge-11-inset",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 11,
+    "width": 0.64,
+    "wing_width": 0.86,
+    "height": 3.5,
+    "wing_height": 1.5,
+    "chamfer": 0.65,
+    "style": "inset"
+  },
+  {
+    "id": "bridge-11-winged",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 11,
+    "width": 0.6,
+    "wing_width": 0.94,
+    "height": 4.0,
+    "wing_height": 2,
+    "chamfer": 1,
+    "style": "winged"
+  },
+  {
+    "id": "bridge-11-enclosed",
+    "role": "bridge",
+    "status": "experimental",
+    "length": 11,
+    "width": 0.78,
+    "wing_width": 0.82,
+    "height": 4.5,
+    "wing_height": 1.5,
+    "chamfer": 0.65,
+    "style": "enclosed"
+  },
+  {
+    "id": "casing-7-low",
+    "role": "casing",
+    "status": "experimental",
+    "length": 7,
+    "width": 0.7,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "casing-7-broad",
+    "role": "casing",
+    "status": "experimental",
+    "length": 7,
+    "width": 0.81,
+    "height": 5,
+    "chamfer": 0.65,
+    "style": "broad"
+  },
+  {
+    "id": "casing-10-low",
+    "role": "casing",
+    "status": "experimental",
+    "length": 10,
+    "width": 0.7,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "casing-10-broad",
+    "role": "casing",
+    "status": "experimental",
+    "length": 10,
+    "width": 0.81,
+    "height": 5,
+    "chamfer": 0.65,
+    "style": "broad"
+  },
+  {
+    "id": "casing-14-low",
+    "role": "casing",
+    "status": "experimental",
+    "length": 14,
+    "width": 0.7,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "casing-14-broad",
+    "role": "casing",
+    "status": "experimental",
+    "length": 14,
+    "width": 0.81,
+    "height": 5,
+    "chamfer": 0.65,
+    "style": "broad"
+  },
+  {
+    "id": "casing-19-low",
+    "role": "casing",
+    "status": "experimental",
+    "length": 19,
+    "width": 0.7,
+    "height": 3.5,
+    "chamfer": 0.65,
+    "style": "low"
+  },
+  {
+    "id": "casing-19-broad",
+    "role": "casing",
+    "status": "experimental",
+    "length": 19,
+    "width": 0.81,
+    "height": 5,
+    "chamfer": 0.65,
+    "style": "broad"
+  },
+  {
+    "id": "funnel-g2-3x7",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 2,
+    "diameter": 3,
+    "height": 7,
+    "style": "stout"
+  },
+  {
+    "id": "funnel-g2-3x10",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 2,
+    "diameter": 3,
+    "height": 10,
+    "style": "slender"
+  },
+  {
+    "id": "funnel-g2-3x13",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 2,
+    "diameter": 3,
+    "height": 13,
+    "style": "slender"
+  },
+  {
+    "id": "funnel-g2-4x7",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 2,
+    "diameter": 4,
+    "height": 7,
+    "style": "stout"
+  },
+  {
+    "id": "funnel-g2-4x10",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 2,
+    "diameter": 4,
+    "height": 10,
+    "style": "slender"
+  },
+  {
+    "id": "funnel-g2-4x13",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 2,
+    "diameter": 4,
+    "height": 13,
+    "style": "slender"
+  },
+  {
+    "id": "funnel-g2-5x7",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 2,
+    "diameter": 5,
+    "height": 7,
+    "style": "stout"
+  },
+  {
+    "id": "funnel-g2-5x10",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 2,
+    "diameter": 5,
+    "height": 10,
+    "style": "stout"
+  },
+  {
+    "id": "funnel-g2-5x13",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 2,
+    "diameter": 5,
+    "height": 13,
+    "style": "slender"
+  },
+  {
+    "id": "funnel-g3-3x4",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 3,
+    "diameter": 3,
+    "height": 4,
+    "style": "stout"
+  },
+  {
+    "id": "funnel-g3-3x6",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 3,
+    "diameter": 3,
+    "height": 6,
+    "style": "stout"
+  },
+  {
+    "id": "funnel-g3-3x8",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 3,
+    "diameter": 3,
+    "height": 8,
+    "style": "slender"
+  },
+  {
+    "id": "funnel-g3-4x4",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 3,
+    "diameter": 4,
+    "height": 4,
+    "style": "stout"
+  },
+  {
+    "id": "funnel-g3-4x6",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 3,
+    "diameter": 4,
+    "height": 6,
+    "style": "stout"
+  },
+  {
+    "id": "funnel-g3-4x8",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 3,
+    "diameter": 4,
+    "height": 8,
+    "style": "stout"
+  },
+  {
+    "id": "funnel-g3-5x4",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 3,
+    "diameter": 5,
+    "height": 4,
+    "style": "stout"
+  },
+  {
+    "id": "funnel-g3-5x6",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 3,
+    "diameter": 5,
+    "height": 6,
+    "style": "stout"
+  },
+  {
+    "id": "funnel-g3-5x8",
+    "role": "funnel",
+    "status": "experimental",
+    "generation": 3,
+    "diameter": 5,
+    "height": 8,
+    "style": "stout"
+  },
+  {
+    "id": "special-trawler-house-9",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "trawler"
+    ],
+    "length": 9,
+    "width": 0.83,
+    "height": 4.5,
+    "chamfer": 0.55,
+    "style": "fishing deckhouse"
+  },
+  {
+    "id": "special-trawler-house-12",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "trawler"
+    ],
+    "length": 12,
+    "width": 0.83,
+    "height": 4.5,
+    "chamfer": 0.55,
+    "style": "fishing deckhouse"
+  },
+  {
+    "id": "special-trawler-house-16",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "trawler"
+    ],
+    "length": 16,
+    "width": 0.83,
+    "height": 4.5,
+    "chamfer": 0.55,
+    "style": "fishing deckhouse"
+  },
+  {
+    "id": "special-trawler-house-20",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "trawler"
+    ],
+    "length": 20,
+    "width": 0.83,
+    "height": 5.0,
+    "chamfer": 0.55,
+    "style": "fishing deckhouse"
+  },
+  {
+    "id": "special-trawler-house-25",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "trawler"
+    ],
+    "length": 25,
+    "width": 0.83,
+    "height": 5.0,
+    "chamfer": 0.55,
+    "style": "fishing deckhouse"
+  },
+  {
+    "id": "special-trawler-house-30",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "trawler"
+    ],
+    "length": 30,
+    "width": 0.83,
+    "height": 5.0,
+    "chamfer": 0.55,
+    "style": "fishing deckhouse"
+  },
+  {
+    "id": "special-trawler-bridge-5",
+    "role": "bridge",
+    "status": "experimental",
+    "families": [
+      "trawler"
+    ],
+    "length": 5,
+    "width": 0.76,
+    "wing_width": 0.88,
+    "height": 3.5,
+    "wing_height": 1.5,
+    "chamfer": 0.55,
+    "style": "fishing wheelhouse"
+  },
+  {
+    "id": "special-trawler-bridge-7",
+    "role": "bridge",
+    "status": "experimental",
+    "families": [
+      "trawler"
+    ],
+    "length": 7,
+    "width": 0.76,
+    "wing_width": 0.88,
+    "height": 4.0,
+    "wing_height": 1.5,
+    "chamfer": 0.55,
+    "style": "fishing wheelhouse"
+  },
+  {
+    "id": "special-trawler-bridge-9",
+    "role": "bridge",
+    "status": "experimental",
+    "families": [
+      "trawler"
+    ],
+    "length": 9,
+    "width": 0.76,
+    "wing_width": 0.88,
+    "height": 4.0,
+    "wing_height": 1.5,
+    "chamfer": 0.55,
+    "style": "fishing wheelhouse"
+  },
+  {
+    "id": "special-vehicle-deck-18",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 18,
+    "width": 0.92,
+    "height": 6,
+    "chamfer": 0,
+    "style": "vehicle deck",
+    "construction": "vehicle-passage"
+  },
+  {
+    "id": "special-vehicle-deck-25",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 25,
+    "width": 0.92,
+    "height": 6,
+    "chamfer": 0,
+    "style": "vehicle deck",
+    "construction": "vehicle-passage"
+  },
+  {
+    "id": "special-vehicle-deck-34",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 34,
+    "width": 0.92,
+    "height": 7,
+    "chamfer": 0,
+    "style": "vehicle deck",
+    "construction": "vehicle-passage"
+  },
+  {
+    "id": "special-vehicle-deck-46",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 46,
+    "width": 0.92,
+    "height": 7,
+    "chamfer": 0,
+    "style": "vehicle deck",
+    "construction": "vehicle-passage"
+  },
+  {
+    "id": "special-vehicle-deck-58",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 58,
+    "width": 0.92,
+    "height": 7,
+    "chamfer": 0,
+    "style": "vehicle deck",
+    "construction": "vehicle-passage"
+  },
+  {
+    "id": "special-vehicle-deck-72",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 72,
+    "width": 0.92,
+    "height": 8,
+    "chamfer": 0,
+    "style": "vehicle deck",
+    "construction": "vehicle-passage"
+  },
+  {
+    "id": "special-vehicle-deck-84",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 84,
+    "width": 0.92,
+    "height": 8,
+    "chamfer": 0,
+    "style": "vehicle deck",
+    "construction": "vehicle-passage"
+  },
+  {
+    "id": "special-vehicle-deck-96",
+    "role": "main",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 96,
+    "width": 0.92,
+    "height": 8,
+    "chamfer": 0,
+    "style": "vehicle deck",
+    "construction": "vehicle-passage"
+  },
+  {
+    "id": "special-vehicle-saloon-12",
+    "role": "upper",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 12,
+    "width": 0.82,
+    "height": 3.6,
+    "chamfer": 0.65,
+    "style": "passenger saloon"
+  },
+  {
+    "id": "special-vehicle-saloon-18",
+    "role": "upper",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 18,
+    "width": 0.82,
+    "height": 3.6,
+    "chamfer": 0.65,
+    "style": "passenger saloon"
+  },
+  {
+    "id": "special-vehicle-saloon-25",
+    "role": "upper",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 25,
+    "width": 0.82,
+    "height": 4.3,
+    "chamfer": 0.65,
+    "style": "passenger saloon"
+  },
+  {
+    "id": "special-vehicle-saloon-34",
+    "role": "upper",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 34,
+    "width": 0.82,
+    "height": 4.3,
+    "chamfer": 0.65,
+    "style": "passenger saloon"
+  },
+  {
+    "id": "special-vehicle-saloon-46",
+    "role": "upper",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 46,
+    "width": 0.82,
+    "height": 4.3,
+    "chamfer": 0.65,
+    "style": "passenger saloon"
+  },
+  {
+    "id": "special-vehicle-saloon-58",
+    "role": "upper",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 58,
+    "width": 0.82,
+    "height": 4.3,
+    "chamfer": 0.65,
+    "style": "passenger saloon"
+  },
+  {
+    "id": "special-vehicle-saloon-72",
+    "role": "upper",
+    "status": "experimental",
+    "families": [
+      "roro",
+      "bidi"
+    ],
+    "length": 72,
+    "width": 0.82,
+    "height": 4.3,
+    "chamfer": 0.65,
+    "style": "passenger saloon"
+  },
+  {
+    "id": "special-barge-coaming-18",
+    "role": "coaming",
+    "families": [
+      "barge"
+    ],
+    "status": "experimental",
+    "length": 18,
+    "width": 0.8,
+    "height": 1.8,
+    "chamfer": 0,
+    "style": "open cargo coaming",
+    "wall": 1.5
+  },
+  {
+    "id": "special-barge-coaming-25",
+    "role": "coaming",
+    "families": [
+      "barge"
+    ],
+    "status": "experimental",
+    "length": 25,
+    "width": 0.8,
+    "height": 1.8,
+    "chamfer": 0,
+    "style": "open cargo coaming",
+    "wall": 1.5
+  },
+  {
+    "id": "special-barge-coaming-34",
+    "role": "coaming",
+    "families": [
+      "barge"
+    ],
+    "status": "experimental",
+    "length": 34,
+    "width": 0.8,
+    "height": 1.8,
+    "chamfer": 0,
+    "style": "open cargo coaming",
+    "wall": 1.5
+  },
+  {
+    "id": "special-barge-coaming-46",
+    "role": "coaming",
+    "families": [
+      "barge"
+    ],
+    "status": "experimental",
+    "length": 46,
+    "width": 0.8,
+    "height": 2.2,
+    "chamfer": 0,
+    "style": "open cargo coaming",
+    "wall": 1.5
+  },
+  {
+    "id": "special-barge-coaming-58",
+    "role": "coaming",
+    "families": [
+      "barge"
+    ],
+    "status": "experimental",
+    "length": 58,
+    "width": 0.8,
+    "height": 2.2,
+    "chamfer": 0,
+    "style": "open cargo coaming",
+    "wall": 1.5
+  },
+  {
+    "id": "special-barge-coaming-72",
+    "role": "coaming",
+    "families": [
+      "barge"
+    ],
+    "status": "experimental",
+    "length": 72,
+    "width": 0.8,
+    "height": 2.2,
+    "chamfer": 0,
+    "style": "open cargo coaming",
+    "wall": 1.5
+  },
+  {
+    "id": "special-barge-coaming-84",
+    "role": "coaming",
+    "families": [
+      "barge"
+    ],
+    "status": "experimental",
+    "length": 84,
+    "width": 0.8,
+    "height": 2.2,
+    "chamfer": 0,
+    "style": "open cargo coaming",
+    "wall": 1.5
+  },
+  {
+    "id": "special-barge-coaming-96",
+    "role": "coaming",
+    "families": [
+      "barge"
+    ],
+    "status": "experimental",
+    "length": 96,
+    "width": 0.8,
+    "height": 2.2,
+    "chamfer": 0,
+    "style": "open cargo coaming",
+    "wall": 1.5
+  },
+  {
+    "id": "inland-g2-cabin-10",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "status": "experimental",
+    "length": 10,
+    "width": 0.85,
+    "height": 2.3,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g2-cabin-12",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "status": "experimental",
+    "length": 12,
+    "width": 0.85,
+    "height": 2.3,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g2-cabin-14",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "status": "experimental",
+    "length": 14,
+    "width": 0.85,
+    "height": 2.3,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g2-cabin-16",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "status": "experimental",
+    "length": 16,
+    "width": 0.85,
+    "height": 2.3,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g2-cabin-18",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "status": "experimental",
+    "length": 18,
+    "width": 0.85,
+    "height": 2.3,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g2-cabin-20",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "status": "experimental",
+    "length": 20,
+    "width": 0.85,
+    "height": 2.3,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g2-helm-4",
+    "role": "bridge",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "status": "experimental",
+    "length": 4,
+    "width": 0.48,
+    "height": 2.6,
+    "wing_width": 0.48,
+    "wing_height": 0,
+    "chamfer": 0,
+    "style": "direct-mounted inland wheelhouse",
+    "construction": "direct-helm"
+  },
+  {
+    "id": "inland-g2-helm-5",
+    "role": "bridge",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "status": "experimental",
+    "length": 5,
+    "width": 0.54,
+    "height": 2.7,
+    "wing_width": 0.54,
+    "wing_height": 0,
+    "chamfer": 0,
+    "style": "direct-mounted inland wheelhouse",
+    "construction": "direct-helm"
+  },
+  {
+    "id": "inland-g2-helm-6",
+    "role": "bridge",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "status": "experimental",
+    "length": 6,
+    "width": 0.59,
+    "height": 2.9,
+    "wing_width": 0.59,
+    "wing_height": 0,
+    "chamfer": 0,
+    "style": "direct-mounted inland wheelhouse",
+    "construction": "direct-helm"
+  },
+  {
+    "id": "inland-g2-exhaust-2x2.5",
+    "role": "funnel",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "status": "experimental",
+    "diameter": 2,
+    "height": 2.5,
+    "style": "short motor exhaust"
+  },
+  {
+    "id": "inland-g2-exhaust-2x3.5",
+    "role": "funnel",
+    "families": [
+      "barge"
+    ],
+    "generation": 2,
+    "status": "experimental",
+    "diameter": 2,
+    "height": 3.5,
+    "style": "short motor exhaust"
+  },
+  {
+    "id": "inland-g3-cabin-10",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "status": "experimental",
+    "length": 10,
+    "width": 0.88,
+    "height": 2.7,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g3-cabin-12",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "status": "experimental",
+    "length": 12,
+    "width": 0.88,
+    "height": 2.7,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g3-cabin-14",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "status": "experimental",
+    "length": 14,
+    "width": 0.88,
+    "height": 2.7,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g3-cabin-16",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "status": "experimental",
+    "length": 16,
+    "width": 0.88,
+    "height": 2.7,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g3-cabin-18",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "status": "experimental",
+    "length": 18,
+    "width": 0.88,
+    "height": 2.7,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g3-cabin-20",
+    "role": "main",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "status": "experimental",
+    "length": 20,
+    "width": 0.88,
+    "height": 2.7,
+    "chamfer": 0,
+    "style": "low inland cabin"
+  },
+  {
+    "id": "inland-g3-helm-5",
+    "role": "bridge",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "status": "experimental",
+    "length": 5,
+    "width": 0.54,
+    "height": 2.7,
+    "wing_width": 0.54,
+    "wing_height": 0,
+    "chamfer": 0,
+    "style": "direct-mounted inland wheelhouse",
+    "construction": "direct-helm"
+  },
+  {
+    "id": "inland-g3-helm-6",
+    "role": "bridge",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "status": "experimental",
+    "length": 6,
+    "width": 0.61,
+    "height": 2.9,
+    "wing_width": 0.61,
+    "wing_height": 0,
+    "chamfer": 0,
+    "style": "direct-mounted inland wheelhouse",
+    "construction": "direct-helm"
+  },
+  {
+    "id": "inland-g3-helm-7",
+    "role": "bridge",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "status": "experimental",
+    "length": 7,
+    "width": 0.68,
+    "height": 3.1,
+    "wing_width": 0.68,
+    "wing_height": 0,
+    "chamfer": 0,
+    "style": "direct-mounted inland wheelhouse",
+    "construction": "direct-helm"
+  },
+  {
+    "id": "inland-g3-exhaust-2x2.5",
+    "role": "funnel",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "status": "experimental",
+    "diameter": 2,
+    "height": 2.5,
+    "style": "short motor exhaust"
+  },
+  {
+    "id": "inland-g3-exhaust-2x3.5",
+    "role": "funnel",
+    "families": [
+      "barge"
+    ],
+    "generation": 3,
+    "status": "experimental",
+    "diameter": 2,
+    "height": 3.5,
+    "style": "short motor exhaust"
+  }
+]

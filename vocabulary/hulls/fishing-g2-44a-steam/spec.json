@@ -1,0 +1,38 @@
+{
+  "fishing_base": {
+    "id": "44A-steam",
+    "gen": 2,
+    "L": 44,
+    "B": 17,
+    "free": 6.1,
+    "profile": "round",
+    "fore": 0.22,
+    "fore_h": 2.5,
+    "house": [
+      21,
+      35,
+      12,
+      4
+    ],
+    "helm": [
+      21,
+      27,
+      10.5,
+      4.5
+    ],
+    "stack": [
+      31,
+      4.3,
+      8.4
+    ],
+    "gear": "boom",
+    "work": [
+      7,
+      17
+    ]
+  },
+  "generation": 2,
+  "length_px": 44,
+  "beam_px": 17,
+  "geometry": "frozen revised fishing hull; level raised bulwark"
+}

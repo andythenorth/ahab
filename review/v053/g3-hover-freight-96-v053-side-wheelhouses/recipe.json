@@ -1,0 +1,90 @@
+{
+  "id": "g3-hover-freight-96-v053-side-wheelhouses",
+  "L": 96,
+  "B": 38,
+  "corner": 0.12,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 4,
+  "D": 11,
+  "fh": 10.5,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 96,
+  "hull_id": "hover-g3-96-platform",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 0,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 5,
+  "architecture": "side wheelhouses",
+  "label": "side wheelhouses / work-cab / quad",
+  "assembly": [
+    [
+      "pilot",
+      0.6098824786324787,
+      0.693215811965812,
+      -0.26,
+      0.16,
+      0.25,
+      4.8,
+      1.4,
+      1.2,
+      0
+    ],
+    [
+      "pilot",
+      0.6098824786324787,
+      0.693215811965812,
+      0.26,
+      0.16,
+      0.25,
+      4.8,
+      1.4,
+      1.2,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      80.6,
+      -13.68
+    ],
+    [
+      80.6,
+      13.68
+    ],
+    [
+      40.3,
+      -13.68
+    ],
+    [
+      40.3,
+      13.68
+    ]
+  ],
+  "fan_depth": 7.8,
+  "window_style": "divided",
+  "cargo_zone": [
+    12,
+    67.04871794871795,
+    0,
+    0.3
+  ],
+  "primitive_ids": {
+    "cockpit": "work-cab",
+    "propulsion": "quad"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

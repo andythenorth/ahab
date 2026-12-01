@@ -1,0 +1,38 @@
+{
+  "fishing_base": {
+    "id": "96C-aft-crabber",
+    "gen": 3,
+    "L": 96,
+    "B": 27,
+    "free": 10.3,
+    "profile": "full",
+    "fore": 0.23,
+    "fore_h": 4.4,
+    "house": [
+      58,
+      83,
+      21,
+      8.8
+    ],
+    "helm": [
+      59,
+      76,
+      20,
+      6.6
+    ],
+    "stack": [
+      79,
+      5.0,
+      10.0
+    ],
+    "gear": "pots",
+    "work": [
+      24,
+      55
+    ]
+  },
+  "generation": 3,
+  "length_px": 96,
+  "beam_px": 27,
+  "geometry": "frozen revised fishing hull; level raised bulwark"
+}

@@ -1,0 +1,20 @@
+{
+  "hatches": [
+    {
+      "name": "cover",
+      "box": [
+        46.0,
+        66.0,
+        4.5,
+        14.5,
+        7.0,
+        7.8
+      ],
+      "ch": 0.35,
+      "window": false
+    }
+  ],
+  "gear_solids": [],
+  "gear_lines": [],
+  "mast_lines": []
+}

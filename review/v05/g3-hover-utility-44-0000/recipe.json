@@ -1,0 +1,66 @@
+{
+  "id": "g3-hover-utility-44-0000",
+  "L": 44,
+  "B": 24,
+  "corner": 0.13,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 1,
+  "D": 8,
+  "fh": 6.4,
+  "generation": 3,
+  "family": "hover-utility",
+  "length_px": 44,
+  "hull_id": "hover-g3-44-platform",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 0,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "central cabin",
+  "label": "central cabin / long-pilot / single-small",
+  "assembly": [
+    [
+      "pilot",
+      0.22727272727272727,
+      0.5454545454545454,
+      0,
+      0.66,
+      0.25,
+      5.8,
+      3.8,
+      1.6,
+      0.65
+    ]
+  ],
+  "fan_positions": [
+    [
+      37.0,
+      0
+    ]
+  ],
+  "fan_depth": 5.6,
+  "window_style": "small-panes",
+  "cargo_zone": [
+    5,
+    9,
+    0,
+    0.6
+  ],
+  "primitive_ids": {
+    "cockpit": "long-pilot",
+    "propulsion": "single-small"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

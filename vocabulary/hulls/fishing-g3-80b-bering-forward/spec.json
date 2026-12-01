@@ -1,0 +1,38 @@
+{
+  "fishing_base": {
+    "id": "80B-bering-forward",
+    "gen": 3,
+    "L": 80,
+    "B": 25,
+    "free": 9.8,
+    "profile": "full",
+    "fore": 0.22,
+    "fore_h": 4.4,
+    "house": [
+      16,
+      40,
+      20,
+      8.5
+    ],
+    "helm": [
+      17,
+      32,
+      19,
+      6.5
+    ],
+    "stack": [
+      36,
+      4.7,
+      9.5
+    ],
+    "gear": "pots",
+    "work": [
+      43,
+      71
+    ]
+  },
+  "generation": 3,
+  "length_px": 80,
+  "beam_px": 25,
+  "geometry": "frozen revised fishing hull; level raised bulwark"
+}

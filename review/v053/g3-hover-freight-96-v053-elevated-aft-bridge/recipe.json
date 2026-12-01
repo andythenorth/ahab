@@ -1,0 +1,90 @@
+{
+  "id": "g3-hover-freight-96-v053-elevated-aft-bridge",
+  "L": 96,
+  "B": 37,
+  "corner": 0.19,
+  "ca": 0.14,
+  "cb": 0.86,
+  "cw": 0.62,
+  "ch": 7,
+  "pa": 0.18,
+  "pb": 0.34,
+  "ph": 3,
+  "fans": 4,
+  "D": 13,
+  "fh": 11.8,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 96,
+  "hull_id": "hover-g3-96a-channel",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 5,
+  "architecture": "elevated aft bridge",
+  "label": "elevated aft bridge / work-cab / quad-heavy",
+  "assembly": [
+    [
+      "machine-house",
+      0.5134081196581196,
+      0.6751869658119657,
+      0,
+      0.3254054054054054,
+      0.25,
+      3.0,
+      1.4,
+      1.4,
+      0
+    ],
+    [
+      "pilot",
+      0.552630876068376,
+      0.6359642094017094,
+      0,
+      0.22,
+      3.25,
+      4.8,
+      1.4,
+      1.2,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      80.6,
+      -13.32
+    ],
+    [
+      80.6,
+      13.32
+    ],
+    [
+      40.3,
+      -13.32
+    ],
+    [
+      40.3,
+      13.32
+    ]
+  ],
+  "fan_depth": 9.0,
+  "window_style": "small-panes",
+  "cargo_zone": [
+    12,
+    48.287179487179486,
+    0,
+    0.3254054054054054
+  ],
+  "primitive_ids": {
+    "cockpit": "work-cab",
+    "propulsion": "quad-heavy"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

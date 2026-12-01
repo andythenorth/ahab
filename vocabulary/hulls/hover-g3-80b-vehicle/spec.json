@@ -1,0 +1,22 @@
+{
+  "hover_base": {
+    "id": "80B-vehicle",
+    "L": 80,
+    "B": 32,
+    "corner": 0.19,
+    "ca": 0.2,
+    "cb": 0.78,
+    "cw": 0.85,
+    "ch": 6.4,
+    "pa": 0.23,
+    "pb": 0.4,
+    "ph": 2.7,
+    "fans": 2,
+    "D": 11,
+    "fh": 9
+  },
+  "length_px": 80,
+  "beam_px": 32,
+  "geometry": "horizontal contours, frozen skirt/rigid hull/deck",
+  "generation": 3
+}

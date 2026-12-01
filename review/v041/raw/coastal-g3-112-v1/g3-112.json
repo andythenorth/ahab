@@ -1,0 +1,815 @@
+{
+  "deck_equipment": {
+    "g3-packet-112-0000/P-adaptive": {
+      "hatches": [
+        {
+          "name": "cover-1-0",
+          "box": [
+            63.50000000000001,
+            74.63333333333334,
+            2.6599999999999993,
+            16.34,
+            9.32,
+            10.3
+          ],
+          "ch": 0.35,
+          "window": false
+        },
+        {
+          "name": "cover-1-1",
+          "box": [
+            77.03333333333335,
+            88.16666666666669,
+            3.039999999999999,
+            15.96,
+            9.32,
+            10.392274029379367
+          ],
+          "ch": 0.35,
+          "window": false
+        },
+        {
+          "name": "cover-1-2",
+          "box": [
+            90.56666666666668,
+            101.70000000000002,
+            3.1580516434633994,
+            15.841948356536601,
+            9.541157223274151,
+            10.593544000000001
+          ],
+          "ch": 0.35,
+          "window": false
+        }
+      ],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            60.900000000000006,
+            6.0,
+            9.5
+          ],
+          [
+            60.900000000000006,
+            6.0,
+            21.91
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            60.900000000000006,
+            13.0,
+            9.5
+          ],
+          [
+            60.900000000000006,
+            13.0,
+            21.91
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            60.900000000000006,
+            6.0,
+            21.91
+          ],
+          [
+            60.900000000000006,
+            13.0,
+            21.91
+          ],
+          1,
+          64
+        ],
+        [
+          [
+            60.900000000000006,
+            6.0,
+            15.4568
+          ],
+          [
+            74.9,
+            9.5,
+            20.9172
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            60.900000000000006,
+            13.0,
+            15.4568
+          ],
+          [
+            74.9,
+            9.5,
+            20.9172
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            25.5,
+            9.5,
+            20.69973305440711
+          ],
+          [
+            25.5,
+            9.5,
+            26.79973305440711
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            25.5,
+            8.0,
+            25.17973305440711
+          ],
+          [
+            25.5,
+            11.0,
+            25.17973305440711
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "platform",
+        "pallet-boom"
+      ]
+    },
+    "g3-pax-112-0000/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [
+        [
+          [
+            36.5,
+            9.5,
+            23.06311904123445
+          ],
+          [
+            36.5,
+            9.5,
+            29.163119041234452
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            36.5,
+            8.0,
+            27.54311904123445
+          ],
+          [
+            36.5,
+            11.0,
+            27.54311904123445
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": []
+    }
+  },
+  "generation": 3,
+  "hull": {
+    "name": "g3-rounded-freight-112",
+    "length_px": 112,
+    "beam": 0.296875,
+    "draft": 0.0703125,
+    "deck_z": 0.1484375,
+    "bow_rake_ratio": 0.038,
+    "stern_overhang_ratio": 0.0184,
+    "stations": [
+      [
+        0.0,
+        0.00326,
+        0.00939,
+        0.01669,
+        0.0276,
+        0.40275000000000005,
+        0.463
+      ],
+      [
+        0.008,
+        0.01825,
+        0.04085,
+        0.0904,
+        0.1417,
+        0.40275000000000005,
+        0.3791
+      ],
+      [
+        0.025,
+        0.0717,
+        0.1756,
+        0.3308,
+        0.4447,
+        0.4008,
+        0.2439
+      ],
+      [
+        0.055,
+        0.1982,
+        0.3834,
+        0.6021,
+        0.7308,
+        0.39494999999999997,
+        0.12
+      ],
+      [
+        0.09,
+        0.3108,
+        0.5547,
+        0.7882,
+        0.8843,
+        0.38227500000000003,
+        0.04
+      ],
+      [
+        0.14,
+        0.4195,
+        0.7008,
+        0.9278,
+        0.9652,
+        0.301425,
+        0.0
+      ],
+      [
+        0.155,
+        0.4195,
+        0.7008,
+        0.9278,
+        0.9652,
+        0.2712825,
+        0.0
+      ],
+      [
+        0.18,
+        0.5043,
+        0.813,
+        0.9913,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.7,
+        0.5043,
+        0.8217,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.77,
+        0.51,
+        0.86,
+        0.99,
+        1.0,
+        0.005423999999999999,
+        0.009328
+      ],
+      [
+        0.82,
+        0.48,
+        0.84,
+        0.99,
+        1.0,
+        0.057719999999999994,
+        0.031655
+      ],
+      [
+        0.88,
+        0.43,
+        0.79,
+        0.98,
+        0.99,
+        0.065232,
+        0.08762
+      ],
+      [
+        0.93,
+        0.36,
+        0.7,
+        0.94,
+        0.97,
+        0.065232,
+        0.151775
+      ],
+      [
+        0.965,
+        0.25,
+        0.56,
+        0.83,
+        0.88,
+        0.065232,
+        0.21593
+      ],
+      [
+        0.985,
+        0.15,
+        0.38,
+        0.64,
+        0.73,
+        0.065232,
+        0.26793
+      ],
+      [
+        0.997,
+        0.055,
+        0.17,
+        0.34,
+        0.43,
+        0.065232,
+        0.29393
+      ],
+      [
+        1.0,
+        0.018,
+        0.055,
+        0.14,
+        0.2,
+        0.065232,
+        0.301275
+      ]
+    ],
+    "type": "Coastal collier",
+    "era": "1900\u20131930 British coastal steam",
+    "reference": "Gen 2 rear-house working sheets; 112 px anchor; experimental; v2 fuller stern, reduced rake and keel rise",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.32,
+        0.035
+      ],
+      [
+        0.6,
+        0.18
+      ],
+      [
+        0.83,
+        0.52
+      ],
+      [
+        0.97,
+        0.86
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 3
+  },
+  "length": 112,
+  "geometry": {
+    "g3-packet-112-0000/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          20.0,
+          58.00000000000001,
+          1.9949999999999992,
+          17.005000000000003,
+          9.25,
+          15.039733054407108
+        ],
+        "ch": 1.0,
+        "window": false
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          20.0,
+          31.0,
+          1.7100000000000009,
+          17.29,
+          14.919733054407109,
+          16.41973305440711
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          21.43,
+          29.57,
+          2.09,
+          16.91,
+          16.29973305440711,
+          20.79973305440711
+        ],
+        "ch": 0.65,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-3",
+        "cylinder": [
+          44.0,
+          9.5,
+          14.939733054407109,
+          2.5,
+          4
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g3-pax-112-0000/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          31.0,
+          86.0,
+          1.33,
+          17.67,
+          9.25,
+          14.023119041234454
+        ],
+        "ch": 0.65,
+        "window": "saloon"
+      },
+      {
+        "name": "upper-saloon",
+        "box": [
+          32.0,
+          72.0,
+          3.8,
+          15.2,
+          13.903119041234454,
+          18.403119041234454
+        ],
+        "ch": 1.0,
+        "window": "saloon"
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          32.0,
+          41.0,
+          1.33,
+          17.67,
+          18.283119041234453,
+          19.783119041234453
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          33.17,
+          39.83,
+          3.42,
+          15.58,
+          19.663119041234452,
+          23.163119041234452
+        ],
+        "ch": 0.65,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          79.0,
+          9.5,
+          13.923119041234454,
+          2.0,
+          4
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 112,
+      "cls": "g3-packet-112-0000",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g3/P-adaptive/g3-packet-112-0000-112-SE.png",
+      "window_pixels": 11,
+      "funnel_pixels": 25,
+      "funnel_top_pixels": 10,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 398,
+      "hatch_pixels": 226,
+      "gear_pixels": 42,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-packet-112-0000-112-SE"
+    },
+    {
+      "size": 112,
+      "cls": "g3-pax-112-0000",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g3/P-adaptive/g3-pax-112-0000-112-SE.png",
+      "window_pixels": 37,
+      "funnel_pixels": 16,
+      "funnel_top_pixels": 8,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 532,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-pax-112-0000-112-SE"
+    },
+    {
+      "size": 112,
+      "cls": "g3-packet-112-0000",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g3/P-adaptive/g3-packet-112-0000-112-N.png",
+      "window_pixels": 17,
+      "funnel_pixels": 28,
+      "funnel_top_pixels": 10,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 434,
+      "hatch_pixels": 202,
+      "gear_pixels": 40,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-packet-112-0000-112-N"
+    },
+    {
+      "size": 112,
+      "cls": "g3-pax-112-0000",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g3/P-adaptive/g3-pax-112-0000-112-N.png",
+      "window_pixels": 79,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 632,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-pax-112-0000-112-N"
+    },
+    {
+      "size": 112,
+      "cls": "g3-packet-112-0000",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g3/P-adaptive/g3-packet-112-0000-112-NE.png",
+      "window_pixels": 12,
+      "funnel_pixels": 28,
+      "funnel_top_pixels": 11,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 506,
+      "hatch_pixels": 257,
+      "gear_pixels": 46,
+      "mast_pixels": 6,
+      "layer_dir": "layers/g3/P-adaptive/g3-packet-112-0000-112-NE"
+    },
+    {
+      "size": 112,
+      "cls": "g3-pax-112-0000",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g3/P-adaptive/g3-pax-112-0000-112-NE.png",
+      "window_pixels": 116,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 814,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 6,
+      "layer_dir": "layers/g3/P-adaptive/g3-pax-112-0000-112-NE"
+    },
+    {
+      "size": 112,
+      "cls": "g3-packet-112-0000",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g3/P-adaptive/g3-packet-112-0000-112-E.png",
+      "window_pixels": 16,
+      "funnel_pixels": 26,
+      "funnel_top_pixels": 9,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 409,
+      "hatch_pixels": 194,
+      "gear_pixels": 43,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-packet-112-0000-112-E"
+    },
+    {
+      "size": 112,
+      "cls": "g3-pax-112-0000",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g3/P-adaptive/g3-pax-112-0000-112-E.png",
+      "window_pixels": 74,
+      "funnel_pixels": 19,
+      "funnel_top_pixels": 8,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 593,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-pax-112-0000-112-E"
+    },
+    {
+      "size": 112,
+      "cls": "g3-packet-112-0000",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g3/P-adaptive/g3-packet-112-0000-112-NW.png",
+      "window_pixels": 22,
+      "funnel_pixels": 28,
+      "funnel_top_pixels": 10,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 456,
+      "hatch_pixels": 240,
+      "gear_pixels": 38,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-packet-112-0000-112-NW"
+    },
+    {
+      "size": 112,
+      "cls": "g3-pax-112-0000",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g3/P-adaptive/g3-pax-112-0000-112-NW.png",
+      "window_pixels": 32,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 616,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-pax-112-0000-112-NW"
+    },
+    {
+      "size": 112,
+      "cls": "g3-packet-112-0000",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-packet-112-0000-112-S.png",
+      "window_pixels": 16,
+      "funnel_pixels": 26,
+      "funnel_top_pixels": 9,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 409,
+      "hatch_pixels": 194,
+      "gear_pixels": 43,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-packet-112-0000-112-S"
+    },
+    {
+      "size": 112,
+      "cls": "g3-pax-112-0000",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-pax-112-0000-112-S.png",
+      "window_pixels": 74,
+      "funnel_pixels": 19,
+      "funnel_top_pixels": 8,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 593,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-pax-112-0000-112-S"
+    },
+    {
+      "size": 112,
+      "cls": "g3-packet-112-0000",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-packet-112-0000-112-SW.png",
+      "window_pixels": 12,
+      "funnel_pixels": 28,
+      "funnel_top_pixels": 11,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 506,
+      "hatch_pixels": 257,
+      "gear_pixels": 45,
+      "mast_pixels": 6,
+      "layer_dir": "layers/g3/P-adaptive/g3-packet-112-0000-112-SW"
+    },
+    {
+      "size": 112,
+      "cls": "g3-pax-112-0000",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-pax-112-0000-112-SW.png",
+      "window_pixels": 116,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 814,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 6,
+      "layer_dir": "layers/g3/P-adaptive/g3-pax-112-0000-112-SW"
+    },
+    {
+      "size": 112,
+      "cls": "g3-packet-112-0000",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g3/P-adaptive/g3-packet-112-0000-112-W.png",
+      "window_pixels": 17,
+      "funnel_pixels": 28,
+      "funnel_top_pixels": 10,
+      "funnel_screen_width": 5,
+      "funnel_widths": [
+        5
+      ],
+      "structure_pixels": 434,
+      "hatch_pixels": 202,
+      "gear_pixels": 40,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-packet-112-0000-112-W"
+    },
+    {
+      "size": 112,
+      "cls": "g3-pax-112-0000",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g3/P-adaptive/g3-pax-112-0000-112-W.png",
+      "window_pixels": 79,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4
+      ],
+      "structure_pixels": 632,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 9,
+      "layer_dir": "layers/g3/P-adaptive/g3-pax-112-0000-112-W"
+    }
+  ]
+}

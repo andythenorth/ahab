@@ -1,0 +1,38 @@
+{
+  "fishing_base": {
+    "id": "80C-seiner",
+    "gen": 3,
+    "L": 80,
+    "B": 25,
+    "free": 9.100000000000001,
+    "profile": "full",
+    "fore": 0.2,
+    "fore_h": 3.1,
+    "house": [
+      15,
+      38,
+      19,
+      5.1
+    ],
+    "helm": [
+      16,
+      28,
+      16,
+      5.4
+    ],
+    "stack": [
+      34,
+      4.5,
+      7.8
+    ],
+    "gear": "seine",
+    "work": [
+      40,
+      72
+    ]
+  },
+  "generation": 3,
+  "length_px": 80,
+  "beam_px": 25,
+  "geometry": "frozen revised fishing hull; level raised bulwark"
+}

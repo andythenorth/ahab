@@ -1,0 +1,82 @@
+{
+  "id": "g3-hover-utility-128-0002",
+  "L": 128,
+  "B": 48,
+  "corner": 0.12,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 2,
+  "D": 14,
+  "fh": 10.4,
+  "generation": 3,
+  "family": "hover-utility",
+  "length_px": 128,
+  "hull_id": "hover-g3-128-platform",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 2,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "forward working deck",
+  "label": "forward working deck / wide / twin-heavy",
+  "assembly": [
+    [
+      "pilot",
+      0.640625,
+      0.734375,
+      0,
+      0.72,
+      0.25,
+      5.2,
+      3.8,
+      1.4,
+      0.65
+    ],
+    [
+      "cabin-tail",
+      0.546875,
+      0.6328125,
+      0,
+      0.61,
+      0.25,
+      3.4,
+      1.2,
+      1.8,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      107.5,
+      -12.0
+    ],
+    [
+      107.5,
+      12.0
+    ]
+  ],
+  "fan_depth": 9.2,
+  "window_style": "divided",
+  "cargo_zone": [
+    15,
+    69,
+    0,
+    0.64
+  ],
+  "primitive_ids": {
+    "cockpit": "wide",
+    "propulsion": "twin-heavy"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

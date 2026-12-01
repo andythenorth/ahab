@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.06342414021492,
+      "bounds": [
+        54,
+        56,
+        74,
+        111
+      ],
+      "width": 20,
+      "height": 55,
+      "file": "barge-peniche-g3-96-v3/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        33,
+        64,
+        95,
+        102
+      ],
+      "width": 62,
+      "height": 38,
+      "file": "barge-peniche-g3-96-v3/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        16,
+        74,
+        112,
+        92
+      ],
+      "width": 96,
+      "height": 18,
+      "file": "barge-peniche-g3-96-v3/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        33,
+        66,
+        95,
+        102
+      ],
+      "width": 62,
+      "height": 36,
+      "file": "barge-peniche-g3-96-v3/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0464473068714142,
+      "bounds": [
+        54,
+        54,
+        74,
+        111
+      ],
+      "width": 20,
+      "height": 57,
+      "file": "barge-peniche-g3-96-v3/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        33,
+        66,
+        95,
+        102
+      ],
+      "width": 62,
+      "height": 36,
+      "file": "barge-peniche-g3-96-v3/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        16,
+        74,
+        112,
+        92
+      ],
+      "width": 96,
+      "height": 18,
+      "file": "barge-peniche-g3-96-v3/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        33,
+        64,
+        95,
+        102
+      ],
+      "width": 62,
+      "height": 38,
+      "file": "barge-peniche-g3-96-v3/W.png"
+    }
+  ]
+}
