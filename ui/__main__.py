@@ -6,13 +6,12 @@ from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import urlsplit
-from composer import ROOT,HULLS,FAMILIES,SIZES,compatible,generate,hull_input
-from render_variants import task,DIRS
-import inland_windows
-import hovercraft
-import fishing
-import deck_cargo
-from ui.sheets import write_sheet,write_layer_sheets
+from src import inland_windows
+from src.composer import HULLS,FAMILIES,SIZES,compatible,generate,hull_input
+from src.paths import APP_ROOT as ROOT
+from src.render_variants import task,DIRS
+from src.sheets import write_sheet,write_layer_sheets
+from src.vessels import deck_cargo, fishing, hovercraft
 PREVIEW_HEADINGS=['SW','S']
 RUNS=ROOT/'runs';RUNS.mkdir(exist_ok=True)
 JOBS={};LOCK=threading.Lock();WORKERS=4
