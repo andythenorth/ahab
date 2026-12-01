@@ -1,6 +1,6 @@
 """Optional native-pixel paint, using only visible renderer surfaces."""
 import numpy as np
-from src.ahab import HEADING_DEGREES
+from .hull import HEADING_DEGREES
 
 SURFACE_IDS={"background":0,"hull":1,"deck":2,"bulwark_outer":3,"bulwark_inner":4,"bulwark_cap":5}
 

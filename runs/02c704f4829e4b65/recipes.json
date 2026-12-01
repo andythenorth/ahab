@@ -1,0 +1,3458 @@
+[
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft coaster / winged",
+    "main": [
+      0.5681818181818182,
+      0.8409090909090909,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.5681818181818182,
+      0.7272727272727273,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.7727272727272727,
+        0,
+        3,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-12-low",
+      "bridge": "bridge-7-winged",
+      "funnels": [
+        "funnel-g2-3x7"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft coaster",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-44-0000",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 44,
+    "hull_id": "coastal-g2-44-v1",
+    "seed": 827628091,
+    "ordinal": 0,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft puffer / inset",
+    "main": [
+      0.5681818181818182,
+      0.8409090909090909,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.7272727272727273,
+      0.8409090909090909,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.6363636363636364,
+        0,
+        3,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-12-low",
+      "bridge": "bridge-5-inset",
+      "funnels": [
+        "funnel-g2-3x10"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft puffer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-44-0001",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 44,
+    "hull_id": "coastal-g2-44-v1",
+    "seed": 827628091,
+    "ordinal": 1,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft coaster / winged",
+    "main": [
+      0.5681818181818182,
+      0.8409090909090909,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.5681818181818182,
+      0.6818181818181818,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.7727272727272727,
+        0,
+        3,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-12-low",
+      "bridge": "bridge-5-winged",
+      "funnels": [
+        "funnel-g2-3x10"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft coaster",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-44-0002",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 44,
+    "hull_id": "coastal-g2-44-v1",
+    "seed": 827628091,
+    "ordinal": 2,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft puffer / inset",
+    "main": [
+      0.5681818181818182,
+      0.8409090909090909,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.7272727272727273,
+      0.8409090909090909,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.6363636363636364,
+        0,
+        3,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-12-raised",
+      "bridge": "bridge-5-inset",
+      "funnels": [
+        "funnel-g2-3x7"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft puffer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-44-0003",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 44,
+    "hull_id": "coastal-g2-44-v1",
+    "seed": 827628091,
+    "ordinal": 3,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft coaster / enclosed",
+    "main": [
+      0.5681818181818182,
+      0.8409090909090909,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.5681818181818182,
+      0.6818181818181818,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.7727272727272727,
+        0,
+        3,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-12-low",
+      "bridge": "bridge-5-enclosed",
+      "funnels": [
+        "funnel-g2-3x10"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft coaster",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-44-0004",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 44,
+    "hull_id": "coastal-g2-44-v1",
+    "seed": 827628091,
+    "ordinal": 4,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft puffer / winged",
+    "main": [
+      0.5681818181818182,
+      0.8409090909090909,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.6818181818181818,
+      0.8409090909090909,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.6363636363636364,
+        0,
+        3,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 5,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-12-raised",
+      "bridge": "bridge-7-winged",
+      "funnels": [
+        "funnel-g2-3x7"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft puffer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-44-0005",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 44,
+    "hull_id": "coastal-g2-44-v1",
+    "seed": 827628091,
+    "ordinal": 5,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft coaster / winged",
+    "main": [
+      0.5681818181818182,
+      0.8409090909090909,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.5681818181818182,
+      0.7272727272727273,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.7727272727272727,
+        0,
+        3,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-12-raised",
+      "bridge": "bridge-7-winged",
+      "funnels": [
+        "funnel-g2-3x7"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft coaster",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-44-0006",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 44,
+    "hull_id": "coastal-g2-44-v1",
+    "seed": 827628091,
+    "ordinal": 6,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft puffer / winged",
+    "main": [
+      0.5681818181818182,
+      0.8409090909090909,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.6818181818181818,
+      0.8409090909090909,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.6363636363636364,
+        0,
+        3,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-12-raised",
+      "bridge": "bridge-7-winged",
+      "funnels": [
+        "funnel-g2-3x7"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft puffer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-44-0007",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 44,
+    "hull_id": "coastal-g2-44-v1",
+    "seed": 827628091,
+    "ordinal": 7,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft coaster / inset",
+    "main": [
+      0.546875,
+      0.859375,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.546875,
+      0.65625,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.75,
+        0,
+        4,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-raised",
+      "bridge": "bridge-7-inset",
+      "funnels": [
+        "funnel-g2-4x10"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft coaster",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-64-0000",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 64,
+    "hull_id": "coastal-g2-64-v1",
+    "seed": 827628091,
+    "ordinal": 0,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft puffer / inset",
+    "main": [
+      0.578125,
+      0.828125,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.71875,
+      0.828125,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.65625,
+        0,
+        3,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-low",
+      "bridge": "bridge-7-inset",
+      "funnels": [
+        "funnel-g2-3x7"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft puffer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-64-0001",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 64,
+    "hull_id": "coastal-g2-64-v1",
+    "seed": 827628091,
+    "ordinal": 1,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft coaster / enclosed",
+    "main": [
+      0.546875,
+      0.859375,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.546875,
+      0.625,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.75,
+        0,
+        3,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-low",
+      "bridge": "bridge-5-enclosed",
+      "funnels": [
+        "funnel-g2-3x10"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft coaster",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-64-0002",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 64,
+    "hull_id": "coastal-g2-64-v1",
+    "seed": 827628091,
+    "ordinal": 2,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft puffer / inset",
+    "main": [
+      0.546875,
+      0.859375,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.78125,
+      0.859375,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.65625,
+        0,
+        3,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-low",
+      "bridge": "bridge-5-inset",
+      "funnels": [
+        "funnel-g2-3x10"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft puffer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-64-0003",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 64,
+    "hull_id": "coastal-g2-64-v1",
+    "seed": 827628091,
+    "ordinal": 3,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft coaster / winged",
+    "main": [
+      0.546875,
+      0.859375,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.546875,
+      0.625,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.75,
+        0,
+        3,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-raised",
+      "bridge": "bridge-5-winged",
+      "funnels": [
+        "funnel-g2-3x7"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft coaster",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-64-0004",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 64,
+    "hull_id": "coastal-g2-64-v1",
+    "seed": 827628091,
+    "ordinal": 4,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft puffer / enclosed",
+    "main": [
+      0.546875,
+      0.859375,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.78125,
+      0.859375,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.65625,
+        0,
+        4,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-raised",
+      "bridge": "bridge-5-enclosed",
+      "funnels": [
+        "funnel-g2-4x7"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft puffer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-64-0005",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 64,
+    "hull_id": "coastal-g2-64-v1",
+    "seed": 827628091,
+    "ordinal": 5,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft coaster / inset",
+    "main": [
+      0.578125,
+      0.828125,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.578125,
+      0.6875,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.75,
+        0,
+        4,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 5,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-raised",
+      "bridge": "bridge-7-inset",
+      "funnels": [
+        "funnel-g2-4x10"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft coaster",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-64-0006",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 64,
+    "hull_id": "coastal-g2-64-v1",
+    "seed": 827628091,
+    "ordinal": 6,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "aft puffer / inset",
+    "main": [
+      0.546875,
+      0.859375,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.75,
+      0.859375,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.65625,
+        0,
+        4,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-raised",
+      "bridge": "bridge-7-inset",
+      "funnels": [
+        "funnel-g2-4x10"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "aft puffer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-64-0007",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 64,
+    "hull_id": "coastal-g2-64-v1",
+    "seed": 827628091,
+    "ordinal": 7,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / winged",
+    "main": [
+      0.3375,
+      0.65,
+      0.86,
+      4.5
+    ],
+    "upper": [
+      0.35,
+      0.5,
+      0.6,
+      4.5
+    ],
+    "bridge": [
+      0.35,
+      0.4125,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.575,
+        0,
+        3,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-25-low",
+      "upper": "saloon-12-inset",
+      "bridge": "bridge-5-winged",
+      "funnels": [
+        "funnel-g2-3x7"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 1.0,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-80-0000",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 80,
+    "hull_id": "coastal-g2-80-v1",
+    "seed": 827628091,
+    "ordinal": 0,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "semi-forward split house / enclosed",
+    "main": [
+      0.2625,
+      0.4125,
+      0.79,
+      5.5
+    ],
+    "upper": [
+      0.275,
+      0.375,
+      0.6,
+      4.5
+    ],
+    "bridge": [
+      0.275,
+      0.3625,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.8,
+        "extra",
+        4,
+        10
+      ]
+    ],
+    "extra": [
+      0.75,
+      0.8375,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-12-raised",
+      "upper": "saloon-8-inset",
+      "bridge": "bridge-7-enclosed",
+      "casing": "casing-7-broad",
+      "funnels": [
+        "funnel-g2-4x10"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 1.0,
+    "casing_chamfer": 0.65,
+    "architecture": "semi-forward split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-80-0001",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 80,
+    "hull_id": "coastal-g2-80-v1",
+    "seed": 827628091,
+    "ordinal": 1,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward bridge split house / winged",
+    "main": [
+      0.15,
+      0.35,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.15,
+      0.2875,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.8,
+        "extra",
+        4,
+        7
+      ]
+    ],
+    "extra": [
+      0.7125,
+      0.8875,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 5,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-raised",
+      "bridge": "bridge-11-winged",
+      "casing": "casing-14-broad",
+      "funnels": [
+        "funnel-g2-4x7"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward bridge split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-80-0002",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 80,
+    "hull_id": "coastal-g2-80-v1",
+    "seed": 827628091,
+    "ordinal": 2,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / winged",
+    "main": [
+      0.3625,
+      0.6125,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.3625,
+      0.5,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.55,
+        0,
+        4,
+        13
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-low",
+      "bridge": "bridge-11-winged",
+      "funnels": [
+        "funnel-g2-4x13"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-80-0003",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 80,
+    "hull_id": "coastal-g2-80-v1",
+    "seed": 827628091,
+    "ordinal": 3,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "semi-forward split house / enclosed",
+    "main": [
+      0.2625,
+      0.4125,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.2625,
+      0.4,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.8,
+        "extra",
+        4,
+        7
+      ]
+    ],
+    "extra": [
+      0.75,
+      0.8375,
+      0.7,
+      3.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 5,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-12-raised",
+      "bridge": "bridge-11-enclosed",
+      "casing": "casing-7-low",
+      "funnels": [
+        "funnel-g2-4x7"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "semi-forward split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-80-0004",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 80,
+    "hull_id": "coastal-g2-80-v1",
+    "seed": 827628091,
+    "ordinal": 4,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward bridge split house / enclosed",
+    "main": [
+      0.15,
+      0.35,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.15,
+      0.2375,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.8,
+        "extra",
+        4,
+        13
+      ]
+    ],
+    "extra": [
+      0.75,
+      0.8375,
+      0.7,
+      3.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-raised",
+      "bridge": "bridge-7-enclosed",
+      "casing": "casing-7-low",
+      "funnels": [
+        "funnel-g2-4x13"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward bridge split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-80-0005",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 80,
+    "hull_id": "coastal-g2-80-v1",
+    "seed": 827628091,
+    "ordinal": 5,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / inset",
+    "main": [
+      0.3625,
+      0.6125,
+      0.86,
+      4.5
+    ],
+    "upper": [
+      0.375,
+      0.525,
+      0.69,
+      3.5
+    ],
+    "bridge": [
+      0.375,
+      0.4625,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.575,
+        0,
+        3,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-low",
+      "upper": "saloon-12-promenade",
+      "bridge": "bridge-7-inset",
+      "funnels": [
+        "funnel-g2-3x10"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0.65,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-80-0006",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 80,
+    "hull_id": "coastal-g2-80-v1",
+    "seed": 827628091,
+    "ordinal": 6,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "semi-forward split house / enclosed",
+    "main": [
+      0.2375,
+      0.4375,
+      0.86,
+      4.5
+    ],
+    "upper": [
+      0.25,
+      0.4,
+      0.69,
+      3.5
+    ],
+    "bridge": [
+      0.25,
+      0.3375,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.8,
+        "extra",
+        3,
+        13
+      ]
+    ],
+    "extra": [
+      0.7375,
+      0.8625,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 5,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-low",
+      "upper": "saloon-12-promenade",
+      "bridge": "bridge-7-enclosed",
+      "casing": "casing-10-broad",
+      "funnels": [
+        "funnel-g2-3x13"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0.65,
+    "casing_chamfer": 0.65,
+    "architecture": "semi-forward split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-80-0007",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 80,
+    "hull_id": "coastal-g2-80-v1",
+    "seed": 827628091,
+    "ordinal": 7,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward bridge split house / winged",
+    "main": [
+      0.16666666666666666,
+      0.3333333333333333,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.16666666666666666,
+      0.28125,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.8020833333333334,
+        "extra",
+        3,
+        13
+      ]
+    ],
+    "extra": [
+      0.7291666666666666,
+      0.875,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-low",
+      "bridge": "bridge-11-winged",
+      "casing": "casing-14-broad",
+      "funnels": [
+        "funnel-g2-3x13"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward bridge split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-96-0000",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 96,
+    "hull_id": "coastal-g2-96-v1",
+    "seed": 827628091,
+    "ordinal": 0,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / inset",
+    "main": [
+      0.3645833333333333,
+      0.625,
+      0.86,
+      4.5
+    ],
+    "upper": [
+      0.375,
+      0.5416666666666666,
+      0.6,
+      4.5
+    ],
+    "bridge": [
+      0.375,
+      0.46875,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.5833333333333334,
+        0,
+        4,
+        13
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-25-low",
+      "upper": "saloon-16-inset",
+      "bridge": "bridge-9-inset",
+      "funnels": [
+        "funnel-g2-4x13"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 1.0,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-96-0001",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 96,
+    "hull_id": "coastal-g2-96-v1",
+    "seed": 827628091,
+    "ordinal": 1,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "semi-forward split house / enclosed",
+    "main": [
+      0.28125,
+      0.40625,
+      0.86,
+      4.5
+    ],
+    "upper": [
+      0.2916666666666667,
+      0.375,
+      0.69,
+      3.5
+    ],
+    "bridge": [
+      0.2916666666666667,
+      0.34375,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.7916666666666666,
+        "extra",
+        3,
+        7
+      ]
+    ],
+    "extra": [
+      0.7604166666666666,
+      0.8333333333333334,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-12-low",
+      "upper": "saloon-8-promenade",
+      "bridge": "bridge-5-enclosed",
+      "casing": "casing-7-broad",
+      "funnels": [
+        "funnel-g2-3x7"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0.65,
+    "casing_chamfer": 0.65,
+    "architecture": "semi-forward split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-96-0002",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 96,
+    "hull_id": "coastal-g2-96-v1",
+    "seed": 827628091,
+    "ordinal": 2,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward bridge split house / winged",
+    "main": [
+      0.16666666666666666,
+      0.3333333333333333,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.16666666666666666,
+      0.23958333333333334,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.7916666666666666,
+        "extra",
+        4,
+        7
+      ]
+    ],
+    "extra": [
+      0.6979166666666666,
+      0.8958333333333334,
+      0.7,
+      3.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-low",
+      "bridge": "bridge-7-winged",
+      "casing": "casing-19-low",
+      "funnels": [
+        "funnel-g2-4x7"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward bridge split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-96-0003",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 96,
+    "hull_id": "coastal-g2-96-v1",
+    "seed": 827628091,
+    "ordinal": 3,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / winged",
+    "main": [
+      0.3333333333333333,
+      0.6458333333333334,
+      0.79,
+      5.5
+    ],
+    "upper": [
+      0.34375,
+      0.5104166666666666,
+      0.69,
+      3.5
+    ],
+    "bridge": [
+      0.34375,
+      0.3958333333333333,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.4583333333333333,
+        1,
+        3,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-30-raised",
+      "upper": "saloon-16-promenade",
+      "bridge": "bridge-5-winged",
+      "funnels": [
+        "funnel-g2-3x10"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0.65,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-96-0004",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 96,
+    "hull_id": "coastal-g2-96-v1",
+    "seed": 827628091,
+    "ordinal": 4,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "semi-forward split house / winged",
+    "main": [
+      0.2604166666666667,
+      0.4270833333333333,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.2604166666666667,
+      0.3541666666666667,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.7916666666666666,
+        "extra",
+        3,
+        7
+      ]
+    ],
+    "extra": [
+      0.7604166666666666,
+      0.8333333333333334,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-raised",
+      "bridge": "bridge-9-winged",
+      "casing": "casing-7-broad",
+      "funnels": [
+        "funnel-g2-3x7"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "semi-forward split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-96-0005",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 96,
+    "hull_id": "coastal-g2-96-v1",
+    "seed": 827628091,
+    "ordinal": 5,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward bridge split house / enclosed",
+    "main": [
+      0.14583333333333334,
+      0.3541666666666667,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.14583333333333334,
+      0.19791666666666666,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.8020833333333334,
+        "extra",
+        4,
+        10
+      ]
+    ],
+    "extra": [
+      0.7291666666666666,
+      0.875,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 5,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-low",
+      "bridge": "bridge-5-enclosed",
+      "casing": "casing-14-broad",
+      "funnels": [
+        "funnel-g2-4x10"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward bridge split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-96-0006",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 96,
+    "hull_id": "coastal-g2-96-v1",
+    "seed": 827628091,
+    "ordinal": 6,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / enclosed",
+    "main": [
+      0.3645833333333333,
+      0.625,
+      0.79,
+      5.5
+    ],
+    "upper": [
+      0.375,
+      0.5,
+      0.69,
+      3.5
+    ],
+    "bridge": [
+      0.375,
+      0.4479166666666667,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.4791666666666667,
+        1,
+        4,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 5,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-25-raised",
+      "upper": "saloon-12-promenade",
+      "bridge": "bridge-7-enclosed",
+      "funnels": [
+        "funnel-g2-4x7"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0.65,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-96-0007",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 96,
+    "hull_id": "coastal-g2-96-v1",
+    "seed": 827628091,
+    "ordinal": 7,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / inset",
+    "main": [
+      0.375,
+      0.5982142857142857,
+      0.86,
+      4.5
+    ],
+    "upper": [
+      0.38392857142857145,
+      0.49107142857142855,
+      0.6,
+      4.5
+    ],
+    "bridge": [
+      0.38392857142857145,
+      0.44642857142857145,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.5446428571428571,
+        0,
+        5,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 5,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-25-low",
+      "upper": "saloon-12-inset",
+      "bridge": "bridge-7-inset",
+      "funnels": [
+        "funnel-g2-5x7"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 1.0,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-112-0000",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 112,
+    "hull_id": "coastal-g2-112-v1",
+    "seed": 827628091,
+    "ordinal": 0,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "semi-forward split house / inset",
+    "main": [
+      0.26785714285714285,
+      0.4107142857142857,
+      0.79,
+      5.5
+    ],
+    "upper": [
+      0.2767857142857143,
+      0.38392857142857145,
+      0.69,
+      3.5
+    ],
+    "bridge": [
+      0.2767857142857143,
+      0.32142857142857145,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.8035714285714286,
+        "extra",
+        5,
+        7
+      ]
+    ],
+    "extra": [
+      0.7410714285714286,
+      0.8660714285714286,
+      0.7,
+      3.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-raised",
+      "upper": "saloon-12-promenade",
+      "bridge": "bridge-5-inset",
+      "casing": "casing-14-low",
+      "funnels": [
+        "funnel-g2-5x7"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0.65,
+    "casing_chamfer": 0.65,
+    "architecture": "semi-forward split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-112-0001",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 112,
+    "hull_id": "coastal-g2-112-v1",
+    "seed": 827628091,
+    "ordinal": 1,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward bridge split house / winged",
+    "main": [
+      0.16071428571428573,
+      0.3392857142857143,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.16071428571428573,
+      0.22321428571428573,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.8035714285714286,
+        "extra",
+        5,
+        7
+      ]
+    ],
+    "extra": [
+      0.7142857142857143,
+      0.8839285714285714,
+      0.7,
+      3.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-low",
+      "bridge": "bridge-7-winged",
+      "casing": "casing-19-low",
+      "funnels": [
+        "funnel-g2-5x7"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward bridge split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-112-0002",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 112,
+    "hull_id": "coastal-g2-112-v1",
+    "seed": 827628091,
+    "ordinal": 2,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / winged",
+    "main": [
+      0.35714285714285715,
+      0.625,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.35714285714285715,
+      0.4017857142857143,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.5178571428571429,
+        0,
+        5,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 5,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-30-raised",
+      "bridge": "bridge-5-winged",
+      "funnels": [
+        "funnel-g2-5x10"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-112-0003",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 112,
+    "hull_id": "coastal-g2-112-v1",
+    "seed": 827628091,
+    "ordinal": 3,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "semi-forward split house / inset",
+    "main": [
+      0.23214285714285715,
+      0.45535714285714285,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.23214285714285715,
+      0.29464285714285715,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.8035714285714286,
+        "extra",
+        5,
+        7
+      ]
+    ],
+    "extra": [
+      0.7678571428571429,
+      0.8303571428571429,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-25-raised",
+      "bridge": "bridge-7-inset",
+      "casing": "casing-7-broad",
+      "funnels": [
+        "funnel-g2-5x7"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "semi-forward split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-112-0004",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 112,
+    "hull_id": "coastal-g2-112-v1",
+    "seed": 827628091,
+    "ordinal": 4,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward bridge split house / enclosed",
+    "main": [
+      0.16071428571428573,
+      0.3392857142857143,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.16071428571428573,
+      0.24107142857142858,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.8035714285714286,
+        "extra",
+        3,
+        13
+      ]
+    ],
+    "extra": [
+      0.7410714285714286,
+      0.8660714285714286,
+      0.7,
+      3.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-low",
+      "bridge": "bridge-9-enclosed",
+      "casing": "casing-14-low",
+      "funnels": [
+        "funnel-g2-3x13"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward bridge split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-112-0005",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 112,
+    "hull_id": "coastal-g2-112-v1",
+    "seed": 827628091,
+    "ordinal": 5,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / winged",
+    "main": [
+      0.35714285714285715,
+      0.625,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.35714285714285715,
+      0.4375,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.5357142857142857,
+        0,
+        5,
+        13
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-30-low",
+      "bridge": "bridge-9-winged",
+      "funnels": [
+        "funnel-g2-5x13"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-112-0006",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 112,
+    "hull_id": "coastal-g2-112-v1",
+    "seed": 827628091,
+    "ordinal": 6,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "semi-forward split house / enclosed",
+    "main": [
+      0.23214285714285715,
+      0.45535714285714285,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.23214285714285715,
+      0.33035714285714285,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.8035714285714286,
+        "extra",
+        3,
+        10
+      ]
+    ],
+    "extra": [
+      0.7589285714285714,
+      0.8482142857142857,
+      0.7,
+      3.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-25-low",
+      "bridge": "bridge-11-enclosed",
+      "casing": "casing-10-low",
+      "funnels": [
+        "funnel-g2-3x10"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "semi-forward split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-112-0007",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 112,
+    "hull_id": "coastal-g2-112-v1",
+    "seed": 827628091,
+    "ordinal": 7,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / enclosed",
+    "main": [
+      0.34375,
+      0.640625,
+      0.86,
+      4.5
+    ],
+    "upper": [
+      0.3515625,
+      0.5234375,
+      0.69,
+      3.5
+    ],
+    "bridge": [
+      0.3515625,
+      0.421875,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.578125,
+        0,
+        3,
+        10
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-38-low",
+      "upper": "saloon-22-promenade",
+      "bridge": "bridge-9-enclosed",
+      "funnels": [
+        "funnel-g2-3x10"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0.65,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-128-0000",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 128,
+    "hull_id": "coastal-g2-128-v1",
+    "seed": 827628091,
+    "ordinal": 0,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "semi-forward split house / enclosed",
+    "main": [
+      0.28125,
+      0.40625,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.28125,
+      0.3515625,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.796875,
+        "extra",
+        5,
+        7
+      ]
+    ],
+    "extra": [
+      0.7734375,
+      0.828125,
+      0.7,
+      3.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-low",
+      "bridge": "bridge-9-enclosed",
+      "casing": "casing-7-low",
+      "funnels": [
+        "funnel-g2-5x7"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "semi-forward split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-128-0001",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 128,
+    "hull_id": "coastal-g2-128-v1",
+    "seed": 827628091,
+    "ordinal": 1,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward bridge split house / winged",
+    "main": [
+      0.171875,
+      0.328125,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.171875,
+      0.2578125,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.796875,
+        "extra",
+        5,
+        13
+      ]
+    ],
+    "extra": [
+      0.7265625,
+      0.875,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-20-low",
+      "bridge": "bridge-11-winged",
+      "casing": "casing-19-broad",
+      "funnels": [
+        "funnel-g2-5x13"
+      ]
+    },
+    "bridge_width": 0.6,
+    "wing_width": 0.94,
+    "wing_height": 2,
+    "bridge_chamfer": 1,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward bridge split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-128-0002",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 128,
+    "hull_id": "coastal-g2-128-v1",
+    "seed": 827628091,
+    "ordinal": 2,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / enclosed",
+    "main": [
+      0.375,
+      0.609375,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.375,
+      0.4609375,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.53125,
+        0,
+        5,
+        7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-30-raised",
+      "bridge": "bridge-11-enclosed",
+      "funnels": [
+        "funnel-g2-5x7"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-128-0003",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 128,
+    "hull_id": "coastal-g2-128-v1",
+    "seed": 827628091,
+    "ordinal": 3,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "semi-forward split house / enclosed",
+    "main": [
+      0.28125,
+      0.40625,
+      0.79,
+      5.5
+    ],
+    "upper": [
+      0.2890625,
+      0.3828125,
+      0.69,
+      3.5
+    ],
+    "bridge": [
+      0.2890625,
+      0.34375,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.796875,
+        "extra",
+        3,
+        13
+      ]
+    ],
+    "extra": [
+      0.7421875,
+      0.8515625,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 5,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-raised",
+      "upper": "saloon-12-promenade",
+      "bridge": "bridge-7-enclosed",
+      "casing": "casing-14-broad",
+      "funnels": [
+        "funnel-g2-3x13"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0.65,
+    "casing_chamfer": 0.65,
+    "architecture": "semi-forward split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-128-0004",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 128,
+    "hull_id": "coastal-g2-128-v1",
+    "seed": 827628091,
+    "ordinal": 4,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward bridge split house / enclosed",
+    "main": [
+      0.1875,
+      0.3125,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.1875,
+      0.2734375,
+      4.5
+    ],
+    "stacks": [
+      [
+        0.796875,
+        "extra",
+        5,
+        13
+      ]
+    ],
+    "extra": [
+      0.7421875,
+      0.8515625,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-raised",
+      "bridge": "bridge-11-enclosed",
+      "casing": "casing-14-broad",
+      "funnels": [
+        "funnel-g2-5x13"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward bridge split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-128-0005",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 128,
+    "hull_id": "coastal-g2-128-v1",
+    "seed": 827628091,
+    "ordinal": 5,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "integrated coastal steamer / inset",
+    "main": [
+      0.375,
+      0.609375,
+      0.79,
+      5.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.375,
+      0.4140625,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.515625,
+        0,
+        3,
+        13
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 1.0,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-30-raised",
+      "bridge": "bridge-5-inset",
+      "funnels": [
+        "funnel-g2-3x13"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0,
+    "architecture": "integrated coastal steamer",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-128-0006",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 128,
+    "hull_id": "coastal-g2-128-v1",
+    "seed": 827628091,
+    "ordinal": 6,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "semi-forward split house / inset",
+    "main": [
+      0.28125,
+      0.40625,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.28125,
+      0.3203125,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.796875,
+        "extra",
+        4,
+        13
+      ]
+    ],
+    "extra": [
+      0.7265625,
+      0.875,
+      0.81,
+      5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-16-low",
+      "bridge": "bridge-5-inset",
+      "casing": "casing-19-broad",
+      "funnels": [
+        "funnel-g2-4x13"
+      ]
+    },
+    "bridge_width": 0.64,
+    "wing_width": 0.86,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "semi-forward split house",
+    "architecture_family": "gcv",
+    "hull_selection": "auto",
+    "id": "g2-gcv-128-0007",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 128,
+    "hull_id": "coastal-g2-128-v1",
+    "seed": 827628091,
+    "ordinal": 7,
+    "strength": 1.0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "overlays": {
+      "hatches": false,
+      "gear": true,
+      "masts": true
+    },
+    "deck_colour": "warm",
+    "hatch_seed": 0,
+    "gear_seed": 0,
+    "mast_seed": 0
+  }
+]

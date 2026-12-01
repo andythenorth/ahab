@@ -3,9 +3,11 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
+from .paths import APP_ROOT
+
 
 def load_palette(path=None):
-    raw = (Path(path).read_bytes() if path else (Path(__file__).resolve().parents[1]/'data'/'ttd-dos.act').read_bytes())
+    raw = (Path(path).read_bytes() if path else (APP_ROOT/'data'/'ttd-dos.act').read_bytes())
     if len(raw) != 768:
         raise ValueError(f'ACT palette must contain exactly 768 bytes; got {len(raw)}')
     return list(raw)
