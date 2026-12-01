@@ -1,0 +1,70 @@
+{
+  "id": "g3-hover-utility-80-0001",
+  "L": 80,
+  "B": 34,
+  "corner": 0.13,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 2,
+  "D": 10,
+  "fh": 8.2,
+  "generation": 3,
+  "family": "hover-utility",
+  "length_px": 80,
+  "hull_id": "hover-g3-80-platform",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "forward working deck",
+  "label": "forward working deck / faceted / twin-medium",
+  "assembly": [
+    [
+      "pilot",
+      0.5875,
+      0.7125,
+      0,
+      0.62,
+      0.25,
+      5.6,
+      3.0,
+      1.2,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      67.2,
+      -8.5
+    ],
+    [
+      67.2,
+      8.5
+    ]
+  ],
+  "fan_depth": 7.0,
+  "window_style": "divided",
+  "cargo_zone": [
+    10,
+    46,
+    0,
+    0.64
+  ],
+  "primitive_ids": {
+    "cockpit": "faceted",
+    "propulsion": "twin-medium"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

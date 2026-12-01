@@ -1,0 +1,38 @@
+{
+  "fishing_base": {
+    "id": "44B-inshore",
+    "gen": 3,
+    "L": 44,
+    "B": 18,
+    "free": 6.1,
+    "profile": "full",
+    "fore": 0.18,
+    "fore_h": 2.8,
+    "house": [
+      9,
+      23,
+      13,
+      3.1
+    ],
+    "helm": [
+      10,
+      20,
+      12,
+      4.7
+    ],
+    "stack": [
+      22,
+      3.2,
+      5.5
+    ],
+    "gear": "drum",
+    "work": [
+      27,
+      39
+    ]
+  },
+  "generation": 3,
+  "length_px": 44,
+  "beam_px": 18,
+  "geometry": "frozen revised fishing hull; level raised bulwark"
+}

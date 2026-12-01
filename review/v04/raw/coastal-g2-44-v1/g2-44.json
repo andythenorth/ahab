@@ -1,0 +1,1206 @@
+{
+  "deck_equipment": {
+    "g2-pax-44-0000-small-ferries-0/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    },
+    "g2-pax-44-0001-small-ferries-1/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    },
+    "g2-pax-44-0002-small-ferries-2/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    },
+    "g2-gcv-44-0000-equipment-0/P-adaptive": {
+      "hatches": [
+        {
+          "name": "cover-0-0",
+          "box": [
+            8.0,
+            22.700000000000003,
+            2.08,
+            10.92,
+            5.92,
+            7.536372212692967
+          ],
+          "ch": 0.35,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-seam",
+          "box": [
+            14.850000000000001,
+            15.850000000000001,
+            2.08,
+            10.92,
+            7.4863722126929675,
+            7.9863722126929675
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            5.4,
+            6.5,
+            6.451196715198863
+          ],
+          [
+            5.4,
+            6.5,
+            15.451196715198863
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            5.4,
+            6.5,
+            8.451196715198863
+          ],
+          [
+            18.465000000000003,
+            6.5,
+            13.471196715198865
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [
+        [
+          [
+            27.5,
+            6.5,
+            16.034199604743083
+          ],
+          [
+            27.5,
+            6.5,
+            20.134199604743085
+          ],
+          1,
+          66
+        ]
+      ],
+      "styles": [
+        "covered",
+        "derrick"
+      ]
+    }
+  },
+  "generation": 2,
+  "hull": {
+    "name": "g2-rh-44",
+    "length_px": 44,
+    "beam": 0.203125,
+    "draft": 0.046875,
+    "deck_z": 0.0953125,
+    "bow_rake_ratio": 0.018,
+    "stern_overhang_ratio": 0.019880000000000005,
+    "stations": [
+      [
+        0.0,
+        0.005,
+        0.012,
+        0.028,
+        0.045,
+        0.45,
+        0.55
+      ],
+      [
+        0.008,
+        0.04,
+        0.08,
+        0.16,
+        0.22,
+        0.45,
+        0.44
+      ],
+      [
+        0.025,
+        0.15,
+        0.28,
+        0.47,
+        0.61,
+        0.43,
+        0.27
+      ],
+      [
+        0.055,
+        0.32,
+        0.54,
+        0.75,
+        0.87,
+        0.37,
+        0.12
+      ],
+      [
+        0.09,
+        0.45,
+        0.72,
+        0.91,
+        0.98,
+        0.24,
+        0.04
+      ],
+      [
+        0.14,
+        0.55,
+        0.84,
+        0.98,
+        1.0,
+        0.08,
+        0.0
+      ],
+      [
+        0.16,
+        0.55,
+        0.84,
+        0.98,
+        1.0,
+        0.072,
+        0.0
+      ],
+      [
+        0.2,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.7,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.77,
+        0.56,
+        0.88,
+        0.99,
+        1.0,
+        0.08,
+        0.00748
+      ],
+      [
+        0.82,
+        0.51,
+        0.8372,
+        0.9844,
+        0.9972,
+        0.22,
+        0.02992
+      ],
+      [
+        0.88,
+        0.43,
+        0.776,
+        0.966,
+        0.9844,
+        0.3,
+        0.0748
+      ],
+      [
+        0.93,
+        0.3432,
+        0.6692,
+        0.9064,
+        0.9448,
+        0.3,
+        0.14212
+      ],
+      [
+        0.965,
+        0.2332,
+        0.518,
+        0.7796,
+        0.838,
+        0.3,
+        0.20944
+      ],
+      [
+        0.985,
+        0.1304,
+        0.3352,
+        0.5812,
+        0.6768,
+        0.3,
+        0.26928
+      ],
+      [
+        0.997,
+        0.0452,
+        0.1392,
+        0.2868,
+        0.3768,
+        0.3,
+        0.2992
+      ],
+      [
+        1.0,
+        0.01408,
+        0.0424,
+        0.1064,
+        0.1552,
+        0.3,
+        0.31416
+      ]
+    ],
+    "type": "Shorehead puffer",
+    "era": "1900\u20131930 British coastal steam",
+    "reference": "Gen 2 rear-house working sheets; 112 px anchor; experimental; v2 fuller stern, reduced rake and keel rise",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.32,
+        0.035
+      ],
+      [
+        0.6,
+        0.18
+      ],
+      [
+        0.83,
+        0.52
+      ],
+      [
+        0.97,
+        0.86
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 2
+  },
+  "length": 44,
+  "geometry": {
+    "g2-pax-44-0000-small-ferries-0/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          18.0,
+          43.0,
+          1.455,
+          11.545,
+          5.85,
+          10.6
+        ],
+        "ch": 0,
+        "window": "saloon",
+        "poly": [
+          [
+            18.0,
+            2.1550000000000002
+          ],
+          [
+            18.7,
+            1.455
+          ],
+          [
+            41.69,
+            1.455
+          ],
+          [
+            42.46,
+            2.0295098127940996
+          ],
+          [
+            42.699999999999946,
+            2.3820340629979784
+          ],
+          [
+            43.0,
+            3.111209605078135
+          ],
+          [
+            43.0,
+            9.888790394921866
+          ],
+          [
+            42.699999999999946,
+            10.617965937002023
+          ],
+          [
+            42.46,
+            10.9704901872059
+          ],
+          [
+            41.69,
+            11.545
+          ],
+          [
+            18.7,
+            11.545
+          ],
+          [
+            18.0,
+            10.844999999999999
+          ]
+        ]
+      },
+      {
+        "name": "upper-saloon",
+        "box": [
+          19.0,
+          31.0,
+          2.6,
+          10.4,
+          10.48,
+          11.98
+        ],
+        "ch": 0.9359999999999999,
+        "window": "saloon"
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          19.0,
+          26.0,
+          0.9100000000000001,
+          12.09,
+          11.860000000000001,
+          12.860000000000001
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          19.792,
+          25.208000000000002,
+          2.34,
+          10.66,
+          12.740000000000002,
+          15.140000000000002
+        ],
+        "ch": 0.65,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          28.0,
+          6.5,
+          11.88,
+          1.5,
+          3
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g2-pax-44-0001-small-ferries-1/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          10.0,
+          35.0,
+          1.3650000000000002,
+          11.635,
+          5.85,
+          10.151309407880374
+        ],
+        "ch": 1.0,
+        "window": "saloon"
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          10.0,
+          14.999999999999998,
+          0.39000000000000057,
+          12.61,
+          10.031309407880375,
+          11.031309407880375
+        ],
+        "ch": 0.6999999999999998,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          10.65,
+          14.35,
+          2.6,
+          10.4,
+          10.911309407880376,
+          13.511309407880375
+        ],
+        "ch": 0.5179999999999999,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-3",
+        "cylinder": [
+          25.000000000000004,
+          6.5,
+          10.051309407880375,
+          1.5,
+          3
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g2-pax-44-0002-small-ferries-2/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          13.0,
+          33.0,
+          0.9100000000000001,
+          12.09,
+          5.85,
+          9.842412554469437
+        ],
+        "ch": 0.65,
+        "window": "saloon"
+      },
+      {
+        "name": "upper-saloon",
+        "box": [
+          14.0,
+          26.0,
+          2.0150000000000006,
+          10.985,
+          9.722412554469438,
+          11.222412554469438
+        ],
+        "ch": 0.65,
+        "window": "saloon"
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          14.0,
+          19.0,
+          0.9100000000000001,
+          12.09,
+          11.102412554469439,
+          12.102412554469439
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          14.65,
+          18.35,
+          2.34,
+          10.66,
+          11.98241255446944,
+          14.38241255446944
+        ],
+        "ch": 0.5180000000000002,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          29.999999999999996,
+          6.5,
+          9.742412554469437,
+          1.5,
+          3
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g2-gcv-44-0000-equipment-0/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          25.000000000000004,
+          37.0,
+          0.9100000000000001,
+          12.09,
+          5.85,
+          11.374199604743083
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          25.000000000000004,
+          29.999999999999996,
+          0.9100000000000001,
+          12.09,
+          11.254199604743084,
+          12.754199604743084
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          25.650000000000002,
+          29.349999999999998,
+          2.34,
+          10.66,
+          12.634199604743085,
+          16.134199604743085
+        ],
+        "ch": 0.5179999999999995,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-3",
+        "cylinder": [
+          34.0,
+          6.5,
+          11.274199604743083,
+          1.5,
+          10
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0000-small-ferries-0",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-SE.png",
+      "window_pixels": 12,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 174,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-SE"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0001-small-ferries-1",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-SE.png",
+      "window_pixels": 10,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 164,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-SE"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0002-small-ferries-2",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-SE.png",
+      "window_pixels": 14,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 162,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-SE"
+    },
+    {
+      "size": 44,
+      "cls": "g2-gcv-44-0000-equipment-0",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-SE.png",
+      "window_pixels": 6,
+      "funnel_pixels": 21,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 149,
+      "hatch_pixels": 64,
+      "gear_pixels": 14,
+      "mast_pixels": 6,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-SE"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0000-small-ferries-0",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-N.png",
+      "window_pixels": 20,
+      "funnel_pixels": 10,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 176,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-N"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0001-small-ferries-1",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-N.png",
+      "window_pixels": 21,
+      "funnel_pixels": 10,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 162,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-N"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0002-small-ferries-2",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-N.png",
+      "window_pixels": 22,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 153,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-N"
+    },
+    {
+      "size": 44,
+      "cls": "g2-gcv-44-0000-equipment-0",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-N.png",
+      "window_pixels": 4,
+      "funnel_pixels": 29,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 134,
+      "hatch_pixels": 36,
+      "gear_pixels": 16,
+      "mast_pixels": 4,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-N"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0000-small-ferries-0",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-NE.png",
+      "window_pixels": 26,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 243,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-NE"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0001-small-ferries-1",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-NE.png",
+      "window_pixels": 15,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 232,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-NE"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0002-small-ferries-2",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-NE.png",
+      "window_pixels": 19,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 186,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-NE"
+    },
+    {
+      "size": 44,
+      "cls": "g2-gcv-44-0000-equipment-0",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-NE.png",
+      "window_pixels": 3,
+      "funnel_pixels": 30,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 149,
+      "hatch_pixels": 90,
+      "gear_pixels": 22,
+      "mast_pixels": 4,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-NE"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0000-small-ferries-0",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-E.png",
+      "window_pixels": 22,
+      "funnel_pixels": 4,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 168,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-E"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0001-small-ferries-1",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-E.png",
+      "window_pixels": 18,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 152,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-E"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0002-small-ferries-2",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-E.png",
+      "window_pixels": 20,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 143,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-E"
+    },
+    {
+      "size": 44,
+      "cls": "g2-gcv-44-0000-equipment-0",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-E.png",
+      "window_pixels": 9,
+      "funnel_pixels": 24,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 136,
+      "hatch_pixels": 57,
+      "gear_pixels": 20,
+      "mast_pixels": 4,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-E"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0000-small-ferries-0",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-NW.png",
+      "window_pixels": 11,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 184,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-NW"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0001-small-ferries-1",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-NW.png",
+      "window_pixels": 10,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 172,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-NW"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0002-small-ferries-2",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-NW.png",
+      "window_pixels": 14,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 184,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-NW"
+    },
+    {
+      "size": 44,
+      "cls": "g2-gcv-44-0000-equipment-0",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-NW.png",
+      "window_pixels": 3,
+      "funnel_pixels": 29,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 150,
+      "hatch_pixels": 5,
+      "gear_pixels": 8,
+      "mast_pixels": 1,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-NW"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0000-small-ferries-0",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-S.png",
+      "window_pixels": 20,
+      "funnel_pixels": 4,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 168,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-S"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0001-small-ferries-1",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-S.png",
+      "window_pixels": 18,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 152,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-S"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0002-small-ferries-2",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-S.png",
+      "window_pixels": 21,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 143,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-S"
+    },
+    {
+      "size": 44,
+      "cls": "g2-gcv-44-0000-equipment-0",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-S.png",
+      "window_pixels": 9,
+      "funnel_pixels": 24,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 136,
+      "hatch_pixels": 57,
+      "gear_pixels": 20,
+      "mast_pixels": 4,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-S"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0000-small-ferries-0",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-SW.png",
+      "window_pixels": 26,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 243,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-SW"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0001-small-ferries-1",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-SW.png",
+      "window_pixels": 15,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 232,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-SW"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0002-small-ferries-2",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-SW.png",
+      "window_pixels": 19,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 186,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-SW"
+    },
+    {
+      "size": 44,
+      "cls": "g2-gcv-44-0000-equipment-0",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-SW.png",
+      "window_pixels": 3,
+      "funnel_pixels": 30,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 149,
+      "hatch_pixels": 90,
+      "gear_pixels": 22,
+      "mast_pixels": 4,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-SW"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0000-small-ferries-0",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-W.png",
+      "window_pixels": 17,
+      "funnel_pixels": 10,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 176,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0000-small-ferries-0-44-W"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0001-small-ferries-1",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-W.png",
+      "window_pixels": 21,
+      "funnel_pixels": 10,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 162,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0001-small-ferries-1-44-W"
+    },
+    {
+      "size": 44,
+      "cls": "g2-pax-44-0002-small-ferries-2",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-W.png",
+      "window_pixels": 22,
+      "funnel_pixels": 12,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 153,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/g2-pax-44-0002-small-ferries-2-44-W"
+    },
+    {
+      "size": 44,
+      "cls": "g2-gcv-44-0000-equipment-0",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-W.png",
+      "window_pixels": 4,
+      "funnel_pixels": 29,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 134,
+      "hatch_pixels": 36,
+      "gear_pixels": 16,
+      "mast_pixels": 4,
+      "layer_dir": "layers/g2/P-adaptive/g2-gcv-44-0000-equipment-0-44-W"
+    }
+  ]
+}

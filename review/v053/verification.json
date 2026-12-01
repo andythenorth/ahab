@@ -1,0 +1,80 @@
+{
+  "sizes_tested": [
+    96,
+    112,
+    128
+  ],
+  "layouts": [
+    "side wheelhouses",
+    "elevated aft bridge"
+  ],
+  "selected": [
+    {
+      "length_px": 96,
+      "beam_px": 38,
+      "architecture": "side wheelhouses",
+      "label": "side wheelhouses / work-cab / quad",
+      "hull_id": "hover-g3-96-platform",
+      "primitive_ids": {
+        "cockpit": "work-cab",
+        "propulsion": "quad"
+      }
+    },
+    {
+      "length_px": 96,
+      "beam_px": 37,
+      "architecture": "elevated aft bridge",
+      "label": "elevated aft bridge / work-cab / quad-heavy",
+      "hull_id": "hover-g3-96a-channel",
+      "primitive_ids": {
+        "cockpit": "work-cab",
+        "propulsion": "quad-heavy"
+      }
+    },
+    {
+      "length_px": 112,
+      "beam_px": 44,
+      "architecture": "side wheelhouses",
+      "label": "side wheelhouses / industrial-cab / quad-heavy",
+      "hull_id": "hover-g3-112-channel",
+      "primitive_ids": {
+        "cockpit": "industrial-cab",
+        "propulsion": "quad-heavy"
+      }
+    },
+    {
+      "length_px": 112,
+      "beam_px": 44,
+      "architecture": "elevated aft bridge",
+      "label": "elevated aft bridge / compact / quad-heavy",
+      "hull_id": "hover-g3-112-channel",
+      "primitive_ids": {
+        "cockpit": "compact",
+        "propulsion": "quad-heavy"
+      }
+    },
+    {
+      "length_px": 128,
+      "beam_px": 40,
+      "architecture": "side wheelhouses",
+      "label": "side wheelhouses / compact / quad-heavy",
+      "hull_id": "hover-g3-128-coastal",
+      "primitive_ids": {
+        "cockpit": "compact",
+        "propulsion": "quad-heavy"
+      }
+    },
+    {
+      "length_px": 128,
+      "beam_px": 40,
+      "architecture": "elevated aft bridge",
+      "label": "elevated aft bridge / compact / quad-heavy",
+      "hull_id": "hover-g3-128-coastal",
+      "primitive_ids": {
+        "cockpit": "compact",
+        "propulsion": "quad-heavy"
+      }
+    }
+  ],
+  "count": 6
+}

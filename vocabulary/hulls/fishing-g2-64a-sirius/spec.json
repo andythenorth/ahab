@@ -1,0 +1,38 @@
+{
+  "fishing_base": {
+    "id": "64A-sirius",
+    "gen": 2,
+    "L": 64,
+    "B": 20,
+    "free": 7.5,
+    "profile": "round",
+    "fore": 0.21,
+    "fore_h": 3.8,
+    "house": [
+      32,
+      54,
+      15,
+      5
+    ],
+    "helm": [
+      32,
+      43,
+      13,
+      5.4
+    ],
+    "stack": [
+      48,
+      5.1,
+      11.6
+    ],
+    "gear": "boom",
+    "work": [
+      15,
+      29
+    ]
+  },
+  "generation": 2,
+  "length_px": 64,
+  "beam_px": 20,
+  "geometry": "frozen revised fishing hull; level raised bulwark"
+}

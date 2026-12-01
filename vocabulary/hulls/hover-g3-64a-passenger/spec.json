@@ -1,0 +1,22 @@
+{
+  "hover_base": {
+    "id": "64A-passenger",
+    "L": 64,
+    "B": 25,
+    "corner": 0.32,
+    "ca": 0.12,
+    "cb": 0.73,
+    "cw": 0.76,
+    "ch": 6,
+    "pa": 0.14,
+    "pb": 0.33,
+    "ph": 2.5,
+    "fans": 1,
+    "D": 12,
+    "fh": 8.2
+  },
+  "length_px": 64,
+  "beam_px": 25,
+  "geometry": "horizontal contours, frozen skirt/rigid hull/deck",
+  "generation": 3
+}

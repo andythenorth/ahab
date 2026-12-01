@@ -1,0 +1,63 @@
+{
+  "id": "g3-deck-cargo-128-0001",
+  "gen": 3,
+  "L": 128,
+  "B": 28,
+  "deck": 8.0,
+  "profile": "rounded-carrier",
+  "fore_end": 38,
+  "fore_h": 3.3,
+  "house": [
+    16,
+    47,
+    22,
+    5.2
+  ],
+  "upper": [
+    18,
+    37,
+    18,
+    3.0
+  ],
+  "helm": [
+    18,
+    33,
+    22,
+    4.8
+  ],
+  "stack": [
+    42,
+    5.6,
+    10.0,
+    1
+  ],
+  "rail": 1.8,
+  "gear": "winch",
+  "form": "stepped",
+  "anchor": "g3-128-project",
+  "deck_cargo": true,
+  "generation": 3,
+  "family": "deck-cargo",
+  "length_px": 128,
+  "hull_id": "deck-cargo-g3-128-project",
+  "hull_selection": "deck-cargo-g3-128-project",
+  "seed": 1024,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 1,
+  "architecture": "Traditional heavy project carrier",
+  "label": "Traditional heavy project carrier / stepped",
+  "window_style": "divided",
+  "cargo_style": "modules",
+  "primitive_ids": {
+    "house": "g3-128-project-anchor",
+    "gear": "heavy-crane"
+  },
+  "overlays": {
+    "gear": true,
+    "hatches": true,
+    "masts": false
+  },
+  "deck_colour": "warm"
+}

@@ -1,0 +1,713 @@
+{
+  "anchors": [
+    {
+      "id": "g3-44-gulf",
+      "gen": 3,
+      "L": 44,
+      "B": 18,
+      "deck": 5.4,
+      "profile": "work",
+      "fore_end": 0,
+      "fore_h": 0,
+      "house": [
+        8,
+        24,
+        12,
+        3.2
+      ],
+      "upper": null,
+      "helm": [
+        8,
+        16,
+        11.5,
+        4.1
+      ],
+      "stack": [
+        20,
+        3.5,
+        6.0,
+        1
+      ],
+      "rail": 1.5,
+      "gear": "none",
+      "form": "traditional"
+    },
+    {
+      "id": "g3-64-supply",
+      "gen": 3,
+      "L": 64,
+      "B": 22,
+      "deck": 6.2,
+      "profile": "work",
+      "fore_end": 22,
+      "fore_h": 2.5,
+      "house": [
+        10,
+        29,
+        16,
+        4.4
+      ],
+      "upper": null,
+      "helm": [
+        10,
+        21,
+        16.5,
+        4.5
+      ],
+      "stack": [
+        25,
+        4.1,
+        7.5,
+        1
+      ],
+      "rail": 2.3,
+      "gear": "winch",
+      "form": "traditional"
+    },
+    {
+      "id": "g3-80-deck-lighter",
+      "gen": 3,
+      "L": 80,
+      "B": 26,
+      "deck": 5.5,
+      "profile": "rounded-carrier",
+      "fore_end": 0,
+      "fore_h": 0,
+      "house": [
+        12,
+        35,
+        20,
+        3.4
+      ],
+      "upper": null,
+      "helm": [
+        23,
+        32,
+        14,
+        4.8
+      ],
+      "stack": [
+        17,
+        4.4,
+        5.8,
+        1
+      ],
+      "rail": 1.0,
+      "gear": "none",
+      "form": "setback"
+    },
+    {
+      "id": "g3-80-northsea",
+      "gen": 3,
+      "L": 80,
+      "B": 26,
+      "deck": 7.5,
+      "profile": "offshore",
+      "fore_end": 34,
+      "fore_h": 4.8,
+      "house": [
+        13,
+        39,
+        19,
+        5.0
+      ],
+      "upper": [
+        15,
+        33,
+        16,
+        3.0
+      ],
+      "helm": [
+        15,
+        29,
+        21.5,
+        4.6
+      ],
+      "stack": [
+        34,
+        4.8,
+        9.7,
+        1
+      ],
+      "rail": 3.3,
+      "gear": "winch",
+      "form": "stepped"
+    },
+    {
+      "id": "g3-96-deck-carrier",
+      "gen": 3,
+      "L": 96,
+      "B": 27,
+      "deck": 6.1,
+      "profile": "rounded-carrier",
+      "fore_end": 0,
+      "fore_h": 0,
+      "house": [
+        14,
+        42,
+        20,
+        4.0
+      ],
+      "upper": null,
+      "helm": [
+        22,
+        34,
+        15.0,
+        4.2
+      ],
+      "stack": [
+        37,
+        4.8,
+        7.4,
+        1
+      ],
+      "rail": 1.15,
+      "gear": "none",
+      "form": "setback"
+    },
+    {
+      "id": "g3-112-project",
+      "gen": 3,
+      "L": 112,
+      "B": 28,
+      "deck": 7.8,
+      "profile": "carrier",
+      "fore_end": 34,
+      "fore_h": 3.0,
+      "house": [
+        15,
+        43,
+        21,
+        5.0
+      ],
+      "upper": [
+        17,
+        34,
+        17,
+        2.6
+      ],
+      "helm": [
+        17,
+        31,
+        21.5,
+        4.8
+      ],
+      "stack": [
+        38,
+        5.4,
+        9.2,
+        1
+      ],
+      "rail": 1.7,
+      "gear": "crane",
+      "form": "stepped"
+    },
+    {
+      "id": "g4-64-compact",
+      "gen": 4,
+      "L": 64,
+      "B": 24,
+      "deck": 6.0,
+      "profile": "work",
+      "fore_end": 24,
+      "fore_h": 3.0,
+      "house": [
+        10,
+        30,
+        18,
+        4.0
+      ],
+      "upper": null,
+      "helm": [
+        11,
+        25,
+        20,
+        4.9
+      ],
+      "stack": [
+        27,
+        3.6,
+        6.5,
+        2
+      ],
+      "rail": 2.4,
+      "gear": "none",
+      "form": "integrated"
+    },
+    {
+      "id": "g4-80-psv",
+      "gen": 4,
+      "L": 80,
+      "B": 27,
+      "deck": 7.0,
+      "profile": "offshore",
+      "fore_end": 33,
+      "fore_h": 4.5,
+      "house": [
+        12,
+        38,
+        21,
+        5.0
+      ],
+      "upper": [
+        15,
+        33,
+        17,
+        4.1
+      ],
+      "helm": [
+        15,
+        30,
+        23,
+        5.0
+      ],
+      "stack": [
+        34,
+        4.3,
+        9.5,
+        2
+      ],
+      "rail": 3.4,
+      "gear": "winch",
+      "form": "integrated"
+    },
+    {
+      "id": "g4-96-multipurpose",
+      "gen": 4,
+      "L": 96,
+      "B": 28,
+      "deck": 7.3,
+      "profile": "offshore",
+      "fore_end": 34,
+      "fore_h": 4.0,
+      "house": [
+        14,
+        43,
+        22,
+        4.8
+      ],
+      "upper": [
+        17,
+        36,
+        19,
+        3.6
+      ],
+      "helm": [
+        19,
+        34,
+        23,
+        5.4
+      ],
+      "stack": [
+        38,
+        4.6,
+        9.2,
+        2
+      ],
+      "rail": 3.0,
+      "gear": "knuckle",
+      "form": "stepped"
+    },
+    {
+      "id": "g4-112-module",
+      "gen": 4,
+      "L": 112,
+      "B": 28,
+      "deck": 6.3,
+      "profile": "rounded-carrier",
+      "fore_end": 0,
+      "fore_h": 0,
+      "house": [
+        13,
+        43,
+        22,
+        4.4
+      ],
+      "upper": [
+        18,
+        37,
+        17,
+        3.2
+      ],
+      "helm": [
+        21,
+        33,
+        20,
+        4.4
+      ],
+      "stack": [
+        38,
+        4.6,
+        7.8,
+        2
+      ],
+      "rail": 1.0,
+      "gear": "none",
+      "form": "setback"
+    },
+    {
+      "id": "g4-112-offshore-service",
+      "gen": 4,
+      "L": 112,
+      "B": 28,
+      "deck": 8.0,
+      "profile": "offshore",
+      "fore_end": 41,
+      "fore_h": 4.9,
+      "house": [
+        13,
+        48,
+        23,
+        5.1
+      ],
+      "upper": [
+        15,
+        42,
+        21,
+        4.3
+      ],
+      "helm": [
+        15,
+        32,
+        24,
+        5.2
+      ],
+      "stack": [
+        43,
+        5,
+        11,
+        2
+      ],
+      "rail": 3.6,
+      "gear": "knuckle",
+      "form": "integrated"
+    },
+    {
+      "id": "g4-128-heavy",
+      "gen": 4,
+      "L": 128,
+      "B": 28,
+      "deck": 8.2,
+      "profile": "carrier",
+      "fore_end": 40,
+      "fore_h": 3.2,
+      "house": [
+        16,
+        49,
+        23,
+        5.5
+      ],
+      "upper": [
+        20,
+        43,
+        20,
+        3.6
+      ],
+      "helm": [
+        22,
+        39,
+        24,
+        5.0
+      ],
+      "stack": [
+        44,
+        4.7,
+        10,
+        2
+      ],
+      "rail": 1.8,
+      "gear": "heavy-crane",
+      "form": "integrated"
+    },
+    {
+      "id": "g3-128-project",
+      "gen": 3,
+      "L": 128,
+      "B": 28,
+      "deck": 8.0,
+      "profile": "rounded-carrier",
+      "fore_end": 38,
+      "fore_h": 3.3,
+      "house": [
+        16,
+        47,
+        22,
+        5.2
+      ],
+      "upper": [
+        18,
+        37,
+        18,
+        3.0
+      ],
+      "helm": [
+        18,
+        33,
+        22,
+        4.8
+      ],
+      "stack": [
+        42,
+        5.6,
+        10.0,
+        1
+      ],
+      "rail": 1.8,
+      "gear": "heavy-crane",
+      "form": "stepped"
+    },
+    {
+      "id": "g4-44-workboat",
+      "gen": 4,
+      "L": 44,
+      "B": 20,
+      "deck": 5.4,
+      "profile": "work",
+      "fore_end": 15,
+      "fore_h": 1.6,
+      "house": [
+        7,
+        21,
+        13.5,
+        3.5
+      ],
+      "upper": null,
+      "helm": [
+        8,
+        16,
+        15,
+        4.2
+      ],
+      "stack": [
+        19,
+        2.7,
+        5.3,
+        2
+      ],
+      "rail": 1.8,
+      "gear": "none",
+      "form": "integrated"
+    }
+  ],
+  "labels": {
+    "g3-44-gulf": "Gulf supply boat",
+    "g3-64-supply": "Coastal supply vessel",
+    "g3-80-deck-lighter": "Low deck lighter",
+    "g3-80-northsea": "North Sea supply vessel",
+    "g3-96-deck-carrier": "Deck cargo carrier",
+    "g3-112-project": "Project cargo vessel",
+    "g4-64-compact": "Compact supply vessel",
+    "g4-80-psv": "Platform supply vessel",
+    "g4-96-multipurpose": "Multipurpose service vessel",
+    "g4-112-module": "Module carrier",
+    "g4-112-offshore-service": "Heavy offshore service vessel",
+    "g4-128-heavy": "Heavy-lift deck carrier",
+    "g3-128-project": "Traditional heavy project carrier",
+    "g4-44-workboat": "Compact modern workboat"
+  },
+  "window_styles": [
+    "original",
+    "divided",
+    "wide"
+  ],
+  "material_ramps": {
+    "hull": [
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205
+    ],
+    "waterline": [
+      40,
+      41,
+      42,
+      43
+    ],
+    "deck": [
+      105,
+      107,
+      109,
+      110
+    ],
+    "lip": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "inner": [
+      196,
+      197,
+      198,
+      199
+    ],
+    "house": [
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "upper": [
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "helm": [
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "roof": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "modern-roof": [
+      124,
+      125,
+      126,
+      127
+    ],
+    "stack": [
+      155,
+      157,
+      159,
+      160
+    ],
+    "cap": [
+      2,
+      4,
+      7
+    ],
+    "gear": [
+      61,
+      63,
+      65,
+      66
+    ],
+    "winch": [
+      96,
+      98,
+      100,
+      102
+    ],
+    "cargo": [
+      70,
+      72,
+      74,
+      75
+    ],
+    "cargo2": [
+      97,
+      99,
+      101,
+      103
+    ],
+    "casing": [
+      155,
+      157,
+      159,
+      160
+    ],
+    "coaming": [
+      196,
+      197,
+      198,
+      199
+    ],
+    "deck-fixture": [
+      88,
+      89,
+      90,
+      91
+    ]
+  },
+  "alternate": "narrower and shorter helm, contrasting house form",
+  "gear_options": {
+    "g3-44-gulf": [
+      "none",
+      "winch"
+    ],
+    "g3-64-supply": [
+      "none",
+      "winch"
+    ],
+    "g3-80-deck-lighter": [
+      "none",
+      "winch"
+    ],
+    "g3-80-northsea": [
+      "none",
+      "winch"
+    ],
+    "g3-96-deck-carrier": [
+      "none",
+      "winch",
+      "crane",
+      "knuckle"
+    ],
+    "g3-112-project": [
+      "none",
+      "winch",
+      "crane",
+      "knuckle",
+      "heavy-crane"
+    ],
+    "g4-64-compact": [
+      "none",
+      "winch"
+    ],
+    "g4-80-psv": [
+      "none",
+      "winch"
+    ],
+    "g4-96-multipurpose": [
+      "none",
+      "winch",
+      "crane",
+      "knuckle"
+    ],
+    "g4-112-module": [
+      "none",
+      "winch",
+      "crane",
+      "knuckle",
+      "heavy-crane"
+    ],
+    "g4-112-offshore-service": [
+      "none",
+      "winch",
+      "crane",
+      "knuckle",
+      "heavy-crane"
+    ],
+    "g4-128-heavy": [
+      "none",
+      "winch",
+      "crane",
+      "knuckle",
+      "heavy-crane"
+    ],
+    "g3-128-project": [
+      "none",
+      "winch",
+      "crane",
+      "knuckle",
+      "heavy-crane"
+    ],
+    "g4-44-workboat": [
+      "none",
+      "winch"
+    ]
+  }
+}

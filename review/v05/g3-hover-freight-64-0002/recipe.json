@@ -1,0 +1,66 @@
+{
+  "id": "g3-hover-freight-64-0002",
+  "L": 64,
+  "B": 25,
+  "corner": 0.32,
+  "ca": 0.12,
+  "cb": 0.73,
+  "cw": 0.76,
+  "ch": 6,
+  "pa": 0.14,
+  "pb": 0.33,
+  "ph": 2.5,
+  "fans": 1,
+  "D": 11,
+  "fh": 8.3,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 64,
+  "hull_id": "hover-g3-64a-passenger",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 2,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "flatdeck carrier",
+  "label": "flatdeck carrier / faceted / single-large",
+  "assembly": [
+    [
+      "pilot",
+      0.515625,
+      0.671875,
+      0,
+      0.62,
+      0.25,
+      5.6,
+      3.0,
+      1.2,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      53.8,
+      0
+    ]
+  ],
+  "fan_depth": 7.4,
+  "window_style": "divided",
+  "cargo_zone": [
+    8,
+    32,
+    0,
+    0.7
+  ],
+  "primitive_ids": {
+    "cockpit": "faceted",
+    "propulsion": "single-large"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

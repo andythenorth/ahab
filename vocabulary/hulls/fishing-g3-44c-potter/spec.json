@@ -1,0 +1,38 @@
+{
+  "fishing_base": {
+    "id": "44C-potter",
+    "gen": 3,
+    "L": 44,
+    "B": 19,
+    "free": 5.699999999999999,
+    "profile": "full",
+    "fore": 0.16,
+    "fore_h": 2.4,
+    "house": [
+      9,
+      22,
+      13,
+      2.7
+    ],
+    "helm": [
+      10,
+      18,
+      12,
+      4.9
+    ],
+    "stack": [
+      20,
+      2.8,
+      4.9
+    ],
+    "gear": "pots",
+    "work": [
+      24,
+      39
+    ]
+  },
+  "generation": 3,
+  "length_px": 44,
+  "beam_px": 19,
+  "geometry": "frozen revised fishing hull; level raised bulwark"
+}

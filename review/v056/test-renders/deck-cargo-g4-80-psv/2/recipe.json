@@ -1,0 +1,63 @@
+{
+  "id": "g4-deck-cargo-80-0002",
+  "gen": 4,
+  "L": 80,
+  "B": 27,
+  "deck": 7.0,
+  "profile": "offshore",
+  "fore_end": 33,
+  "fore_h": 4.5,
+  "house": [
+    12,
+    38,
+    21,
+    5.0
+  ],
+  "upper": [
+    15,
+    33,
+    17,
+    4.1
+  ],
+  "helm": [
+    15,
+    30,
+    23,
+    5.0
+  ],
+  "stack": [
+    34,
+    4.3,
+    9.5,
+    2
+  ],
+  "rail": 3.4,
+  "gear": "winch",
+  "form": "integrated",
+  "anchor": "g4-80-psv",
+  "deck_cargo": true,
+  "generation": 4,
+  "family": "deck-cargo",
+  "length_px": 80,
+  "hull_id": "deck-cargo-g4-80-psv",
+  "hull_selection": "deck-cargo-g4-80-psv",
+  "seed": 1024,
+  "ordinal": 2,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 1,
+  "architecture": "Platform supply vessel",
+  "label": "Platform supply vessel / integrated",
+  "window_style": "wide",
+  "cargo_style": "modules",
+  "primitive_ids": {
+    "house": "g4-80-psv-anchor",
+    "gear": "winch"
+  },
+  "overlays": {
+    "gear": true,
+    "hatches": true,
+    "masts": false
+  },
+  "deck_colour": "warm"
+}

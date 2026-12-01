@@ -1,0 +1,86 @@
+{
+  "id": "g3-hover-pax-80-0002",
+  "L": 80,
+  "B": 32,
+  "corner": 0.19,
+  "ca": 0.2,
+  "cb": 0.78,
+  "cw": 0.85,
+  "ch": 6.4,
+  "pa": 0.23,
+  "pb": 0.4,
+  "ph": 2.7,
+  "fans": 1,
+  "D": 11,
+  "fh": 8.3,
+  "generation": 3,
+  "family": "hover-pax",
+  "length_px": 80,
+  "hull_id": "hover-g3-80b-vehicle",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 2,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "split saloon",
+  "label": "split saloon / long-pilot / single-large",
+  "assembly": [
+    [
+      "pilot",
+      0.125,
+      0.3,
+      0,
+      0.66,
+      0.25,
+      5.8,
+      3.8,
+      1.6,
+      0.65
+    ],
+    [
+      "cabin",
+      0.2875,
+      0.5125,
+      0,
+      0.72,
+      0.25,
+      4.4,
+      1.6,
+      2.5,
+      0
+    ],
+    [
+      "cabin-tail",
+      0.525,
+      0.7,
+      0,
+      0.53,
+      0.25,
+      3.4,
+      1.1,
+      2.0,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      67.2,
+      0
+    ]
+  ],
+  "fan_depth": 7.4,
+  "window_style": "divided",
+  "cargo_zone": null,
+  "primitive_ids": {
+    "cockpit": "long-pilot",
+    "propulsion": "single-large",
+    "cabin": "compact"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

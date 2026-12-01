@@ -1,0 +1,94 @@
+{
+  "id": "g3-hover-freight-128-0000",
+  "L": 128,
+  "B": 48,
+  "corner": 0.12,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 2,
+  "D": 16,
+  "fh": 11.6,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 128,
+  "hull_id": "hover-g3-128-platform",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 0,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "side machinery platform",
+  "label": "side machinery platform / industrial-cab / twin-wide",
+  "assembly": [
+    [
+      "pilot",
+      0.578125,
+      0.71875,
+      0,
+      0.36,
+      0.25,
+      5.8,
+      2,
+      1.4,
+      0
+    ],
+    [
+      "machine-house",
+      0.515625,
+      0.71875,
+      -0.33,
+      0.24,
+      0.25,
+      3.8,
+      1.2,
+      1.2,
+      0
+    ],
+    [
+      "machine-house",
+      0.515625,
+      0.71875,
+      0.33,
+      0.24,
+      0.25,
+      3.8,
+      1.2,
+      1.2,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      107.5,
+      -12.0
+    ],
+    [
+      107.5,
+      12.0
+    ]
+  ],
+  "fan_depth": 10.5,
+  "window_style": "wraparound",
+  "cargo_zone": [
+    15,
+    73,
+    0,
+    0.36
+  ],
+  "primitive_ids": {
+    "cockpit": "industrial-cab",
+    "propulsion": "twin-wide"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

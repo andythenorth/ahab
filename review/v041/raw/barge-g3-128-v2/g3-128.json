@@ -1,0 +1,889 @@
+{
+  "deck_equipment": {
+    "g3-barge-128-0000/P-adaptive": {
+      "hatches": [
+        {
+          "name": "hold-0-0",
+          "box": [
+            17.0,
+            95.7,
+            3.414999999999999,
+            19.585,
+            8.02,
+            8.28
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-port",
+          "box": [
+            16.0,
+            96.7,
+            2.414999999999999,
+            3.414999999999999,
+            8.02,
+            10.0
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-starboard",
+          "box": [
+            16.0,
+            96.7,
+            19.585,
+            20.585,
+            8.02,
+            10.0
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-fore",
+          "box": [
+            16.0,
+            17.0,
+            3.414999999999999,
+            19.585,
+            8.02,
+            10.0
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-aft",
+          "box": [
+            95.7,
+            96.7,
+            3.414999999999999,
+            19.585,
+            8.02,
+            10.0
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": [
+        "open",
+        "none"
+      ]
+    },
+    "g3-barge-128-0001/P-adaptive": {
+      "hatches": [
+        {
+          "name": "hold-0-0",
+          "box": [
+            17.0,
+            97.7,
+            3.1849999999999987,
+            19.815,
+            8.02,
+            8.28
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-port",
+          "box": [
+            16.0,
+            98.7,
+            2.1849999999999987,
+            3.1849999999999987,
+            8.02,
+            10.0
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-starboard",
+          "box": [
+            16.0,
+            98.7,
+            19.815,
+            20.815,
+            8.02,
+            10.0
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-fore",
+          "box": [
+            16.0,
+            17.0,
+            3.1849999999999987,
+            19.815,
+            8.02,
+            10.0
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-aft",
+          "box": [
+            97.7,
+            98.7,
+            3.1849999999999987,
+            19.815,
+            8.02,
+            10.0
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": [
+        "open",
+        "none"
+      ]
+    }
+  },
+  "generation": 3,
+  "hull": {
+    "name": "barge-g3-128-v2",
+    "length_px": 128,
+    "beam": 0.359375,
+    "draft": 0.065625,
+    "deck_z": 0.128125,
+    "bow_rake_ratio": 0,
+    "stern_overhang_ratio": 0,
+    "stations": [
+      [
+        0,
+        0.14,
+        0.26,
+        0.47,
+        0.54,
+        0.12,
+        0.48
+      ],
+      [
+        0.025,
+        0.42,
+        0.65,
+        0.8,
+        0.86,
+        0.08,
+        0.31
+      ],
+      [
+        0.065,
+        0.7,
+        0.88,
+        0.97,
+        0.98,
+        0.02,
+        0.12
+      ],
+      [
+        0.13,
+        0.91,
+        0.99,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0.78,
+        0.91,
+        0.99,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0.88,
+        0.65,
+        0.87,
+        1,
+        1,
+        0,
+        0.13
+      ],
+      [
+        0.95,
+        0.38,
+        0.62,
+        0.97,
+        0.99,
+        0,
+        0.34
+      ],
+      [
+        1,
+        0.23,
+        0.44,
+        0.86,
+        0.91,
+        0,
+        0.48
+      ]
+    ],
+    "type": "Motor barge: parallel body and full stern",
+    "era": "1950\u20131970",
+    "reference": "0.4 horizontal plan-contour loft; flat keel, bilge bevel, vertical topsides",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.45,
+        0.025
+      ],
+      [
+        0.78,
+        0.14
+      ],
+      [
+        0.96,
+        0.43
+      ],
+      [
+        0.995,
+        0.82
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 3,
+    "deck_profile": "inland",
+    "horizontal_contours": [
+      {
+        "z": 0,
+        "half_outline": [
+          [
+            4.0,
+            4.1538
+          ],
+          [
+            5.73937,
+            6.1824
+          ],
+          [
+            8.34844,
+            8.3076
+          ],
+          [
+            12.47945,
+            9.4668
+          ],
+          [
+            15.74078,
+            9.66
+          ],
+          [
+            116.30312,
+            9.66
+          ],
+          [
+            119.78187,
+            9.5634
+          ],
+          [
+            122.39094,
+            9.0804
+          ],
+          [
+            124.13031,
+            7.9212
+          ],
+          [
+            125.0,
+            6.9552
+          ]
+        ]
+      },
+      {
+        "z": 0.85,
+        "half_outline": [
+          [
+            2.3,
+            4.7472
+          ],
+          [
+            4.08106,
+            7.0656
+          ],
+          [
+            6.75266,
+            9.4944
+          ],
+          [
+            10.98268,
+            10.8192
+          ],
+          [
+            14.32217,
+            11.04
+          ],
+          [
+            117.29469,
+            11.04
+          ],
+          [
+            120.85681,
+            10.9296
+          ],
+          [
+            123.52841,
+            10.3776
+          ],
+          [
+            125.30947,
+            9.0528
+          ],
+          [
+            126.2,
+            7.9488
+          ]
+        ]
+      },
+      {
+        "z": 1.8,
+        "half_outline": [
+          [
+            0.4,
+            4.945
+          ],
+          [
+            2.22994,
+            7.36
+          ],
+          [
+            4.97484,
+            9.89
+          ],
+          [
+            9.32095,
+            11.27
+          ],
+          [
+            12.75208,
+            11.5
+          ],
+          [
+            118.55031,
+            11.5
+          ],
+          [
+            122.21019,
+            11.385
+          ],
+          [
+            124.95509,
+            10.81
+          ],
+          [
+            126.78503,
+            9.43
+          ],
+          [
+            127.7,
+            8.28
+          ]
+        ]
+      },
+      {
+        "z": 4.2,
+        "half_outline": [
+          [
+            0.0,
+            4.945
+          ],
+          [
+            1.84,
+            7.36
+          ],
+          [
+            4.6,
+            9.89
+          ],
+          [
+            8.97,
+            11.27
+          ],
+          [
+            12.42,
+            11.5
+          ],
+          [
+            118.8,
+            11.5
+          ],
+          [
+            122.48,
+            11.385
+          ],
+          [
+            125.24,
+            10.81
+          ],
+          [
+            127.08,
+            9.43
+          ],
+          [
+            128.0,
+            8.28
+          ]
+        ]
+      },
+      {
+        "z": 8.2,
+        "half_outline": [
+          [
+            0.0,
+            4.945
+          ],
+          [
+            1.84,
+            7.36
+          ],
+          [
+            4.6,
+            9.89
+          ],
+          [
+            8.97,
+            11.27
+          ],
+          [
+            12.42,
+            11.5
+          ],
+          [
+            118.8,
+            11.5
+          ],
+          [
+            122.48,
+            11.385
+          ],
+          [
+            125.24,
+            10.81
+          ],
+          [
+            127.08,
+            9.43
+          ],
+          [
+            128.0,
+            8.28
+          ]
+        ]
+      }
+    ]
+  },
+  "length": 128,
+  "geometry": {
+    "g3-barge-128-0000/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          99.0,
+          119.0,
+          1.3800000000000008,
+          21.619999999999997,
+          7.949999999999999,
+          10.899999999999999
+        ],
+        "ch": 0,
+        "window": "barge-cabin"
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          100.0,
+          105.0,
+          5.289999999999999,
+          17.71,
+          10.78,
+          13.48
+        ],
+        "ch": 0,
+        "window": "barge-helm"
+      },
+      {
+        "name": "funnel-2",
+        "cylinder": [
+          112.0,
+          11.5,
+          10.799999999999999,
+          1.0,
+          2.5
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ],
+    "g3-barge-128-0001/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          101.0,
+          119.0,
+          1.3800000000000008,
+          21.619999999999997,
+          7.949999999999999,
+          10.899999999999999
+        ],
+        "ch": 0,
+        "window": "barge-cabin"
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          102.0,
+          109.0,
+          3.6799999999999997,
+          19.32,
+          10.78,
+          13.879999999999999
+        ],
+        "ch": 0,
+        "window": "barge-helm"
+      },
+      {
+        "name": "funnel-2",
+        "cylinder": [
+          114.0,
+          11.5,
+          10.799999999999999,
+          1.0,
+          2.5
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0000",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0000-128-SE.png",
+      "window_pixels": 15,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 260,
+      "hatch_pixels": 792,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0000-128-SE"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0001",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0001-128-SE.png",
+      "window_pixels": 18,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 240,
+      "hatch_pixels": 810,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0001-128-SE"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0000",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0000-128-N.png",
+      "window_pixels": 21,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 242,
+      "hatch_pixels": 642,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0000-128-N"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0001",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0001-128-N.png",
+      "window_pixels": 20,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 232,
+      "hatch_pixels": 677,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0001-128-N"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0000",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0000-128-NE.png",
+      "window_pixels": 8,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 260,
+      "hatch_pixels": 810,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0000-128-NE"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0001",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0001-128-NE.png",
+      "window_pixels": 9,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 241,
+      "hatch_pixels": 830,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0001-128-NE"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0000",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0000-128-E.png",
+      "window_pixels": 20,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 224,
+      "hatch_pixels": 672,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0000-128-E"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0001",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0001-128-E.png",
+      "window_pixels": 19,
+      "funnel_pixels": 5,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 210,
+      "hatch_pixels": 709,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0001-128-E"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0000",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0000-128-NW.png",
+      "window_pixels": 5,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 284,
+      "hatch_pixels": 750,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0000-128-NW"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0001",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0001-128-NW.png",
+      "window_pixels": 18,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 272,
+      "hatch_pixels": 760,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0001-128-NW"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0000",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0000-128-S.png",
+      "window_pixels": 20,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 224,
+      "hatch_pixels": 672,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0000-128-S"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0001",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0001-128-S.png",
+      "window_pixels": 20,
+      "funnel_pixels": 5,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 210,
+      "hatch_pixels": 709,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0001-128-S"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0000",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0000-128-SW.png",
+      "window_pixels": 8,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 260,
+      "hatch_pixels": 810,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0000-128-SW"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0001",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0001-128-SW.png",
+      "window_pixels": 9,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 241,
+      "hatch_pixels": 830,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0001-128-SW"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0000",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0000-128-W.png",
+      "window_pixels": 21,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 242,
+      "hatch_pixels": 642,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0000-128-W"
+    },
+    {
+      "size": 128,
+      "cls": "g3-barge-128-0001",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g3/P-adaptive/g3-barge-128-0001-128-W.png",
+      "window_pixels": 20,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 232,
+      "hatch_pixels": 677,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-barge-128-0001-128-W"
+    }
+  ]
+}

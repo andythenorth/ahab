@@ -1,0 +1,70 @@
+{
+  "id": "g3-hover-freight-96-0002",
+  "L": 96,
+  "B": 37,
+  "corner": 0.19,
+  "ca": 0.14,
+  "cb": 0.86,
+  "cw": 0.62,
+  "ch": 7,
+  "pa": 0.18,
+  "pb": 0.34,
+  "ph": 3,
+  "fans": 2,
+  "D": 14,
+  "fh": 10.4,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 96,
+  "hull_id": "hover-g3-96a-channel",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 2,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "flatdeck carrier",
+  "label": "flatdeck carrier / long-pilot / twin-heavy",
+  "assembly": [
+    [
+      "pilot",
+      0.5520833333333334,
+      0.6979166666666666,
+      0,
+      0.66,
+      0.25,
+      5.8,
+      3.8,
+      1.6,
+      0.65
+    ]
+  ],
+  "fan_positions": [
+    [
+      80.6,
+      -9.25
+    ],
+    [
+      80.6,
+      9.25
+    ]
+  ],
+  "fan_depth": 9.2,
+  "window_style": "divided",
+  "cargo_zone": [
+    12,
+    52,
+    0,
+    0.7
+  ],
+  "primitive_ids": {
+    "cockpit": "long-pilot",
+    "propulsion": "twin-heavy"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

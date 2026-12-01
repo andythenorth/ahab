@@ -1,0 +1,3178 @@
+{
+  "counts": {
+    "frozen hulls": 11,
+    "recipes": 704,
+    "assemblies": 22,
+    "heading renders": 176
+  },
+  "candidates": [
+    {
+      "recipe": {
+        "id": "fishing-g2-44a-steam-0",
+        "gen": 2,
+        "L": 44,
+        "B": 17,
+        "free": 6.1,
+        "profile": "round",
+        "fore": 0.22,
+        "fore_h": 2.5,
+        "house": [
+          11,
+          25,
+          11,
+          3.3
+        ],
+        "helm": [
+          12,
+          19,
+          10,
+          4.1
+        ],
+        "stack": [
+          22,
+          3.6,
+          7.2
+        ],
+        "gear": "boom",
+        "work": [
+          27,
+          37
+        ],
+        "helm_front": 0.8,
+        "roof_front": 0.8,
+        "window_style": "wide",
+        "enclosed_forecastle": false,
+        "anchor": "44A-steam",
+        "generation": 2,
+        "family": "trawler",
+        "length_px": 44,
+        "hull_id": "fishing-g2-44a-steam",
+        "hull_selection": "fishing-g2-44a-steam",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "forward steam fishing boat",
+        "label": "forward steam fishing boat / square-front",
+        "primitive_ids": {
+          "house": "44A-steam-alternate",
+          "helm": "square-front",
+          "gear": "boom"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            55,
+            66,
+            73,
+            98
+          ],
+          "window_pixels": 10
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            49,
+            67,
+            78,
+            94
+          ],
+          "window_pixels": 13
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            42,
+            69,
+            86,
+            91
+          ],
+          "window_pixels": 12
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            49,
+            70,
+            78,
+            94
+          ],
+          "window_pixels": 17
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            55,
+            68,
+            73,
+            98
+          ],
+          "window_pixels": 14
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            50,
+            70,
+            79,
+            94
+          ],
+          "window_pixels": 17
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            42,
+            69,
+            86,
+            91
+          ],
+          "window_pixels": 12
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            50,
+            67,
+            79,
+            94
+          ],
+          "window_pixels": 13
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g2-44a-steam-1",
+        "gen": 2,
+        "L": 44,
+        "B": 17,
+        "free": 6.1,
+        "profile": "round",
+        "fore": 0.22,
+        "fore_h": 2.5,
+        "house": [
+          21,
+          35,
+          12,
+          4
+        ],
+        "helm": [
+          21,
+          27,
+          10.5,
+          4.5
+        ],
+        "stack": [
+          31,
+          4.3,
+          8.4
+        ],
+        "gear": "boom",
+        "work": [
+          7,
+          17
+        ],
+        "helm_front": 0.8,
+        "roof_front": 0.8,
+        "window_style": "panes",
+        "enclosed_forecastle": false,
+        "anchor": "44A-steam",
+        "generation": 2,
+        "family": "trawler",
+        "length_px": 44,
+        "hull_id": "fishing-g2-44a-steam",
+        "hull_selection": "fishing-g2-44a-steam",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "compact steam fishing boat",
+        "label": "compact steam fishing boat / square-front",
+        "primitive_ids": {
+          "house": "44A-steam-anchor",
+          "helm": "square-front",
+          "gear": "boom"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            55,
+            68,
+            73,
+            98
+          ],
+          "window_pixels": 13
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            49,
+            69,
+            78,
+            94
+          ],
+          "window_pixels": 13
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            42,
+            68,
+            86,
+            91
+          ],
+          "window_pixels": 9
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            49,
+            66,
+            78,
+            94
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            55,
+            64,
+            73,
+            98
+          ],
+          "window_pixels": 24
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            50,
+            66,
+            79,
+            94
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            42,
+            68,
+            86,
+            91
+          ],
+          "window_pixels": 9
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            50,
+            69,
+            79,
+            94
+          ],
+          "window_pixels": 11
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g2-64a-sirius-0",
+        "gen": 2,
+        "L": 64,
+        "B": 20,
+        "free": 7.5,
+        "profile": "round",
+        "fore": 0.21,
+        "fore_h": 3.8,
+        "house": [
+          32,
+          54,
+          15,
+          5
+        ],
+        "helm": [
+          32,
+          43,
+          13,
+          5.4
+        ],
+        "stack": [
+          48,
+          5.1,
+          11.6
+        ],
+        "gear": "boom",
+        "work": [
+          15,
+          29
+        ],
+        "helm_front": 2.8,
+        "roof_front": 2.6,
+        "window_style": "wide",
+        "enclosed_forecastle": false,
+        "anchor": "64A-sirius",
+        "generation": 2,
+        "family": "trawler",
+        "length_px": 64,
+        "hull_id": "fishing-g2-64a-sirius",
+        "hull_selection": "fishing-g2-64a-sirius",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "traditional steam trawler",
+        "label": "traditional steam trawler / faceted",
+        "primitive_ids": {
+          "house": "64A-sirius-anchor",
+          "helm": "faceted",
+          "gear": "boom"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            54,
+            60,
+            74,
+            102
+          ],
+          "window_pixels": 13
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            44,
+            66,
+            83,
+            97
+          ],
+          "window_pixels": 17
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            32,
+            64,
+            96,
+            91
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            44,
+            59,
+            83,
+            96
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            54,
+            56,
+            74,
+            102
+          ],
+          "window_pixels": 22
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            45,
+            59,
+            84,
+            96
+          ],
+          "window_pixels": 25
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            32,
+            64,
+            96,
+            91
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            45,
+            66,
+            84,
+            97
+          ],
+          "window_pixels": 14
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g2-64a-sirius-1",
+        "gen": 2,
+        "L": 64,
+        "B": 20,
+        "free": 7.5,
+        "profile": "round",
+        "fore": 0.21,
+        "fore_h": 3.8,
+        "house": [
+          21,
+          41,
+          15,
+          4.4
+        ],
+        "helm": [
+          22,
+          33,
+          13,
+          4.6
+        ],
+        "stack": [
+          36,
+          4.6,
+          10.2
+        ],
+        "gear": "boom",
+        "work": [
+          43,
+          56
+        ],
+        "helm_front": 2.8,
+        "roof_front": 2.6,
+        "window_style": "wide",
+        "enclosed_forecastle": false,
+        "anchor": "64A-sirius",
+        "generation": 2,
+        "family": "trawler",
+        "length_px": 64,
+        "hull_id": "fishing-g2-64a-sirius",
+        "hull_selection": "fishing-g2-64a-sirius",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "central steam fishing boat",
+        "label": "central steam fishing boat / faceted",
+        "primitive_ids": {
+          "house": "64A-sirius-alternate",
+          "helm": "faceted",
+          "gear": "boom"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            54,
+            60,
+            74,
+            102
+          ],
+          "window_pixels": 14
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            44,
+            65,
+            83,
+            97
+          ],
+          "window_pixels": 12
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            32,
+            65,
+            96,
+            91
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            44,
+            64,
+            83,
+            96
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            54,
+            62,
+            74,
+            102
+          ],
+          "window_pixels": 29
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            45,
+            64,
+            84,
+            96
+          ],
+          "window_pixels": 26
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            32,
+            65,
+            96,
+            91
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            45,
+            65,
+            84,
+            97
+          ],
+          "window_pixels": 12
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g2-80a-side-fishing-0",
+        "gen": 2,
+        "L": 80,
+        "B": 23,
+        "free": 8.700000000000001,
+        "profile": "round",
+        "fore": 0.2,
+        "fore_h": 4.2,
+        "house": [
+          21,
+          47,
+          17,
+          5.5
+        ],
+        "helm": [
+          22,
+          35,
+          15,
+          5
+        ],
+        "stack": [
+          41,
+          5,
+          11.8
+        ],
+        "gear": "gallows",
+        "work": [
+          50,
+          71
+        ],
+        "helm_front": 0.8,
+        "roof_front": 0.8,
+        "window_style": "panes",
+        "enclosed_forecastle": false,
+        "anchor": "80A-side-fishing",
+        "generation": 2,
+        "family": "trawler",
+        "length_px": 80,
+        "hull_id": "fishing-g2-80a-side-fishing",
+        "hull_selection": "fishing-g2-80a-side-fishing",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "central steam trawler",
+        "label": "central steam trawler / square-front",
+        "primitive_ids": {
+          "house": "80A-side-fishing-alternate",
+          "helm": "square-front",
+          "gear": "gallows"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            52,
+            55,
+            76,
+            106
+          ],
+          "window_pixels": 16
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            39,
+            61,
+            88,
+            99
+          ],
+          "window_pixels": 21
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            24,
+            62,
+            104,
+            92
+          ],
+          "window_pixels": 18
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            39,
+            59,
+            88,
+            98
+          ],
+          "window_pixels": 31
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            52,
+            57,
+            76,
+            106
+          ],
+          "window_pixels": 24
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            40,
+            59,
+            89,
+            98
+          ],
+          "window_pixels": 31
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            24,
+            62,
+            104,
+            92
+          ],
+          "window_pixels": 18
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            40,
+            61,
+            89,
+            99
+          ],
+          "window_pixels": 21
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g2-80a-side-fishing-1",
+        "gen": 2,
+        "L": 80,
+        "B": 23,
+        "free": 8.700000000000001,
+        "profile": "round",
+        "fore": 0.2,
+        "fore_h": 4.2,
+        "house": [
+          40,
+          66,
+          17,
+          5.0
+        ],
+        "helm": [
+          41,
+          52,
+          15.5,
+          5.4
+        ],
+        "stack": [
+          59,
+          5.5,
+          13
+        ],
+        "gear": "gallows",
+        "work": [
+          17,
+          37
+        ],
+        "helm_front": 0.8,
+        "roof_front": 0.8,
+        "window_style": "wide",
+        "enclosed_forecastle": false,
+        "anchor": "80A-side-fishing",
+        "generation": 2,
+        "family": "trawler",
+        "length_px": 80,
+        "hull_id": "fishing-g2-80a-side-fishing",
+        "hull_selection": "fishing-g2-80a-side-fishing",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "steam side trawler",
+        "label": "steam side trawler / square-front",
+        "primitive_ids": {
+          "house": "80A-side-fishing-anchor",
+          "helm": "square-front",
+          "gear": "gallows"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            52,
+            55,
+            76,
+            106
+          ],
+          "window_pixels": 18
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            39,
+            60,
+            88,
+            99
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            24,
+            61,
+            104,
+            92
+          ],
+          "window_pixels": 16
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            39,
+            56,
+            88,
+            98
+          ],
+          "window_pixels": 32
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            52,
+            52,
+            76,
+            106
+          ],
+          "window_pixels": 36
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            40,
+            56,
+            89,
+            98
+          ],
+          "window_pixels": 32
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            24,
+            61,
+            104,
+            92
+          ],
+          "window_pixels": 16
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            40,
+            60,
+            89,
+            99
+          ],
+          "window_pixels": 20
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g2-96a-heavy-steam-0",
+        "gen": 2,
+        "L": 96,
+        "B": 26,
+        "free": 9.3,
+        "profile": "round",
+        "fore": 0.19,
+        "fore_h": 4.5,
+        "house": [
+          47,
+          79,
+          21,
+          5.9
+        ],
+        "helm": [
+          48,
+          62,
+          18,
+          6
+        ],
+        "stack": [
+          71,
+          6.0,
+          14.2
+        ],
+        "gear": "gallows",
+        "work": [
+          20,
+          44
+        ],
+        "helm_front": 2.8,
+        "roof_front": 2.6,
+        "window_style": "panes",
+        "enclosed_forecastle": false,
+        "anchor": "96A-heavy-steam",
+        "generation": 2,
+        "family": "trawler",
+        "length_px": 96,
+        "hull_id": "fishing-g2-96a-heavy-steam",
+        "hull_selection": "fishing-g2-96a-heavy-steam",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "heavy steam trawler",
+        "label": "heavy steam trawler / faceted",
+        "primitive_ids": {
+          "house": "96A-heavy-steam-anchor",
+          "helm": "faceted",
+          "gear": "gallows"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            51,
+            50,
+            77,
+            110
+          ],
+          "window_pixels": 25
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            34,
+            58,
+            92,
+            101
+          ],
+          "window_pixels": 26
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            59,
+            112,
+            93
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            34,
+            53,
+            92,
+            100
+          ],
+          "window_pixels": 37
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            51,
+            47,
+            77,
+            110
+          ],
+          "window_pixels": 35
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            36,
+            53,
+            94,
+            100
+          ],
+          "window_pixels": 37
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            59,
+            112,
+            93
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            36,
+            58,
+            94,
+            101
+          ],
+          "window_pixels": 28
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g2-96a-heavy-steam-1",
+        "gen": 2,
+        "L": 96,
+        "B": 26,
+        "free": 9.3,
+        "profile": "round",
+        "fore": 0.19,
+        "fore_h": 4.5,
+        "house": [
+          27,
+          57,
+          20,
+          5.2
+        ],
+        "helm": [
+          28,
+          42,
+          18,
+          5.6
+        ],
+        "stack": [
+          51,
+          5.5,
+          12.5
+        ],
+        "gear": "gallows",
+        "work": [
+          60,
+          85
+        ],
+        "helm_front": 0.8,
+        "roof_front": 0.8,
+        "window_style": "divided",
+        "enclosed_forecastle": false,
+        "anchor": "96A-heavy-steam",
+        "generation": 2,
+        "family": "trawler",
+        "length_px": 96,
+        "hull_id": "fishing-g2-96a-heavy-steam",
+        "hull_selection": "fishing-g2-96a-heavy-steam",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "central heavy steam trawler",
+        "label": "central heavy steam trawler / square-front",
+        "primitive_ids": {
+          "house": "96A-heavy-steam-alternate",
+          "helm": "square-front",
+          "gear": "gallows"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            51,
+            50,
+            77,
+            110
+          ],
+          "window_pixels": 25
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            34,
+            59,
+            92,
+            101
+          ],
+          "window_pixels": 38
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            61,
+            112,
+            93
+          ],
+          "window_pixels": 18
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            34,
+            58,
+            92,
+            100
+          ],
+          "window_pixels": 36
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            51,
+            53,
+            77,
+            110
+          ],
+          "window_pixels": 36
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            36,
+            58,
+            94,
+            100
+          ],
+          "window_pixels": 27
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            61,
+            112,
+            93
+          ],
+          "window_pixels": 18
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            36,
+            59,
+            94,
+            101
+          ],
+          "window_pixels": 30
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-44b-inshore-0",
+        "gen": 3,
+        "L": 44,
+        "B": 18,
+        "free": 6.1,
+        "profile": "full",
+        "fore": 0.18,
+        "fore_h": 2.8,
+        "house": [
+          21,
+          35,
+          12,
+          3.8
+        ],
+        "helm": [
+          22,
+          29,
+          11,
+          4.5
+        ],
+        "stack": [
+          32,
+          3.2,
+          5.0
+        ],
+        "gear": "pots",
+        "work": [
+          8,
+          18
+        ],
+        "helm_front": 2.8,
+        "roof_front": 2.6,
+        "window_style": "wide",
+        "enclosed_forecastle": false,
+        "anchor": "44B-inshore",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 44,
+        "hull_id": "fishing-g3-44b-inshore",
+        "hull_selection": "fishing-g3-44b-inshore",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "aft-house inshore potter",
+        "label": "aft-house inshore potter / faceted",
+        "primitive_ids": {
+          "house": "44B-inshore-alternate",
+          "helm": "faceted",
+          "gear": "pots"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            55,
+            65,
+            73,
+            98
+          ],
+          "window_pixels": 12
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            48,
+            68,
+            79,
+            95
+          ],
+          "window_pixels": 11
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            42,
+            68,
+            86,
+            91
+          ],
+          "window_pixels": 9
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            48,
+            67,
+            79,
+            94
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            55,
+            66,
+            73,
+            98
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            49,
+            67,
+            80,
+            94
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            42,
+            68,
+            86,
+            91
+          ],
+          "window_pixels": 9
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            49,
+            68,
+            80,
+            95
+          ],
+          "window_pixels": 8
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-44b-inshore-1",
+        "gen": 3,
+        "L": 44,
+        "B": 18,
+        "free": 6.1,
+        "profile": "full",
+        "fore": 0.18,
+        "fore_h": 2.8,
+        "house": [
+          9,
+          23,
+          13,
+          3.1
+        ],
+        "helm": [
+          10,
+          20,
+          12,
+          4.7
+        ],
+        "stack": [
+          22,
+          3.2,
+          5.5
+        ],
+        "gear": "drum",
+        "work": [
+          27,
+          39
+        ],
+        "helm_front": 0.8,
+        "roof_front": 0.8,
+        "window_style": "wide",
+        "enclosed_forecastle": false,
+        "anchor": "44B-inshore",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 44,
+        "hull_id": "fishing-g3-44b-inshore",
+        "hull_selection": "fishing-g3-44b-inshore",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "inshore motor boat",
+        "label": "inshore motor boat / square-front",
+        "primitive_ids": {
+          "house": "44B-inshore-anchor",
+          "helm": "square-front",
+          "gear": "drum"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            55,
+            65,
+            73,
+            98
+          ],
+          "window_pixels": 17
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            48,
+            67,
+            79,
+            95
+          ],
+          "window_pixels": 19
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            42,
+            69,
+            86,
+            91
+          ],
+          "window_pixels": 21
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            48,
+            71,
+            79,
+            94
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            55,
+            68,
+            73,
+            98
+          ],
+          "window_pixels": 24
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            49,
+            71,
+            80,
+            94
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            42,
+            69,
+            86,
+            91
+          ],
+          "window_pixels": 21
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            49,
+            67,
+            80,
+            95
+          ],
+          "window_pixels": 16
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-44c-potter-0",
+        "gen": 3,
+        "L": 44,
+        "B": 19,
+        "free": 5.699999999999999,
+        "profile": "full",
+        "fore": 0.16,
+        "fore_h": 2.4,
+        "house": [
+          9,
+          22,
+          13,
+          2.7
+        ],
+        "helm": [
+          10,
+          18,
+          12,
+          4.9
+        ],
+        "stack": [
+          20,
+          2.8,
+          4.9
+        ],
+        "gear": "pots",
+        "work": [
+          24,
+          39
+        ],
+        "helm_front": 2.8,
+        "roof_front": 2.6,
+        "window_style": "panes",
+        "enclosed_forecastle": false,
+        "anchor": "44C-potter",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 44,
+        "hull_id": "fishing-g3-44c-potter",
+        "hull_selection": "fishing-g3-44c-potter",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "coastal potter",
+        "label": "coastal potter / faceted",
+        "primitive_ids": {
+          "house": "44C-potter-anchor",
+          "helm": "faceted",
+          "gear": "pots"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            54,
+            65,
+            74,
+            98
+          ],
+          "window_pixels": 14
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            48,
+            67,
+            79,
+            95
+          ],
+          "window_pixels": 15
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            42,
+            69,
+            86,
+            91
+          ],
+          "window_pixels": 8
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            48,
+            68,
+            79,
+            94
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            54,
+            64,
+            74,
+            98
+          ],
+          "window_pixels": 18
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            49,
+            68,
+            80,
+            94
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            42,
+            69,
+            86,
+            91
+          ],
+          "window_pixels": 11
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            49,
+            67,
+            80,
+            95
+          ],
+          "window_pixels": 13
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-44c-potter-1",
+        "gen": 3,
+        "L": 44,
+        "B": 19,
+        "free": 5.699999999999999,
+        "profile": "full",
+        "fore": 0.16,
+        "fore_h": 2.4,
+        "house": [
+          20,
+          34,
+          12,
+          3.4
+        ],
+        "helm": [
+          21,
+          28,
+          11,
+          4.3
+        ],
+        "stack": [
+          31,
+          3,
+          5.2
+        ],
+        "gear": "drum",
+        "work": [
+          7,
+          18
+        ],
+        "helm_front": 0.8,
+        "roof_front": 0.8,
+        "window_style": "panes",
+        "enclosed_forecastle": false,
+        "anchor": "44C-potter",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 44,
+        "hull_id": "fishing-g3-44c-potter",
+        "hull_selection": "fishing-g3-44c-potter",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "aft-house inshore fishing boat",
+        "label": "aft-house inshore fishing boat / square-front",
+        "primitive_ids": {
+          "house": "44C-potter-alternate",
+          "helm": "square-front",
+          "gear": "drum"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            54,
+            68,
+            74,
+            98
+          ],
+          "window_pixels": 14
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            48,
+            70,
+            79,
+            95
+          ],
+          "window_pixels": 14
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            42,
+            69,
+            86,
+            91
+          ],
+          "window_pixels": 8
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            48,
+            68,
+            79,
+            94
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            54,
+            68,
+            74,
+            98
+          ],
+          "window_pixels": 25
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            49,
+            68,
+            80,
+            94
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            42,
+            69,
+            86,
+            91
+          ],
+          "window_pixels": 8
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            49,
+            70,
+            80,
+            95
+          ],
+          "window_pixels": 14
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-64b-aft-crabber-0",
+        "gen": 3,
+        "L": 64,
+        "B": 22,
+        "free": 8.4,
+        "profile": "full",
+        "fore": 0.22,
+        "fore_h": 3.4,
+        "house": [
+          12,
+          31,
+          15,
+          5.2
+        ],
+        "helm": [
+          13,
+          24,
+          14,
+          5.5
+        ],
+        "stack": [
+          28,
+          4,
+          6.5
+        ],
+        "gear": "pots",
+        "work": [
+          34,
+          56
+        ],
+        "helm_front": 0.8,
+        "roof_front": 0.8,
+        "window_style": "wide",
+        "enclosed_forecastle": false,
+        "anchor": "64B-aft-crabber",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 64,
+        "hull_id": "fishing-g3-64b-aft-crabber",
+        "hull_selection": "fishing-g3-64b-aft-crabber",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "forward-house crabber",
+        "label": "forward-house crabber / square-front",
+        "primitive_ids": {
+          "house": "64B-aft-crabber-alternate",
+          "helm": "square-front",
+          "gear": "pots"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            53,
+            57,
+            75,
+            102
+          ],
+          "window_pixels": 18
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            42,
+            61,
+            84,
+            97
+          ],
+          "window_pixels": 18
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            32,
+            64,
+            96,
+            92
+          ],
+          "window_pixels": 24
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            42,
+            63,
+            84,
+            96
+          ],
+          "window_pixels": 27
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            53,
+            58,
+            75,
+            102
+          ],
+          "window_pixels": 30
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            44,
+            63,
+            86,
+            96
+          ],
+          "window_pixels": 31
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            32,
+            64,
+            96,
+            92
+          ],
+          "window_pixels": 24
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            44,
+            61,
+            86,
+            97
+          ],
+          "window_pixels": 17
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-64b-aft-crabber-1",
+        "gen": 3,
+        "L": 64,
+        "B": 22,
+        "free": 8.4,
+        "profile": "full",
+        "fore": 0.22,
+        "fore_h": 3.4,
+        "house": [
+          38,
+          56,
+          17,
+          6.3
+        ],
+        "helm": [
+          38,
+          51,
+          16,
+          6.0
+        ],
+        "stack": [
+          53,
+          4.2,
+          7.2
+        ],
+        "gear": "pots",
+        "work": [
+          15,
+          35
+        ],
+        "helm_front": 2.8,
+        "roof_front": 2.6,
+        "window_style": "wide",
+        "enclosed_forecastle": false,
+        "anchor": "64B-aft-crabber",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 64,
+        "hull_id": "fishing-g3-64b-aft-crabber",
+        "hull_selection": "fishing-g3-64b-aft-crabber",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "aft-house crabber",
+        "label": "aft-house crabber / faceted",
+        "primitive_ids": {
+          "house": "64B-aft-crabber-anchor",
+          "helm": "faceted",
+          "gear": "pots"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            53,
+            60,
+            75,
+            102
+          ],
+          "window_pixels": 28
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            42,
+            65,
+            84,
+            97
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            32,
+            62,
+            96,
+            92
+          ],
+          "window_pixels": 18
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            42,
+            59,
+            84,
+            96
+          ],
+          "window_pixels": 30
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            53,
+            55,
+            75,
+            102
+          ],
+          "window_pixels": 26
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            44,
+            59,
+            86,
+            96
+          ],
+          "window_pixels": 32
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            32,
+            62,
+            96,
+            92
+          ],
+          "window_pixels": 18
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            44,
+            65,
+            86,
+            97
+          ],
+          "window_pixels": 23
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-80b-bering-forward-0",
+        "gen": 3,
+        "L": 80,
+        "B": 25,
+        "free": 9.8,
+        "profile": "full",
+        "fore": 0.22,
+        "fore_h": 4.4,
+        "house": [
+          16,
+          40,
+          20,
+          8.5
+        ],
+        "helm": [
+          17,
+          32,
+          19,
+          6.5
+        ],
+        "stack": [
+          36,
+          4.7,
+          9.5
+        ],
+        "gear": "pots",
+        "work": [
+          43,
+          71
+        ],
+        "helm_front": 0.8,
+        "roof_front": 0.8,
+        "window_style": "panes",
+        "enclosed_forecastle": true,
+        "anchor": "80B-bering-forward",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 80,
+        "hull_id": "fishing-g3-80b-bering-forward",
+        "hull_selection": "fishing-g3-80b-bering-forward",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "forward-house heavy crabber",
+        "label": "forward-house heavy crabber / square-front",
+        "primitive_ids": {
+          "house": "80B-bering-forward-anchor",
+          "helm": "square-front",
+          "gear": "pots"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            51,
+            51,
+            77,
+            106
+          ],
+          "window_pixels": 25
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            37,
+            54,
+            88,
+            100
+          ],
+          "window_pixels": 30
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            24,
+            59,
+            104,
+            92
+          ],
+          "window_pixels": 22
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            37,
+            60,
+            88,
+            99
+          ],
+          "window_pixels": 40
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            51,
+            54,
+            77,
+            106
+          ],
+          "window_pixels": 42
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            40,
+            60,
+            91,
+            99
+          ],
+          "window_pixels": 40
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            24,
+            59,
+            104,
+            92
+          ],
+          "window_pixels": 22
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            40,
+            54,
+            91,
+            100
+          ],
+          "window_pixels": 31
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-80b-bering-forward-1",
+        "gen": 3,
+        "L": 80,
+        "B": 25,
+        "free": 9.8,
+        "profile": "full",
+        "fore": 0.22,
+        "fore_h": 4.4,
+        "house": [
+          43,
+          65,
+          19,
+          7.2
+        ],
+        "helm": [
+          44,
+          57,
+          17,
+          5.8
+        ],
+        "stack": [
+          61,
+          4.5,
+          8.2
+        ],
+        "gear": "pots",
+        "work": [
+          18,
+          40
+        ],
+        "helm_front": 2.8,
+        "roof_front": 2.6,
+        "window_style": "divided",
+        "enclosed_forecastle": true,
+        "anchor": "80B-bering-forward",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 80,
+        "hull_id": "fishing-g3-80b-bering-forward",
+        "hull_selection": "fishing-g3-80b-bering-forward",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "aft-house heavy crabber",
+        "label": "aft-house heavy crabber / faceted",
+        "primitive_ids": {
+          "house": "80B-bering-forward-alternate",
+          "helm": "faceted",
+          "gear": "pots"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            51,
+            54,
+            77,
+            106
+          ],
+          "window_pixels": 18
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            37,
+            61,
+            88,
+            100
+          ],
+          "window_pixels": 16
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            24,
+            61,
+            104,
+            92
+          ],
+          "window_pixels": 16
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            37,
+            57,
+            88,
+            99
+          ],
+          "window_pixels": 20
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            51,
+            52,
+            77,
+            106
+          ],
+          "window_pixels": 24
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            40,
+            57,
+            91,
+            99
+          ],
+          "window_pixels": 28
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            24,
+            61,
+            104,
+            92
+          ],
+          "window_pixels": 16
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            40,
+            61,
+            91,
+            100
+          ],
+          "window_pixels": 12
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-80c-seiner-0",
+        "gen": 3,
+        "L": 80,
+        "B": 25,
+        "free": 9.100000000000001,
+        "profile": "full",
+        "fore": 0.2,
+        "fore_h": 3.1,
+        "house": [
+          17,
+          42,
+          19,
+          6.4
+        ],
+        "helm": [
+          18,
+          32,
+          17,
+          5.7
+        ],
+        "stack": [
+          37,
+          4.3,
+          7.8
+        ],
+        "gear": "portal",
+        "work": [
+          45,
+          72
+        ],
+        "helm_front": 2.8,
+        "roof_front": 2.6,
+        "window_style": "panes",
+        "enclosed_forecastle": false,
+        "anchor": "80C-seiner",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 80,
+        "hull_id": "fishing-g3-80c-seiner",
+        "hull_selection": "fishing-g3-80c-seiner",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "industrial stern fishing boat",
+        "label": "industrial stern fishing boat / faceted",
+        "primitive_ids": {
+          "house": "80C-seiner-alternate",
+          "helm": "faceted",
+          "gear": "portal"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            51,
+            55,
+            77,
+            106
+          ],
+          "window_pixels": 27
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            37,
+            58,
+            88,
+            100
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            24,
+            62,
+            104,
+            92
+          ],
+          "window_pixels": 26
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            37,
+            56,
+            88,
+            99
+          ],
+          "window_pixels": 28
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            51,
+            52,
+            77,
+            106
+          ],
+          "window_pixels": 38
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            40,
+            56,
+            91,
+            99
+          ],
+          "window_pixels": 31
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            24,
+            62,
+            104,
+            92
+          ],
+          "window_pixels": 29
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            40,
+            58,
+            91,
+            100
+          ],
+          "window_pixels": 23
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-80c-seiner-1",
+        "gen": 3,
+        "L": 80,
+        "B": 25,
+        "free": 9.100000000000001,
+        "profile": "full",
+        "fore": 0.2,
+        "fore_h": 3.1,
+        "house": [
+          15,
+          38,
+          19,
+          5.1
+        ],
+        "helm": [
+          16,
+          28,
+          16,
+          5.4
+        ],
+        "stack": [
+          34,
+          4.5,
+          7.8
+        ],
+        "gear": "seine",
+        "work": [
+          40,
+          72
+        ],
+        "helm_front": 0.8,
+        "roof_front": 0.8,
+        "window_style": "panes",
+        "enclosed_forecastle": false,
+        "anchor": "80C-seiner",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 80,
+        "hull_id": "fishing-g3-80c-seiner",
+        "hull_selection": "fishing-g3-80c-seiner",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "coastal seiner",
+        "label": "coastal seiner / square-front",
+        "primitive_ids": {
+          "house": "80C-seiner-anchor",
+          "helm": "square-front",
+          "gear": "seine"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            51,
+            55,
+            77,
+            106
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            37,
+            59,
+            88,
+            100
+          ],
+          "window_pixels": 22
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            24,
+            64,
+            104,
+            92
+          ],
+          "window_pixels": 24
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            37,
+            61,
+            88,
+            99
+          ],
+          "window_pixels": 30
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            51,
+            56,
+            77,
+            106
+          ],
+          "window_pixels": 33
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            40,
+            61,
+            91,
+            99
+          ],
+          "window_pixels": 30
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            24,
+            64,
+            104,
+            92
+          ],
+          "window_pixels": 24
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            40,
+            59,
+            91,
+            100
+          ],
+          "window_pixels": 23
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-96b-stern-trawler-0",
+        "gen": 3,
+        "L": 96,
+        "B": 27,
+        "free": 10.8,
+        "profile": "transom",
+        "fore": 0.2,
+        "fore_h": 4.7,
+        "house": [
+          22,
+          49,
+          21,
+          6.8
+        ],
+        "helm": [
+          23,
+          38,
+          19,
+          6.0
+        ],
+        "stack": [
+          44,
+          4.8,
+          9.0
+        ],
+        "gear": "seine",
+        "work": [
+          52,
+          88
+        ],
+        "helm_front": 2.8,
+        "roof_front": 2.6,
+        "window_style": "panes",
+        "enclosed_forecastle": true,
+        "anchor": "96B-stern-trawler",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 96,
+        "hull_id": "fishing-g3-96b-stern-trawler",
+        "hull_selection": "fishing-g3-96b-stern-trawler",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "heavy stern seiner",
+        "label": "heavy stern seiner / faceted",
+        "primitive_ids": {
+          "house": "96B-stern-trawler-alternate",
+          "helm": "faceted",
+          "gear": "seine"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            50,
+            49,
+            78,
+            110
+          ],
+          "window_pixels": 32
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            29,
+            55,
+            92,
+            103
+          ],
+          "window_pixels": 28
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            60,
+            112,
+            93
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            29,
+            57,
+            92,
+            100
+          ],
+          "window_pixels": 34
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            50,
+            51,
+            78,
+            110
+          ],
+          "window_pixels": 29
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            36,
+            57,
+            99,
+            100
+          ],
+          "window_pixels": 37
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            60,
+            112,
+            93
+          ],
+          "window_pixels": 23
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            36,
+            55,
+            99,
+            103
+          ],
+          "window_pixels": 25
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-96b-stern-trawler-1",
+        "gen": 3,
+        "L": 96,
+        "B": 27,
+        "free": 10.8,
+        "profile": "transom",
+        "fore": 0.2,
+        "fore_h": 4.7,
+        "house": [
+          19,
+          46,
+          21,
+          8.6
+        ],
+        "helm": [
+          21,
+          37,
+          20,
+          6.7
+        ],
+        "stack": [
+          42,
+          5.1,
+          10.2
+        ],
+        "gear": "portal",
+        "work": [
+          49,
+          88
+        ],
+        "helm_front": 0.8,
+        "roof_front": 0.8,
+        "window_style": "panes",
+        "enclosed_forecastle": true,
+        "anchor": "96B-stern-trawler",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 96,
+        "hull_id": "fishing-g3-96b-stern-trawler",
+        "hull_selection": "fishing-g3-96b-stern-trawler",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "industrial stern trawler",
+        "label": "industrial stern trawler / square-front",
+        "primitive_ids": {
+          "house": "96B-stern-trawler-anchor",
+          "helm": "square-front",
+          "gear": "portal"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            50,
+            49,
+            78,
+            110
+          ],
+          "window_pixels": 25
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            29,
+            52,
+            92,
+            103
+          ],
+          "window_pixels": 26
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            57,
+            112,
+            93
+          ],
+          "window_pixels": 22
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            29,
+            52,
+            92,
+            100
+          ],
+          "window_pixels": 43
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            50,
+            46,
+            78,
+            110
+          ],
+          "window_pixels": 42
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            36,
+            52,
+            99,
+            100
+          ],
+          "window_pixels": 40
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            57,
+            112,
+            93
+          ],
+          "window_pixels": 22
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            36,
+            52,
+            99,
+            103
+          ],
+          "window_pixels": 28
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-96c-aft-crabber-0",
+        "gen": 3,
+        "L": 96,
+        "B": 27,
+        "free": 10.3,
+        "profile": "full",
+        "fore": 0.23,
+        "fore_h": 4.4,
+        "house": [
+          58,
+          83,
+          21,
+          8.8
+        ],
+        "helm": [
+          59,
+          76,
+          20,
+          6.6
+        ],
+        "stack": [
+          79,
+          5.0,
+          10.0
+        ],
+        "gear": "pots",
+        "work": [
+          24,
+          55
+        ],
+        "helm_front": 2.8,
+        "roof_front": 2.6,
+        "window_style": "wide",
+        "enclosed_forecastle": true,
+        "anchor": "96C-aft-crabber",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 96,
+        "hull_id": "fishing-g3-96c-aft-crabber",
+        "hull_selection": "fishing-g3-96c-aft-crabber",
+        "seed": 0,
+        "ordinal": 0,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "aft-house heavy crabber",
+        "label": "aft-house heavy crabber / faceted",
+        "primitive_ids": {
+          "house": "96C-aft-crabber-anchor",
+          "helm": "faceted",
+          "gear": "pots"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            50,
+            49,
+            78,
+            110
+          ],
+          "window_pixels": 26
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            33,
+            59,
+            93,
+            102
+          ],
+          "window_pixels": 30
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            58,
+            112,
+            93
+          ],
+          "window_pixels": 35
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            33,
+            51,
+            93,
+            101
+          ],
+          "window_pixels": 34
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            50,
+            44,
+            78,
+            110
+          ],
+          "window_pixels": 32
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            35,
+            51,
+            95,
+            101
+          ],
+          "window_pixels": 36
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            58,
+            112,
+            93
+          ],
+          "window_pixels": 35
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            35,
+            59,
+            95,
+            102
+          ],
+          "window_pixels": 31
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "id": "fishing-g3-96c-aft-crabber-1",
+        "gen": 3,
+        "L": 96,
+        "B": 27,
+        "free": 10.3,
+        "profile": "full",
+        "fore": 0.23,
+        "fore_h": 4.4,
+        "house": [
+          20,
+          48,
+          21,
+          8.1
+        ],
+        "helm": [
+          21,
+          37,
+          20,
+          6.2
+        ],
+        "stack": [
+          43,
+          4.8,
+          9.0
+        ],
+        "gear": "pots",
+        "work": [
+          51,
+          87
+        ],
+        "helm_front": 2.8,
+        "roof_front": 2.6,
+        "window_style": "divided",
+        "enclosed_forecastle": true,
+        "anchor": "96C-aft-crabber",
+        "generation": 3,
+        "family": "trawler",
+        "length_px": 96,
+        "hull_id": "fishing-g3-96c-aft-crabber",
+        "hull_selection": "fishing-g3-96c-aft-crabber",
+        "seed": 0,
+        "ordinal": 1,
+        "strength": 1,
+        "variant": "generated",
+        "grammar_version": 1,
+        "architecture": "forward-house heavy crabber",
+        "label": "forward-house heavy crabber / faceted",
+        "primitive_ids": {
+          "house": "96C-aft-crabber-alternate",
+          "helm": "faceted",
+          "gear": "pots"
+        },
+        "fishing": true,
+        "overlays": {
+          "hatches": true,
+          "gear": true,
+          "masts": true
+        }
+      },
+      "records": [
+        {
+          "heading": "NW",
+          "bounds": [
+            50,
+            49,
+            78,
+            110
+          ],
+          "window_pixels": 24
+        },
+        {
+          "heading": "N",
+          "bounds": [
+            33,
+            53,
+            93,
+            102
+          ],
+          "window_pixels": 24
+        },
+        {
+          "heading": "NE",
+          "bounds": [
+            16,
+            59,
+            112,
+            93
+          ],
+          "window_pixels": 29
+        },
+        {
+          "heading": "E",
+          "bounds": [
+            33,
+            57,
+            93,
+            101
+          ],
+          "window_pixels": 25
+        },
+        {
+          "heading": "SE",
+          "bounds": [
+            50,
+            49,
+            78,
+            110
+          ],
+          "window_pixels": 32
+        },
+        {
+          "heading": "S",
+          "bounds": [
+            35,
+            57,
+            95,
+            101
+          ],
+          "window_pixels": 25
+        },
+        {
+          "heading": "SW",
+          "bounds": [
+            16,
+            59,
+            112,
+            93
+          ],
+          "window_pixels": 29
+        },
+        {
+          "heading": "W",
+          "bounds": [
+            35,
+            53,
+            95,
+            102
+          ],
+          "window_pixels": 24
+        }
+      ]
+    }
+  ]
+}

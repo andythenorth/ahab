@@ -1,0 +1,90 @@
+{
+  "id": "g3-hover-freight-128-v053-side-wheelhouses",
+  "L": 128,
+  "B": 40,
+  "corner": 0.3,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 4,
+  "D": 13,
+  "fh": 11.8,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 128,
+  "hull_id": "hover-g3-128-coastal",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 5,
+  "architecture": "side wheelhouses",
+  "label": "side wheelhouses / compact / quad-heavy",
+  "assembly": [
+    [
+      "pilot",
+      0.6501402243589743,
+      0.7126402243589743,
+      -0.26,
+      0.16,
+      0.25,
+      4.6,
+      2.1,
+      0.8,
+      0
+    ],
+    [
+      "pilot",
+      0.6501402243589743,
+      0.7126402243589743,
+      0.26,
+      0.16,
+      0.25,
+      4.6,
+      2.1,
+      0.8,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      107.5,
+      -14.399999999999999
+    ],
+    [
+      107.5,
+      14.399999999999999
+    ],
+    [
+      53.8,
+      -14.399999999999999
+    ],
+    [
+      53.8,
+      14.399999999999999
+    ]
+  ],
+  "fan_depth": 9.0,
+  "window_style": "divided",
+  "cargo_zone": [
+    15,
+    91.71794871794872,
+    0,
+    0.3
+  ],
+  "primitive_ids": {
+    "cockpit": "compact",
+    "propulsion": "quad-heavy"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

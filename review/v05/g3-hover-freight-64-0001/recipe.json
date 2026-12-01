@@ -1,0 +1,73 @@
+{
+  "id": "g3-hover-freight-64-0001",
+  "L": 64,
+  "B": 28,
+  "corner": 0.19,
+  "ca": 0.14,
+  "cb": 0.46,
+  "cw": 0.76,
+  "ch": 5.5,
+  "pa": 0.16,
+  "pb": 0.37,
+  "ph": 2.4,
+  "fans": 1,
+  "D": 11,
+  "fh": 8.3,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 64,
+  "hull_id": "hover-g3-64b-utility",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "covered freight",
+  "label": "covered freight / wide / single-large",
+  "assembly": [
+    [
+      "pilot",
+      0.125,
+      0.3125,
+      0,
+      0.72,
+      0.25,
+      5.2,
+      3.8,
+      1.4,
+      0.65
+    ],
+    [
+      "freight-shed",
+      0.296875,
+      0.671875,
+      0,
+      0.7,
+      0.25,
+      4.4,
+      1.2,
+      2.2,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      53.8,
+      0
+    ]
+  ],
+  "fan_depth": 7.4,
+  "window_style": "wraparound",
+  "cargo_zone": null,
+  "primitive_ids": {
+    "cockpit": "wide",
+    "propulsion": "single-large"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

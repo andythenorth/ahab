@@ -1,0 +1,43 @@
+{
+  "deck_cargo_base": {
+    "id": "g4-128-heavy",
+    "gen": 4,
+    "L": 128,
+    "B": 28,
+    "deck": 8.2,
+    "profile": "carrier",
+    "fore_end": 40,
+    "fore_h": 3.2,
+    "house": [
+      16,
+      49,
+      23,
+      5.5
+    ],
+    "upper": [
+      20,
+      43,
+      20,
+      3.6
+    ],
+    "helm": [
+      22,
+      39,
+      24,
+      5.0
+    ],
+    "stack": [
+      44,
+      4.7,
+      10,
+      2
+    ],
+    "rail": 1.8,
+    "gear": "heavy-crane",
+    "form": "integrated"
+  },
+  "generation": 4,
+  "length_px": 128,
+  "beam_px": 28,
+  "geometry": "frozen deck cargo study v2"
+}

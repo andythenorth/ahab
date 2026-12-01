@@ -1,0 +1,1837 @@
+[
+  {
+    "id": "g2-mail-44-A",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 44,
+    "variant": "A",
+    "label": "aft packet launch",
+    "main": [
+      0.52,
+      0.84,
+      0.81,
+      4.1
+    ],
+    "upper": null,
+    "bridge": [
+      0.54,
+      0.74,
+      3.7
+    ],
+    "stacks": [
+      [
+        0.78,
+        0,
+        2.8,
+        6.5
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-mail-44-B",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 44,
+    "variant": "B",
+    "label": "central dispatch steamer",
+    "main": [
+      0.33,
+      0.69,
+      0.84,
+      4.4
+    ],
+    "upper": null,
+    "bridge": [
+      0.35,
+      0.51,
+      3.0
+    ],
+    "stacks": [
+      [
+        0.61,
+        0,
+        3.1,
+        7.5
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-mail-64-A",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 64,
+    "variant": "A",
+    "label": "central island packet",
+    "main": [
+      0.3,
+      0.65,
+      0.82,
+      4.2
+    ],
+    "upper": null,
+    "bridge": [
+      0.32,
+      0.46,
+      3.8
+    ],
+    "stacks": [
+      [
+        0.58,
+        0,
+        3.4,
+        8.6
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-mail-64-B",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 64,
+    "variant": "B",
+    "label": "aft mail steamer",
+    "main": [
+      0.54,
+      0.83,
+      0.85,
+      4.7
+    ],
+    "upper": null,
+    "bridge": [
+      0.55,
+      0.69,
+      3.6
+    ],
+    "stacks": [
+      [
+        0.76,
+        0,
+        3.5,
+        8.3
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-mail-80-A",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 80,
+    "variant": "A",
+    "label": "forward packet",
+    "main": [
+      0.23,
+      0.55,
+      0.86,
+      4.9
+    ],
+    "upper": null,
+    "bridge": [
+      0.25,
+      0.39,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.49,
+        0,
+        3.7,
+        10.2
+      ]
+    ],
+    "extra": [
+      0.73,
+      0.84,
+      0.67,
+      3.3
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-mail-80-B",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 80,
+    "variant": "B",
+    "label": "two-tier central packet",
+    "main": [
+      0.34,
+      0.71,
+      0.88,
+      4.5
+    ],
+    "upper": [
+      0.37,
+      0.59,
+      0.73,
+      3.2
+    ],
+    "bridge": [
+      0.38,
+      0.5,
+      3.3
+    ],
+    "stacks": [
+      [
+        0.64,
+        0,
+        3.8,
+        10.0
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-mail-96-A",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 96,
+    "variant": "A",
+    "label": "midships mail liner",
+    "main": [
+      0.31,
+      0.68,
+      0.87,
+      4.8
+    ],
+    "upper": [
+      0.34,
+      0.56,
+      0.72,
+      3.3
+    ],
+    "bridge": [
+      0.36,
+      0.47,
+      3.7
+    ],
+    "stacks": [
+      [
+        0.61,
+        0,
+        4.0,
+        11.0
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-mail-96-B",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 96,
+    "variant": "B",
+    "label": "split house express",
+    "main": [
+      0.21,
+      0.42,
+      0.88,
+      5.0
+    ],
+    "upper": null,
+    "bridge": [
+      0.23,
+      0.37,
+      4.4
+    ],
+    "stacks": [
+      [
+        0.765,
+        "extra",
+        4.1,
+        10.8
+      ]
+    ],
+    "extra": [
+      0.68,
+      0.85,
+      0.76,
+      4.8
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-mail-112-A",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 112,
+    "variant": "A",
+    "label": "long forward mail saloon",
+    "main": [
+      0.18,
+      0.56,
+      0.86,
+      5.2
+    ],
+    "upper": [
+      0.2,
+      0.4,
+      0.72,
+      3.5
+    ],
+    "bridge": [
+      0.22,
+      0.33,
+      3.9
+    ],
+    "stacks": [
+      [
+        0.49,
+        0,
+        4.5,
+        12.1
+      ]
+    ],
+    "extra": [
+      0.76,
+      0.87,
+      0.72,
+      3.4
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-mail-112-B",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 112,
+    "variant": "B",
+    "label": "midships packet with aft cabin",
+    "main": [
+      0.35,
+      0.66,
+      0.86,
+      5.4
+    ],
+    "upper": null,
+    "bridge": [
+      0.36,
+      0.49,
+      4.2
+    ],
+    "stacks": [
+      [
+        0.57,
+        0,
+        4.7,
+        12.6
+      ]
+    ],
+    "extra": [
+      0.74,
+      0.86,
+      0.73,
+      3.7
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-mail-128-A",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 128,
+    "variant": "A",
+    "label": "long two-hold packet",
+    "main": [
+      0.32,
+      0.68,
+      0.85,
+      5.4
+    ],
+    "upper": [
+      0.36,
+      0.58,
+      0.74,
+      3.8
+    ],
+    "bridge": [
+      0.37,
+      0.48,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.62,
+        0,
+        4.8,
+        12.8
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-mail-128-B",
+    "generation": 2,
+    "family": "mail",
+    "length_px": 128,
+    "variant": "B",
+    "label": "semi-forward express with aft machinery",
+    "main": [
+      0.19,
+      0.45,
+      0.86,
+      5.5
+    ],
+    "upper": [
+      0.22,
+      0.39,
+      0.72,
+      3.6
+    ],
+    "bridge": [
+      0.23,
+      0.34,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.79,
+        "extra",
+        4.7,
+        10.8
+      ]
+    ],
+    "extra": [
+      0.72,
+      0.86,
+      0.81,
+      4.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-44-A",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 44,
+    "variant": "A",
+    "label": "single saloon island boat",
+    "main": [
+      0.23,
+      0.79,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.26,
+      0.49,
+      3.2
+    ],
+    "stacks": [
+      [
+        0.64,
+        0,
+        2.9,
+        7.2
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-44-B",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 44,
+    "variant": "B",
+    "label": "short stepped excursion boat",
+    "main": [
+      0.24,
+      0.77,
+      0.86,
+      4.1
+    ],
+    "upper": [
+      0.31,
+      0.64,
+      0.72,
+      3.0
+    ],
+    "bridge": [
+      0.32,
+      0.47,
+      2.8
+    ],
+    "stacks": [
+      [
+        0.7,
+        0,
+        2.8,
+        7.5
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-64-A",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 64,
+    "variant": "A",
+    "label": "long low day steamer",
+    "main": [
+      0.18,
+      0.83,
+      0.87,
+      5.0
+    ],
+    "upper": null,
+    "bridge": [
+      0.23,
+      0.41,
+      3.8
+    ],
+    "stacks": [
+      [
+        0.56,
+        0,
+        3.6,
+        9.2
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-64-B",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 64,
+    "variant": "B",
+    "label": "central two-deck packet ferry",
+    "main": [
+      0.29,
+      0.75,
+      0.88,
+      4.7
+    ],
+    "upper": [
+      0.32,
+      0.7,
+      0.73,
+      3.5
+    ],
+    "bridge": [
+      0.33,
+      0.47,
+      3.3
+    ],
+    "stacks": [
+      [
+        0.6,
+        1,
+        3.4,
+        8.8
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-80-A",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 80,
+    "variant": "A",
+    "label": "open ends coastal steamer",
+    "main": [
+      0.22,
+      0.76,
+      0.88,
+      4.9
+    ],
+    "upper": [
+      0.28,
+      0.64,
+      0.75,
+      3.7
+    ],
+    "bridge": [
+      0.29,
+      0.44,
+      3.7
+    ],
+    "stacks": [
+      [
+        0.57,
+        1,
+        3.8,
+        10.3
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-80-B",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 80,
+    "variant": "B",
+    "label": "forward bridge long saloon",
+    "main": [
+      0.16,
+      0.84,
+      0.87,
+      5.3
+    ],
+    "upper": null,
+    "bridge": [
+      0.19,
+      0.35,
+      4.3
+    ],
+    "stacks": [
+      [
+        0.59,
+        0,
+        4.0,
+        11.0
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-96-A",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 96,
+    "variant": "A",
+    "label": "two deck excursion packet",
+    "main": [
+      0.16,
+      0.85,
+      0.89,
+      5.1
+    ],
+    "upper": [
+      0.23,
+      0.73,
+      0.76,
+      4.0
+    ],
+    "bridge": [
+      0.25,
+      0.37,
+      3.8
+    ],
+    "stacks": [
+      [
+        0.53,
+        1,
+        4.2,
+        11.5
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-96-B",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 96,
+    "variant": "B",
+    "label": "compact raised midship saloon",
+    "main": [
+      0.27,
+      0.75,
+      0.87,
+      5.6
+    ],
+    "upper": [
+      0.34,
+      0.63,
+      0.71,
+      4.2
+    ],
+    "bridge": [
+      0.36,
+      0.48,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.57,
+        1,
+        4.3,
+        11.6
+      ]
+    ],
+    "extra": [
+      0.78,
+      0.87,
+      0.7,
+      3.2
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-112-A",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 112,
+    "variant": "A",
+    "label": "asymmetric long passenger packet",
+    "main": [
+      0.18,
+      0.87,
+      0.89,
+      5.5
+    ],
+    "upper": [
+      0.2,
+      0.68,
+      0.77,
+      4.2
+    ],
+    "bridge": [
+      0.22,
+      0.35,
+      4.2
+    ],
+    "stacks": [
+      [
+        0.56,
+        1,
+        4.7,
+        12.0
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-112-B",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 112,
+    "variant": "B",
+    "label": "central twin stack coastal packet",
+    "main": [
+      0.24,
+      0.8,
+      0.89,
+      5.1
+    ],
+    "upper": [
+      0.3,
+      0.74,
+      0.76,
+      3.9
+    ],
+    "bridge": [
+      0.31,
+      0.43,
+      3.8
+    ],
+    "stacks": [
+      [
+        0.53,
+        1,
+        3.8,
+        10.7
+      ],
+      [
+        0.66,
+        1,
+        3.8,
+        10.7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-128-A",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 128,
+    "variant": "A",
+    "label": "long single stack island steamer",
+    "main": [
+      0.17,
+      0.87,
+      0.89,
+      5.5
+    ],
+    "upper": [
+      0.22,
+      0.79,
+      0.78,
+      4.4
+    ],
+    "bridge": [
+      0.24,
+      0.35,
+      4.2
+    ],
+    "stacks": [
+      [
+        0.58,
+        1,
+        5.0,
+        12.4
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g2-pax-128-B",
+    "generation": 2,
+    "family": "pax",
+    "length_px": 128,
+    "variant": "B",
+    "label": "compact twin stack packet ferry",
+    "main": [
+      0.25,
+      0.79,
+      0.89,
+      5.7
+    ],
+    "upper": [
+      0.31,
+      0.73,
+      0.77,
+      4.2
+    ],
+    "bridge": [
+      0.32,
+      0.43,
+      4.1
+    ],
+    "stacks": [
+      [
+        0.51,
+        1,
+        4.2,
+        11.7
+      ],
+      [
+        0.65,
+        1,
+        4.2,
+        11.7
+      ]
+    ],
+    "extra": [
+      0.81,
+      0.89,
+      0.71,
+      3.3
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 0.65
+  },
+  {
+    "id": "g3-mail-44-A",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 44,
+    "variant": "A",
+    "label": "compact forward dispatch",
+    "main": [
+      0.22,
+      0.56,
+      0.84,
+      4.2
+    ],
+    "upper": null,
+    "bridge": [
+      0.24,
+      0.44,
+      3.4
+    ],
+    "stacks": [
+      [
+        0.49,
+        0,
+        2.8,
+        4.0
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-mail-44-B",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 44,
+    "variant": "B",
+    "label": "aft workboat mail",
+    "main": [
+      0.46,
+      0.83,
+      0.85,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.48,
+      0.67,
+      3.8
+    ],
+    "stacks": [
+      [
+        0.76,
+        0,
+        3.0,
+        4.2
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-mail-64-A",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 64,
+    "variant": "A",
+    "label": "forward bridge open aft deck",
+    "main": [
+      0.21,
+      0.52,
+      0.87,
+      4.6
+    ],
+    "upper": null,
+    "bridge": [
+      0.23,
+      0.38,
+      3.6
+    ],
+    "stacks": [
+      [
+        0.44,
+        0,
+        3.4,
+        4.9
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-mail-64-B",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 64,
+    "variant": "B",
+    "label": "central enclosed dispatch",
+    "main": [
+      0.31,
+      0.76,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.33,
+      0.49,
+      3.9
+    ],
+    "stacks": [
+      [
+        0.68,
+        0,
+        3.3,
+        5.2
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-mail-80-A",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 80,
+    "variant": "A",
+    "label": "short forward block with aft casing",
+    "main": [
+      0.2,
+      0.5,
+      0.88,
+      4.6
+    ],
+    "upper": null,
+    "bridge": [
+      0.22,
+      0.35,
+      4.0
+    ],
+    "stacks": [
+      [
+        0.7749999999999999,
+        "extra",
+        4.1,
+        5.5
+      ]
+    ],
+    "extra": [
+      0.71,
+      0.84,
+      0.72,
+      3.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-mail-80-B",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 80,
+    "variant": "B",
+    "label": "long low fast packet",
+    "main": [
+      0.25,
+      0.71,
+      0.88,
+      4.7
+    ],
+    "upper": null,
+    "bridge": [
+      0.26,
+      0.4,
+      4.2
+    ],
+    "stacks": [
+      [
+        0.61,
+        0,
+        3.8,
+        5.0
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-mail-96-A",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 96,
+    "variant": "A",
+    "label": "Olympic style central house",
+    "main": [
+      0.35,
+      0.67,
+      0.88,
+      4.9
+    ],
+    "upper": [
+      0.37,
+      0.62,
+      0.73,
+      3.5
+    ],
+    "bridge": [
+      0.38,
+      0.49,
+      3.3
+    ],
+    "stacks": [
+      [
+        0.56,
+        1,
+        4.0,
+        5.4
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-mail-96-B",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 96,
+    "variant": "B",
+    "label": "forward dispatch liner",
+    "main": [
+      0.18,
+      0.6,
+      0.87,
+      4.8
+    ],
+    "upper": null,
+    "bridge": [
+      0.2,
+      0.33,
+      4.3
+    ],
+    "stacks": [
+      [
+        0.52,
+        0,
+        4.0,
+        5.5
+      ]
+    ],
+    "extra": [
+      0.75,
+      0.85,
+      0.7,
+      3.0
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-mail-112-A",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 112,
+    "variant": "A",
+    "label": "forward two-level packet",
+    "main": [
+      0.21,
+      0.62,
+      0.86,
+      5.1
+    ],
+    "upper": [
+      0.24,
+      0.5,
+      0.73,
+      3.6
+    ],
+    "bridge": [
+      0.25,
+      0.36,
+      3.7
+    ],
+    "stacks": [
+      [
+        0.55,
+        0,
+        4.4,
+        5.7
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-mail-112-B",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 112,
+    "variant": "B",
+    "label": "central block broad working decks",
+    "main": [
+      0.36,
+      0.65,
+      0.88,
+      5.2
+    ],
+    "upper": null,
+    "bridge": [
+      0.37,
+      0.48,
+      4.2
+    ],
+    "stacks": [
+      [
+        0.57,
+        0,
+        4.5,
+        6.1
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-mail-128-A",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 128,
+    "variant": "A",
+    "label": "long express packet",
+    "main": [
+      0.26,
+      0.72,
+      0.88,
+      5.1
+    ],
+    "upper": [
+      0.29,
+      0.62,
+      0.75,
+      3.8
+    ],
+    "bridge": [
+      0.3,
+      0.4,
+      3.8
+    ],
+    "stacks": [
+      [
+        0.64,
+        0,
+        4.7,
+        6.1
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-mail-128-B",
+    "generation": 3,
+    "family": "mail",
+    "length_px": 128,
+    "variant": "B",
+    "label": "forward house separate machinery",
+    "main": [
+      0.19,
+      0.44,
+      0.87,
+      5.0
+    ],
+    "upper": [
+      0.21,
+      0.38,
+      0.75,
+      3.5
+    ],
+    "bridge": [
+      0.22,
+      0.32,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.7849999999999999,
+        "extra",
+        4.7,
+        5.5
+      ]
+    ],
+    "extra": [
+      0.71,
+      0.86,
+      0.8,
+      4.1
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.8,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-44-A",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 44,
+    "variant": "A",
+    "label": "small island saloon ferry",
+    "main": [
+      0.19,
+      0.81,
+      0.88,
+      4.6
+    ],
+    "upper": null,
+    "bridge": [
+      0.22,
+      0.43,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.66,
+        0,
+        2.8,
+        3.9
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-44-B",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 44,
+    "variant": "B",
+    "label": "small open stern vehicle ferry",
+    "main": [
+      0.19,
+      0.59,
+      0.88,
+      4.9
+    ],
+    "upper": null,
+    "bridge": [
+      0.21,
+      0.41,
+      3.6
+    ],
+    "stacks": [
+      [
+        0.51,
+        0,
+        2.8,
+        4.0
+      ]
+    ],
+    "extra": null,
+    "vehicle": true,
+    "open_vehicle": true,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-64-A",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 64,
+    "variant": "A",
+    "label": "long single deck ferry",
+    "main": [
+      0.17,
+      0.86,
+      0.9,
+      5.0
+    ],
+    "upper": null,
+    "bridge": [
+      0.2,
+      0.37,
+      3.8
+    ],
+    "stacks": [
+      [
+        0.71,
+        0,
+        3.4,
+        4.5
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-64-B",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 64,
+    "variant": "B",
+    "label": "short two-level island ferry",
+    "main": [
+      0.27,
+      0.78,
+      0.89,
+      4.7
+    ],
+    "upper": [
+      0.3,
+      0.69,
+      0.77,
+      3.5
+    ],
+    "bridge": [
+      0.31,
+      0.46,
+      3.4
+    ],
+    "stacks": [
+      [
+        0.61,
+        1,
+        3.4,
+        4.6
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-80-A",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 80,
+    "variant": "A",
+    "label": "forward bridge inter-island ferry",
+    "main": [
+      0.15,
+      0.85,
+      0.89,
+      5.1
+    ],
+    "upper": [
+      0.19,
+      0.67,
+      0.77,
+      3.5
+    ],
+    "bridge": [
+      0.2,
+      0.34,
+      3.4
+    ],
+    "stacks": [
+      [
+        0.72,
+        0,
+        3.7,
+        5.0
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-80-B",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 80,
+    "variant": "B",
+    "label": "open deck stern loader",
+    "main": [
+      0.19,
+      0.6,
+      0.88,
+      5.5
+    ],
+    "upper": [
+      0.21,
+      0.51,
+      0.75,
+      3.6
+    ],
+    "bridge": [
+      0.22,
+      0.36,
+      3.5
+    ],
+    "stacks": [
+      [
+        0.44,
+        1,
+        3.5,
+        4.9
+      ]
+    ],
+    "extra": null,
+    "vehicle": true,
+    "open_vehicle": true,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-96-A",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 96,
+    "variant": "A",
+    "label": "long low Balmoral type ferry",
+    "main": [
+      0.14,
+      0.88,
+      0.89,
+      5.2
+    ],
+    "upper": [
+      0.22,
+      0.76,
+      0.77,
+      3.8
+    ],
+    "bridge": [
+      0.23,
+      0.36,
+      3.3
+    ],
+    "stacks": [
+      [
+        0.78,
+        0,
+        4.1,
+        5.1
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-96-B",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 96,
+    "variant": "B",
+    "label": "enclosed vehicle ferry",
+    "main": [
+      0.15,
+      0.86,
+      0.9,
+      6.3
+    ],
+    "upper": [
+      0.22,
+      0.67,
+      0.77,
+      3.9
+    ],
+    "bridge": [
+      0.23,
+      0.37,
+      3.6
+    ],
+    "stacks": [
+      [
+        0.56,
+        1,
+        4.0,
+        5.0
+      ]
+    ],
+    "extra": null,
+    "vehicle": true,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-112-A",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 112,
+    "variant": "A",
+    "label": "long tiered passenger ferry",
+    "main": [
+      0.16,
+      0.87,
+      0.9,
+      5.2
+    ],
+    "upper": [
+      0.2,
+      0.8,
+      0.78,
+      4.1
+    ],
+    "bridge": [
+      0.22,
+      0.35,
+      3.9
+    ],
+    "stacks": [
+      [
+        0.66,
+        1,
+        4.5,
+        5.8
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-112-B",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 112,
+    "variant": "B",
+    "label": "open vehicle deck aft",
+    "main": [
+      0.16,
+      0.62,
+      0.89,
+      6.0
+    ],
+    "upper": [
+      0.2,
+      0.55,
+      0.76,
+      4.0
+    ],
+    "bridge": [
+      0.21,
+      0.34,
+      3.6
+    ],
+    "stacks": [
+      [
+        0.48,
+        1,
+        4.0,
+        5.6
+      ]
+    ],
+    "extra": null,
+    "vehicle": true,
+    "open_vehicle": true,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-128-A",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 128,
+    "variant": "A",
+    "label": "twin stack island ferry",
+    "main": [
+      0.17,
+      0.89,
+      0.9,
+      5.5
+    ],
+    "upper": [
+      0.21,
+      0.83,
+      0.78,
+      4.2
+    ],
+    "bridge": [
+      0.23,
+      0.35,
+      3.9
+    ],
+    "stacks": [
+      [
+        0.48,
+        1,
+        4.0,
+        5.8
+      ],
+      [
+        0.65,
+        1,
+        4.0,
+        5.8
+      ]
+    ],
+    "extra": null,
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  },
+  {
+    "id": "g3-pax-128-B",
+    "generation": 3,
+    "family": "pax",
+    "length_px": 128,
+    "variant": "B",
+    "label": "enclosed stern loading ro-ro",
+    "main": [
+      0.13,
+      0.89,
+      0.9,
+      6.8
+    ],
+    "upper": [
+      0.18,
+      0.76,
+      0.79,
+      4.2
+    ],
+    "bridge": [
+      0.19,
+      0.31,
+      3.8
+    ],
+    "stacks": [
+      [
+        0.65,
+        1,
+        4.9,
+        5.7
+      ]
+    ],
+    "extra": null,
+    "vehicle": true,
+    "open_vehicle": false,
+    "window_pitch": 3.0,
+    "window_style": "panes",
+    "chamfer_px": 1.35
+  }
+]

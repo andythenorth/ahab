@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.0581798255443573,
+      "bounds": [
+        53,
+        57,
+        75,
+        107
+      ],
+      "width": 22,
+      "height": 50,
+      "file": "trawler-g3-80-v1/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7477612197399139,
+      "bounds": [
+        38,
+        64,
+        89,
+        97
+      ],
+      "width": 51,
+      "height": 33,
+      "file": "trawler-g3-80-v1/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        24,
+        72,
+        104,
+        91
+      ],
+      "width": 80,
+      "height": 19,
+      "file": "trawler-g3-80-v1/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7477612197399139,
+      "bounds": [
+        38,
+        66,
+        89,
+        98
+      ],
+      "width": 51,
+      "height": 32,
+      "file": "trawler-g3-80-v1/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0324461162090302,
+      "bounds": [
+        53,
+        56,
+        75,
+        106
+      ],
+      "width": 22,
+      "height": 50,
+      "file": "trawler-g3-80-v1/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7477612197399139,
+      "bounds": [
+        39,
+        66,
+        90,
+        98
+      ],
+      "width": 51,
+      "height": 32,
+      "file": "trawler-g3-80-v1/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        24,
+        72,
+        104,
+        91
+      ],
+      "width": 80,
+      "height": 19,
+      "file": "trawler-g3-80-v1/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7477612197399139,
+      "bounds": [
+        39,
+        64,
+        90,
+        97
+      ],
+      "width": 51,
+      "height": 33,
+      "file": "trawler-g3-80-v1/W.png"
+    }
+  ]
+}

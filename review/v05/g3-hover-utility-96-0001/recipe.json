@@ -1,0 +1,82 @@
+{
+  "id": "g3-hover-utility-96-0001",
+  "L": 96,
+  "B": 37,
+  "corner": 0.19,
+  "ca": 0.14,
+  "cb": 0.86,
+  "cw": 0.62,
+  "ch": 7,
+  "pa": 0.18,
+  "pb": 0.34,
+  "ph": 3,
+  "fans": 2,
+  "D": 14,
+  "fh": 10.4,
+  "generation": 3,
+  "family": "hover-utility",
+  "length_px": 96,
+  "hull_id": "hover-g3-96a-channel",
+  "hull_selection": "auto",
+  "seed": 1024,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 4,
+  "architecture": "aft working deck",
+  "label": "aft working deck / low-pilot / twin-heavy",
+  "assembly": [
+    [
+      "pilot",
+      0.125,
+      0.23958333333333334,
+      0,
+      0.62,
+      0.25,
+      4.3,
+      2.5,
+      1.2,
+      0
+    ],
+    [
+      "cabin-tail",
+      0.23958333333333334,
+      0.3645833333333333,
+      0,
+      0.59,
+      0.25,
+      3.5,
+      1.5,
+      1.5,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      80.6,
+      -9.25
+    ],
+    [
+      80.6,
+      9.25
+    ]
+  ],
+  "fan_depth": 9.2,
+  "window_style": "wraparound",
+  "cargo_zone": [
+    36,
+    67,
+    0,
+    0.64
+  ],
+  "primitive_ids": {
+    "cockpit": "low-pilot",
+    "propulsion": "twin-heavy"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

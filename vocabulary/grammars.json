@@ -1,0 +1,1959 @@
+{
+  "2-gcv": {
+    "44-64": [
+      {
+        "name": "aft puffer",
+        "center": 0.71,
+        "coverage": [
+          0.25,
+          0.36
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "back",
+        "vehicle": false
+      },
+      {
+        "name": "aft coaster",
+        "center": 0.71,
+        "coverage": [
+          0.25,
+          0.36
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ],
+    "80-128": [
+      {
+        "name": "semi-forward split house",
+        "center": 0.34,
+        "coverage": [
+          0.13,
+          0.23
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": true,
+        "stack": "aft",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "forward bridge split house",
+        "center": 0.25,
+        "coverage": [
+          0.13,
+          0.23
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": true,
+        "stack": "aft",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "integrated coastal steamer",
+        "center": 0.49,
+        "coverage": [
+          0.23,
+          0.35
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ]
+  },
+  "3-gcv": {
+    "44-64": [
+      {
+        "name": "aft motor house",
+        "center": 0.7,
+        "coverage": [
+          0.28,
+          0.4
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "aft compact house",
+        "center": 0.73,
+        "coverage": [
+          0.24,
+          0.35
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ],
+    "80-128": [
+      {
+        "name": "aft motor house",
+        "center": 0.8,
+        "coverage": [
+          0.15,
+          0.25
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "aft extended accommodation",
+        "center": 0.75,
+        "coverage": [
+          0.21,
+          0.32
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "aft compact stepped house",
+        "center": 0.81,
+        "coverage": [
+          0.14,
+          0.22
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ]
+  },
+  "2-bulker": {
+    "44-64": [
+      {
+        "name": "aft puffer",
+        "center": 0.71,
+        "coverage": [
+          0.25,
+          0.36
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "back",
+        "vehicle": false
+      },
+      {
+        "name": "aft coaster",
+        "center": 0.71,
+        "coverage": [
+          0.25,
+          0.36
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ],
+    "80-128": [
+      {
+        "name": "midships collier",
+        "center": 0.49,
+        "coverage": [
+          0.13,
+          0.23
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": true,
+        "stack": "aft",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "low-profile collier",
+        "center": 0.44,
+        "coverage": [
+          0.13,
+          0.23
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": true,
+        "stack": "aft",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "aft machinery collier",
+        "center": 0.72,
+        "coverage": [
+          0.18,
+          0.26
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ]
+  },
+  "3-bulker": {
+    "44-64": [
+      {
+        "name": "aft motor house",
+        "center": 0.7,
+        "coverage": [
+          0.28,
+          0.4
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "aft compact house",
+        "center": 0.73,
+        "coverage": [
+          0.24,
+          0.35
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ],
+    "80-128": [
+      {
+        "name": "aft motor house",
+        "center": 0.8,
+        "coverage": [
+          0.15,
+          0.25
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "aft extended accommodation",
+        "center": 0.75,
+        "coverage": [
+          0.21,
+          0.32
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "aft compact stepped house",
+        "center": 0.81,
+        "coverage": [
+          0.14,
+          0.22
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ]
+  },
+  "2-packet": {
+    "44-64": [
+      {
+        "name": "aft puffer",
+        "center": 0.71,
+        "coverage": [
+          0.25,
+          0.36
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "back",
+        "vehicle": false
+      },
+      {
+        "name": "aft coaster",
+        "center": 0.71,
+        "coverage": [
+          0.25,
+          0.36
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "compact central cargo packet",
+        "center": 0.46,
+        "coverage": [
+          0.26,
+          0.38
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      }
+    ],
+    "80-128": [
+      {
+        "name": "central packet",
+        "center": 0.48,
+        "coverage": [
+          0.23,
+          0.4
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "semi-forward packet",
+        "center": 0.36,
+        "coverage": [
+          0.23,
+          0.4
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "packet with aft casing",
+        "center": 0.42,
+        "coverage": [
+          0.19,
+          0.32
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": true,
+        "stack": "aft",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "Amethyste-style cargo liner",
+        "center": 0.4,
+        "coverage": [
+          0.22,
+          0.32
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false,
+        "stack_target": 0.45
+      }
+    ]
+  },
+  "3-packet": {
+    "44-64": [
+      {
+        "name": "forward pallet house",
+        "center": 0.31,
+        "coverage": [
+          0.27,
+          0.4
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "forward stepped house",
+        "center": 0.34,
+        "coverage": [
+          0.3,
+          0.43
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "forward cargo house and aft machinery",
+        "center": 0.3,
+        "coverage": [
+          0.22,
+          0.29
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "aft",
+        "casing": true,
+        "vehicle": false,
+        "min_size": 64
+      }
+    ],
+    "80-128": [
+      {
+        "name": "forward pallet house",
+        "center": 0.29,
+        "coverage": [
+          0.18,
+          0.3
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "extended forward block",
+        "center": 0.35,
+        "coverage": [
+          0.25,
+          0.36
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "forward cargo liner, machinery aft",
+        "center": 0.29,
+        "coverage": [
+          0.16,
+          0.27
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "aft",
+        "casing": true,
+        "vehicle": false
+      },
+      {
+        "name": "extended forward cargo saloon, aft machinery",
+        "center": 0.33,
+        "coverage": [
+          0.24,
+          0.33
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "aft",
+        "casing": true,
+        "vehicle": false
+      }
+    ]
+  },
+  "2-tanker": {
+    "44-64": [
+      {
+        "name": "aft puffer",
+        "center": 0.71,
+        "coverage": [
+          0.25,
+          0.36
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "back",
+        "vehicle": false
+      },
+      {
+        "name": "aft coaster",
+        "center": 0.71,
+        "coverage": [
+          0.25,
+          0.36
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ],
+    "80-128": [
+      {
+        "name": "Chirikov split bridge",
+        "center": 0.32,
+        "coverage": [
+          0.12,
+          0.22
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": true,
+        "stack": "aft",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "central tanker bridge",
+        "center": 0.48,
+        "coverage": [
+          0.12,
+          0.22
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": true,
+        "stack": "aft",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ]
+  },
+  "3-tanker": {
+    "44-64": [
+      {
+        "name": "aft motor house",
+        "center": 0.7,
+        "coverage": [
+          0.28,
+          0.4
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "aft compact house",
+        "center": 0.73,
+        "coverage": [
+          0.24,
+          0.35
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ],
+    "80-128": [
+      {
+        "name": "aft motor house",
+        "center": 0.8,
+        "coverage": [
+          0.15,
+          0.25
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "aft extended accommodation",
+        "center": 0.75,
+        "coverage": [
+          0.21,
+          0.32
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "aft compact stepped house",
+        "center": 0.81,
+        "coverage": [
+          0.14,
+          0.22
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      }
+    ]
+  },
+  "2-mail": {
+    "inherits": [
+      "packet",
+      "pax"
+    ],
+    "description": "Mail is a gameplay class; reuse cargo-packet and passenger architectures."
+  },
+  "2-pax": {
+    "44-64": [
+      {
+        "name": "single saloon island boat",
+        "center": 0.5,
+        "coverage": [
+          0.49,
+          0.66
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "raised central packet",
+        "center": 0.53,
+        "coverage": [
+          0.45,
+          0.57
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "long low day boat",
+        "center": 0.52,
+        "coverage": [
+          0.58,
+          0.73
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "center": 0.58,
+        "coverage": [
+          0.55,
+          0.78
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "name": "aft-reaching passenger saloon"
+      },
+      {
+        "center": 0.58,
+        "coverage": [
+          0.54,
+          0.8
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "name": "stepped aft passenger packet"
+      },
+      {
+        "name": "small coastal steamer \u2014 aft saloon",
+        "center": 0.6,
+        "coverage": [
+          0.49,
+          0.7
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "continuous_only": true,
+        "main_style": "low",
+        "stack_target": 0.54,
+        "ferry_stack": true
+      }
+    ],
+    "80-128": [
+      {
+        "name": "long passenger saloon",
+        "center": 0.5,
+        "coverage": [
+          0.6,
+          0.76
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "two deck coastal ferry",
+        "center": 0.52,
+        "coverage": [
+          0.55,
+          0.71
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "either",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "central raised saloon",
+        "center": 0.52,
+        "coverage": [
+          0.43,
+          0.56
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "long promenade ferry",
+        "center": 0.5,
+        "coverage": [
+          0.63,
+          0.76
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "either",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "asymmetric island packet",
+        "center": 0.46,
+        "coverage": [
+          0.48,
+          0.65
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "center": 0.58,
+        "coverage": [
+          0.59,
+          0.81
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "name": "aft-reaching passenger saloon"
+      },
+      {
+        "center": 0.58,
+        "coverage": [
+          0.62,
+          0.82
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "name": "stepped aft passenger packet"
+      },
+      {
+        "name": "coastal steamer \u2014 long aft saloon",
+        "center": 0.6,
+        "coverage": [
+          0.58,
+          0.75
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "continuous_only": true,
+        "main_style": "low",
+        "stack_target": 0.54,
+        "upper_fraction": [
+          0.25,
+          0.48
+        ],
+        "ferry_stack": true
+      },
+      {
+        "name": "coastal packet \u2014 stepped promenade",
+        "center": 0.6,
+        "coverage": [
+          0.64,
+          0.8
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "continuous_only": true,
+        "main_style": "low",
+        "stack_target": 0.54,
+        "upper_fraction": [
+          0.42,
+          0.6
+        ],
+        "ferry_stack": true
+      }
+    ]
+  },
+  "3-mail": {
+    "inherits": [
+      "packet",
+      "pax"
+    ],
+    "description": "Mail is a gameplay class; reuse cargo-packet and passenger architectures."
+  },
+  "3-pax": {
+    "44-64": [
+      {
+        "name": "single saloon island boat",
+        "center": 0.5,
+        "coverage": [
+          0.49,
+          0.66
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "raised central packet",
+        "center": 0.53,
+        "coverage": [
+          0.45,
+          0.57
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "long low day boat",
+        "center": 0.52,
+        "coverage": [
+          0.58,
+          0.73
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "center": 0.58,
+        "coverage": [
+          0.55,
+          0.78
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "name": "stern-length ferry saloon"
+      },
+      {
+        "center": 0.58,
+        "coverage": [
+          0.54,
+          0.8
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "name": "stepped stern-reaching ferry"
+      },
+      {
+        "center": 0.58,
+        "coverage": [
+          0.58,
+          0.8
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "name": "low aft promenade ferry"
+      },
+      {
+        "name": "compact island ferry \u2014 aft saloon",
+        "center": 0.6,
+        "coverage": [
+          0.49,
+          0.71
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "continuous_only": true,
+        "main_style": "low",
+        "stack_target": 0.54,
+        "ferry_stack": true
+      },
+      {
+        "name": "Claymore-style island ferry",
+        "center": 0.6,
+        "coverage": [
+          0.6,
+          0.74
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "continuous_only": true,
+        "main_style": "low",
+        "stack_target": 0.54,
+        "min_size": 64,
+        "upper_fraction": [
+          0.25,
+          0.48
+        ],
+        "ferry_stack": true
+      }
+    ],
+    "80-128": [
+      {
+        "name": "long passenger saloon",
+        "center": 0.5,
+        "coverage": [
+          0.6,
+          0.76
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "two deck coastal ferry",
+        "center": 0.52,
+        "coverage": [
+          0.55,
+          0.71
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "either",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "central raised saloon",
+        "center": 0.52,
+        "coverage": [
+          0.43,
+          0.56
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "long promenade ferry",
+        "center": 0.5,
+        "coverage": [
+          0.63,
+          0.76
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "either",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "name": "asymmetric island packet",
+        "center": 0.46,
+        "coverage": [
+          0.48,
+          0.65
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false
+      },
+      {
+        "center": 0.58,
+        "coverage": [
+          0.59,
+          0.81
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "name": "stern-length ferry saloon"
+      },
+      {
+        "center": 0.58,
+        "coverage": [
+          0.62,
+          0.82
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "either",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "name": "stepped stern-reaching ferry"
+      },
+      {
+        "center": 0.58,
+        "coverage": [
+          0.64,
+          0.82
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "name": "low aft promenade ferry"
+      },
+      {
+        "name": "Claymore-style mixed-traffic ferry",
+        "center": 0.6,
+        "coverage": [
+          0.56,
+          0.7
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "continuous_only": true,
+        "main_style": "low",
+        "stack_target": 0.54,
+        "max_size": 112,
+        "upper_fraction": [
+          0.25,
+          0.44
+        ],
+        "ferry_stack": true
+      },
+      {
+        "name": "long saloon ferry \u2014 forward bridge",
+        "center": 0.6,
+        "coverage": [
+          0.68,
+          0.82
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "continuous_only": true,
+        "main_style": "raised",
+        "stack_target": 0.54,
+        "upper_fraction": [
+          0.44,
+          0.64
+        ],
+        "ferry_stack": true
+      },
+      {
+        "name": "aft promenade ferry \u2014 compact upperworks",
+        "center": 0.6,
+        "coverage": [
+          0.64,
+          0.8
+        ],
+        "tiers": [
+          1
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "continuous_only": true,
+        "main_style": "low",
+        "stack_target": 0.54,
+        "upper_fraction": [
+          0.23,
+          0.43
+        ],
+        "ferry_stack": true
+      },
+      {
+        "name": "long low island ferry",
+        "center": 0.6,
+        "coverage": [
+          0.54,
+          0.72
+        ],
+        "tiers": [
+          0
+        ],
+        "casing": false,
+        "stack": "main",
+        "bridge": "front",
+        "vehicle": false,
+        "stern_reach": true,
+        "continuous_only": true,
+        "main_style": "low",
+        "stack_target": 0.54,
+        "max_size": 96,
+        "ferry_stack": true
+      }
+    ]
+  },
+  "3-roro": {
+    "44-64": [
+      {
+        "name": "enclosed stern loader",
+        "center": 0.49,
+        "coverage": [
+          0.63,
+          0.79
+        ],
+        "tiers": [
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "single"
+      },
+      {
+        "name": "shorter enclosed deck with aft loading area",
+        "center": 0.46,
+        "coverage": [
+          0.57,
+          0.72
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "single"
+      },
+      {
+        "name": "long vehicle ferry with forward bridge",
+        "center": 0.49,
+        "coverage": [
+          0.68,
+          0.84
+        ],
+        "tiers": [
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "single"
+      }
+    ],
+    "80-128": [
+      {
+        "name": "enclosed stern loader",
+        "center": 0.49,
+        "coverage": [
+          0.63,
+          0.79
+        ],
+        "tiers": [
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "single"
+      },
+      {
+        "name": "shorter enclosed deck with aft loading area",
+        "center": 0.46,
+        "coverage": [
+          0.57,
+          0.72
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "single"
+      },
+      {
+        "name": "long vehicle ferry with forward bridge",
+        "center": 0.49,
+        "coverage": [
+          0.68,
+          0.84
+        ],
+        "tiers": [
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "single"
+      }
+    ]
+  },
+  "2-barge": {
+    "44-64": [
+      {
+        "name": "aft low inland wheelhouse",
+        "center": 0.79,
+        "coverage": [
+          0.2,
+          0.31
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "aft accommodation and helm",
+        "center": 0.82,
+        "coverage": [
+          0.19,
+          0.28
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "back",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "aft house \u2014 open cargo coaming",
+        "center": 0.79,
+        "coverage": [
+          0.2,
+          0.31
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false,
+        "coaming": true,
+        "min_size": 64
+      }
+    ],
+    "80-128": [
+      {
+        "name": "aft low inland wheelhouse",
+        "center": 0.79,
+        "coverage": [
+          0.13,
+          0.23
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "aft accommodation and helm",
+        "center": 0.82,
+        "coverage": [
+          0.14,
+          0.22
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "back",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "aft house \u2014 open cargo coaming",
+        "center": 0.79,
+        "coverage": [
+          0.13,
+          0.23
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false,
+        "coaming": true,
+        "min_size": 64
+      }
+    ]
+  },
+  "2-trawler": {
+    "44-64": [
+      {
+        "name": "steam side trawler \u2014 working deck forward",
+        "center": 0.66,
+        "coverage": [
+          0.25,
+          0.38
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "steam side trawler \u2014 central house",
+        "center": 0.49,
+        "coverage": [
+          0.28,
+          0.4
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      }
+    ],
+    "80-128": [
+      {
+        "name": "steam side trawler \u2014 working deck forward",
+        "center": 0.66,
+        "coverage": [
+          0.21,
+          0.32
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "steam side trawler \u2014 central house",
+        "center": 0.49,
+        "coverage": [
+          0.22,
+          0.33
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      }
+    ]
+  },
+  "3-barge": {
+    "44-64": [
+      {
+        "name": "aft low inland wheelhouse",
+        "center": 0.79,
+        "coverage": [
+          0.2,
+          0.31
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "aft accommodation and helm",
+        "center": 0.82,
+        "coverage": [
+          0.19,
+          0.28
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "back",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "aft house \u2014 open cargo coaming",
+        "center": 0.79,
+        "coverage": [
+          0.2,
+          0.31
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false,
+        "coaming": true,
+        "min_size": 64
+      }
+    ],
+    "80-128": [
+      {
+        "name": "aft low inland wheelhouse",
+        "center": 0.79,
+        "coverage": [
+          0.13,
+          0.23
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "aft accommodation and helm",
+        "center": 0.82,
+        "coverage": [
+          0.14,
+          0.22
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "back",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "aft house \u2014 open cargo coaming",
+        "center": 0.79,
+        "coverage": [
+          0.13,
+          0.23
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false,
+        "coaming": true,
+        "min_size": 64
+      }
+    ]
+  },
+  "3-trawler": {
+    "44-64": [
+      {
+        "name": "motor side trawler \u2014 working deck forward",
+        "center": 0.66,
+        "coverage": [
+          0.25,
+          0.38
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "compact central trawler",
+        "center": 0.49,
+        "coverage": [
+          0.28,
+          0.4
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "forward house \u2014 stern working trawler",
+        "center": 0.32,
+        "coverage": [
+          0.26,
+          0.37
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      }
+    ],
+    "80-128": [
+      {
+        "name": "motor side trawler \u2014 working deck forward",
+        "center": 0.66,
+        "coverage": [
+          0.21,
+          0.32
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "compact central trawler",
+        "center": 0.49,
+        "coverage": [
+          0.22,
+          0.33
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      },
+      {
+        "name": "forward house \u2014 stern working trawler",
+        "center": 0.32,
+        "coverage": [
+          0.2,
+          0.31
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": false
+      }
+    ]
+  },
+  "3-bidi": {
+    "44-64": [
+      {
+        "name": "central bridge \u2014 through vehicle deck",
+        "center": 0.5,
+        "coverage": [
+          0.54,
+          0.73
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "bidi",
+        "bridge_plan": "central"
+      },
+      {
+        "name": "paired end bridges \u2014 continuous saloon",
+        "center": 0.5,
+        "coverage": [
+          0.62,
+          0.8
+        ],
+        "tiers": [
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "bidi",
+        "bridge_plan": "paired"
+      },
+      {
+        "name": "central tower \u2014 open loading ends",
+        "center": 0.5,
+        "coverage": [
+          0.44,
+          0.63
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "bidi",
+        "bridge_plan": "central"
+      }
+    ],
+    "80-128": [
+      {
+        "name": "central bridge \u2014 through vehicle deck",
+        "center": 0.5,
+        "coverage": [
+          0.54,
+          0.73
+        ],
+        "tiers": [
+          0,
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "bidi",
+        "bridge_plan": "central"
+      },
+      {
+        "name": "paired end bridges \u2014 continuous saloon",
+        "center": 0.5,
+        "coverage": [
+          0.62,
+          0.8
+        ],
+        "tiers": [
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "bidi",
+        "bridge_plan": "paired"
+      },
+      {
+        "name": "central tower \u2014 open loading ends",
+        "center": 0.5,
+        "coverage": [
+          0.44,
+          0.63
+        ],
+        "tiers": [
+          0
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "bidi",
+        "bridge_plan": "central"
+      },
+      {
+        "name": "large twin-bridge ferry \u2014 central upper deck",
+        "center": 0.5,
+        "coverage": [
+          0.68,
+          0.8
+        ],
+        "tiers": [
+          1
+        ],
+        "bridge": "front",
+        "stack": "main",
+        "casing": false,
+        "vehicle": "closed",
+        "vehicle_plan": "bidi",
+        "bridge_plan": "paired",
+        "third_tier": true,
+        "min_size": 96
+      }
+    ]
+  }
+}

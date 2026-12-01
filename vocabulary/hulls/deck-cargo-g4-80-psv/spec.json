@@ -1,0 +1,43 @@
+{
+  "deck_cargo_base": {
+    "id": "g4-80-psv",
+    "gen": 4,
+    "L": 80,
+    "B": 27,
+    "deck": 7.0,
+    "profile": "offshore",
+    "fore_end": 33,
+    "fore_h": 4.5,
+    "house": [
+      12,
+      38,
+      21,
+      5.0
+    ],
+    "upper": [
+      15,
+      33,
+      17,
+      4.1
+    ],
+    "helm": [
+      15,
+      30,
+      23,
+      5.0
+    ],
+    "stack": [
+      34,
+      4.3,
+      9.5,
+      2
+    ],
+    "rail": 3.4,
+    "gear": "winch",
+    "form": "integrated"
+  },
+  "generation": 4,
+  "length_px": 80,
+  "beam_px": 27,
+  "geometry": "frozen deck cargo study v2"
+}

@@ -1,0 +1,754 @@
+{
+  "anchors": [
+    {
+      "id": "44A-steam",
+      "gen": 2,
+      "L": 44,
+      "B": 17,
+      "free": 7,
+      "profile": "round",
+      "fore": 0.22,
+      "fore_h": 2.5,
+      "house": [
+        21,
+        35,
+        12,
+        4
+      ],
+      "helm": [
+        21,
+        27,
+        10.5,
+        4.5
+      ],
+      "stack": [
+        31,
+        4.3,
+        8.4
+      ],
+      "gear": "boom",
+      "work": [
+        7,
+        17
+      ]
+    },
+    {
+      "id": "44B-inshore",
+      "gen": 3,
+      "L": 44,
+      "B": 18,
+      "free": 7,
+      "profile": "full",
+      "fore": 0.18,
+      "fore_h": 2.8,
+      "house": [
+        9,
+        23,
+        13,
+        3.1
+      ],
+      "helm": [
+        10,
+        20,
+        12,
+        4.7
+      ],
+      "stack": [
+        22,
+        3.2,
+        5.5
+      ],
+      "gear": "drum",
+      "work": [
+        27,
+        39
+      ]
+    },
+    {
+      "id": "64A-sirius",
+      "gen": 2,
+      "L": 64,
+      "B": 20,
+      "free": 8.4,
+      "profile": "round",
+      "fore": 0.21,
+      "fore_h": 3.8,
+      "house": [
+        32,
+        54,
+        15,
+        5
+      ],
+      "helm": [
+        32,
+        43,
+        13,
+        5.4
+      ],
+      "stack": [
+        48,
+        5.1,
+        11.6
+      ],
+      "gear": "boom",
+      "work": [
+        15,
+        29
+      ]
+    },
+    {
+      "id": "64B-aft-crabber",
+      "gen": 3,
+      "L": 64,
+      "B": 22,
+      "free": 9.3,
+      "profile": "full",
+      "fore": 0.22,
+      "fore_h": 3.4,
+      "house": [
+        38,
+        56,
+        17,
+        6.3
+      ],
+      "helm": [
+        38,
+        51,
+        16,
+        6.0
+      ],
+      "stack": [
+        53,
+        4.2,
+        7.2
+      ],
+      "gear": "pots",
+      "work": [
+        15,
+        35
+      ]
+    },
+    {
+      "id": "80A-side-fishing",
+      "gen": 2,
+      "L": 80,
+      "B": 23,
+      "free": 9.4,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        40,
+        66,
+        17,
+        5.0
+      ],
+      "helm": [
+        41,
+        52,
+        15.5,
+        5.4
+      ],
+      "stack": [
+        59,
+        5.5,
+        13
+      ],
+      "gear": "gallows",
+      "work": [
+        17,
+        37
+      ]
+    },
+    {
+      "id": "80B-bering-forward",
+      "gen": 3,
+      "L": 80,
+      "B": 25,
+      "free": 10.5,
+      "profile": "full",
+      "fore": 0.22,
+      "fore_h": 4.4,
+      "house": [
+        16,
+        40,
+        20,
+        8.5
+      ],
+      "helm": [
+        17,
+        32,
+        19,
+        6.5
+      ],
+      "stack": [
+        36,
+        4.7,
+        9.5
+      ],
+      "gear": "pots",
+      "work": [
+        43,
+        71
+      ]
+    },
+    {
+      "id": "96A-heavy-steam",
+      "gen": 2,
+      "L": 96,
+      "B": 26,
+      "free": 10,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        47,
+        79,
+        21,
+        5.9
+      ],
+      "helm": [
+        48,
+        62,
+        18,
+        6
+      ],
+      "stack": [
+        71,
+        6.0,
+        14.2
+      ],
+      "gear": "gallows",
+      "work": [
+        20,
+        44
+      ]
+    },
+    {
+      "id": "96B-stern-trawler",
+      "gen": 3,
+      "L": 96,
+      "B": 27,
+      "free": 11.5,
+      "profile": "transom",
+      "fore": 0.2,
+      "fore_h": 4.7,
+      "house": [
+        19,
+        46,
+        21,
+        8.6
+      ],
+      "helm": [
+        21,
+        37,
+        20,
+        6.7
+      ],
+      "stack": [
+        42,
+        5.1,
+        10.2
+      ],
+      "gear": "portal",
+      "work": [
+        49,
+        88
+      ]
+    },
+    {
+      "id": "44C-potter",
+      "gen": 3,
+      "L": 44,
+      "B": 19,
+      "free": 6.6,
+      "profile": "full",
+      "fore": 0.16,
+      "fore_h": 2.4,
+      "house": [
+        9,
+        22,
+        13,
+        2.7
+      ],
+      "helm": [
+        10,
+        18,
+        12,
+        4.9
+      ],
+      "stack": [
+        20,
+        2.8,
+        4.9
+      ],
+      "gear": "pots",
+      "work": [
+        24,
+        39
+      ]
+    },
+    {
+      "id": "80C-seiner",
+      "gen": 3,
+      "L": 80,
+      "B": 25,
+      "free": 9.8,
+      "profile": "full",
+      "fore": 0.2,
+      "fore_h": 3.1,
+      "house": [
+        15,
+        38,
+        19,
+        5.1
+      ],
+      "helm": [
+        16,
+        28,
+        16,
+        5.4
+      ],
+      "stack": [
+        34,
+        4.5,
+        7.8
+      ],
+      "gear": "seine",
+      "work": [
+        40,
+        72
+      ]
+    },
+    {
+      "id": "96C-aft-crabber",
+      "gen": 3,
+      "L": 96,
+      "B": 27,
+      "free": 11.0,
+      "profile": "full",
+      "fore": 0.23,
+      "fore_h": 4.4,
+      "house": [
+        58,
+        83,
+        21,
+        8.8
+      ],
+      "helm": [
+        59,
+        76,
+        20,
+        6.6
+      ],
+      "stack": [
+        79,
+        5.0,
+        10.0
+      ],
+      "gear": "pots",
+      "work": [
+        24,
+        55
+      ]
+    }
+  ],
+  "alternate_house_plans": {
+    "44A-steam": [
+      [
+        11,
+        25,
+        11,
+        3.3
+      ],
+      [
+        12,
+        19,
+        10,
+        4.1
+      ],
+      [
+        22,
+        3.6,
+        7.2
+      ],
+      [
+        27,
+        37
+      ],
+      "boom",
+      "forward steam fishing boat"
+    ],
+    "44B-inshore": [
+      [
+        21,
+        35,
+        12,
+        3.8
+      ],
+      [
+        22,
+        29,
+        11,
+        4.5
+      ],
+      [
+        32,
+        3.2,
+        5.0
+      ],
+      [
+        8,
+        18
+      ],
+      "pots",
+      "aft-house inshore potter"
+    ],
+    "44C-potter": [
+      [
+        20,
+        34,
+        12,
+        3.4
+      ],
+      [
+        21,
+        28,
+        11,
+        4.3
+      ],
+      [
+        31,
+        3,
+        5.2
+      ],
+      [
+        7,
+        18
+      ],
+      "drum",
+      "aft-house inshore fishing boat"
+    ],
+    "64A-sirius": [
+      [
+        21,
+        41,
+        15,
+        4.4
+      ],
+      [
+        22,
+        33,
+        13,
+        4.6
+      ],
+      [
+        36,
+        4.6,
+        10.2
+      ],
+      [
+        43,
+        56
+      ],
+      "boom",
+      "central steam fishing boat"
+    ],
+    "64B-aft-crabber": [
+      [
+        12,
+        31,
+        15,
+        5.2
+      ],
+      [
+        13,
+        24,
+        14,
+        5.5
+      ],
+      [
+        28,
+        4,
+        6.5
+      ],
+      [
+        34,
+        56
+      ],
+      "pots",
+      "forward-house crabber"
+    ],
+    "80A-side-fishing": [
+      [
+        21,
+        47,
+        17,
+        5.5
+      ],
+      [
+        22,
+        35,
+        15,
+        5
+      ],
+      [
+        41,
+        5,
+        11.8
+      ],
+      [
+        50,
+        71
+      ],
+      "gallows",
+      "central steam trawler"
+    ],
+    "80B-bering-forward": [
+      [
+        43,
+        65,
+        19,
+        7.2
+      ],
+      [
+        44,
+        57,
+        17,
+        5.8
+      ],
+      [
+        61,
+        4.5,
+        8.2
+      ],
+      [
+        18,
+        40
+      ],
+      "pots",
+      "aft-house heavy crabber"
+    ],
+    "80C-seiner": [
+      [
+        17,
+        42,
+        19,
+        6.4
+      ],
+      [
+        18,
+        32,
+        17,
+        5.7
+      ],
+      [
+        37,
+        4.3,
+        7.8
+      ],
+      [
+        45,
+        72
+      ],
+      "portal",
+      "industrial stern fishing boat"
+    ],
+    "96A-heavy-steam": [
+      [
+        27,
+        57,
+        20,
+        5.2
+      ],
+      [
+        28,
+        42,
+        18,
+        5.6
+      ],
+      [
+        51,
+        5.5,
+        12.5
+      ],
+      [
+        60,
+        85
+      ],
+      "gallows",
+      "central heavy steam trawler"
+    ],
+    "96B-stern-trawler": [
+      [
+        22,
+        49,
+        21,
+        6.8
+      ],
+      [
+        23,
+        38,
+        19,
+        6.0
+      ],
+      [
+        44,
+        4.8,
+        9.0
+      ],
+      [
+        52,
+        88
+      ],
+      "seine",
+      "heavy stern seiner"
+    ],
+    "96C-aft-crabber": [
+      [
+        20,
+        48,
+        21,
+        8.1
+      ],
+      [
+        21,
+        37,
+        20,
+        6.2
+      ],
+      [
+        43,
+        4.8,
+        9.0
+      ],
+      [
+        51,
+        87
+      ],
+      "pots",
+      "forward-house heavy crabber"
+    ]
+  },
+  "labels": {
+    "44A-steam": "compact steam fishing boat",
+    "44B-inshore": "inshore motor boat",
+    "64A-sirius": "traditional steam trawler",
+    "64B-aft-crabber": "aft-house crabber",
+    "80A-side-fishing": "steam side trawler",
+    "80B-bering-forward": "forward-house heavy crabber",
+    "96A-heavy-steam": "heavy steam trawler",
+    "96B-stern-trawler": "industrial stern trawler",
+    "44C-potter": "coastal potter",
+    "80C-seiner": "coastal seiner",
+    "96C-aft-crabber": "aft-house heavy crabber"
+  },
+  "window_styles": [
+    "panes",
+    "wide",
+    "divided"
+  ],
+  "material_ramps": {
+    "hull": [
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205
+    ],
+    "bottom": [
+      40,
+      41,
+      42,
+      43
+    ],
+    "lip": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "deck": [
+      105,
+      107,
+      109,
+      110
+    ],
+    "inner": [
+      196,
+      197,
+      198,
+      199
+    ],
+    "house": [
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "helm": [
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "roof": [
+      18,
+      20,
+      22,
+      23
+    ],
+    "stack": [
+      155,
+      157,
+      159,
+      160
+    ],
+    "cap": [
+      2,
+      4,
+      7
+    ],
+    "gear": [
+      61,
+      63,
+      65,
+      66
+    ],
+    "drum": [
+      97,
+      99,
+      101,
+      103
+    ],
+    "hold": [
+      88,
+      89,
+      90,
+      91
+    ],
+    "pots": [
+      70,
+      72,
+      74,
+      75
+    ],
+    "forecastle": [
+      6,
+      8,
+      10,
+      12
+    ],
+    "engine": [
+      155,
+      157,
+      159,
+      160
+    ]
+  }
+}

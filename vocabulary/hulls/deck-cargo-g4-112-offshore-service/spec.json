@@ -1,0 +1,43 @@
+{
+  "deck_cargo_base": {
+    "id": "g4-112-offshore-service",
+    "gen": 4,
+    "L": 112,
+    "B": 28,
+    "deck": 8.0,
+    "profile": "offshore",
+    "fore_end": 41,
+    "fore_h": 4.9,
+    "house": [
+      13,
+      48,
+      23,
+      5.1
+    ],
+    "upper": [
+      15,
+      42,
+      21,
+      4.3
+    ],
+    "helm": [
+      15,
+      32,
+      24,
+      5.2
+    ],
+    "stack": [
+      43,
+      5,
+      11,
+      2
+    ],
+    "rail": 3.6,
+    "gear": "knuckle",
+    "form": "integrated"
+  },
+  "generation": 4,
+  "length_px": 112,
+  "beam_px": 28,
+  "geometry": "frozen deck cargo study v2"
+}

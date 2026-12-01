@@ -1,0 +1,33 @@
+{
+  "hatches": [
+    {
+      "name": "cover",
+      "box": [
+        46.0,
+        66.0,
+        4.5,
+        14.5,
+        7.0,
+        8.4
+      ],
+      "ch": 0.35,
+      "window": false
+    },
+    {
+      "name": "coaming-seam",
+      "box": [
+        55.5,
+        56.5,
+        4.5,
+        14.5,
+        8.3,
+        8.85
+      ],
+      "ch": 0,
+      "window": false
+    }
+  ],
+  "gear_solids": [],
+  "gear_lines": [],
+  "mast_lines": []
+}

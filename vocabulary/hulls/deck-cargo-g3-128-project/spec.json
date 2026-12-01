@@ -1,0 +1,43 @@
+{
+  "deck_cargo_base": {
+    "id": "g3-128-project",
+    "gen": 3,
+    "L": 128,
+    "B": 28,
+    "deck": 8.0,
+    "profile": "rounded-carrier",
+    "fore_end": 38,
+    "fore_h": 3.3,
+    "house": [
+      16,
+      47,
+      22,
+      5.2
+    ],
+    "upper": [
+      18,
+      37,
+      18,
+      3.0
+    ],
+    "helm": [
+      18,
+      33,
+      22,
+      4.8
+    ],
+    "stack": [
+      42,
+      5.6,
+      10.0,
+      1
+    ],
+    "rail": 1.8,
+    "gear": "heavy-crane",
+    "form": "stepped"
+  },
+  "generation": 3,
+  "length_px": 128,
+  "beam_px": 28,
+  "geometry": "frozen deck cargo 0.5.7 size extension"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "g3-hover-freight-128-quad-19",
+  "L": 128,
+  "B": 48,
+  "corner": 0.19,
+  "ca": 0.12,
+  "cb": 0.66,
+  "cw": 0.72,
+  "ch": 4.5,
+  "pa": 0.15,
+  "pb": 0.39,
+  "ph": 2,
+  "fans": 4,
+  "D": 13,
+  "fh": 11.8,
+  "generation": 3,
+  "family": "hover-freight",
+  "length_px": 128,
+  "hull_id": "hover-g3-128-channel",
+  "hull_selection": "hover-g3-128-channel",
+  "seed": 2,
+  "ordinal": 4,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 5,
+  "architecture": "covered freight",
+  "label": "covered freight / large-pilot / quad-heavy",
+  "assembly": [
+    [
+      "pilot",
+      0.1171875,
+      0.2421875,
+      0,
+      0.41583333333333333,
+      0.25,
+      6.2,
+      4,
+      1.8,
+      0.65
+    ],
+    [
+      "freight-shed",
+      0.234375,
+      0.7421875,
+      0,
+      0.41583333333333333,
+      0.25,
+      4.4,
+      1.2,
+      2.2,
+      0
+    ]
+  ],
+  "fan_positions": [
+    [
+      107.5,
+      -17.28
+    ],
+    [
+      107.5,
+      17.28
+    ],
+    [
+      53.8,
+      -17.28
+    ],
+    [
+      53.8,
+      17.28
+    ]
+  ],
+  "fan_depth": 9.0,
+  "window_style": "divided",
+  "cargo_zone": null,
+  "primitive_ids": {
+    "cockpit": "large-pilot",
+    "propulsion": "quad-heavy"
+  },
+  "hover": true,
+  "overlays": {
+    "hatches": true,
+    "gear": false,
+    "masts": false
+  }
+}

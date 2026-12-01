@@ -1,0 +1,8 @@
+{
+  "vessels": 34,
+  "heading_renders": 272,
+  "deterministic_checks": 1248,
+  "unchanged_asset_files": 880,
+  "all_mast_members_axis_aligned": true,
+  "layer_reconstruction": "exact"
+}

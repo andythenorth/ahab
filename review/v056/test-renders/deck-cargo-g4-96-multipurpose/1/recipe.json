@@ -1,0 +1,63 @@
+{
+  "id": "g4-deck-cargo-96-0001",
+  "gen": 4,
+  "L": 96,
+  "B": 28,
+  "deck": 7.3,
+  "profile": "offshore",
+  "fore_end": 34,
+  "fore_h": 4.0,
+  "house": [
+    14,
+    43,
+    22,
+    4.8
+  ],
+  "upper": [
+    17,
+    36,
+    19,
+    3.6
+  ],
+  "helm": [
+    20,
+    33,
+    21.5,
+    5.4
+  ],
+  "stack": [
+    38,
+    4.6,
+    9.2,
+    2
+  ],
+  "rail": 3.0,
+  "gear": "knuckle",
+  "form": "traditional",
+  "anchor": "g4-96-multipurpose",
+  "deck_cargo": true,
+  "generation": 4,
+  "family": "deck-cargo",
+  "length_px": 96,
+  "hull_id": "deck-cargo-g4-96-multipurpose",
+  "hull_selection": "deck-cargo-g4-96-multipurpose",
+  "seed": 1024,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 1,
+  "architecture": "Multipurpose service vessel",
+  "label": "Multipurpose service vessel / traditional",
+  "window_style": "original",
+  "cargo_style": "pipes",
+  "primitive_ids": {
+    "house": "g4-96-multipurpose-alternate",
+    "gear": "knuckle"
+  },
+  "overlays": {
+    "gear": true,
+    "hatches": true,
+    "masts": false
+  },
+  "deck_colour": "warm"
+}

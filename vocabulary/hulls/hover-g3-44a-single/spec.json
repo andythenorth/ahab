@@ -1,0 +1,22 @@
+{
+  "hover_base": {
+    "id": "44A-single",
+    "L": 44,
+    "B": 20,
+    "corner": 0.32,
+    "ca": 0.12,
+    "cb": 0.7,
+    "cw": 0.68,
+    "ch": 5.2,
+    "pa": 0.14,
+    "pb": 0.35,
+    "ph": 2.0,
+    "fans": 1,
+    "D": 9,
+    "fh": 7
+  },
+  "length_px": 44,
+  "beam_px": 20,
+  "geometry": "horizontal contours, frozen skirt/rigid hull/deck",
+  "generation": 3
+}

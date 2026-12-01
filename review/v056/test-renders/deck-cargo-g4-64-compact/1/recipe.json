@@ -1,0 +1,58 @@
+{
+  "id": "g4-deck-cargo-64-0001",
+  "gen": 4,
+  "L": 64,
+  "B": 24,
+  "deck": 6.0,
+  "profile": "work",
+  "fore_end": 24,
+  "fore_h": 3.0,
+  "house": [
+    10,
+    30,
+    18,
+    4.0
+  ],
+  "upper": null,
+  "helm": [
+    12,
+    24,
+    18.5,
+    4.9
+  ],
+  "stack": [
+    27,
+    3.6,
+    6.5,
+    2
+  ],
+  "rail": 2.4,
+  "gear": "none",
+  "form": "stepped",
+  "anchor": "g4-64-compact",
+  "deck_cargo": true,
+  "generation": 4,
+  "family": "deck-cargo",
+  "length_px": 64,
+  "hull_id": "deck-cargo-g4-64-compact",
+  "hull_selection": "deck-cargo-g4-64-compact",
+  "seed": 1024,
+  "ordinal": 1,
+  "strength": 1,
+  "variant": "generated",
+  "grammar_version": 1,
+  "architecture": "Compact supply vessel",
+  "label": "Compact supply vessel / stepped",
+  "window_style": "original",
+  "cargo_style": "pipes",
+  "primitive_ids": {
+    "house": "g4-64-compact-alternate",
+    "gear": "none"
+  },
+  "overlays": {
+    "gear": true,
+    "hatches": true,
+    "masts": false
+  },
+  "deck_colour": "warm"
+}

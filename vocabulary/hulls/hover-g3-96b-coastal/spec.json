@@ -1,0 +1,22 @@
+{
+  "hover_base": {
+    "id": "96B-coastal",
+    "L": 96,
+    "B": 28,
+    "corner": 0.32,
+    "ca": 0.12,
+    "cb": 0.77,
+    "cw": 0.77,
+    "ch": 7,
+    "pa": 0.13,
+    "pb": 0.3,
+    "ph": 3,
+    "fans": 2,
+    "D": 12,
+    "fh": 9.5
+  },
+  "length_px": 96,
+  "beam_px": 28,
+  "geometry": "horizontal contours, frozen skirt/rigid hull/deck",
+  "generation": 3
+}

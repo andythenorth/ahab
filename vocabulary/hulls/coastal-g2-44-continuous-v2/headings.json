@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 0.9928103983402252,
+      "bounds": [
+        57,
+        70,
+        71,
+        97
+      ],
+      "width": 14,
+      "height": 27,
+      "file": "coastal-g2-44-continuous-v2/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.6551527082920074,
+      "bounds": [
+        51,
+        74,
+        77,
+        93
+      ],
+      "width": 26,
+      "height": 19,
+      "file": "coastal-g2-44-continuous-v2/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        42,
+        77,
+        86,
+        90
+      ],
+      "width": 44,
+      "height": 13,
+      "file": "coastal-g2-44-continuous-v2/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.6551527082920074,
+      "bounds": [
+        51,
+        74,
+        77,
+        93
+      ],
+      "width": 26,
+      "height": 19,
+      "file": "coastal-g2-44-continuous-v2/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 0.9629768431186676,
+      "bounds": [
+        57,
+        69,
+        71,
+        97
+      ],
+      "width": 14,
+      "height": 28,
+      "file": "coastal-g2-44-continuous-v2/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.6551527082920074,
+      "bounds": [
+        51,
+        74,
+        77,
+        93
+      ],
+      "width": 26,
+      "height": 19,
+      "file": "coastal-g2-44-continuous-v2/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        42,
+        77,
+        86,
+        90
+      ],
+      "width": 44,
+      "height": 13,
+      "file": "coastal-g2-44-continuous-v2/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.6551527082920074,
+      "bounds": [
+        51,
+        74,
+        77,
+        93
+      ],
+      "width": 26,
+      "height": 19,
+      "file": "coastal-g2-44-continuous-v2/W.png"
+    }
+  ]
+}

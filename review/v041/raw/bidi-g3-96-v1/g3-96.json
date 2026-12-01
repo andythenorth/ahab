@@ -1,0 +1,411 @@
+{
+  "deck_equipment": {
+    "g3-bidi-96-0000/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    }
+  },
+  "generation": 3,
+  "hull": {
+    "name": "bidi-g3-96-v1",
+    "length_px": 96,
+    "beam": 0.328125,
+    "draft": 0.0625,
+    "deck_z": 0.140625,
+    "bow_rake_ratio": 0,
+    "stern_overhang_ratio": 0,
+    "stations": [
+      [
+        0,
+        0.13,
+        0.27,
+        0.66,
+        0.69,
+        0,
+        0.38
+      ],
+      [
+        0.025,
+        0.24,
+        0.43,
+        0.81,
+        0.83,
+        0,
+        0.28
+      ],
+      [
+        0.065,
+        0.4,
+        0.63,
+        0.95,
+        0.97,
+        0,
+        0.13
+      ],
+      [
+        0.12,
+        0.6,
+        0.83,
+        1,
+        1,
+        0,
+        0.03
+      ],
+      [
+        0.2,
+        0.68,
+        0.9,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0.5,
+        0.68,
+        0.9,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0.8,
+        0.68,
+        0.9,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0.88,
+        0.6,
+        0.83,
+        1,
+        1,
+        0,
+        0.03
+      ],
+      [
+        0.935,
+        0.4,
+        0.63,
+        0.95,
+        0.97,
+        0,
+        0.13
+      ],
+      [
+        0.975,
+        0.24,
+        0.43,
+        0.81,
+        0.83,
+        0,
+        0.28
+      ],
+      [
+        1,
+        0.13,
+        0.27,
+        0.66,
+        0.69,
+        0,
+        0.38
+      ]
+    ],
+    "type": "Bi-directional ro-ro: symmetrical wide landing ends",
+    "era": "1950\u20131970",
+    "reference": "0.3 agent-authored trial naval grammar; no inverse fitting of Sam pixels",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.32,
+        0.035
+      ],
+      [
+        0.6,
+        0.18
+      ],
+      [
+        0.83,
+        0.52
+      ],
+      [
+        0.97,
+        0.86
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 3,
+    "deck_profile": "double-ended"
+  },
+  "length": 96,
+  "geometry": {
+    "g3-bidi-96-0000/P-adaptive": [
+      {
+        "name": "vehicle-deck-port",
+        "box": [
+          12.0,
+          84.0,
+          0.8399999999999999,
+          2.34,
+          8.88,
+          15.5
+        ],
+        "ch": 0,
+        "window": false
+      },
+      {
+        "name": "vehicle-deck-starboard",
+        "box": [
+          12.0,
+          84.0,
+          18.66,
+          20.16,
+          8.88,
+          15.5
+        ],
+        "ch": 0,
+        "window": false
+      },
+      {
+        "name": "vehicle-deck-roof",
+        "box": [
+          12.0,
+          84.0,
+          0.8399999999999999,
+          20.16,
+          15.5,
+          17.0
+        ],
+        "ch": 0,
+        "window": false
+      },
+      {
+        "name": "bridge-wing",
+        "box": [
+          44.5,
+          51.5,
+          0.6300000000000008,
+          20.369999999999997,
+          16.88,
+          18.88
+        ],
+        "ch": 0.9800000000000001,
+        "window": false
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          45.41,
+          50.59,
+          4.2,
+          16.8,
+          18.759999999999998,
+          22.759999999999998
+        ],
+        "ch": 0.7252000000000011,
+        "window": "bridge"
+      },
+      {
+        "name": "funnel-5",
+        "cylinder": [
+          40.9,
+          10.5,
+          16.9,
+          2.0,
+          4
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      },
+      {
+        "name": "funnel-6",
+        "cylinder": [
+          55.1,
+          10.5,
+          16.9,
+          2.0,
+          4
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 96,
+      "cls": "g3-bidi-96-0000",
+      "variant": "P-adaptive",
+      "heading": "SE",
+      "file": "sprites/g3/P-adaptive/g3-bidi-96-0000-96-SE.png",
+      "window_pixels": 18,
+      "funnel_pixels": 8,
+      "funnel_top_pixels": 8,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4,
+        4
+      ],
+      "structure_pixels": 804,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-96-0000-96-SE"
+    },
+    {
+      "size": 96,
+      "cls": "g3-bidi-96-0000",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g3/P-adaptive/g3-bidi-96-0000-96-N.png",
+      "window_pixels": 12,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4,
+        4
+      ],
+      "structure_pixels": 863,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-96-0000-96-N"
+    },
+    {
+      "size": 96,
+      "cls": "g3-bidi-96-0000",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g3/P-adaptive/g3-bidi-96-0000-96-NE.png",
+      "window_pixels": 3,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4,
+        4
+      ],
+      "structure_pixels": 1244,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-96-0000-96-NE"
+    },
+    {
+      "size": 96,
+      "cls": "g3-bidi-96-0000",
+      "variant": "P-adaptive",
+      "heading": "E",
+      "file": "sprites/g3/P-adaptive/g3-bidi-96-0000-96-E.png",
+      "window_pixels": 12,
+      "funnel_pixels": 9,
+      "funnel_top_pixels": 5,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4,
+        4
+      ],
+      "structure_pixels": 863,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-96-0000-96-E"
+    },
+    {
+      "size": 96,
+      "cls": "g3-bidi-96-0000",
+      "variant": "P-adaptive",
+      "heading": "NW",
+      "file": "sprites/g3/P-adaptive/g3-bidi-96-0000-96-NW.png",
+      "window_pixels": 18,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4,
+        4
+      ],
+      "structure_pixels": 804,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-96-0000-96-NW"
+    },
+    {
+      "size": 96,
+      "cls": "g3-bidi-96-0000",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-bidi-96-0000-96-S.png",
+      "window_pixels": 10,
+      "funnel_pixels": 9,
+      "funnel_top_pixels": 5,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4,
+        4
+      ],
+      "structure_pixels": 863,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-96-0000-96-S"
+    },
+    {
+      "size": 96,
+      "cls": "g3-bidi-96-0000",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-bidi-96-0000-96-SW.png",
+      "window_pixels": 3,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4,
+        4
+      ],
+      "structure_pixels": 1244,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-96-0000-96-SW"
+    },
+    {
+      "size": 96,
+      "cls": "g3-bidi-96-0000",
+      "variant": "P-adaptive",
+      "heading": "W",
+      "file": "sprites/g3/P-adaptive/g3-bidi-96-0000-96-W.png",
+      "window_pixels": 10,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 6,
+      "funnel_screen_width": 4,
+      "funnel_widths": [
+        4,
+        4
+      ],
+      "structure_pixels": 863,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-96-0000-96-W"
+    }
+  ]
+}

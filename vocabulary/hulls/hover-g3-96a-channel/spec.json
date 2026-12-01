@@ -1,0 +1,22 @@
+{
+  "hover_base": {
+    "id": "96A-channel",
+    "L": 96,
+    "B": 37,
+    "corner": 0.19,
+    "ca": 0.14,
+    "cb": 0.86,
+    "cw": 0.62,
+    "ch": 7,
+    "pa": 0.18,
+    "pb": 0.34,
+    "ph": 3,
+    "fans": 4,
+    "D": 11,
+    "fh": 12.5
+  },
+  "length_px": 96,
+  "beam_px": 37,
+  "geometry": "horizontal contours, frozen skirt/rigid hull/deck",
+  "generation": 3
+}

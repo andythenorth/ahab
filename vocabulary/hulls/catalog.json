@@ -1,0 +1,3808 @@
+[
+  {
+    "id": "coastal-g2-44-v1",
+    "generation": 2,
+    "length_px": 44,
+    "status": "provisional",
+    "description": "Revised steam freight",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "ba6ea9d86e23a561669417982df0d3dd4ed953524bdddb39afc4013e064409ab",
+      "headings.json": "05d3ff329959006fa3e501277f0c9683664b70b4fb2609f4a95062c595462f1d",
+      "spec.json": "84d553e5cbb87bd5ff6fe77d05509f2c480f2382172e1abcfed71f02ad7298de",
+      "SW.png": "3a1e3bf0fc5a686f34a6b8cd37e5c9e7d4c2392de41dd116111fd6eb16a7dac7",
+      "NW.png": "33f3a8f95d226f6cdb7028754b27f03f1d80842410b44bfa1525870f7b81023c",
+      "mesh.npz": "0ee81fe0fba0a6da07d1489756b79e216bddb3ae42b877f750c07523af40fd07",
+      "S.png": "59df309ab5a1f815bb05d3d2c2dd4c492f910ad6d1b42f2779c9767bd10a6530",
+      "NE.png": "b6327f40289823d1712f7a3b1aa679f858bc132746c818a38adc6ec9d1631f1a",
+      "W.png": "af1e48c150fbb3940e1b5e57bac363c33f59fb7a39ae4a324884f9be484adab8",
+      "N.png": "7fcff0d61ac3be8877266c5271289ec26929f0cd4a747a4d7ecfc3e101de09fb",
+      "E.png": "c222b1385c5b350889168de4b62e5e6193c3a743f3fe6d4b7de69c840ba577ca"
+    }
+  },
+  {
+    "id": "coastal-g2-64-v1",
+    "generation": 2,
+    "length_px": 64,
+    "status": "provisional",
+    "description": "Revised steam freight",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "ad101a095e67c13db0ee5794e1a9a0e08fd1c9dbff52cf0f2a7f346dc1576f0a",
+      "headings.json": "6c93c32d3ddff5894f0680321ee90776179977185a1a5249eb586e8452b4f2f9",
+      "spec.json": "fa1e4d0c7cbd620a4753283f2d7de4cfc804a1a8fddd181e8f0f60dd1898ad67",
+      "SW.png": "03bff9df7cb6c24bf18f306883390f519ecfc7ce06575f6b987a4e006161de63",
+      "NW.png": "d779eb88b3d541660d60e56b8e8572f4b5f31393fc6da9adc67b9e7fbc0cabd4",
+      "mesh.npz": "c2e33ebb408dea0095248e1b03b0ba0e03d6120d3cbb09de73e3b1daf65d9824",
+      "S.png": "cd4e0293ec8427268172dc28c26d1c883910f0119b5bfd4fa69c05bf11a2e5b9",
+      "NE.png": "5fa637fb7af6bc6cd8657993244027c128251add2f4f8fd140290ea460a30eb4",
+      "W.png": "e6784b7aa841b586fe7a5a145fd26336fdf93e67d6c1c52d34762dde0387999a",
+      "N.png": "71c121634477c4f815005ab853cc9b33985247b7a274287bcac0e794cdbee09b",
+      "E.png": "d5f6f01ae9655b536f55f38f1481df4a0e925370798175b7eac8d8262b53a63f"
+    }
+  },
+  {
+    "id": "coastal-g2-80-v1",
+    "generation": 2,
+    "length_px": 80,
+    "status": "provisional",
+    "description": "Revised steam freight",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "95ec74806f0ad0aa16d395c1d826914602ff847a48b16b583bed13a091d1a17d",
+      "headings.json": "03e8622352a0fa06f35487691c16b7a0b8414fda48c18b440b5b363befbcfc67",
+      "spec.json": "b577bd3cc9f80c20b16af72abc107005c5cc083ca8d89730cc6be85e52e23053",
+      "SW.png": "89e0073c60c92cc5dd595ef4d892c5ff56a67522fe66e6860620580b8fb31d0c",
+      "NW.png": "b9752c48d08537878e8f9e2a3f741a49b5b2b36d16cd571049bf63afb2a379bd",
+      "mesh.npz": "bb111b20a7afe2eedb5298db18c6f7e717556d8252c1d702af9687cae72b4704",
+      "S.png": "51bdf4d202b3a5b56031941ca42e41313d659d3ebc12939f83e90465c457d75a",
+      "NE.png": "c75e29daf487ea537611ff2c8023b3c4c1307d666b3c4bd878cb4f4e0f54ecbf",
+      "W.png": "7a03ed9312f6458bfd8d3a986ec9482da911f9c98e3bd03b4e657765a5ef025e",
+      "N.png": "74dc9fcd43f37add4e8f977afa20c42cc1ed60852eb83017bf11ed6f3d034f4a",
+      "E.png": "3a2d903ed0d15b52146ea63f120b2e93830ebe0594b6bf8ff1c2fbfa105a4c39"
+    }
+  },
+  {
+    "id": "coastal-g2-96-v1",
+    "generation": 2,
+    "length_px": 96,
+    "status": "provisional",
+    "description": "Revised steam freight",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "c7319577b2160a7379c58af25e10f3ab55c2594f991db244e37d91c63ed65250",
+      "headings.json": "4f2ee25072b9d93b2e821b6b9bc041a9c9253ccc41bce4430664f3e276996181",
+      "spec.json": "781f46066519b1a9230b7c5d01f2e65eebbd2b0a280b0e8218d017d2c3ec6844",
+      "SW.png": "647ca8362002bceea7d4da8305c831aa2c985ccb0bd9b561475e9802677cbdec",
+      "NW.png": "6805898c407164308d39ea895033e823c1b5c4270ed593e72a898c9bb4d0b8d6",
+      "mesh.npz": "84e32d8ec624a5f180dd40cf0c1d082365957e049fae9c693569092309a25024",
+      "S.png": "df16f20c082ac0350303caf5a7e47445068468ac3fef32906223de77941f17c5",
+      "NE.png": "8bf6b356acb6713465c4d35ad794851da72899b505d6ef0307d927f812b704e6",
+      "W.png": "9be6ea84c4f5dd92397769f3e2abff76351c13b3a3fea9d14d09408d8d0f8c40",
+      "N.png": "b641bf92c24d6b30e8023d87a0c4bb5686656ab02c594c9d81a7585344d1db44",
+      "E.png": "4ee72d3d1b61ac6b4c2b87586f936ba9ca938d72a30406bd9a95a2ddfa2b8e4b"
+    }
+  },
+  {
+    "id": "coastal-g2-112-v1",
+    "generation": 2,
+    "length_px": 112,
+    "status": "provisional",
+    "description": "Revised steam freight",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "e0d66ff8962cfb494de79631625d517fee7dc134553a6e02880375d770240e6c",
+      "headings.json": "c7303d41b823ebcb9c21845813d30fcce26040fcac773953a105df5a0d005485",
+      "spec.json": "36feef0f524cab36e8c915b6f8816f675c36e324996ca6186011bbd05fc3577f",
+      "SW.png": "73519edc115038338bdf2f66c944c522ecf8a0f219b5ca5facf01def40e43cbe",
+      "NW.png": "74a981d71fb92e23e6ab964305f2841f936a84da5f3b7e3404be9f544097c8fa",
+      "mesh.npz": "923439aafb105fdb0010aee9de70b3e7fa357981c0c9f200ab0092e8f51c14bb",
+      "S.png": "111e4de4c6ab83803ff8c6684018e93c9794b6f8fcf557bb90d34f98faa38070",
+      "NE.png": "bf21193d0ef220291d4be35060dcf06bfe1e7447f42b73bab6b50c7d2dd795ed",
+      "W.png": "0900ae1a07844db7348b1c3fbecdf5fec7d48834928e47662d10a5f55a6319e5",
+      "N.png": "a41eb2a0f5e7a9eadfae70487a7ec04d705a090004fa8db6d20affd74aa8762e",
+      "E.png": "8d23edaa4ee35304362672e834a4c2f21afad3ac82e1b53abfb5f88e82a1fa1b"
+    }
+  },
+  {
+    "id": "coastal-g2-128-v1",
+    "generation": 2,
+    "length_px": 128,
+    "status": "provisional",
+    "description": "Revised steam freight",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "2c520bd69a88683b54c9c2a20369d8c534087544d7a0a41ba7dbaf137b162d8e",
+      "headings.json": "93252fb904a0f3a0f62d04aed8ac01b55c8a1f4cdd362296f2e9b1d1723e69a0",
+      "spec.json": "7b69bf7665a653fd9625174e77e85f2dc46fb27a6bc2b93a0a39a5fea511611c",
+      "SW.png": "224b25ac07d431b0c287765827b8b0c2e4794eeb1d095fcb32c19fa60994f346",
+      "NW.png": "f1f609ed24b372eb5a4302742e3dd133aa4b41064e58213b297c1f2ae96c4351",
+      "mesh.npz": "78682961a1abebec606d54c3ebca70c734fca0d9918a9cae07611add2aafe2cd",
+      "S.png": "01093495387c893c42acc3b5c2695ee605b07676d04378119dd05d0775ad5e67",
+      "NE.png": "2fba4fdbf085334d18811d08e4df49834848aeff386db5de30dca89becb072bc",
+      "W.png": "2c0dd44fd53ee588370aa114d3d2e7832efd223a0e4118c1d7e36e698df44581",
+      "N.png": "eabd75cbe2c96d0ead3211b95e70a20347cd9b2db271927a7af4468a1041d55f",
+      "E.png": "ad6ad0a67d3ac65d5dbe0e4e3b210da2123b5abb16db8a27e8e964d95965da05"
+    }
+  },
+  {
+    "id": "coastal-g3-44-v1",
+    "generation": 3,
+    "length_px": 44,
+    "status": "provisional",
+    "description": "Rounded motor freight derivative",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "24f473fbae93d6c2dec412bd1edb3ec75d75af28e060c1e1f1b63248501a6d52",
+      "headings.json": "ead657149903b19778a08711155347ae801b01c9b8b8eafc8f7dba51789ed729",
+      "spec.json": "bfa614ec2959b34775f96d598f65c30353976a89b6b39b5971e40e268e30779a",
+      "SW.png": "35e2b481512f17a47c526380afc6a0c82edf5032e3ced613a209ea1bec05cc36",
+      "NW.png": "9a8b348333a85a6d965913f21843b813d1ace44e9df0f2a0198d2b4e10c5ca70",
+      "mesh.npz": "8e88bd46e906fd838bebdced87085d712c766dc3e3a48d7739a9e54953505c60",
+      "S.png": "eea05cc2f5e47a3b1c6069f380bf209232619a5c06601ddb2b118a8b7f05a410",
+      "NE.png": "f16bbf0eadd99dda96114ec20ce62dd2fea74fe6dd2f1c1670f9917c42e33b9e",
+      "W.png": "36962be80cc472f47f3d2921b0baddabbef584d6f83e2f6c7302878301fbcea9",
+      "N.png": "c2d655276aef5093e96007be0f32fd50f54de283d5091991cf36623e8ff059bc",
+      "E.png": "83a233e313291e334b7492fd6f98275eae23c1e7cb30e933526566f9ab3ffcaf"
+    }
+  },
+  {
+    "id": "coastal-g3-64-v1",
+    "generation": 3,
+    "length_px": 64,
+    "status": "provisional",
+    "description": "Rounded motor freight derivative",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "a0af85d592949f10db22b8a949bf818babb0710bafddba82e71188db254b5a25",
+      "headings.json": "314e2d1cd0388e2cd641a8d1a2ddcba6d1b51b46608ce8ee80c96fed8438a52d",
+      "spec.json": "3007b97f931b435d6f6e59fc4cac43f5e4203ceaecbf6946f8c98921134afcb2",
+      "SW.png": "4fc94c2a95970fb571b34d9d84ce8419113b95c6b90122f7ae95f84b787e76eb",
+      "NW.png": "6cce2ce176f7da283b1c07ebe42f5daf557e7d333cf7ddfef72f759360687c80",
+      "mesh.npz": "7c6d3f622b0c8014c6150019656ddc1122e5547fe1f1e63bb15365ac73eea94d",
+      "S.png": "f902c4abfdc01a4e26b8490088527c8e9a4031e94c24136bb3d4950230ee0516",
+      "NE.png": "2349ca6c3a57ff12d3099ea8bd42069e4241b370df883ef01c0f3bcb7db02beb",
+      "W.png": "0f16cb9f0dc9bf089dd74261ff9fc5f595088940d36b953eb840c5ff7a8c53a1",
+      "N.png": "2a761461be292a2aaa643fc69b96ac71fb3e3ec2d2aeb9e53d09fde853e85db5",
+      "E.png": "23bb5ddfbc827e79ada14748911d9aec467f07cdb559bea604fef77f7720a425"
+    }
+  },
+  {
+    "id": "coastal-g3-80-v1",
+    "generation": 3,
+    "length_px": 80,
+    "status": "provisional",
+    "description": "Rounded motor freight derivative",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "f06656609f45757acce6847f6b6bfbf7e841ded5eea91bcf7217cf6f2684c2b1",
+      "headings.json": "32082dab7a3a01e58a12600ef8c1b8f3010bba26b79e94305973546728070856",
+      "spec.json": "308220b99467de075c5609558eac0fd05ef0c18f68f8a8c0c3b6d23c33eda694",
+      "SW.png": "1ff9307efa82ec58219b79104aea641225658fea0c7df6b52c695dd8663b072f",
+      "NW.png": "5b1f1996374fff8924e82c434ee3c5ec1afa9e97d245ecc967bf94f18de24bb8",
+      "mesh.npz": "56dbaaa2b710e35a024874a2ede12ec52d0ba0a63af4f546d17d301603943977",
+      "S.png": "e4bd4e136749f7e57380bca2a6283dffc421acccb1b72772fa58472fe4ba43c5",
+      "NE.png": "64226705831378cad42ec6c5f7f693b299a2cec424d9698711bd120fc0039923",
+      "W.png": "a527eb980c03cf31fb15ccb0c098343649910fe5f9ab2a2b175e9fc3bd223cfb",
+      "N.png": "e408bbbead0ec0c05fa51f7511fa4e19472395866a2e47951da540645d218de9",
+      "E.png": "ac7d914519680425ff5f8e4514b1838c4ef200be859c7120cc07b8084a556ad9"
+    }
+  },
+  {
+    "id": "coastal-g3-96-v1",
+    "generation": 3,
+    "length_px": 96,
+    "status": "provisional",
+    "description": "Rounded motor freight derivative",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "ac7979b6d40ec88ac597df523e72cbb49c3ef86cb28f1f785c2db697da3ce40c",
+      "headings.json": "4b9fbad96731a77ca2c2af0537312c3646fd1bf26284669807eec65fd132cbec",
+      "spec.json": "237908035042f0c0ae216bd0640b3b67ba9b044c040c73b6fb116cc5df189f43",
+      "SW.png": "60848eef954929a7bcbb8b9c72bbe5a8970770a4bc72c79d640c18a3f15b45ab",
+      "NW.png": "18b6f0f0c8cb501449fe2c46b6459708a7a6c6d1111f37fd6a0054de647a3d97",
+      "mesh.npz": "cf72068a88427e0f2826d7b7feae3026b7332c855f32e3d7ed05b6dba2d74d09",
+      "S.png": "703ea09765288807ec3035e838c9449d401a1303a89cd66d3a79e8db7debb808",
+      "NE.png": "11a56c35935a03e1605d5fb621818560394f6969318a9086d33e6223334f9d49",
+      "W.png": "88e7f86481352b39dbc197caa02123d2f8218930991192169591356d810c911e",
+      "N.png": "72b9a19574b0dd4c8a9f2cad4227876a9dcbdcd3b2159ec98563b0e07a0a8c31",
+      "E.png": "4788272c74de3ef604e20589ef38efde127af8da54deffabc8bfa1bddc1ac12c"
+    }
+  },
+  {
+    "id": "coastal-g3-112-v1",
+    "generation": 3,
+    "length_px": 112,
+    "status": "provisional",
+    "description": "Rounded motor freight derivative",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "cf71201e6c7843e6b6ad8184e75e9f8ec8a8f1fea84d157697d296a07f8d8899",
+      "headings.json": "f847e38e0108b4a8269f90fa9c409e3b56e8234fa7a150d2a7b1141e6d19c806",
+      "spec.json": "e9182f168bc237e3ebdeaf75b32ea10f4b114cb763b7f6284ba3437f3c6baeb2",
+      "SW.png": "4b0c6e76b8f06187cd1e21de07d0607c33e41ab1b6a71fb92441ffba39b6f536",
+      "NW.png": "2976f289a6f64af4d4ab094de2b21a9c7927897d338f0be656e7eb0a4dd5390a",
+      "mesh.npz": "545fcde4f9901ddce5e9f534cd7bf23bb0a75234e6638f50d341139a7c7ce97c",
+      "S.png": "771dfbb201839371a79cdbb4890c391b130bcacda38c28d479823bb5e87b64f2",
+      "NE.png": "afadc7697c57dd0bc4bd35048253841787339e3762e280b176d375cced18f96c",
+      "W.png": "721214c38af69e8265656c8a694ce7dcccbf4fe395194077a6c31ce24eff4bd2",
+      "N.png": "44f2d11fe61ea7f591d34feaddf995287e33d76ac78a8a75179a940ed0827a48",
+      "E.png": "cfccd63477a81c5494be6dd75324e1b592b703ef97f65256839e752645d390b5"
+    }
+  },
+  {
+    "id": "coastal-g3-128-v1",
+    "generation": 3,
+    "length_px": 128,
+    "status": "provisional",
+    "description": "Rounded motor freight derivative",
+    "families": [
+      "gcv",
+      "bulker",
+      "packet",
+      "mail",
+      "pax",
+      "tanker"
+    ],
+    "sha256": {
+      "SE.png": "8f3322c0e19824a063f5fc0cdc5da5a42c60e327612be4c1db70ef002dd2e6df",
+      "headings.json": "2f8c592b4d78f4191a9bb13c19267eb78baea082307ed6dfca7cf30029b1d89a",
+      "spec.json": "2f2ddf8eb9cea2294cd05285372a3392f31e2cb8148b8482e024682aaa8b952c",
+      "SW.png": "d1a7dfdffa5d185c9ca0c66602582096c9ceb0aa72fbf3aa7357540c6ca9b28a",
+      "NW.png": "b38e17e08834c1a69333693f80671857696828d17c11d839f42900d1a1deddfd",
+      "mesh.npz": "51157e43968e975852eaaca33c630252a67db23c14ea46da239ae7ca7536f74c",
+      "S.png": "a9c9645c76d874ab04ffc4e16dee33b764e7ce4f6e8730c18143e33c4f44cfff",
+      "NE.png": "4472db482ca564492876de221c053bb4fc4253fd5b5c3e7fe71e3dc29be8b738",
+      "W.png": "64e9c5b40f003c3c8869462e58bd0f7f294796ea496f32793498eb0bb3eb2f4b",
+      "N.png": "a2c10842ea5dbef06563c0a302bce73319fd0df7bd027f82df49a34d3cda82e8",
+      "E.png": "1983748c8a02c4965e9e33623fc717af20507c6f30fea1352f14eec59af5ad22"
+    }
+  },
+  {
+    "id": "coastal-g2-44-continuous-v1",
+    "generation": 2,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-44-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "7e76b039d74e31abe5ef6a70d6519c0b45886de65edcba92834758774269f594",
+      "headings.json": "704b441376a54c5820a485f5547fcc4fcd20db24bbbd51c930d30556d9058230",
+      "spec.json": "abb96cffe3b8de75064bf56255ec2e42c7cd142d332be9ba1aec93d170ea0c8a",
+      "SW.png": "773dcbc0315cfcbff74ef160fb7a2ecda4beaa7137696f3d9bdd9643ea941978",
+      "NW.png": "e707f51cc656913dd668c5d22304d8a041eee7fdca8097a7a17b93687763098b",
+      "mesh.npz": "457236602fc6a232c39b42ba1768a8ecc62998a0cf75efb51fb1515f1780af71",
+      "S.png": "2dba074803b946016af00a42c064a46d13b264a8ddf1d0f60abaad1633850e16",
+      "NE.png": "ba87763d7ff17ca57ce6edd3d5ff38a3acec30c9db73b26794047b73c0a4de6d",
+      "W.png": "6b92d005779f62516c11d4e6ca4a870e0313aa94c43b09acaffc1796b3e73c82",
+      "N.png": "5a7de254f3656a426c29faae57a1e3479aabaa9dfebd8257fd86faa495c5c7ec",
+      "E.png": "53cc430f6e6a87976bc77300307928a7a1ff230830d5d17c4e5052f0151d083f"
+    }
+  },
+  {
+    "id": "coastal-g2-64-continuous-v1",
+    "generation": 2,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-64-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "f3929e8d8dfdc7c7b0eaf4b6ed9dc007ce1ff26c64d90963fdc2fac231b405ef",
+      "headings.json": "dc60c2ca313eb50e519d358e027339e43e8c51057aca788ffbc1299e0b773af3",
+      "spec.json": "6522f38e991b643ff91a297ab0e9294bef47a9da1d8f7cd8ca111339fdbfeb43",
+      "SW.png": "50eff3531511a6f9d1387897a6dbe5dcea01321aafaf04fcb0f222c8359eed8a",
+      "NW.png": "b88f787d0a8f1e24f62c4b10dde00eaac5868278966d1e7bfbd9b4f7658813b7",
+      "mesh.npz": "19890c8a9689e51c42fdff3c78d0bceb7538e5faf3194d742487da98880c5eeb",
+      "S.png": "69c8c0adcb9c55a28d026bf2184b66b67a75f5942cefe12f855ffcd424512099",
+      "NE.png": "18cbb38b9dbf3add145dd37b90c8d3c4ddd8a8e928eef59117f4fdb66466dbce",
+      "W.png": "6a8a33a927f45f1e6ef1266d24e833766e201af1f4d6bf4b9cd905dcaa0af8ec",
+      "N.png": "eb28c33ea3aca8966f86f8091278b9e0c04c5d3b932d60728c259530641ed5f4",
+      "E.png": "4216a155ffd505625117cb5b27b2c6aaaeef8f5369b3bdbb527e06fd022b6331"
+    }
+  },
+  {
+    "id": "coastal-g2-80-continuous-v1",
+    "generation": 2,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-80-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "2130144ffd9d4b522e113cfb96b4e94201e638a50efd2b9fba8f5b5e3052ce3f",
+      "headings.json": "c7fef7a13e76074804fb6086ae6ba09ed0808b8ccecf88b85b17066f792e3b84",
+      "spec.json": "331d6643670632cb3fc2a0b126dec4f690abf58b3dc47907234fd3776035d86f",
+      "SW.png": "a685338037d680806684472e00f09274adb143dd69fb85a0875e7187d4d677a6",
+      "NW.png": "45eaac8c2e0813de24b39366fce5c34fe4deb41b814120f694697dc167c391d3",
+      "mesh.npz": "1b51433622a11f3c99ef77ab82aa5c2868bdbde04d4dcd4950220e197d0eafeb",
+      "S.png": "2e94370521e84c05013c3f4284cb76ba2c8063c8980083a3209f89f5732a5801",
+      "NE.png": "1e60efe3cc4aea44bb89f81b511e0432bb1a18602778bc099243cbcfb6135ebc",
+      "W.png": "5890be8ca9d2f08eaa5062885012b0071d0ed415f4039b3f7fe94933f63a05c2",
+      "N.png": "d69a0270383845ed3e499c639d4829f89be4bf538eab743d4825647834ea8bfe",
+      "E.png": "d8cc74db2eae26758251d7836c02cee4f81381d458a20c44c7f1ae7c23914d1d"
+    }
+  },
+  {
+    "id": "coastal-g2-96-continuous-v1",
+    "generation": 2,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-96-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "4f6b4fc400299de5ef177f0d240fb7f8b78c163a603c58fb225f079598dc59a9",
+      "headings.json": "98d08a6921d977b8417cc8e5c8646729620e743bbdbfcfc5a94ea44c0a92fac4",
+      "spec.json": "6307b2eefd3586a7a4b7d919677fb91c2ac7ed3e3c36d1e85410b4f41cd4e5d7",
+      "SW.png": "9f810de88c94dcbdb51449cdc2839653eb762ef8650a32af5281669e7febf4c5",
+      "NW.png": "09536b7387e57ba93241814bdba91f873d08a7a997ec276ac1af8a4c60304db1",
+      "mesh.npz": "3c0480ddc3d26ec3717359ea506dc4ca033613f96fde26dae4d621455a98c70d",
+      "S.png": "e946fb72897cabf86175fff527644a68179b5017fc0c47bfe672f449f934a941",
+      "NE.png": "66ed76d2c99eb2e3342dfba2fbc60539ad72be1e04d61c08e2049b61d2f15bf0",
+      "W.png": "6c5acaddd6e4311c5ba9ab7674598bc2886cb593e39c8ebb2ae95521db282885",
+      "N.png": "2385cce00e0b341a0f6f4932eed14cfb25c2b6647ed583420867cf8019ffd3f3",
+      "E.png": "de9475b0fb56bdfd997edc112404d93a3888396b6f851b280a141dfc1c37ee4e"
+    }
+  },
+  {
+    "id": "coastal-g2-112-continuous-v1",
+    "generation": 2,
+    "length_px": 112,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-112-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "76917f041fabbf2f48bf9e1432c57a0159aeaa4ad5c7b46f416180a57ad5dcb3",
+      "headings.json": "a6242a2dba242d686e4c06ec8903fc84c9a20e1e1a33775732dc1b7efc4fa7e4",
+      "spec.json": "4f2d9f998ccf76e52ca5435ea5657d742e100c871ecf5e6b4f6c1d2ff0f37f7c",
+      "SW.png": "1236e3e59afdf6c6fa066ed8f05abcb3b5f38812668ea364fb3b04af350a57c7",
+      "NW.png": "398f2c86c3527c373440efcef0b9abdcc4009efcbf4ce71499a957d611b96d2a",
+      "mesh.npz": "900747ff76c156f2056cb2ef6e802136a03adb79f40e20eff81c9a0963250958",
+      "S.png": "8953b78cc8c283274829c757070565dc2bef8fb72da768572052e1b33214c9b3",
+      "NE.png": "d578165ed5dda542860a92b8738eb5a20179bf11bfdfa901a3176381cc0e16a6",
+      "W.png": "2257807b485273683a8d25367868e15530d25c3394ed4018a78af2adfcaddae4",
+      "N.png": "07c2cab16ac9e4b1d8eb53527250a9c4a5c5263b830219ebac9682bbc5c2e9e9",
+      "E.png": "fafad7023293ca10e577f7edff1f591610a4c96b9151269eec28d8fb07dbdaa4"
+    }
+  },
+  {
+    "id": "coastal-g2-128-continuous-v1",
+    "generation": 2,
+    "length_px": 128,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-128-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "93ef60c302c97ac99ccab238d4fb4ac3fe47af5a3c95675daf10af94e29f183c",
+      "headings.json": "441ad429228dc0a6f1fd6fbff50b89fd935dd4b54796644067b49b8ce0cad9ca",
+      "spec.json": "1e702ddfd8bb7d636c5cf34855c3426fd2fe688aeb07fd7af357f5752c9ca1f6",
+      "SW.png": "e5dbcddf01ae5f5836b68c2eb9de9f3e9103bbc1b971da47530a1ad0208bbf94",
+      "NW.png": "e0237a8ad8976fba4e2b9dd13fb3585712ae029057afc7c8532099edc6c917e1",
+      "mesh.npz": "f8e4680f41f46692ef0a1adfab410c2c4c40d6274816c212076e89bfab63e7a2",
+      "S.png": "375fa24b1dfbb4ea599564b7a1afe814032eb96cd232ca9660c1261666f5408a",
+      "NE.png": "bd554e20731fafbee30288809753b6151fb7a3339f6b03e339d80067c233bfec",
+      "W.png": "a8193c07f9552683dabaa47601e6e4c921b7284b4be69403da84ffd5cf1337c3",
+      "N.png": "ce1266c83f731c8413022f9ad355d37eb42241d7df14ed91ac0f22944fa54994",
+      "E.png": "a482bbc5f69cd6d126ea85b9a85914e90bde7d4ff0eb5992c5f8e7288b425a00"
+    }
+  },
+  {
+    "id": "coastal-g3-44-continuous-v1",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-44-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "ae0a13e55cc41d2a30f3d3c68008ef0e2fc9c2fcd134350313fd185c0a96b117",
+      "headings.json": "c540737328f7fb9e6132395fac5855c43d3f1e580f2d7bbf6606e6d05d12937b",
+      "spec.json": "691baa7d0d3bef19b9d4ec76afcc735c17d376921c20aa686d8d9409f066c890",
+      "SW.png": "6f7fccad80f483c8162260f995bb9baeddae1425bd44ea79557f035450a2361f",
+      "NW.png": "cd879a3d7321098a15479b6ff831041254320679aca7d518ad238858ee4c384a",
+      "mesh.npz": "8b4e26a43f1813e3ac17a146aa62c5a69027cf954bdc3a787fd8f9506a1eecc9",
+      "S.png": "60ee9101c755956b680a2cf09725e277149d168b4e3a219992e75e4b6c292c2d",
+      "NE.png": "251f8b454136ab0921642c4461037ae3e881488e46f2e0af9fc65a66a2104f46",
+      "W.png": "bcd0f976ff5e01726faa5cda18556e4d771a9dfe7bbcdac3cf1e2ebded3c2cce",
+      "N.png": "415c22700c3fd23f6d1bfb3a266c739d8719b44af3673e8c86d358668d8f8b51",
+      "E.png": "5c914058bc12c0899694f8d93bfd2f86c8c95647126227d36fc374b7010042cf"
+    }
+  },
+  {
+    "id": "coastal-g3-64-continuous-v1",
+    "generation": 3,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-64-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "d48a0786649b01f180808d03bccf719edb44860975b758c7a61a7864897a9cd6",
+      "headings.json": "83fb0e8a376a75d3279176da8eea30cfcba9e6dafb37060807db21873890d213",
+      "spec.json": "e7db37221dd31c82435701f21f8fe23054d593036e08601d79db2fd2df667356",
+      "SW.png": "e647ae78d6e3329532400b699f7415f36cebfce536d242089e2e5c622da1e4bf",
+      "NW.png": "08354fc0417780d7e9e41c36e53ad18299b6a2b2c619a1d663ba3b1401a76903",
+      "mesh.npz": "a3504920298ee879931e32787397c596a853d1b540ba6ee3c223777d825f9fe0",
+      "S.png": "ee7c412157416075ace24d24f108719b56dfc77bb8b962e3d1eda7532a2cf33d",
+      "NE.png": "6a3823899296623642be219ae430931399706df78dc03a3b1c558980f2e53b40",
+      "W.png": "43eacdc4ae5ee79d3ada12e12cd7cd650991522aeebefb0cf66dd3c9ab397b27",
+      "N.png": "e41c32a0ee1ffb62c55ab5ac4acf0aeb72b04b2af14716d61207254e59cba418",
+      "E.png": "5bdd27943d90e72e46adb1c143f4e2f41bfa8e85b4f7c53d30238d8874526127"
+    }
+  },
+  {
+    "id": "coastal-g3-80-continuous-v1",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-80-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "e3b13fc5ff8bf40a5bb7f5372fcce60caad4c53c3e9fbb7e7de15543567af47d",
+      "headings.json": "72589ef3854c75d5bd9800abbdbefd53381a0b5ac0b18151891ed161ee5fe418",
+      "spec.json": "2e7dfb940a663de2895441a1d807169a6e4c6b3b1d6835071fd7b367ef1e90aa",
+      "SW.png": "7e6719913d73d0d43ea8714e7feaa2880b56958001c1cb62268c9c6e2b875676",
+      "NW.png": "9a566566a52d89eb0bc87c1bae57f0dce0087267733b118a894468cda24fc86d",
+      "mesh.npz": "31f4de5743f1b9a1a101a120d1cb979322338a54219f5f813c2aebe4e9ba6aad",
+      "S.png": "c3f2b5bab1f18f01fb750198fb6af9ff42c541a403ccb884230d7c16bb291f00",
+      "NE.png": "f4b234eece7d9665b2d8226cc3bd512b546e17692562cbf0c80e336a4588d9b0",
+      "W.png": "afd6a6c4a971f5d3b83a0162382c22c50d0d22bd752bf1e29381ea419ac9c8d2",
+      "N.png": "edb9f040ab53a231bdd2ebec28c5967c645d8a746d80e5993cbe65358a2f95cd",
+      "E.png": "42846768d3cc189dc5667c2aabb3135dce1ebebd35c135230003e66e50197c76"
+    }
+  },
+  {
+    "id": "coastal-g3-96-continuous-v1",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-96-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "6105b6285ff7efe371f2d812124a6651755d1797d60bf95fe16548fa0c000407",
+      "headings.json": "7345ed3d85ae073c39ad0e6fc7be1e71cc8eb8abedb8c951851eca6c694f0cb0",
+      "spec.json": "3b42bf690ffed2b00e3a286a7174f46394769658b5160af8dcb76cb86b0e876c",
+      "SW.png": "7bb6b25ac6f7003dda5bc6b76739edccdf18eb19d7489d0d52918050b56971f4",
+      "NW.png": "155777cecde6257909d6a233d2f1681228c0aeca04011a3e50c2f4063af1989e",
+      "mesh.npz": "aec5e197e55093a0c095ca6278a785b023bdca86a3f20c0bd8f4944ab8f758fd",
+      "S.png": "a9de4dcbf23fe7178791801949fdce264aa03ee761039a4c766716a376873da2",
+      "NE.png": "96e61aad5a43b4a78f19a531db2c28a015b2e92dfe074123cbc2d5691e438918",
+      "W.png": "038e65cf07302879dc249d555ee16a69f13877d3e198207edba4ea6f260c24c5",
+      "N.png": "88c0963fe32295d98a9cf9d2ff5a3848b66a9da913c95f21b53c002ca988986e",
+      "E.png": "4dc8a574e3820db6350842c145567aaa4971f8644937993bdd2084900d4b7384"
+    }
+  },
+  {
+    "id": "coastal-g3-112-continuous-v1",
+    "generation": 3,
+    "length_px": 112,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-112-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "d561e9ce7368db533b70457f8256c61c3d54de445fcc33b8dfb6a379ebbc7f0f",
+      "headings.json": "3e51db5ff98b4efd061293f41edf66800f22b224968c1686edb0e40c7ff9b896",
+      "spec.json": "c82299f5d9c3cf3d39103a17b0ff0a9ffbee3839755e134dab4c1f50129acbdb",
+      "SW.png": "37a66ccf0e816b523a8f8d8b82cddfe4a7bfcabfb7aa50a4b96ee9e621cb0d79",
+      "NW.png": "23538e58133b112ef9758ba441c5f0b8ac2161f07f46941fb3501014efacb9d3",
+      "mesh.npz": "9db1640831a7c35605f7350f864792bc6c922fe9d54bcbb3b731ebf3352a64bd",
+      "S.png": "581f35c12431001b2d182130d659c1ff51eaf4b6914f893c133aaafaaa8a98d6",
+      "NE.png": "ccc2f7d27c39f3e2d8315470f884a2267143a5feeaff8eb55d322901d017df7a",
+      "W.png": "ea407bda55f2c576edabcb2110cde0a8101616e9688c0909dd76500f20393e66",
+      "N.png": "ed8c9e1d28fe365196c3e61b4226518c68f7699e1fb84a59e443307973fdf118",
+      "E.png": "473a44e730664b2b26b6e4b817fee7945092ea2b6bc60cb8f3e1dca1f2b1ef4b"
+    }
+  },
+  {
+    "id": "coastal-g3-128-continuous-v1",
+    "generation": 3,
+    "length_px": 128,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck, smooth sheer (freight derivative)",
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-128-v1",
+    "families": [
+      "mail",
+      "pax"
+    ],
+    "sha256": {
+      "SE.png": "1fc54cfaf386782de3c9c715e9392ae3ad94dd150ef33a786fba8b9e3b114a55",
+      "headings.json": "38814ebfc45c7621839b4f33d6915306195a799edd4238d04a133344e9ffb633",
+      "spec.json": "78ce64dd6d3cff408236fb8b3fa3ee71f0c54b1136eb9c578bdfac62a4ba5e4a",
+      "SW.png": "ca3d5880a36dc84deebf5d1bb8e77985b9648c184689ff598dd2c066271434c7",
+      "NW.png": "0be9c156621bbc20a41fd40012b346b68df100f07fb1ba896370126f70867fc2",
+      "mesh.npz": "cb79f9aec4b7f5da48522994f103f3308f6460dbc1bc10e528af33e2f606b48d",
+      "S.png": "a96b7c0caf36eb2e8a14570a75513de85e1446f4c2c9bf755442b855a0e6dd98",
+      "NE.png": "aa463383ad7c6d89f548a25e2542cd2ccddb542a0b194e9402ace80667a0ccde",
+      "W.png": "fe029148b5a66fb7dbdfac6a30c5128a7f562f443485d454d35a985a53a7d487",
+      "N.png": "47c21465a3cd1e5796acce5dc49179ce5f28966c4a2377949f799eeb73029d98",
+      "E.png": "dd4d1d8c74db602e64e1b2c0d08032b26aece1c191f81c0d8af7cac434156aac"
+    }
+  },
+  {
+    "id": "coastal-g2-44-continuous-v2",
+    "generation": 2,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-44-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "76fcefe2b16f635852971b2b52dd8ee6db782b24f07804b29d0ec900083a44bf",
+      "headings.json": "c4b774ede3a8ec3b85004d1e51f85c1cafd121cdff7c647e49a0dbd9740ab4d3",
+      "spec.json": "fc340ab0b9902f43722988ea6a35230f6cafe79bdaa22778189464c1c8a40b32",
+      "SW.png": "91ef7b9f6487840792047cfaf568902599df2ff635b1bca3f26565b66a613ad5",
+      "NW.png": "25a2a99b29c3845fc97025db725bda329530bf2eb9bbad76fc6b80da5a869c92",
+      "mesh.npz": "c457a2476017dc4dcc843a13302d405bf4173f2830ecbf2a36ead065ada4b864",
+      "S.png": "ad043c50de158ff5c81dbc92a3d44dce395c4b82a7a018d3086a9d0a11590577",
+      "NE.png": "38b493dbdab0d786ffffde0aa72b0463a25cf5dbb342779e9cd61c43d74f490b",
+      "W.png": "a8eebbd0af067c588455dd8a5c0c91fcf48ff3f6367dc22d2b9e88968b82b119",
+      "N.png": "e1447c80f4e76655def9be3636b885261294670cb85db45ae718f0c7ffa609df",
+      "E.png": "5d34a7694f98ed8ed1ceb9ba140d367d36b375b77282d35d02565763ed02e6f0"
+    }
+  },
+  {
+    "id": "coastal-g2-64-continuous-v2",
+    "generation": 2,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-64-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "78f171f025b88617b583daa1e8854682d36cb42a1a9d6929ab11d4a1d6c4d366",
+      "headings.json": "4d279ecef3bf09372421743b0301dfc3b6049bf1bd3b71cab67b2413b23259d2",
+      "spec.json": "6e4bd83e91d2834a68794ff5f8741c6ab4eeec57c9f059b347f5307456c73f37",
+      "SW.png": "d1abe2accd223ef262b26f0bdd72a51d892a99a6caf75dcd806e7918e75c72ae",
+      "NW.png": "183b54e2304ee08ba977c8e559341de39041756cb1737117f83d1e7dec4d81a9",
+      "mesh.npz": "b871eacab994401df279c352489f2828c249bf6c6dcfe6e6ce459773fe39555e",
+      "S.png": "9158dc9bc87e3288649b87bdcaee3338c68f13c251cfb4908c5b1aae86b14ac5",
+      "NE.png": "9921144a305528a7225d19e77810e7ab03a18326a6ec7acdb42c5d4ccae46e6a",
+      "W.png": "c89fc6bf79126ee1e9707c44f2d233fbe13a29456173752e9920817106e5d55f",
+      "N.png": "afac3eea1046b2c3e387e9d1340722b363852ec468ee3a842819e3b75b62a3ad",
+      "E.png": "9c342852ad3496d9243a44ca015e1221d9352e98c3d026072227445993a31fba"
+    }
+  },
+  {
+    "id": "coastal-g2-80-continuous-v2",
+    "generation": 2,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-80-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "c4f82e59adb04e31655433510fcb27c77d4dd9ae03c74be0928487f690a7e435",
+      "headings.json": "eb80bba46563230c9dcd054ba3ef69d7c29523b88b6448ac15f259cbf4f7cb41",
+      "spec.json": "4864610333ec113f5e3453ddb3256cbf7899de9a65bc43c904c105344f46ddd5",
+      "SW.png": "3ab5e79e9149d9d27c13d486738ed3ef62f260ccb87a41a6e869c3cd1db0051a",
+      "NW.png": "d3bbb63f2f0082efdd39bf62fb10eb73f9f3895764ec47adefd8392a32b07742",
+      "mesh.npz": "879ca82567a46d1bf27a8dd977359e572428aa032cdb7238667cc6420f701d63",
+      "S.png": "fd370a44549f0bbddd4166c1e3299158aa8c5673662ae85328167ae453d4eee6",
+      "NE.png": "5d577165a3a6b04d9b23afd38fab80946385ed120fb88d93b21118231b8b83a0",
+      "W.png": "26fa0ef50fddbcb212b61a15b52f64036fb475b967b90b0ea424ba6623f2d90e",
+      "N.png": "1d1759e25355fe297692b205a477f0c9d1c2b589a680e9c3af87815f4675c487",
+      "E.png": "ecebded3fbac7c47f89c71e377eb864d41d71ed4ad88894ffea042f4f6efbce8"
+    }
+  },
+  {
+    "id": "coastal-g2-96-continuous-v2",
+    "generation": 2,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-96-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "076c0275b75a88065b434ecd5ca3e2db227af6c4adfa1e1dc8d6f435a3ac42d6",
+      "headings.json": "f1c48843e2f6a7ed5324a71b45a9893552c1fe882c92112cfa9e120c9802bc59",
+      "spec.json": "7224095ff40fce65920063478051e721b339230db3a65cb34ab0c0484549229e",
+      "SW.png": "2a321b7766601d3b4e104a39ef4897365e4585e1632ea4332fa31f1ad115ea45",
+      "NW.png": "6e2f04b5503cc8c6c5bb30ef4e43d0c56079e015440e700d053bea7c3d34e7ca",
+      "mesh.npz": "cdb113a2e6ec019959260d4760b86f9eeff8ced65e1e04824becef4d16bbf8a0",
+      "S.png": "479bcf6ef130ce71152778e5d87b5cb2886670e89f467a53231aacb28aadce5e",
+      "NE.png": "ecbc94bd1b10ce32b6ed4f1afafa3a39bfce12b4317c47e367b6af7b9947dfb1",
+      "W.png": "4289bc2b06645adc7da3844abd38640ad0d2755ab471cee5b3cf8e88424df40f",
+      "N.png": "0521fe0badef4df4bcb414cbc7ee6ef12b8f6704bd2aae45973647700eed6c1b",
+      "E.png": "a416d3d7232862eca09ca8fe9b4fb3c6beb23c93498642153c7b3344cc3282b5"
+    }
+  },
+  {
+    "id": "coastal-g2-112-continuous-v2",
+    "generation": 2,
+    "length_px": 112,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-112-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "de712d9a7b6acca51dda781e43fbd360aa8af48b551d7e837d29d64383204f20",
+      "headings.json": "ec67b2d56c62048201896ae60a5fafa21d20a36f941ff7132a34777585e98738",
+      "spec.json": "9a1ba36d575894e81101aefc134812b31a7a1655dfe45ff6c9837ffd900ff1fd",
+      "SW.png": "ab4ad993ec5ac916273b533b6e6a2dbeaa8f222a2d9ed50448abc829c10ad7bc",
+      "NW.png": "0a9bef328ee1023e162fefe4447565bc8bd745d918096e7e7d37059028972b8c",
+      "mesh.npz": "0db2c5d21f2162d0d30ecc831294776a6fd763a90943cdad1c86b28bf23ea484",
+      "S.png": "1cf01da44e7418318ef0c3da1cdbb971ddccef7431e2b36cc873c66e680763df",
+      "NE.png": "81fad38ae303b4514ef1c3922541945e5134720156b5954b3cd4b6dee10faf59",
+      "W.png": "96f0f01d8178a3e3f95659a7b76d9a7c59151e193821ef5510ba0b4eef3ff4ca",
+      "N.png": "3790c9de60e4e619adf4c95e347646518fc2d6e7e8d57cb21585f34bfae5d96e",
+      "E.png": "4411e81f4d5bd995afc67d173313a5bc8dc29195fb2af63a79eb9e8e283dbaff"
+    }
+  },
+  {
+    "id": "coastal-g2-128-continuous-v2",
+    "generation": 2,
+    "length_px": 128,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g2-128-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "43dacbffab03b9f54eb5e74c0159f93a4123395732ecc3c46d3c7b0c84e1b1e6",
+      "headings.json": "d4608991b154ed6ebdc52d43d49aa4550b4318e8bf9c10f7d6782a07ca59f70a",
+      "spec.json": "2746fa71c4812fa4f8a8203cb5e7dbfedfac8e505fa6c7d7759c635973325b2b",
+      "SW.png": "8df46322a9be9f56bb2f33c7b040969a3e0c0e9a5d9891670bed97b5597f7c60",
+      "NW.png": "16397c80eea231871ab205f93909e8385822d31473d5cec01ae8bf48ba67e182",
+      "mesh.npz": "b3070aa75503f6ee450cf84552796d31c16e4ced50003550bc030dc7cd928b81",
+      "S.png": "0c5d1d935a85ca2dfbd16acfbbb7fa5658b7ca8a2f49fc42799a23623da48ad9",
+      "NE.png": "51ee51bd0a46e03b3c21d54772ec1af8026c2e0657e3cc6fd6a3711cc8f69cdd",
+      "W.png": "aa7df2436e0175dccd672327a81c611f3b44f5d262e8bb50f6d028bd6f78cce9",
+      "N.png": "512db5e1285b6a07e4b34614604d6b0215d57001f833a2e2f84eeabd6ecf0ac3",
+      "E.png": "12699a9a0713c03c88b3dc71d6dfbacb55e17a015c56605f4b8bbcb11d05601d"
+    }
+  },
+  {
+    "id": "coastal-g3-44-continuous-v2",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-44-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "e2f333cb2483ac91d0746d4c0c69bd7a432b5c48f015eac1b81816559219bff5",
+      "headings.json": "2b7dfec5544c27832f8a2f8aade7e2fc47826e6276c3b7a386c4305e9a9d1af1",
+      "spec.json": "d962ccd0033922b1296294af6dd598e851432f77f9b417594b6497003c8bde54",
+      "SW.png": "bf6a455e700a31b3dd41c22ec9c8e4c880e80f0740d6347ac1709a874ec205f2",
+      "NW.png": "25a2a99b29c3845fc97025db725bda329530bf2eb9bbad76fc6b80da5a869c92",
+      "mesh.npz": "45ce0557ea4bd2a81f8fc0bbb89784d51a8b19a48029727a936014f887b75242",
+      "S.png": "d14dac5dcf00e48eaf6ff207ed4f13693554e122a67d635f4c3d414f3e921339",
+      "NE.png": "dcbe2471eaa4d5831ebc5adca29fdce366fbcd0112712f151652c4e4099ec5ad",
+      "W.png": "19e1955ca35cc1bb8d2fca3d233100ab5cc9a84db7ff1daea0a8492dd05ed01a",
+      "N.png": "c8b0dcfe44e10b9f6d0964699c0b5f34dfc7db75ffa6040a968e1fe9c5e7a067",
+      "E.png": "482dbdf3f062a88f0dd3f4c86c6f2e150cd9f644cf3cbb719f6d54f58257a7ce"
+    }
+  },
+  {
+    "id": "coastal-g3-64-continuous-v2",
+    "generation": 3,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-64-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "3a4f1542301a4573c7caedffd233127d2c80105cd5cee68a3563b53b74f6b795",
+      "headings.json": "1707b0a17d595da11b7f3bf0a19ae465fa79996b08296407e3609ee10a8b8567",
+      "spec.json": "0897105ae5a64bd288dc5be57392957c3f6643499cfbeaaf46c6d038f2a01dbd",
+      "SW.png": "c03c0d29055edec6727f92b8ec629ed051170ae061854ac934f839b16cb0ed26",
+      "NW.png": "1754e427ac6ebf68fd0292a2c46f26f3ec2661190c15b2fde8cd7737c7d48a6a",
+      "mesh.npz": "d5a63d2e89c84006b681ccaa1713ec0ea27116d8a280869509c11a520cf2cd78",
+      "S.png": "604aa5788de6e8d7e0217def8982f39da79e459ef12470f124cb4a1a131b26bf",
+      "NE.png": "26c2a99d4fab38e3d94e733f27db2a9622daac1fb9847641142add4d21e3339e",
+      "W.png": "457b9513c6b704b0490b11a86bed8a38601f55066d38a9c92a9ceaff436bf882",
+      "N.png": "6456b0e968f47d3a9359f7714447159b2c2f18e277043cb8bde9d68e6a1c2fac",
+      "E.png": "0862e36f2e249348d009b799a63b82a7e573e41a94efe7e25c8a6b64dfcf4537"
+    }
+  },
+  {
+    "id": "coastal-g3-80-continuous-v2",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-80-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "44db44257d21b3a33d9290a0a420c910952b0e685244928e3b81b58126e9852e",
+      "headings.json": "eb42c19471d258e36748569786ceb32dbe5b9101422f133c9483959a69da06ae",
+      "spec.json": "19bf830aa8c92ee68ad3272b5526238f1b126455058d4852c130410f8aa4b8e0",
+      "SW.png": "528bd4b96325bcdb272c5b4c4cbb4dd95d4ed2541d7c49bee7a75a70e118eb24",
+      "NW.png": "d829e531e1c52d64db759f77bb590fb86b87754b324a57ef3c3f21dd1c23cbbc",
+      "mesh.npz": "2abc712a0d6a7052ddad55d3224051b6328dc88495b588e41bb35e4589d3770a",
+      "S.png": "28c0008a04379f29fecac47bcad6654f3b8c5ad24afb201adb8f19ffaca7e92c",
+      "NE.png": "b3a804398809a851d186b219961509853f6cb66561b1df3eae7b5b58eb0949fe",
+      "W.png": "ce8aa9f0ab29ff883f3a4f40b748b2015aca8ee9376e5659db54520b8c582ac2",
+      "N.png": "3db842c1c02cd6c217f5bf1b152814757d17699cfdc9de6d78e3578ea8fcff9a",
+      "E.png": "345184cdcccb80e2772197606743b4c27dc537143a0821445988464fc910038c"
+    }
+  },
+  {
+    "id": "coastal-g3-96-continuous-v2",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-96-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "b72b70389a90b75d439b45d9e37831ca5ea0240844c350b4af26eeab63172b4f",
+      "headings.json": "53c87745061aca909e095749075308765e66d2ab89af04f776a3adfc6b254bfb",
+      "spec.json": "e8646a7edb4ad2e6b7fd7be83c59b4826b28449183b5e734893375c7becefbd2",
+      "SW.png": "c42147aa3653effca5d21526b960fb9f009d7d98833647a12b3adf52406a8d76",
+      "NW.png": "c5b14c3277ba7cf87adbaae1dff1328de7e2af93d3bbde320f820af073cbb2e5",
+      "mesh.npz": "aabecffc66465efc0db56a821311dee60de56174933eecc66d5ef49abedc7e06",
+      "S.png": "de6f443f312d206b0a2fd598d44ad623d558a941e4993b693221fee9c6114e8c",
+      "NE.png": "2c5dced73008bac4af30720061f2d22d69119cc227fa8c663c1bd0a3f40a785e",
+      "W.png": "a5fe03ab65effef7679485ec51d8b8d13b3b9e783c1d22deea125a79c2a893b9",
+      "N.png": "c8c1b2013a99ee24134c7b51640e6e2bc749b93c4510d2e14b577469dfb39133",
+      "E.png": "2ecd48a05a00240313274ff2f11c2b03fa9acf087b230de81cec9d51be5be50e"
+    }
+  },
+  {
+    "id": "coastal-g3-112-continuous-v2",
+    "generation": 3,
+    "length_px": 112,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-112-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "c6f3c894a06f5e33ccfe2aa8755db00add3524edeaad64206280b991820834a5",
+      "headings.json": "f5026de07545f6325f2e2b49c29b93fddf73f966fde2b6e6f816263b76bb7f2b",
+      "spec.json": "53dfaf26945c0102158fbb4441ce9192793d8cdbefa139bc92e16152fba3ac81",
+      "SW.png": "68b2877ea6e45f5ee18300ac3605911092d2ca477e7902e6431ada9e1febd37f",
+      "NW.png": "07c904668f57577cb4fb4ecc484f0c93df79be927bb04b919904d42bc15fc926",
+      "mesh.npz": "91eb1e84463a9a4cd880477e3bcbb6855e479f295a44d38a87c58fef2a7fae36",
+      "S.png": "4220ab71574729af73ead0ede36d4c96e38766a32558cd77c9dcfe5185885680",
+      "NE.png": "b9c5237441455b30d4ea75f9b5ac38b3d0c165e37588bbd40f730904cca630fa",
+      "W.png": "64c4cd83fbd841ed5ac1efd12270b5403b1c52cfcef426d787ce1f9840ee3190",
+      "N.png": "6c1f39e291d12f7d591a2cc5ef71f91514154bb38cbb0c081cf31464cf7b3710",
+      "E.png": "d6a17d8c8db5ffaf8b40b17305644f55e1b349024ddb168b9cf3cc25cab56140"
+    }
+  },
+  {
+    "id": "coastal-g3-128-continuous-v2",
+    "generation": 3,
+    "length_px": 128,
+    "status": "trial \u2014 approval pending",
+    "description": "Continuous deck v2, raised freeboard and restrained sheer",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "derived_from": "coastal-g3-128-v1",
+    "families": [
+      "mail",
+      "pax",
+      "packet"
+    ],
+    "sha256": {
+      "SE.png": "3c212298bd9956a9f02c0a15e4d9daf1d21857f2d3da1e985637a3204188dd67",
+      "headings.json": "084f317594079a8dc21a774d1ddcdbfac05427cc91dda38e0692c7b7cd2795fd",
+      "spec.json": "0c75a34f942a6b892075045f978f45361caaf30f8e8505c30e302b192d3bae6d",
+      "SW.png": "c5818ac83b5beadfcdbb13b81e72bb8e4700603b3811f1c4c4123b4f0fc9503e",
+      "NW.png": "6123605605eb8ba3e3829925bec6bc57de5cade6596d2ed9c122863c3cfc2c1a",
+      "mesh.npz": "b06f01c39799e2a0c3eb76d677e37084c1f94e8230ba71e49d7720ebb98db048",
+      "S.png": "8ccca7a6d8871a0a14732cee75a1e57d4c3118be820a89471663735bc80b8132",
+      "NE.png": "c585822668218993c1ba27333a79bfad7189033a49d7197a96bf3975ef5295dc",
+      "W.png": "cde7f0555d36273dccd1ee1e99f462e38b39f602fce320349482af4af29aad45",
+      "N.png": "b017fce33c6865839fc5d3881db6675176eb4f46fdf06e6e5cc8b9001ee870a1",
+      "E.png": "afcf7546ad28415637ca8adca1dfd719903f90dfa6b66761aa361d3c4a20e2e6"
+    }
+  },
+  {
+    "id": "roro-g3-44-v1",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Single-direction ro-ro: conventional bow, full loading transom",
+    "deck_profile": "loading-stern",
+    "auto_eligible": true,
+    "families": [
+      "roro"
+    ],
+    "sha256": {
+      "SE.png": "f1054573b66afdf2ad66bc63578aa0fcb43903b81f35e05dbbdd1fd911f4669e",
+      "headings.json": "bd521bbf6ec325fe560ab7c9d42e44aea134b6dde19c3dae78ff8173547388dd",
+      "spec.json": "1ca9d7bdf99f185fa9a529a380430b0d90f067792d2c09c025f6265e2849be71",
+      "SW.png": "e91d6e88adf6d22e36acf47c12d98dbd32c6b91c545a5618e4c9dd583b72fa26",
+      "NW.png": "c6a00dbd6da645b821ec7bb1531657e3d8917594812a97212e4ba223bedd8ad4",
+      "mesh.npz": "e332895cba9f1a0052366b98739b7d59dba5bf9845a33d417420a9669c331daa",
+      "S.png": "f4076f94e2d2f309a825bfbfcee4b69f5e57f7e013d27398d367fd16086c9cb6",
+      "NE.png": "8df212029d68aa0eba37dfffa6e34293e281fafc009906f959fca4be3d88163a",
+      "W.png": "363f7d2a1ea23497c42adfd0d36983521a764b8690b839dd7ccac0fd50502635",
+      "N.png": "f66b68b1a3a93ed5b30a1a00e83caebe63ab7dce9a4577f2ebf86cd7fde87524",
+      "E.png": "c4e0f1801ba3018e87654d0fac4d7a6b16ebb62010052c3093f869f376cb526b"
+    }
+  },
+  {
+    "id": "roro-g3-64-v1",
+    "generation": 3,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Single-direction ro-ro: conventional bow, full loading transom",
+    "deck_profile": "loading-stern",
+    "auto_eligible": true,
+    "families": [
+      "roro"
+    ],
+    "sha256": {
+      "SE.png": "1a952373895be997b4ce143ff212bd8340b82fd1007aaba45c806561a812c171",
+      "headings.json": "3f87314ca96c431b023871f2c1ef6c0220cbea9f3f6030048e4dc0625407888b",
+      "spec.json": "9be4d0949b3ee608eeeb3aded934d8b0509ea5c0f877f2f914152b009e81b132",
+      "SW.png": "69b49d85c9becfeb944831ca40e18a311bc4d2e032539020e6fd956bc5c3d2fe",
+      "NW.png": "a2ffd2ffc548ac4915af00db0537e767d6e3f506d3982aedd92ba13908ddb19b",
+      "mesh.npz": "3a5b990cb56f6060d47df082fc93ccdd743f5641a9060b66d51c4d33702b64e6",
+      "S.png": "ebf31a4b684495ae2fcebc82ade395df6dae57865e618536499287cda159112e",
+      "NE.png": "782b1c5779e3a058d9f902aa697bc531e2c144151f5cbbc2cd000b9ada43a4bd",
+      "W.png": "a421d275ef81f851eb1d6fa9d8e12ee186fb919e53cc4b129770656669764e95",
+      "N.png": "daff3fb741e75f44e9cdf365b10c0a5eb342d03d510a6d54f21ce859b6b6ea9b",
+      "E.png": "6d85408e324c26ff6541b936cf57a424a59800dffef142dd90323a0744ebadbb"
+    }
+  },
+  {
+    "id": "roro-g3-80-v1",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Single-direction ro-ro: conventional bow, full loading transom",
+    "deck_profile": "loading-stern",
+    "auto_eligible": true,
+    "families": [
+      "roro"
+    ],
+    "sha256": {
+      "SE.png": "271cd714b52a7c8b429c19412c2283fcae5763e418296704af82ee2f3968f72d",
+      "headings.json": "3f2c8201a81b7ada9f22560f94f6ff0af9fbb81811243201a6405801d5205fa4",
+      "spec.json": "ebbf0b480167f86831b00f0c58f5a48d3bd5d502b08c11e1e1f2d54013c36f04",
+      "SW.png": "21b2b299502e0e00345fe563833f4ab702b81dfbe6ae94c92cfd949cb24ad1b1",
+      "NW.png": "bacd346b848fd5575c792dc66820b3f990c905fd3ff124c786cd9c8933fd6f5f",
+      "mesh.npz": "2b2132e545f9199578c91fd03e9b3b670286a47d0010124d3ca87b12983a373f",
+      "S.png": "759195a168b72eff3ed2c14a01275fbb5e65c6e031cc775e3afef7c74de6a259",
+      "NE.png": "59702c314d4adb2eb5e2322dd0225127f2087db9972decc8ae88ab8fd50cf91b",
+      "W.png": "c055cbfe6c428a96f3fc14fd777726dbc0ae83ac49bcf839e4aeff08bfb7a75f",
+      "N.png": "8d0d410eeab4cc1d486947a246e309f5aa247bb830694c6790994dd93cad9277",
+      "E.png": "b3fbacb05308c6513811d1662eca04fbbfd850b9458255cf9df9054c3f677d54"
+    }
+  },
+  {
+    "id": "roro-g3-96-v1",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Single-direction ro-ro: conventional bow, full loading transom",
+    "deck_profile": "loading-stern",
+    "auto_eligible": true,
+    "families": [
+      "roro"
+    ],
+    "sha256": {
+      "SE.png": "f9423bb0a6cde526fc109c6df48e2809d55ed2c7c031159f2f896ff70cffefd5",
+      "headings.json": "d20f623491c8af184b50f9332889b910bc04fc00efb3f822b373a0eddd8d0d9b",
+      "spec.json": "823778348d1772aa6d9dc9b491fada6d965754de5e4bfc26bc1eeba37ab0b8c6",
+      "SW.png": "8288e207eebf210fa1a53a2e125b1ac93012f00fa64af9501c427a1bec0fa739",
+      "NW.png": "35d91cb83bdd4eb0c599c3f2a1d71b8a88831407672e76f117d8baf338cf76d5",
+      "mesh.npz": "0628f6ea3ad7cef108d4afa1cfc879367ce775d4eea4c4a00d748e32ae5712ff",
+      "S.png": "960d072bd36b7f3948e1d2c5e11fba4f052d510de8b583c4e36d0b5152aae5c9",
+      "NE.png": "cc8d3532d998dfbdc7e5647223c5334d92c6b3fea332c9084f38faabb0bfbd08",
+      "W.png": "a2af878e5b37c3da4729c4f485f894d3e386e414d140eb997fa22f9a6d4f1765",
+      "N.png": "1c76b0a46e24fd9ff6f21e834171270f057bfbad19b00e23de796266ac7905bc",
+      "E.png": "204ea3f7e8c1d3001c27ae8f04482a6a4c79c8d1ed1fa0c976560c40e6d09c70"
+    }
+  },
+  {
+    "id": "roro-g3-112-v1",
+    "generation": 3,
+    "length_px": 112,
+    "status": "trial \u2014 approval pending",
+    "description": "Single-direction ro-ro: conventional bow, full loading transom",
+    "deck_profile": "loading-stern",
+    "auto_eligible": true,
+    "families": [
+      "roro"
+    ],
+    "sha256": {
+      "SE.png": "a05556ae9029c205adbc431dba121d10a114d8907902f3b2794dadd243ae658f",
+      "headings.json": "457f8c4b9046327636b91af00dd085ac37bfe0b093e23e07ca5a23425f1f9bc9",
+      "spec.json": "24a22b299ba95a9d3f806d3cc9d064770d1285526e6f13c1bbca0fb815f483b2",
+      "SW.png": "9124bba149a69aa4c41942bcbb679b7e092d10bc4bebf2b28c5f15898eea1727",
+      "NW.png": "9372ce462756e7d7a97ba223523bdf553817d5d52dd51cf49ed2c9138444aefe",
+      "mesh.npz": "cd90ceb0fa55e54dae457f9eda716390819906db62520736fc5495e5da609e41",
+      "S.png": "2a1b0c890b1cb78a88f57ac3854c1d232f580ca93ad1056c437435e666ae275f",
+      "NE.png": "b3c1b14904b119a409b134bde91209aac0d6a0fa53b6aa210bf2e5e8b3a9d0aa",
+      "W.png": "6369bf042da6f297c01512a2b94cdf87de9c4f01f8239e7e119cb674ef930892",
+      "N.png": "b4a653c7ad7bf7b118215f64ebdbcac7df9cf3d60cfc4dc4e506b29faf728fc4",
+      "E.png": "cece0893f2e2fa653ac60ca615250187e8303b012d309d2d19e7a44d9991d746"
+    }
+  },
+  {
+    "id": "roro-g3-128-v1",
+    "generation": 3,
+    "length_px": 128,
+    "status": "trial \u2014 approval pending",
+    "description": "Single-direction ro-ro: conventional bow, full loading transom",
+    "deck_profile": "loading-stern",
+    "auto_eligible": true,
+    "families": [
+      "roro"
+    ],
+    "sha256": {
+      "SE.png": "f33c8b2eedcdeecc17420e6a86eaf57aa0ece6fbf1a4f2e5aaad4b76160cf973",
+      "headings.json": "5a14a576bf84950c9a8e692b3e9a967861cf0a148e5c4fb664076e6dc87057fa",
+      "spec.json": "03604211c03f559239297ed751937aa2857ecef647fa4d4cd12e6ddc18beb9a8",
+      "SW.png": "180edf12ac83545fbfde36450f3ef96772e29780281abf158aa68cdf7a9ac7dd",
+      "NW.png": "3abca364684bfae409533e6070aa39a78391b4c1120de732ead2fa62447ea585",
+      "mesh.npz": "be04d43c9210652689ff90895888c71c8b47e17732e0a34ca753294d71d576bb",
+      "S.png": "6db1c058ee04c7c7d4add39b416fb72613ae8f0c6b86678f2d9f6f9e5ba944b9",
+      "NE.png": "25877c116ab7c174f6979748b01206e2764f10ccbf8261f36bc74ecbec00c502",
+      "W.png": "5f8c453bb603754a543c9cc31975791151e3346a7cc5e7d6cfaae197f18d08c0",
+      "N.png": "97365731ac584e23aa930268ed0d52f068dbc7b97cb0c3355a0f027fd0d81390",
+      "E.png": "a5c0d3d05f69c995396537aa9480bf3a81a6b02ce617b593636258b4b3bb2afd"
+    }
+  },
+  {
+    "id": "bidi-g3-44-v1",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Bi-directional ro-ro: symmetrical wide landing ends",
+    "deck_profile": "double-ended",
+    "auto_eligible": true,
+    "families": [
+      "bidi"
+    ],
+    "sha256": {
+      "SE.png": "9737ed9c9d99a842724eabf775241b32005d3ce25844b1f3b8e1b0e60971803a",
+      "headings.json": "2b06e02a5eeba6cf7f902ae0e78d119bddaa2d4d3e9bf8532419c306225bb9cb",
+      "spec.json": "5c8fc5663f6eed3f6ca59f9539f89c0202555c3c3eb8490e057ec39441a54a96",
+      "SW.png": "2a33ed20280f52fcf4db773269402d0fb84cdf73962a01c25a3b4e954eb52f51",
+      "NW.png": "9737ed9c9d99a842724eabf775241b32005d3ce25844b1f3b8e1b0e60971803a",
+      "mesh.npz": "96529363d70c55fa96e072081bd699e7139efc245efedb4a9b9b28a5f8bb6db9",
+      "S.png": "67f72514b6452dac1bbbd2284b3a8c71a509475ef70ca167ec7cc8eb7d4f102d",
+      "NE.png": "2a33ed20280f52fcf4db773269402d0fb84cdf73962a01c25a3b4e954eb52f51",
+      "W.png": "883f428e02a0a9823a8311c7e8b60141477b193ab9bd8af91dee01ac49ce7625",
+      "N.png": "67f72514b6452dac1bbbd2284b3a8c71a509475ef70ca167ec7cc8eb7d4f102d",
+      "E.png": "883f428e02a0a9823a8311c7e8b60141477b193ab9bd8af91dee01ac49ce7625"
+    }
+  },
+  {
+    "id": "bidi-g3-64-v1",
+    "generation": 3,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Bi-directional ro-ro: symmetrical wide landing ends",
+    "deck_profile": "double-ended",
+    "auto_eligible": true,
+    "families": [
+      "bidi"
+    ],
+    "sha256": {
+      "SE.png": "c810a3a9b02de6380bd9e5ca6d6cd230ce363d89ff6b1c3905f0e11d54173595",
+      "headings.json": "0ba5d6809679091711a45e209d09098e4cee93131d34d56bf9e70080a7fe73f8",
+      "spec.json": "b4ad43df6e24812dd9a04aab697fd8b539557f81f26dceab9d8bc54ff58eaa2b",
+      "SW.png": "4f0bd931706c630539f030a9327bd9fdee7e04ab2aa2e932bdf374d33d5a616e",
+      "NW.png": "c810a3a9b02de6380bd9e5ca6d6cd230ce363d89ff6b1c3905f0e11d54173595",
+      "mesh.npz": "1bde22da7867a2524ed8c4ca16377ea795db113e77f8721ab85512284c1a6d67",
+      "S.png": "94a2887956cd4c1e8a4dc767b4ee1727df37d1a37dd4ff3e870f2d612775fefa",
+      "NE.png": "4f0bd931706c630539f030a9327bd9fdee7e04ab2aa2e932bdf374d33d5a616e",
+      "W.png": "aa64f39968b248b6cb82cf86bcc14928275231be0b1248a2e7d467081f246e27",
+      "N.png": "94a2887956cd4c1e8a4dc767b4ee1727df37d1a37dd4ff3e870f2d612775fefa",
+      "E.png": "aa64f39968b248b6cb82cf86bcc14928275231be0b1248a2e7d467081f246e27"
+    }
+  },
+  {
+    "id": "bidi-g3-80-v1",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Bi-directional ro-ro: symmetrical wide landing ends",
+    "deck_profile": "double-ended",
+    "auto_eligible": true,
+    "families": [
+      "bidi"
+    ],
+    "sha256": {
+      "SE.png": "5c760f9059c23053af6f8960d355de68fb27cda6011ffa036e20a70db0046fb7",
+      "headings.json": "c974cea9cfbaa94754e88692c945310197ad211a1a4e41b344e353c711e557fe",
+      "spec.json": "c2e72bdf8eaf7afb68eb5b25d3fc311132d10ee3f9d3673ee15d558092888be0",
+      "SW.png": "3d5b7d4b356167ac20a2c0b38174683d2397635cbe5097fba6a25bec719f2302",
+      "NW.png": "5c760f9059c23053af6f8960d355de68fb27cda6011ffa036e20a70db0046fb7",
+      "mesh.npz": "abdfcc4c6d3e5501da957ee79b05fe589c756a2715dfe2b4c496467f2fedc390",
+      "S.png": "8d727708515db8f2bcdf3a9a62f93d2895095271141b17b4ef476c4940a41b9a",
+      "NE.png": "8053228f2b5e567d00283721beea76c859e6274df7e0af1325bb776b42982847",
+      "W.png": "c2d4d58b6d816c1ee3dd005cb9062c00fa1e045aafcbca62384c5e1aa2fae6c7",
+      "N.png": "8d727708515db8f2bcdf3a9a62f93d2895095271141b17b4ef476c4940a41b9a",
+      "E.png": "c2d4d58b6d816c1ee3dd005cb9062c00fa1e045aafcbca62384c5e1aa2fae6c7"
+    }
+  },
+  {
+    "id": "bidi-g3-96-v1",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Bi-directional ro-ro: symmetrical wide landing ends",
+    "deck_profile": "double-ended",
+    "auto_eligible": true,
+    "families": [
+      "bidi"
+    ],
+    "sha256": {
+      "SE.png": "506ee024a73d2e918668b560454bc5759b0b6ea73311ea8239fb92cb99618e3c",
+      "headings.json": "df37ebb328eda7ec0a82a35a6cfc8e7535117413e4f803bad85df0aa0cf872e4",
+      "spec.json": "20174f8ebf34ada3735d720e44871448022d75d49a684248d2c58b0560e1c42f",
+      "SW.png": "b2cef03553c4f7e2dc62165317c4db77525e7dd2b805afe07bc922ff1d63dbf4",
+      "NW.png": "506ee024a73d2e918668b560454bc5759b0b6ea73311ea8239fb92cb99618e3c",
+      "mesh.npz": "06bcf8939c53b0f8e26426f223644cebcdb5c9428320177b698d3ebc58efe456",
+      "S.png": "3070e2701fd936c1a088d5c335c297c2329b520617f9a39604686882511b303e",
+      "NE.png": "b2cef03553c4f7e2dc62165317c4db77525e7dd2b805afe07bc922ff1d63dbf4",
+      "W.png": "dc415881e8662718790e84da34506d1624a19b086c04fa73fb897e89a53eb975",
+      "N.png": "3070e2701fd936c1a088d5c335c297c2329b520617f9a39604686882511b303e",
+      "E.png": "dc415881e8662718790e84da34506d1624a19b086c04fa73fb897e89a53eb975"
+    }
+  },
+  {
+    "id": "bidi-g3-112-v1",
+    "generation": 3,
+    "length_px": 112,
+    "status": "trial \u2014 approval pending",
+    "description": "Bi-directional ro-ro: symmetrical wide landing ends",
+    "deck_profile": "double-ended",
+    "auto_eligible": true,
+    "families": [
+      "bidi"
+    ],
+    "sha256": {
+      "SE.png": "c6b02c51fac7c015156154dc135f029f92cc104118ccb8db0d013a27ea3f2dc7",
+      "headings.json": "a21a4d5554107b3ec86ce33f22dbffae7b0380b239c53030604b99078414be54",
+      "spec.json": "3bed31c0f3b5f37cdf7786e9cd545744d595372a4141540fdfe220c57ecb3c19",
+      "SW.png": "4f488992606b9443122baea84222386e7cddec3a36bcd3e5c08cdae9faee9a13",
+      "NW.png": "c6b02c51fac7c015156154dc135f029f92cc104118ccb8db0d013a27ea3f2dc7",
+      "mesh.npz": "f01b7974a4016df1c318b051b9efa396306be2052634bc50c84278c7d183466f",
+      "S.png": "a917d991532dfa4be8276bba73e282bc960bf4b618b2fb821dfe9f2c2b8374d7",
+      "NE.png": "4f488992606b9443122baea84222386e7cddec3a36bcd3e5c08cdae9faee9a13",
+      "W.png": "17aa37f7fc7a03a79f2efaf14fe813e09ade6eb35be0072d58d27d26c14b0c63",
+      "N.png": "a917d991532dfa4be8276bba73e282bc960bf4b618b2fb821dfe9f2c2b8374d7",
+      "E.png": "17aa37f7fc7a03a79f2efaf14fe813e09ade6eb35be0072d58d27d26c14b0c63"
+    }
+  },
+  {
+    "id": "bidi-g3-128-v1",
+    "generation": 3,
+    "length_px": 128,
+    "status": "trial \u2014 approval pending",
+    "description": "Bi-directional ro-ro: symmetrical wide landing ends",
+    "deck_profile": "double-ended",
+    "auto_eligible": true,
+    "families": [
+      "bidi"
+    ],
+    "sha256": {
+      "SE.png": "8fc67f2c23f1a9c0d861a8532e50ebb7b56deb051a5a4b264654a8cbffe2596d",
+      "headings.json": "a6e189e5f3a145f0b376cc264a8dad16f6d658a5740820f4124389f9890703ad",
+      "spec.json": "70bc4247c5c30f14e5b3570ba0eaa4995964998f34d4dbc0dd0bbfbf15f222fe",
+      "SW.png": "1b29655ee8698aae69ec461dccaf77743be69a72db08d2ae4547818b21ff3224",
+      "NW.png": "8fc67f2c23f1a9c0d861a8532e50ebb7b56deb051a5a4b264654a8cbffe2596d",
+      "mesh.npz": "5508251500230644568b3f14c61a7dd0c341a162a0b6434eca95becac56aa0e1",
+      "S.png": "cbdbfb3cc8873e5582e0bb207d402ddac82abc00b4a57cf76291039acc2d5128",
+      "NE.png": "1b29655ee8698aae69ec461dccaf77743be69a72db08d2ae4547818b21ff3224",
+      "W.png": "ce80a7747a4979fbdcf24da1f622393558cd0c60260e086b6812977042ab3eb2",
+      "N.png": "cbdbfb3cc8873e5582e0bb207d402ddac82abc00b4a57cf76291039acc2d5128",
+      "E.png": "ce80a7747a4979fbdcf24da1f622393558cd0c60260e086b6812977042ab3eb2"
+    }
+  },
+  {
+    "id": "barge-g2-44-v1",
+    "generation": 2,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Early rounded-ended motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "80893beebfe446ad611c6e768ae794e5271ee89ac45d83679c797e2064294eea",
+      "headings.json": "3db3782981972f6afc5f9d2f0bee0e2df40f1017d96a254fca76af96114703a6",
+      "spec.json": "dc01f5ee12d51cd05beb8ff0fe8cbff620351dbf6796810c5ff967125185ac71",
+      "SW.png": "f0e87352d2c187a7c53bee758425aaf08d463c6dccf2730f3dbd79e95c8b91ef",
+      "NW.png": "8ce5dc86f19536158e097824031eda3f387cba80beed04d94868f2caa8cceb81",
+      "mesh.npz": "c1184ef6c67ebeccd71a2963da0ec2ea4473807cb71f51facc22e621ca6d2b3e",
+      "S.png": "cf549617185e8c6f300ea4c3fd783ed8dadc8fa1bae21fd23773e71c5a190ac3",
+      "NE.png": "c1a7a1dfcb04bd2e929203e08418329197893e4b64da01d5fa6c46c65f202d82",
+      "W.png": "10d3ec007d62d9b1d7f96af807cda35025dbe3c8fe3075fa85634f862ae11e36",
+      "N.png": "cb67a2554ef9956cef1e6042926c881b62e1786d09a85e0bba9ac7712fe13fb7",
+      "E.png": "4205f66ce1ae99a4c52444f22c357fee6cc84ac28c8b0bd6bd3a8142962cc6eb"
+    }
+  },
+  {
+    "id": "barge-g2-64-v1",
+    "generation": 2,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Early rounded-ended motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "a4bd8b6f0040e80939b8bbbbe1ca53a31c68eca05dae7f09e08a044189fb5413",
+      "headings.json": "efa497365d77edbbd731eed5f71ae1aadb62f26bdf638288f645cfe5415777d9",
+      "spec.json": "5a8a41267f8f050b7e5f9c12598bff6210ac47dc37608038bd0372075a207cb2",
+      "SW.png": "e495b7acf4bd7ff2b06b812cc278e7b09b2a9d76f5e57c6173c44d4a8612cf57",
+      "NW.png": "731c2aa2cae7e823067d069fa5e9594a261ac270b58e36610989977da51fccde",
+      "mesh.npz": "fb13af80ab7c144d8e6ce683071c02b024192c44354afd1e95206517e4c9e000",
+      "S.png": "38ffe762ebf858a0ff8a59438d5bd15a6d0148b716dfb3f08eda1a7fe0f032ba",
+      "NE.png": "aa0de9e56c3fe57f218fd8c84027f825f94a10dfe3ae5cb4de3fa8725b748705",
+      "W.png": "d21f260416333a2713a6697a47051b0fa475e344b0c17526335d7e2d0bce7f88",
+      "N.png": "df316ebd5bb7471697852dfa67cc67be5288d1aa799ee8ab52e50d73843ae32e",
+      "E.png": "a98ce3a1c9b0fb5b635816be66e2eff13d2196878d531197ec354500960f9662"
+    }
+  },
+  {
+    "id": "barge-g2-80-v1",
+    "generation": 2,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Early rounded-ended motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "e38524b4032eb105b9cb68851d6bcaf77ad33ae407aab7fa68aeddcb76605c96",
+      "headings.json": "d636f2df80996d9987e4bc3b0ad2bcb18d9d72e63354e09f71abfd6fd8c6cf52",
+      "spec.json": "57b36e8da0a6ef34e54fdfdb5d6eea0a89d26fff8d6f35343ba785b9afbba434",
+      "SW.png": "1e8be7120ed752eb4ec5609891aca993e85a8b12350764d25c6866bdad8b34c5",
+      "NW.png": "d87256a955315f4d2a2127f3087b7cdf558f2a6fc9d8411e4af72c2eb7725d58",
+      "mesh.npz": "4639aa3d064fd39a1d7f00f0e7f710494307045ac3d42fd28bd03f0f764f6130",
+      "S.png": "fbedd4e2ead0e9c603697c01ba106e5c5adb220a1b396d6b323e32c612f3d88a",
+      "NE.png": "2a847e3bb35e26e2c5b78b00a62e782669facdeda97d4ea378f6e94b730a0205",
+      "W.png": "f42e2bec03d060580d2743ae1b00a996e483dd289de398ed16e49ed079a3fbf9",
+      "N.png": "8d34eb97466e8231d5d9589e727881c9c8123cf8e5c6ae2a1f932b1452baa70f",
+      "E.png": "2bfc553d720ff5a685c0da522d0dd0ddf5b883dd53497dc9be95e1fd69608448"
+    }
+  },
+  {
+    "id": "barge-g2-96-v1",
+    "generation": 2,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Early rounded-ended motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "0dacb7487014d1c5630ccf731fedd511bd98006d5e9cd3f031e79371cfe5b4d8",
+      "headings.json": "293ba50b737444af69c92d94bce9e20bcf65b77b8536d15916346e68e17b8583",
+      "spec.json": "df6bb1500b30c235e75f62d2eb080ebf574994570fa5328690579a840acd9ee5",
+      "SW.png": "40f32a1db50330fd314cf7a7faa90592908b03905aadd98a452e411fec3c24c6",
+      "NW.png": "30ba7aaeae04249ff0386e2f7bf2e6e585259f020d0adaf6daf59483d5a61f62",
+      "mesh.npz": "34ce2a64dd64b58082004e8ef121088251fca4def7a4adabd51f4885fd7a0aaf",
+      "S.png": "361287511e790c41f2596af60f7ec6f2c0291b512775b4fa1b36d1a4541b2a20",
+      "NE.png": "7f211e476a8cf444ca156e4894b670ee29d4663c41be5fbb3afb2da9e3fedda4",
+      "W.png": "75e076ed760e8606290735fbfc1a62b6ea08d3b45b81d565bd2e2da377979878",
+      "N.png": "7697b7cd5fec8ba7228dce67a9c747aa336906b15ed5615739762f72889cffd1",
+      "E.png": "919fbe5099c21871829dbe9d8a5c576ed60014ad53838edad25bb2fceb4e328e"
+    }
+  },
+  {
+    "id": "barge-g2-112-v1",
+    "generation": 2,
+    "length_px": 112,
+    "status": "trial \u2014 approval pending",
+    "description": "Early rounded-ended motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "b62f8850839fa2e1cfab36c44bb4b2c4c12118e78b0e55a235e391551c61c4a8",
+      "headings.json": "da6b637e9fa9e7ee626fa5d69e17f06d24d21f08e3c0e5eebe9d3abac7b1dc7a",
+      "spec.json": "fd4ec2bc82afa40bcc9f84158afd85938b5e05387ab04b8b12944068234ffab7",
+      "SW.png": "9f5fe20ac0d828c9281d982d0166a6962f490235fa82b86db56ba502f645a015",
+      "NW.png": "b1d0c7f7b1dde5187844886667e85d696615452e53ec84dcad40acfffdb2aec1",
+      "mesh.npz": "3fe7cf476bbe11cfe80a9698ac3993fe213da7dd249281165038d5a1442b7523",
+      "S.png": "87782ba4b4f43c09028ccc097b5675b61da0ad38ba7f501c6bf2d436d465fda8",
+      "NE.png": "48c0e5bfdb25130eba961e296f03a6a39185cac1061ba711d0baca608a1340ea",
+      "W.png": "1ea95a3ec45a7d6299b63e61a7107224777b8826f81954e56d9e77509b09e7e6",
+      "N.png": "ffd6e94366b81f171a849183aaf80695b8e930d8839a1f79a5efb67eaafe179e",
+      "E.png": "fe54dade504c51cde353f3f60db032727b1f5ca7518704fa3ce949d0b9517fcf"
+    }
+  },
+  {
+    "id": "barge-g2-128-v1",
+    "generation": 2,
+    "length_px": 128,
+    "status": "trial \u2014 approval pending",
+    "description": "Early rounded-ended motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "e5a510ca9a0f677556f8086978c38a5d4e9566e8b48b8c484fb3d3d1658dd2b8",
+      "headings.json": "c79719cb6a2cef0794b3829610344f3d3045f9d505997257c6d1d79202823dfb",
+      "spec.json": "0bf01eeeb5050dea5cdfa4b525cc61e46e5ca0bb12592798416f6ac79c630c06",
+      "SW.png": "44a0973d21fa7ec9260849d58a3d14eadbc4fcae74613e9bdf1a4185794a3976",
+      "NW.png": "659da7a800032cadbcd14f62d002aaf7152ee3fd926021819bdc65f5c46bfdfa",
+      "mesh.npz": "2f03e3c6fad16a52c1de386d7afc741989bc4bdffb78b9f52f56d2e9d48fafdf",
+      "S.png": "a48f20f15e05e86d9d43949f6441f338a96667f63b89b0b112435f2bba2b3919",
+      "NE.png": "fb42f9b73a643846f6fcfe98eac88440af60b865d3217ccaddf068e34eca3f19",
+      "W.png": "6073f4a51dc5b6d413394011d77d91b952acb31f2df138c2e46ed94cb6c4cff6",
+      "N.png": "025e7359a358b3b213e8a7b0053309d5de2b759291f5663c6a3fe12372eece9a",
+      "E.png": "07da77fe448e0285820434e5cdf33a87fe050fbbf86b9146fc334079bd34cafa"
+    }
+  },
+  {
+    "id": "barge-g3-44-v1",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Motor barge: parallel body and full stern",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "c1114ee4b8a1c1221bba5877f43a32b08b4f53b67d1978bedb38e28148ccf4ff",
+      "headings.json": "7006dbaf2333447edd1b90e6f8f8b9221d78390736f0a4dc092daceefd641e71",
+      "spec.json": "fdd4c8502cad63c9d7e4f2b0b6071aaa5895f367f65c638fcb28fa8900547027",
+      "SW.png": "85da136d0e42e124f8a02b266bb4dcd9956b1a66a45083b2719bfc325d72824e",
+      "NW.png": "ee1192c92038cd75e9308e1a5919d0c762c93a8a776a72290bae5f36a5130646",
+      "mesh.npz": "5232100fac500f6ae7eb96260c6d5fe89b087c46dc57ddfc5faa2de3d3c96e3d",
+      "S.png": "8307d666e39dcee195575dc15f05bd763487b5e6ef9d32034eb7e8e063bfc076",
+      "NE.png": "9fe370116a3ddee52a2d555d1389846fff1b15b252c5a3220a5801a04cabee67",
+      "W.png": "e06c049573b4e7eef071389fe9447c1676e50c5965ae6e9cb4df276085627765",
+      "N.png": "f01fba1a8319bbdf0356ecb4b272a991dcedc887237d763bcc827590495ea626",
+      "E.png": "0b98f57e48e97c7d68e20d6ab3c96b68fb220c2f33d7dbbfc777e68a1eed3f6a"
+    }
+  },
+  {
+    "id": "barge-g3-64-v1",
+    "generation": 3,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Motor barge: parallel body and full stern",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "0bf640ca6dc2913f379033f72739910c69fe0be71740bb09bf6ff983668d70c2",
+      "headings.json": "a341df1098446a6d33cd5c4d7da2fcde2ad06abd222c41e15716373d0c00f8ca",
+      "spec.json": "aaec216a09f2f0580ec85efba5792e0876d063305b80b5532862c5867b21ff94",
+      "SW.png": "3c98c2a3567d029b50e5b4d36e77dc07fd306094b7a7d84b28f85a95a7ef61fd",
+      "NW.png": "dec91bb51027516efb3d1967fa3b22bfe37e0816bfdfb19dfb6fac7d9b5c7aa0",
+      "mesh.npz": "00eafb93e9d7db031e8427726b92440362e62d3d5eee3d2e89611257a86372ea",
+      "S.png": "393f588420f1ac67c53a7315b1603177853224318fe9e0e5597c51b6ee5eb717",
+      "NE.png": "3635ceb601dd0c0cc5119150b7871f4e71d634700b9286ba048f1f4b6272bbd2",
+      "W.png": "b6bd553da7f20815cf807410ab509e11bcf2b66c78617b76d0816370bb1e0c0a",
+      "N.png": "9baf278e8c5c21fcefeec4a0a7cba972f713e86f0215712a20946da748ba1448",
+      "E.png": "6fc762dc007be4859e772e2281bb337df747b92ad653cbd9afac5c61fb20a27f"
+    }
+  },
+  {
+    "id": "barge-g3-80-v1",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Motor barge: parallel body and full stern",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "e1e3ac58700b0faac6f5d7a4e93591995deaab97460062579627debfb053fbee",
+      "headings.json": "60f7c82f4d53104a4ea0bafc58cc9356897ad3b5721284d772241b554b112281",
+      "spec.json": "64048831aefc542c999965e79a50b67c07008f4ea5a7632914c22c1d6e9c4fdd",
+      "SW.png": "bc09b942ccf533eba1232cd9fd220200726f693f69048b3a2e3e749a5bb28f39",
+      "NW.png": "8226a6a35dc89a106f310cb9efc818dd464bb0378fc20d325652b758efa8c548",
+      "mesh.npz": "e8fba99ac1cffb7396e90201fbed6817f1ca240b30b14bcfbea477b20b685bc5",
+      "S.png": "de3efb5a8fedaa56103a403a320cbf24d5781b4913d7f6a07139cf24a2ae4f67",
+      "NE.png": "25bf63d9d26583d60cd50737862aec007f62fc75946711c88b4073e900d0a9c4",
+      "W.png": "a299610dc956c92ea37ca16438451339e8879c72cfbbf8728feceedd5829f07a",
+      "N.png": "8574d4b29dc7825187e596f360d3d49e8f872b0dfbb12ac7e96a9c9560a63a3b",
+      "E.png": "a5a499ed1b93fe72f90ddbbe91c8583d408559c25b264ee80ba3ce6c22045c7e"
+    }
+  },
+  {
+    "id": "barge-g3-96-v1",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Motor barge: parallel body and full stern",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "03b91ab81c567cdc4917e59329f0f3043e88b5f53179ab39cec3d3cd7099b4b2",
+      "headings.json": "ba7a95d218e00ebb73d801e09c0a77d5b53c323ab6419d62ab4cf0f24be734df",
+      "spec.json": "e7eb9166ba3fde2a38257d3258baa4209487a338b8647735be9a41698d8f47ff",
+      "SW.png": "7b672a4c3a6e7d830ed17dabc6d93cd4db50d070622774f52f6a52cb9303970c",
+      "NW.png": "33a76531077efdc2bc59fe5efb4ed97b5f3d8de532d3532676e9cd274bed0353",
+      "mesh.npz": "43d6a6a81703faf04f935a760f42787ab4ca30fb40df00e831ba97e388e71dd7",
+      "S.png": "525e95f2a87695bb723eb64830a0a830c623d5032dee196e9b2e266f5be4acdd",
+      "NE.png": "06d388cd57b8d57db6e7ec615de8c099c471643d625681c6963af171de98c359",
+      "W.png": "545c443cf046e01c8765654a798d5a98a2cef8871f4266c40b010a5b4bc0d61c",
+      "N.png": "c82190db34edcc25d14cc6b3d4c2ecd250bfb2a5b1846c226e0c707c3be15404",
+      "E.png": "4b8d9e14ac85b62122f4259ca9b32a53b322b38e8210b0d11d9d4bdf86d3a9f1"
+    }
+  },
+  {
+    "id": "barge-g3-112-v1",
+    "generation": 3,
+    "length_px": 112,
+    "status": "trial \u2014 approval pending",
+    "description": "Motor barge: parallel body and full stern",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "2e111542464aaad1542aca4497cecb1e29894acf699ded89d4e6e41e239662e7",
+      "headings.json": "c4aa803af10390f9709dee55300196b8e0647797b367dfc8466eba0446014ae7",
+      "spec.json": "e3c3027d27af1fb974fe4f28561546cdf76c8ee8c30d81795ce84758291e8c3c",
+      "SW.png": "05700f12cb8af15ce3add625528306515be127e6f174b89a8585c082a8b57310",
+      "NW.png": "a1405b3b4b535ebccf5ccdd8cbb3f428fbf11f2eedb4f786b04a73a6162d848a",
+      "mesh.npz": "8e32166a29ae0c407080d0ce079a3d03ab37e6c01d03423eac147d0e134175c1",
+      "S.png": "8e08e6b372815e4df18d0c2c436755c1c4563ec72a3f333b0d584f9c1bc8ba8a",
+      "NE.png": "a21c9efc0630f09a6d7203313bab37b02eca9eededaee52374d1447d5cc113d3",
+      "W.png": "d31140155fd0589c5bde88ead44036936a590582e0580581a772f3c4b5b0ab03",
+      "N.png": "abff337df5cd583ed7241452ab2f2765bce1145d79d4cd2ff8e5efaf6f86c295",
+      "E.png": "6165437d5b9b39b5f2b6322a536d9c3dfa5145b70de06c34d62ee7c2cb715441"
+    }
+  },
+  {
+    "id": "barge-g3-128-v1",
+    "generation": 3,
+    "length_px": 128,
+    "status": "trial \u2014 approval pending",
+    "description": "Motor barge: parallel body and full stern",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "54ae3108c692c66c500cd9b79db42c723d472401d251dce528fbb6709a84b93e",
+      "headings.json": "e4fb41fe76a4e423fcd8bd427f09700981a55ace70e8d852914bb0d3c8ddc7f8",
+      "spec.json": "5d319fcf0f7f64f3ce3719615186059ca6f26206492801d3d50747823f662508",
+      "SW.png": "3b34091c7fe691f95c0ed6d5ddfcd9b08ed4f02ddab6c1d59c186eaa995df5db",
+      "NW.png": "3bc08716bd09cda259bbfb0c23edf41fb5d41f2fc2b62b98434fe1892ef239bb",
+      "mesh.npz": "642c3dd201a63d9391da93d68e99900d745ad2e5d2d9680ad922cd5a97fd2f3b",
+      "S.png": "5f7aa07b1707434b353e0eb8d13bb4e3631ed458c1076926a678268499bd4fcc",
+      "NE.png": "9d01bea69e2bae993de92909c47a69173599a571f3b23810de263dae67ceb3ac",
+      "W.png": "5b79d41f60a6dfaf75915c4108a920147da2aa6c301b279bc792602201406098",
+      "N.png": "12e3ff6b7ca053b9d04e7b0392ca68dd828c2eb9f0e9e1a9bef81cbe28970ed4",
+      "E.png": "4f6c07b1eafcc151a9ab0fc091a173c0bae72ad408f8d2a2faa1eef34e9ef73f"
+    }
+  },
+  {
+    "id": "trawler-g2-44-v1",
+    "generation": 2,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Squat steam fishing hull",
+    "deck_profile": "trawler",
+    "auto_eligible": false,
+    "families": [
+      "trawler"
+    ],
+    "sha256": {
+      "SE.png": "b29517ee62fadc132d1302bd9f821832cd8916614c4d2e8965ca535e0ad11767",
+      "headings.json": "1c0fbc6915415a01c45e47635a139ad39b681dcefe481debaad36e3a09661b63",
+      "spec.json": "ec0c2fad7f8fc44de5acb806d7be2ff89e7e171a9732e039e947c8055ad8ebc1",
+      "SW.png": "273cadf89844f67c41ac9fa256eb333f3e98221ee35a2e6cd9309b90ef346451",
+      "NW.png": "3e3babe6b6b926ea423c3a1fdcb969af11e990713c12e6e28642f0d6a20212f4",
+      "mesh.npz": "a1e982f7971a61b3007e8974bd6a0b9a3b97ed11efd758c3a37c64c7d02f1c51",
+      "S.png": "0041c111b6b4577eae4e0c35fe70be7080aabc713daeb3666ed328dc1eb94470",
+      "NE.png": "0a2103abfa4a2b8014ecb41eb0a2ee1258b53ce0f7b82ccb475ee9db01bce632",
+      "W.png": "75f0a5bd1466374fb3c79ee3b1b30479b49524f3a766920e0b06705705199f63",
+      "N.png": "7c8b50462c04336688d331d0d498a1c436fe763a10c77ef4ea81203f47f5f600",
+      "E.png": "b79b3831680ad5f136d4a7d08a718e7916a80a907fc3682c0a098055c051daec"
+    }
+  },
+  {
+    "id": "trawler-g2-64-v1",
+    "generation": 2,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Squat steam fishing hull",
+    "deck_profile": "trawler",
+    "auto_eligible": false,
+    "families": [
+      "trawler"
+    ],
+    "sha256": {
+      "SE.png": "849f2f5c7acaf73748b031e088bc87a7af5174d0911eeb15ed8b83a05c410639",
+      "headings.json": "eee3a9a64b5fb27569801a72b6614d9078d13751ff13ae93aeba0e986a988f1f",
+      "spec.json": "b7c51994ab8a19c725db9d7cac1d9c0f5bb4349c7ce52460163571f2518ae065",
+      "SW.png": "f2b5e0c402e9a468bcd02b3e6953899070be3569d3f7ace0eccefc80b56a9c4e",
+      "NW.png": "fbfef093182ebd7e9423919cf80508f5596c5604c80c28c9d1d53f4baa2a3523",
+      "mesh.npz": "b4d21d63c31a51e2f970f2edba7a20497266aeaf2495dabe7c429b33ab9e8f73",
+      "S.png": "919dedf248a82154363ee4d8440e745fadcc690ebf91fd219a18e51fb7d0e57f",
+      "NE.png": "1208d5e1f579cfe212b88c1214a10fbb170a6443e901b731872e0da4e910f9d8",
+      "W.png": "2e423dbd6d1bb45a75c8324411c02915f471cfb93eab369d015056b383bbaef0",
+      "N.png": "4d20a16b3c4936a3d735e32f7894e58244f3c9a7797a43eddbcad75faf77cbc9",
+      "E.png": "f76e51ddf8a443bfea2c28e547ac6c7c1920acdb2a2a1dec5b50bde15857c269"
+    }
+  },
+  {
+    "id": "trawler-g2-80-v1",
+    "generation": 2,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Squat steam fishing hull",
+    "deck_profile": "trawler",
+    "auto_eligible": false,
+    "families": [
+      "trawler"
+    ],
+    "sha256": {
+      "SE.png": "9a08f557ab6295ee2c41e64003bc89e5caa0d4e948c987415ee9cc576ab03a55",
+      "headings.json": "a4e9c4ad246f24e156bdb5a8f6357fd7fd5d8b1c270f0401189a58932f83cb8d",
+      "spec.json": "5a5115f26dbf6256dad713c1f968c1949b6402c215c5f7e034201d42a2e830d8",
+      "SW.png": "a3f07b63140e095095c8ca381156b6ba051b9687d2afe5e45640227459646ead",
+      "NW.png": "94088f78af1bba636553dad187ad14fb2d94e72c7bbaa8ff3ffbe7ffa794b831",
+      "mesh.npz": "29fafe0b5dc18391d4d786180955fb17a2a3ed9498dd4baeefaa09721f4b0a1f",
+      "S.png": "299210d138e4211ac9dba8d4c4685733ac4f75f214ceb293d85ed67726ac65d4",
+      "NE.png": "c352dfdd8d719d3b4bc38cfcf7ee95e456cd9754b4ea9b6f1d6c27948ed70ed7",
+      "W.png": "c1b7be4b56109e5d875f150b37558ea7f61a84fa5c70854e537fe10a7fba1ef6",
+      "N.png": "ad3462e20fa48ee9361b41c21ea98d0f3a929eaf17e685bb83c23d15b45868fc",
+      "E.png": "b6995d74a5d3d5aa279c2006b8e5ffd921097229e95e248199ad2cdb6ff1cf43"
+    }
+  },
+  {
+    "id": "trawler-g2-96-v1",
+    "generation": 2,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Squat steam fishing hull",
+    "deck_profile": "trawler",
+    "auto_eligible": false,
+    "families": [
+      "trawler"
+    ],
+    "sha256": {
+      "SE.png": "67f8f92cd9622d7bfe1036990d394deb21265fd150efbc359cc1aa25f94cfcc1",
+      "headings.json": "59296cb271fddf25bff87ef55c48601690b0ec058edce76e38e775e1d9e70e9b",
+      "spec.json": "846fcff71a7f1fd9e82b12cb8596d8a971508d4da79ec1484d8456593ecf43b5",
+      "SW.png": "8301f74c17e4933c81e592e76bb93f13739079e4ecd37832c3c7450330157f58",
+      "NW.png": "79a77ddc12f6f5e9834b29dab9917cd0f48840c11d8c0902add52e2f3279d484",
+      "mesh.npz": "4afc17c1e5b7e549e9b55d60ffb5704ceb8f644a9c76e2a33d0d6a2ffc6073b8",
+      "S.png": "cd06cded9d69c6b3844f622cffe80583241ba3ab174890b5faebee355aff171b",
+      "NE.png": "e1913383246dffcdd5928b916ec1cd42a4a0de5b682e369618d0ba11be4a55f0",
+      "W.png": "8640fe96a6974843f44c48e93ad0ce4cbd288516ee2c441b62faa8f58142f777",
+      "N.png": "5ad18b8cd36df16c98915caa33eaf7a8eea542283ab6e0875f58a172d1fa95df",
+      "E.png": "9374af02f202848c1af481d78345d8c6d17a8fbea43eccc1ba762a32dfc986ef"
+    }
+  },
+  {
+    "id": "trawler-g3-44-v1",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Squat motor fishing hull",
+    "deck_profile": "trawler",
+    "auto_eligible": false,
+    "families": [
+      "trawler"
+    ],
+    "sha256": {
+      "SE.png": "13ba63618adba506dcc6cb8f0343ba633f4df36ba8911e3f5e228465e5f3da36",
+      "headings.json": "615445884502bd34c9f12479ea9d8182616846683950f3fe7d7d4df485f6ffdf",
+      "spec.json": "dffe55c2e0979d6ffdc123339171cfd0ddef8fca4ad361e238d91b212960d40a",
+      "SW.png": "d28013003f95ed4f501dc129ad76626b60b3fae458773b935598df47ddb3299f",
+      "NW.png": "b57bcb08fda9b900d93d706f407cffa1dd8e16c5d97256eca5fb0b9feccaa13a",
+      "mesh.npz": "5bfb76be6b73cfe5e6fed016c5176ce544c1f0b595a17162be9ad2cbea826e9f",
+      "S.png": "6a846de530c7d0cb4f9c9c66fae0ca5e6fdc2e681eca052326f3d79f11286149",
+      "NE.png": "455fab6332681dc196f32b0f38d1b52442f570cf6e4dc93f401f4edca2e4f1f0",
+      "W.png": "9f63fbc8284e410608b8861d9f7c22566bf80f27a4058fd321c6342179a56142",
+      "N.png": "5b3b827140b1ba21d8efa857d0bbfa55461ce14e004af2ff6b99e327cf2f21f3",
+      "E.png": "31c4939846523ace72012e4b2a8d987a7fb1b0ce0c7cdb182f12955d043834f1"
+    }
+  },
+  {
+    "id": "trawler-g3-64-v1",
+    "generation": 3,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Squat motor fishing hull",
+    "deck_profile": "trawler",
+    "auto_eligible": false,
+    "families": [
+      "trawler"
+    ],
+    "sha256": {
+      "SE.png": "39cadbce44d4b96cfd2b1784d8852978d5e8741146543811ff6d6781a7243e70",
+      "headings.json": "e59ffa941af173c5e01d3640452b3e1d432e4488c5fed8fbb3f18f9127fdda03",
+      "spec.json": "4bc0804809d41fd82da293e4bbbdf4ad289f8ed436c2a25a4a7c4c463e8868e6",
+      "SW.png": "7dc76c6ba5f2c2a3df23b57b4ad1ed8d86782c91894e89ed5b8187eeb32e31db",
+      "NW.png": "c733422a45d63ff94b0c2403962c7bd6548a4863d04921489dee1983f88ed9ea",
+      "mesh.npz": "4be38f567e3788b632a48a261c0130ab5ff6fb700fefb5a3cd987e8641de391d",
+      "S.png": "07b4bb6d30834d5690dfc2721630c6984974c9ab9dd142c2866222568932b835",
+      "NE.png": "805d04bf048411cfb73528fa375b36478cde3210b2794b78263909a1c1cb3133",
+      "W.png": "d8b9316f79cc408f344d54ae1f499091f0f33ac4360519741f6465a5f0692fe7",
+      "N.png": "2c63de9287f90d6fac7eb49d1dc975d926be548c1f1cb981747c9fa5b7004b77",
+      "E.png": "82c03439e7ebe25556786068fc0b3cd44aaa19b3a702b5d77bf03b3fc88c97d4"
+    }
+  },
+  {
+    "id": "trawler-g3-80-v1",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Squat motor fishing hull",
+    "deck_profile": "trawler",
+    "auto_eligible": false,
+    "families": [
+      "trawler"
+    ],
+    "sha256": {
+      "SE.png": "f777a26a201150b4168cbd2d47654ac846234f20c057dc6c02a3e79b9e708d5e",
+      "headings.json": "a67f90967e2e4b096e3deb6560bd173680913b74abc73d2ebbc9bad02ff28c0a",
+      "spec.json": "e13fde5ecd67581bcf56eba36c4069def0e4358ac2422716c1d695f4955a9f6e",
+      "SW.png": "52f057870a6d0b96370657f814bc80e017c74311029fe7c9c566b86df911ea14",
+      "NW.png": "b177502c4d6fe09ccc2a7e9933468157b851585511f4ea3a06db57ec5920380a",
+      "mesh.npz": "b10bc62c5023d012748bc9bc063e89f2a5f140887463702a79b552409aa3ea8c",
+      "S.png": "249fc5696c57b02f0294dd3f87b88078a1e7ab147fc29fe44f2e594e5eafc7d2",
+      "NE.png": "3b7c8945a8ca140b9635ca09488dbb10a90500be93e6ed864d1463d322afcb7e",
+      "W.png": "87b8d6ea15e2983953ecf159e3ceeef48797647be0ee586adf09293018e0cee7",
+      "N.png": "c125f24d4997ce46e5dc3a0babd7633b007dd80fba2d0155b5d7eb1e7154ef04",
+      "E.png": "bf4b39f769926960ddb0dd2e0afd5aee9ccaad59f5c384b8ff712a0b32916787"
+    }
+  },
+  {
+    "id": "trawler-g3-96-v1",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Squat motor fishing hull",
+    "deck_profile": "trawler",
+    "auto_eligible": false,
+    "families": [
+      "trawler"
+    ],
+    "sha256": {
+      "SE.png": "6d70956984024d37046a967df8d70ddb2343782e1b366ac06f1d3b5ee637ff60",
+      "headings.json": "73483d216e6df01b6a3c476f580ca7b96a6a5e9460d4ca9756b3bc8a83aaea09",
+      "spec.json": "101cb2b7b578f618a47c7d677c1d63df008b69edd0d9d102ccecddb2b09c97f3",
+      "SW.png": "a97e3cffb35eee8d7b1d46bf8cfcb25a19437fd808fc633b6d3d14a302b493b2",
+      "NW.png": "144cf36d3f08cb4a9ef4ad6c0f5008a5c83495337313541e93ffc94215bdf08f",
+      "mesh.npz": "852f3b802b7fe1733b75ebdbeda1239f36ea59c5325145449e922fbf13ea8c94",
+      "S.png": "31a81c77a52dac26388f273b887c95c0029ea5c7c0d26bd75a7c37e0f5de6406",
+      "NE.png": "f6b6db9f11937577818bd5e6f723553b25b6a1e0bcbb325c69edea2ad1645996",
+      "W.png": "d96e18df45900cec04834218256e63d34fc8c51423edd537f6b938c7b301b3c7",
+      "N.png": "095035daaa11a74b1423b8a654dfb8b2ad6538db69722de3da436b0df93de951",
+      "E.png": "7891df0f232bb3fecb4ebdbde83205200dc458ab6e08f06b44cfba81a389348b"
+    }
+  },
+  {
+    "id": "barge-g2-44-v2",
+    "generation": 2,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / rounded early motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "fd6e5d2401efbf0e5571f3ea1c630f0c9f9242ed9aae9dddf57e878c8ae677bc",
+      "headings.json": "69ac2ff865824ef03a301bf7e5143288b232ed9a61bdad15e4202349ef480b76",
+      "spec.json": "c5d1b56d579ab649696b940fd894c271ec4f4cd80ffb5255b4cb6a3822f8dc7b",
+      "SW.png": "dc942c0bd573411e909c095a7efd79154d3f54b1f6d0890816ef93c1a997d2bd",
+      "NW.png": "664ad669cf3d5ca9d8acbb4a33ef5e4bf427de6b40d1702a1ddd0f5b6bcda687",
+      "mesh.npz": "3c00530f17da2b9bbee35811d7177d3a6d3e344ad43cf117df8d00189d6e0ca7",
+      "S.png": "12d9e7d3079a14e333a393e619033e35f4d1c5c6e3b31567031a6209a3e4479c",
+      "NE.png": "9f7dada3f1bd1ff605bdf60c1a36b68b3c5d06fda7c14e6ac8b8e47cf5c0a786",
+      "W.png": "05932518d458f36991a275e9cd25e2b8433175b3b47e4bf20deaaa07aa0c9f7f",
+      "N.png": "0c5ae2524d45ec638030c6a780f3e088b1fe2d11a88db6c4c94fc966416030f4",
+      "E.png": "9ba581a9b8e31e31e708d2474203ff973e502d065674359b2b19ee67282a88d2"
+    }
+  },
+  {
+    "id": "barge-g2-64-v2",
+    "generation": 2,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / rounded early motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "67ce7b775f2fb7d22b0f20e9157e50a18ee5a96fd713354d6cb75fdb62920596",
+      "headings.json": "ecde934b47d8dd082b342224f2ee4c9c5b334d993bfdf6a2a0c66ffd503341c6",
+      "spec.json": "82a09e9d69b1f3540aa4c708e8cf99b6aa57e7b96c4bc0f9857ebb389518d322",
+      "SW.png": "1673bd57b02378f015a8bba9c630f6c39c91c96ff340ce2d76606ddb6db4d8df",
+      "NW.png": "ddd9d4967cde555ecf74c39a535942d3cea333c74f396d8da05c6ae7ac4c04ba",
+      "mesh.npz": "d54191354287d4bb116a44a6b26175cf2c65fdc293426faabe2a48413df83687",
+      "S.png": "22e808517e1c883c277e0f5f4b0b79c49c50c06f512c7bb8c30815d7e8ca1f53",
+      "NE.png": "b2c8d08ce390a32482076e9c02faaf76a6389693ac0f99985e4b66572072e496",
+      "W.png": "3805d4f1a1f3587be6060eba5c46d90408a14bf68528133295ae3b2cb5b6899f",
+      "N.png": "51d492ff663aa7ee914a47f19356cfb41a2357699f5671dacb74aafa8018c8c9",
+      "E.png": "4e683c182848c15192c7f85f2f25d9c0c1fca51e6f6610d680539ffaaea0c63c"
+    }
+  },
+  {
+    "id": "barge-g2-80-v2",
+    "generation": 2,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / rounded early motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "e4847c2dad924c7e6d69306280a8a4e65cd320c45f72809720a87d1ea29213c3",
+      "headings.json": "94af8bda4070ceccad7c571c647d4f1eea2605d643ded7b988ae563cc831bfb0",
+      "spec.json": "ed29bb2badb3d3bdf337ea8a2db1c2f61f6ceaf1967526f593d69c9bb5285750",
+      "SW.png": "0e40e994c5c1f75be3dcd10d898ab222f1cf8e2f15c834dfe5907892a04024b7",
+      "NW.png": "97f2eae7be96bdca40171913065f0decf06e3ee338b749c3ce7eaba5fbf4202a",
+      "mesh.npz": "629eb7cb5f68a888e9769434c8d52fa1f04fbff28f916c49befeb8c01eecfdd0",
+      "S.png": "2432aeb740de0259f4d1f8dfc03c5998ccea7452d46bba1d78e1d296fbf2587f",
+      "NE.png": "543c5245e5c812255ff46ea361b1c43bc7524ab919ca8dd73790b5af1cafc6ce",
+      "W.png": "5d11fd2da6a9c33e7d22cca6818bb84b5642fec780355eb55ea33c20674b09a8",
+      "N.png": "aed354892a3374d7adc096e89ccbea8c74a7e22f441d93ba28761b32e1c9b41d",
+      "E.png": "a78c24454491d3788701af72e9ecf1766b4a0b18f1a89c0f425131ac5cc0e380"
+    }
+  },
+  {
+    "id": "barge-g2-96-v2",
+    "generation": 2,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / rounded early motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "300fa9648df41500926097e6c11f3cd38e89b984c683554f3971705f45efa392",
+      "headings.json": "70f01fdbfa02947f501143da91ed556514be5c8e8e932046550af2ecb06c4af3",
+      "spec.json": "73715f2c68c923b7119e32eb097ab25b67cc5c02d95dd9a03a6db7d121ba3b28",
+      "SW.png": "9b3586cdd2982a5a588e12ecd81365367dca3c4af0c3dfe7ebe3384cc248f997",
+      "NW.png": "084703706a4f6b6f9a1db2c46ff662f6986548fa18b308817d9f348e171bb94c",
+      "mesh.npz": "4a79a97b685e1db1d46270346844a277bdfe98ca41ee9f078f2a050806b37074",
+      "S.png": "99024ff900d359fb8887b321d7adb70695df028f9179c20f48a8eae449dd7d58",
+      "NE.png": "809f69d49c7945e524a6b6f58cb4c77a5b2c29ebac7825f171d2c5d93349c670",
+      "W.png": "2f0fc00edb79f4b44282acdfbec0e077fc924e3c2f3bc6a7c05b71e9e65ff053",
+      "N.png": "2aced6d83d6a1df3a37b16f2724521fd81f5ddb3d9f1f57c422356d9446fd3ca",
+      "E.png": "01aa3758f8ce47661d212cec8d4b6002218ad2155db80068d212a4c9871aecfe"
+    }
+  },
+  {
+    "id": "barge-g2-112-v2",
+    "generation": 2,
+    "length_px": 112,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / rounded early motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "ef1e61b9c89a2bcbc7fa4be98a24552597733bf1bac7a8791b7d513e452f7ae3",
+      "headings.json": "237a5b7b7da392abb3e0e8eaccf8bc2bafd50b6bb5c33624b148a18ff97eedc5",
+      "spec.json": "4def5c0fd5712a58dbd5986ddc2018bbcf0c03b87c21312888890d352037b222",
+      "SW.png": "8d6252539969f563de74d785eca228ccb830cb98cb70f74b10baecca4fc60c64",
+      "NW.png": "467b74fa5a531e0606f2dadbf3c42962d137c527bc4319bc142a6a0dfb70a9a5",
+      "mesh.npz": "53d6ca768ab6744fb7bc093ef4cc87e57944e68e3637bc7a173263b2b78a7537",
+      "S.png": "d7b1f51c70eca6e06b0eb967493b68d5f1419b8aab4850b54e409bf17f47caf4",
+      "NE.png": "ce9e4069991779aabf47b6424f72afff6e121ef17cceb912b29c6d8516a74886",
+      "W.png": "920764496eec8df83e4ff3e900194a07c57c2d36c336486173e494e9b7efe1f5",
+      "N.png": "233616f3fb2b7075b7db82db5d15a90d5486b85f073ea8c628128512d5c5d8cc",
+      "E.png": "ce718eabc02cb5159d2024b6f6493c69c4bbf5efed2ec33afd88d9c9de5c1294"
+    }
+  },
+  {
+    "id": "barge-g2-128-v2",
+    "generation": 2,
+    "length_px": 128,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / rounded early motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "304bed4579e74083fd46c2b78267f9372212a2ddedc9c5a3547ea5d84388fa28",
+      "headings.json": "c6d58d27caf9852dc93c7c59a5b16aa236ce1f2a1cd51d67093bf5858b9ae2a6",
+      "spec.json": "895f68b996c0a85249e8b82bb524a53b3b7617b7060583b955b5cfec6e335963",
+      "SW.png": "376999948131c04a62bd76e25ac992866c9c9c78d196fc20d183ff89485ec656",
+      "NW.png": "57700a71df8600e11a0be1fbab137d8f94d52b1c9354d829ebc31a1d072e3ee2",
+      "mesh.npz": "9fef0ea4353837cdd8f3f411797011d18e96ba4b52c68fc85085613412475d78",
+      "S.png": "78370464a50b384008ea22606c9975fb73ac56206d2eea39b1109e48f6018aaf",
+      "NE.png": "6ff814a05c35ec65a109ac5708ef21681eccc5d4ab677301e73743b6c24fa6e7",
+      "W.png": "d3841b32d015707223cef496ed51293668143744b962622e80c77a2e9c90d506",
+      "N.png": "1c337a6498d2b142f0efbebd8f3940176d7b30b7ac888359c824ab0137d607a9",
+      "E.png": "11ee3de6a7f91962bc52678de2ee64db2144a975446ba11db663be047c5f36ca"
+    }
+  },
+  {
+    "id": "barge-g3-44-v2",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / full transom motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "81755d5b25649ae4caffbee24b50fb5f962fa23482dd732396ddac82317950a0",
+      "headings.json": "ca03a0c9879d7006576f2d428fd5daea7a8da14f9172a8279eb0cb58cb127b17",
+      "spec.json": "7417468afd2c46d6e54445d47446f04412ab769ced7e1067b912cfcebe87aeb1",
+      "SW.png": "ee62393c12ac87d3e3504f0f7e78de3ee2a14a891f5b17c7b2d59dcb5ed42b3b",
+      "NW.png": "c74971d98bc7a9edcb61d0b2fc8ef88b84e9eea3e737a4ff18cce581b7e69f49",
+      "mesh.npz": "658970637fe631b62b69984842df1f5b193aa360b3e8ab91a40b095aa01cb40d",
+      "S.png": "6bac7c9f6663d4fd5f89798ecab7b075e410a4aeb2bcfebe1346ea933dfb8803",
+      "NE.png": "4d50c83a85b6bb72eec0ba44bf695d8b7d9f8912c37e06dce16b40dbc0e0ae76",
+      "W.png": "bcb541b6dbd114e119728471b6b801eaa6395f692a118cc7880964c633eed90f",
+      "N.png": "6160d372437737169225a32771afd1aa2b6af657dd51af55f463030e4edccfb5",
+      "E.png": "bea563d6c5e6d85f35974c2b0a0b681e49e4665ecab7940f69f6f47e4ddd6234"
+    }
+  },
+  {
+    "id": "barge-g3-64-v2",
+    "generation": 3,
+    "length_px": 64,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / full transom motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "e14132b2d8e3b6d677ef3137d6bd748e00c57ff8e196d6e38688f9e64ff48381",
+      "headings.json": "1ca62ab5920cff8d014926c8e06deca5b3fa6edd9f2e11a3fd3e516d8c899313",
+      "spec.json": "f861a690040db341f2734ab3b81c7a9c7c851bb74de4be18645cc22748a624c2",
+      "SW.png": "eddabe3dd5108ae808610ed68b93045dba74e80502431b7a93e78a90dd03a632",
+      "NW.png": "ac146c1078b192f638480c18f00e24a44accd7ef32b69ceeccc4291264e49a2e",
+      "mesh.npz": "1f4a1b8e7f7a1df5391e084e66f134ade824be001dda43bca9eca8c9d147c0d3",
+      "S.png": "468c9de3885d6afc177407da5667ff430f51f0b56ef2ca079f3839cf04ae1c31",
+      "NE.png": "eeec9dd2fe5dc4c1cf5c6f6efbc8019607b21ec6c1aa73c747f190ebe4f48af8",
+      "W.png": "9afdd12e55ed2d714c5c50938a0f9443046454a5f3c3d6427e417161b27a13b4",
+      "N.png": "56f791d78141ddfa756cdc8edea938c916d6a075b62ced8302e34871474bb2b8",
+      "E.png": "711612e8392dc1eab306656fea2f3971917a6521cf5c8a01cb0741689f9959c1"
+    }
+  },
+  {
+    "id": "barge-g3-80-v2",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / full transom motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "11721b8a85fbf9fd043678682fac0cbd02c59891e2a98097e6059745ac97b360",
+      "headings.json": "5b463741756f9fe7533e73374a1367b39a71201ba502383160eba0fda75e498d",
+      "spec.json": "73b2ae3accef8abf843ee149a5d2df75014d72d9988ab709ea9e888214c9104e",
+      "SW.png": "aa7163951d15f3183bf0a6f72d9bc4317c40dc70be4fd0af778ac552361a454b",
+      "NW.png": "07f7f39516de62e5331b0b5e9a6d0b96496b9718b7597c17f2fcb16f95f2645d",
+      "mesh.npz": "547b985d8cdc3648b804e4367e2f29d4f353b06086b1c8292550c2f9e68df360",
+      "S.png": "e64adde9629106eedf4fab4ee382bc60f24bc688a5a5944be4ed353e4f1dc44c",
+      "NE.png": "6d63a3f30cfd53b93ce2f5b0cf7b53f8d17835db1a8b56d5a8d19e113c4aead0",
+      "W.png": "b6ad9b3d8555c8bbd7c146e6826425c19536897845867281745e89732ba255ef",
+      "N.png": "a99e54880d6308892231753bbbeaab731db1d7dd7b4a1c5142f3c74a26bd9704",
+      "E.png": "46901ee1b59df0265caf94d970102bafa31e2977a39ec580f1d241e127aa9562"
+    }
+  },
+  {
+    "id": "barge-g3-96-v2",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / full transom motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "1211d5a52f4fb3a19d78186eebc821728974ea75b4fe2ed53ef0abc1f8f8fbed",
+      "headings.json": "3a8d2174b0ab6afca07eadc2f3ccd3650702b0fab0275d0e8f362ae6c83c0cfd",
+      "spec.json": "bd9b1021e5ffb23f383994d845c496a911cd82da4e9e2e8c0db61098bee38fb8",
+      "SW.png": "1458be8c21bd974dec7a91a8f2fb8927551ab8aca87caaccb6229af17ace9530",
+      "NW.png": "f37b3224b6ee4a06c7af9b181f4d53eb37ed116b4d14c12c7028a7f14c977aaf",
+      "mesh.npz": "250242ec0d48afa001090b2a743f05cd3a34e67e039c1f69d63cb8d5021e62e5",
+      "S.png": "053ee933f9dbb6bd86f95bbae7d2b64c442021a183626318231421bb924139d7",
+      "NE.png": "752628f0985c264b659cd1995c3674d3a87187a8bed9695e561f4695bb092487",
+      "W.png": "3baa0ad591d5c589368c6f8aaa107f3ed64a2237b5b8ba41adedfea6bd475448",
+      "N.png": "c96edd200cdd2f61de9d106ecc4a550cafdbc1d222987b42c922595c9f3e0163",
+      "E.png": "94f28a3b1b57b7e0904b5bc5643e1f402476ad3207255525c2ca915ae37ecb64"
+    }
+  },
+  {
+    "id": "barge-g3-112-v2",
+    "generation": 3,
+    "length_px": 112,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / full transom motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "1a91a7ee2435d85f76284d92d652e7e0bb88da4151ee9b0d0d0cde5673b720b3",
+      "headings.json": "3c889e70a51c3fe02f39ca220a045c5cabdb85a7a2d4e58f84434da0d63102fb",
+      "spec.json": "16bdf34480dfda02370356989297cb5999fac4c890960f632e144a39ca5e9a95",
+      "SW.png": "af2654b3f0c31bf15b2fc281acde1e2ce3b446e01c9b7779f5d0633f56402ef9",
+      "NW.png": "c1389ce583bfc5a55b6d0701c871183c951bca674ec85d384cbee55b7e4e3e14",
+      "mesh.npz": "e68d3ae76ee940e1ae9393d6409ac9bcfb9bc1fe7d6251e847fa52c059f40fd0",
+      "S.png": "fe341ee083a4ad7e906f83cff77d0088bc0bf7284a00a36eab649c3ce9957071",
+      "NE.png": "e5467aadc8f2d2376091584318f6a6805eb00a9501b4363092cc71a8c46faccc",
+      "W.png": "04ba2c1993f5ca935f1193a3ea007c5aadb31939698acf1a572601c973e7c5ff",
+      "N.png": "b2134ff7068a6e3121b024dee18314b2faf4b216a363326dcac7df4c8c4839aa",
+      "E.png": "4763181a775cf4e72a0c23e2f8c48b4b0e8eced1e2881a7e6a38fd987f5671fa"
+    }
+  },
+  {
+    "id": "barge-g3-128-v2",
+    "generation": 3,
+    "length_px": 128,
+    "status": "trial \u2014 approval pending",
+    "description": "Plan-contour loft / full transom motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": false,
+    "families": [
+      "barge"
+    ],
+    "sha256": {
+      "SE.png": "cee2c9d2e886e4f1f746f9b9ab115784bf0404a4a2c3de1da09df15b5534a727",
+      "headings.json": "4e4337709a28c150d33fc6e3b27dabed7bbcd21f51acd841212b6a240b24cc38",
+      "spec.json": "a65b3023685d27aebbdfdfbab5d6c151abfc02cc7b6149560f1bc903e6c63679",
+      "SW.png": "f260d0872d3fb34ccc33252538ec0b6fe238f79371d236213d89cbd632e13ebe",
+      "NW.png": "05fca5757aeec1bff6779f243377b87b2d2afa1dd8e6bcb431a2f1cde89eacec",
+      "mesh.npz": "901a638a99b3a67a38cd686cc523d508e9054da604dc80dacf33bd35698f4e4c",
+      "S.png": "b1d692eb0aa5fa624cd0dde9175107fdf7c97fb31ccbd551212b34611f1b26c8",
+      "NE.png": "ced9f51c49eedfc83f16b0e34e7931ef36b5318206bfa931a42c6a87aaca4056",
+      "W.png": "eb4238056e6ea32a761296c2425677d456d98468965053d22420736cc626b55b",
+      "N.png": "b0a67c99d961bb3ec0b25607c0c4dba76436071d95842037bc2a6d8b4a62af5e",
+      "E.png": "025380103e7bb5887942a5871cdc1f943835f520033e42dfbe9158f54c91f811"
+    }
+  },
+  {
+    "id": "barge-dutch-g2-44-v3",
+    "generation": 2,
+    "length_px": 44,
+    "status": "trial \u2014 length derivative",
+    "description": "Dutch / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "dutch",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "fdb4ae5fe8a13f0e0332b0018edef0ac30a9b73f735ed655a60fba2106d6ff76",
+      "mesh.npz": "bf5cd7cdaff7faa23a499f396df0db429cf5d667b851c23d9e341a6e771a21a6",
+      "SE.png": "71628f99d12265ea1f56d7610c4db26fad6c5f1d68f7db136a2bd4fe393600fc",
+      "S.png": "51ce6ea0c61f61e4a0e5a9a25ff73752d275b72c670dabb7306dbc868bfdae02",
+      "spec.json": "f6fe6f18a3b1ca0ba2a16fa8648f00aca9eb5f8ad07bcd9fd826db6b5d925a73",
+      "headings.json": "e3ab4ff5da49db48dcb7c9d1836b1acb303557962c7ff61376ba7185f23a0594",
+      "N.png": "84bfea2fe6656ec540b2165660f6c408902dd66385fc83a146bda08c4c21f45f",
+      "accommodation.json": "bf8c478b0c943a19413215d672342c3612ce85557d737d1333717935fc748057",
+      "NE.png": "1a73cec00bd9f9e99a10999b342b89a4f23d233dcfe4e9ed441cd6c02a9df646",
+      "E.png": "29a17609b24e17ef5aef1ba5e7332ed63d94e32678d8c3895b2ee6f4fbfdb63f",
+      "NW.png": "2945ae9ffc70f6039829058543df58c25cdb83a8e9c3c67117d43af8d41afd3e",
+      "W.png": "38c3252561be40d7e16b9dfbfad1d4063f6228cba4977c82ee650d7a11a70c30"
+    }
+  },
+  {
+    "id": "barge-dutch-g2-64-v3",
+    "generation": 2,
+    "length_px": 64,
+    "status": "reviewed",
+    "description": "Dutch / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "dutch",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "87d70da6acf96e8c801ec371e99c76a5ebe81a40b04645ff5c110c6929c5e4c7",
+      "mesh.npz": "9009467a330c75e56b0df3dda38f69043f9b813341da2342c10ff5a051992ae9",
+      "SE.png": "be4b017e850dfde89f76d8a82feed2cb2a3a120fde50b425182ad2dca64de95f",
+      "S.png": "80c1cab9ad8ce59f95910f8e5c1df79e4390ac301b9ff530386f870c3e2a67cf",
+      "spec.json": "7533a6f3d2257a41410fd84029d1710221773f5b41a8a0c220cf72836e34e8c7",
+      "headings.json": "794332a2a4b9967c931e75f63da413c60e231f3abcdcb2f3ff8ecb0622c768f4",
+      "N.png": "99fcdb5eca03f818354a2b6e16c1566b4e8450df0eb1e847f947f1c84f5ecff8",
+      "accommodation.json": "4894cee4de142df2eb1988095fea62201722b32a81d92584637a874f20166223",
+      "NE.png": "6394775c16686af36acb87e5683b0cd6723bd6143cebf4f5192f90604773909d",
+      "E.png": "b29e7918346ea269c2232f44e1c1093058e76c73dfb85b44312beeb47d109c17",
+      "NW.png": "6a6e7da597b47bca45d92a02b075b911c0cbcb025e185790205c99d2b7e7601c",
+      "W.png": "3e73b3ccb08d6bebb5d573620b7499b6679354480b2a1a69937bc70cd4b94fed"
+    }
+  },
+  {
+    "id": "barge-dutch-g2-80-v3",
+    "generation": 2,
+    "length_px": 80,
+    "status": "trial \u2014 length derivative",
+    "description": "Dutch / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "dutch",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "49b6f9ef336ef5c5abbac7c412c086423bf765a6152e453a8e51a8804222eba6",
+      "mesh.npz": "d65e5413349643922d17909b1ef997ce6a931c4a862bc5fe2f1511d2466dc917",
+      "SE.png": "eab26a898825189e49771512ca4723f5d88d288b56b7afd065c1686de6f62ae3",
+      "S.png": "c27743c7fa60d3e8a0eaf84d4faf2485922974fd29e3c0c0b403b4f66f0fb107",
+      "spec.json": "16dd607624e2215265f5b693bc5aa3e4fcb6caad57aca9276e09f4d5a0f34720",
+      "headings.json": "f7b60cd49790662c2b18e3e66b60d945e8bb9ea3e8807a96ae3d67e032ed71d5",
+      "N.png": "2bbd2b93f62cd09609c56465ccc67b4b23a86474c12d5075179596fd1ce7773f",
+      "accommodation.json": "c3294f81a2e9ea34583c4a2d596ca7372ad9beded50b17bd3c85d2aed2ce7830",
+      "NE.png": "69ae11b0655374b9dc4c0c61273a0275dbabfad28b7bf48e19f0457d0d5d6a55",
+      "E.png": "b3e355212abc3b065edb5ef0a39ce718ea84fac9e4990c6d9738c50c505368c2",
+      "NW.png": "4a9d94527a1f2ad1e1119287cb779437e6c45ec84b9885e62aea7c4a875e921d",
+      "W.png": "497ffabb05731eadf4d9db4b97344f257f5c2a131e8a8bf07b7503700a607868"
+    }
+  },
+  {
+    "id": "barge-dutch-g2-96-v3",
+    "generation": 2,
+    "length_px": 96,
+    "status": "trial \u2014 length derivative",
+    "description": "Dutch / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "dutch",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "4700da2146d8d72f6bfe3a9a0c3ef949a252d4c1f0ff4a40cf6107bf6339f1ee",
+      "mesh.npz": "5fd6c9adfcdd5776515d5a82921ace8075f01351d731d59d2816da34255190a5",
+      "SE.png": "3ceac6a1fa693c6e5d12c91519e8ff6019f0f4f3b196abbd85426579dfc0caff",
+      "S.png": "28d5963a6875ce6a79043cd8afbf3d882c12b246a6a05d8cffd0bf46ab1f10e1",
+      "spec.json": "63b46fb4621c3539f3b65a5973b1ae93df7c6e15430f5f67a67861d786367812",
+      "headings.json": "99030dad2173543b33f451cb71c4cc20d3f051c0bc505641d2a3d37675c0b47d",
+      "N.png": "aa197af78a5ca9c7a91452709a99ef3db1ce72ac7a9b9706d9963c5e19bf32fb",
+      "accommodation.json": "2900bdd4b1db86d52b42fcc3db64ea30816efcf65b5d2a7c434bafe71b2d94ed",
+      "NE.png": "839fd8a00009e9267e1afae4fa8ed9ba68bb1af7af96f059d17b84e11acc0c37",
+      "E.png": "a0d46d957ae07c4bb2d007cd6e0714c0ccc69b75ec69e7c205d98c9eca1a9ae7",
+      "NW.png": "2e3b3411978fe77c69b5c27f3bcb5dadc0d96291b14efea97f96c00a84c38fc5",
+      "W.png": "a55292a0f3b6b524aa6bd9f042736f71f57600f9854dc44fa768272ea475608b"
+    }
+  },
+  {
+    "id": "barge-dutch-g2-112-v3",
+    "generation": 2,
+    "length_px": 112,
+    "status": "reviewed",
+    "description": "Dutch / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "dutch",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "506bd85ab1741af3656456d2bebe9df5786af2977b230709f13bde082028c6d2",
+      "mesh.npz": "c61ee54cf8e9536bea43abe16e531447c2c3778c50723c24de4a66e38e779ad3",
+      "SE.png": "21baa6e41cf2523bfb917927240e760860c796b677783139b48846241d8ea026",
+      "S.png": "1a1fc5b2fb93be326e84f978cfb811b93b7bbe1e68818f940882c1fa1b5acf21",
+      "spec.json": "6de733242c63781905d301eb8d2ff3f2b0f69ef30605df5ad17b9fa84ba7017b",
+      "headings.json": "9206fe3f7d53c378a8a4b15ab6bbb8a7b64fa7cf5d56760df217e4f55207a63d",
+      "N.png": "a2816d23c8cac91f14a065cadfdfc06885c9526f537a70feeee21c59fe90558c",
+      "accommodation.json": "53a94e071d07841078979e7178a7ddb7dc9f4e2999a1aeb72335cfbffbbadcca",
+      "NE.png": "ceb8e50a74cb7a387e30278d8de7ea616e58e61247dfbaf7c51875b9c3a16755",
+      "E.png": "4d84c5b5c891e5e3a5c21f03784b0960743a2f47a3dbcfe01318047d3e290aff",
+      "NW.png": "ca3723fe440dc9bb64043d14ac487f067bd069157b869567f85b328f665efbfb",
+      "W.png": "7cb3a080957f8ff93f1ce4473e411dbc6756dba6c118b1529ddf78fdf283df3a"
+    }
+  },
+  {
+    "id": "barge-dutch-g2-128-v3",
+    "generation": 2,
+    "length_px": 128,
+    "status": "trial \u2014 length derivative",
+    "description": "Dutch / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "dutch",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "40938043c1342baf442a7568385e7755760180431af2ba95f94f287e78e56811",
+      "mesh.npz": "ad55aaefcd684112bf1797d6ad8942aa27de0158de0060c60c5a72b7f5345b08",
+      "SE.png": "e216ad852c5cd63ffb80b8f74bef74bdd8043d67fff4403b7fdcee5d9b8964ec",
+      "S.png": "7976a4aaba72da399487edfcb117573fd6817a90f5723d96331887a4a9ca2540",
+      "spec.json": "0297ed2ad31c9b1982bf13a0281083b15dc9171d6834925277577c586909f130",
+      "headings.json": "30f131586dd4d30602030cc50596b4955851e43e2d9c01725f3b1a820c1b105b",
+      "N.png": "2cbe570c993fb48c3856c6cfd80e8bcb39245aaa939af2cf9fedd6f6f75fa3fd",
+      "accommodation.json": "e45f081eb331f66d21e1b6c0c1b1b0ef3d99362177b591717c5c10447703ec96",
+      "NE.png": "1cd81ccc5ce73ff96a99d268dc1945407dc55936be2493fbb9ec41cbbb2b1060",
+      "E.png": "7f786db9b4052a29dbc5bb149813bea9b305919a1a1f857312c471826a555088",
+      "NW.png": "3fee227444f69d16ea159f3ac0b3738d3bf72d2304a9d5f8741c27f4d53297ca",
+      "W.png": "cee2e796937fd8d0ff40fee3795ce7ca4ec2daf14c3fcdb2de3756e9e0ea3793"
+    }
+  },
+  {
+    "id": "barge-peniche-g3-44-v3",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 length derivative",
+    "description": "Peniche / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "peniche",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "0672e6784a5574c58133ecfc4c1b1ce0036c3e7b74f432934e85575b65ea1ac3",
+      "mesh.npz": "8a1071f4ad083ef535390ea92a00f417261373d22a5315ada5c39f490fe4a5f8",
+      "SE.png": "8522eea3aaff6a654140c64f0690c441af0fb4c99d9bdad37245914f8e48e24a",
+      "S.png": "9e8e265571ecde305af1eac1418ccd4719a9087759542c779a8cf7ee6b86765d",
+      "spec.json": "a94c7401b1175e4855e685bed5bb51832e54f2f13d4d7809b92f7281838d0aeb",
+      "headings.json": "db383462b9f4c61799f2ece542175955454fbe4fe7a52e0a52f819eab97b585f",
+      "N.png": "d42ae050a6ecc2317db55993d6d80401dab2465a3d593556d21b578eef87feb3",
+      "accommodation.json": "1e3f9b62533fc0bc83630b4bb1634eb2f7c179961860a96bfbda5c50df7be9ce",
+      "NE.png": "119abbe3c8d14664926345b882053dac86d0f774e87c8871436d41ea23c7e945",
+      "E.png": "87f549eae61e48afbcecb59895889fea9f4e2964849dc309d9d84149b00c7039",
+      "NW.png": "097e0f74d5fa6748d3caf2355bcf095bcc8fafc4313ca8cd1ecfe2ba7c5d0240",
+      "W.png": "837a9923748eeb08fb50cfa010fd3364c47880095ea007cfee6057aa31932f75"
+    }
+  },
+  {
+    "id": "barge-peniche-g3-64-v3",
+    "generation": 3,
+    "length_px": 64,
+    "status": "reviewed",
+    "description": "Peniche / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "peniche",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "d08ad9c57c77e0cd6603c66f5c8d9cc922bcd7746e9b91e8b493941fa2082fc8",
+      "mesh.npz": "e9d20fb089d1fe0f6ce2420260b2836f9099ad79b7178560d9a8e9a3951bec3a",
+      "SE.png": "5fef82afc52ee9903b40a5c6ea3506d0aba0e2b10369acddcbf1c5c32f4502fd",
+      "S.png": "bb2d977c6c6c8d6ff0edca107b97440cebedd114503ff02aa851a9f916866a5b",
+      "spec.json": "046fc54565d25a4c3f6b7488df79c4ec219cb4fe1ed66542646945b1c4f924c1",
+      "headings.json": "f6de3d020d5766ee385d00e940d0487f58fa3f72820448c4ce8aa82f65bd3e8a",
+      "N.png": "d02f3d55880ce953587792ea3a8bba4ddc4285855d7af943ecac8f944f51fb32",
+      "accommodation.json": "d7c4c5b0580144bf4b830e3fdb43ed01f9a983d52fe328457bf0eb851db7b621",
+      "NE.png": "56820affe126d8b59d64dad3dcdb1d4b203c39bcac731a48233fb0281e227ff2",
+      "E.png": "1b135c801dd43a86deb450e0a87b6b0a137c7a06b791ea790aad61497efba4ea",
+      "NW.png": "c45a7ae764c2c5ce2e5cba233912747eeabf6d10dc58909e9d6621b1744957e1",
+      "W.png": "66d2916caff839cabcb490f7307a08997be013f966c58a58bef3f4b74975e2da"
+    }
+  },
+  {
+    "id": "barge-peniche-g3-80-v3",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 length derivative",
+    "description": "Peniche / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "peniche",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "dfb786fa97fb747c8ef9031a398b7dd18f4af23bdd3328f58c4083ca1d5940bd",
+      "mesh.npz": "310cc102c5f763bda9c116a8c2bd7a389b8062dec81e6c63ecb2549b5887d95b",
+      "SE.png": "6402e03a53eb435f221cadb8bde40fb1913f75347d4a5967da601a55ae537c2a",
+      "S.png": "c8f799fe1950484aede804439a52824c5376593253e2bcd06edbf70349d9ac49",
+      "spec.json": "eeb02aa797771a15824a641e6d1d8799465c1a7da995069dda49117f54bb0439",
+      "headings.json": "fa7f8b3f920c322dca76c1ffbfd191aa456188c396fe929f21bdca5a942d037a",
+      "N.png": "f03bd1edcca944cfd6c684cef3772c5023e171496aaf1a0bc6330b4752f48f53",
+      "accommodation.json": "a16d472759493a7c6fa3e4a8e6a1c48fba8cbaeee03e3fd23e976b3c24c8fb93",
+      "NE.png": "642525bcde140fee2da06aeda4669ff400c1b0829aca783f7ac5ef489f4e7718",
+      "E.png": "65b3428e423e789b12eccb273cdc01a4765120bfb6dd932d95e4ced2ca3da6d7",
+      "NW.png": "16ff237fd20b8d5d9865691ab1a234aed4132f0b6c38b74cecca5ab99a8c0043",
+      "W.png": "59f449dada8c2dffcd82e2d59a1a97cbe90b4035b5da3a0f4abc7e27e49ab2b6"
+    }
+  },
+  {
+    "id": "barge-peniche-g3-96-v3",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 length derivative",
+    "description": "Peniche / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "peniche",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "ca0e062d3f0fc4141a5e06088a7aad419616d985716e5d8d8ea78821ef926a2a",
+      "mesh.npz": "e29bddd712e58ace455cf2f71626ab41309a3558c34d86529fd136f8120c2a33",
+      "SE.png": "70b25688886f072da8548162638dce8f6a2c8845ab8745f78bcc57b11f6f1d74",
+      "S.png": "0341e10107f222d58a1bc0c8c96cb4e2ca210aef028c1f41a5a67c3314dd0c79",
+      "spec.json": "0c194e119ce01cdef15b438d451cb84a5f3d021c5cb4e3d79574148a8c2be622",
+      "headings.json": "f349060f489dc7f9b30306d7ffab067a38ce76cc97c4cfbf7d421bd642cbb77b",
+      "N.png": "e9bbe421a7456117272e9dc4bf86faf263f544b162b72218826a7f804016600c",
+      "accommodation.json": "3802b30305ec60f9eb725c4bb5631fdb613bc29f9a36b9724d1e9765390998e3",
+      "NE.png": "ed4d330181a8e3c62bb44b3f642ea9e89c81932b4c3f240168fc3bec9d543383",
+      "E.png": "dce61187e4c3d986c9c1a201399b8b27d82e473833ac7a5a7f41077e9ad97082",
+      "NW.png": "d1383a5a09297c5a9a179bedefb93da69767939c7084f878bbb8289edde77d60",
+      "W.png": "14ca1f985b34f0b0ff91d51f99d57d936abaf5a14982ab985a4564cd34ca401f"
+    }
+  },
+  {
+    "id": "barge-peniche-g3-112-v3",
+    "generation": 3,
+    "length_px": 112,
+    "status": "reviewed",
+    "description": "Peniche / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "peniche",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "2988225c81194ab14109ca0931e7ec6b3f6128a76904198a4626ba386762d1e8",
+      "mesh.npz": "c27ef6e21cd5ab3c87dc203ed3f58a4279cd08360ad82c285a578db12bdf7638",
+      "SE.png": "0ca6a36391128517331875d3c53604f2bf260d8f5d6b79890c891e7602446149",
+      "S.png": "49af51300bbbbbee7e79ac703f3ebabb1cea2bd9e022aa10505ebd3bbb10d80b",
+      "spec.json": "f7412000fee7867e499c866ea337c329d73ce5fe4b633a20c6bc19b5c03490ca",
+      "headings.json": "1f74c50e53e3408410a1299248d5c73122326c62ff9309884991affa19d5be2c",
+      "N.png": "6f5a47dcfea8a7999b2d0cdd77a6e169837c1adc7936964137892acae2a6e799",
+      "accommodation.json": "1f9e90329cfab6d1410752f4244b8e5457c658226a47b47bbfc16a5d7de7e9f1",
+      "NE.png": "559b4a5e713a8a01ea3c68e28874d96b546a3461fa11ea025d7a51569547beb4",
+      "E.png": "ca9266b750b9f1acf909753013a6d24039a3dbbf26b248cb34891cde95e90e8e",
+      "NW.png": "1c6ac639017696a943b93f56c16ecc8d195c9e3afa79b85f86acf046146f436f",
+      "W.png": "8d8f8d59770b68d9a95b6fdb0b9cee77e33cc79a457ed700983869ae74b3e4ad"
+    }
+  },
+  {
+    "id": "barge-peniche-g3-128-v3",
+    "generation": 3,
+    "length_px": 128,
+    "status": "trial \u2014 length derivative",
+    "description": "Peniche / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "peniche",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "b2d25e81d10d1436349bcac242443781800cd060f8bce7fe634361b8fdf55056",
+      "mesh.npz": "9f2b1224ee0dd3936f2629c47c03d331c0b17fa16435b53470af58095e4b50e9",
+      "SE.png": "cc6105d33a5e74b56f425b9fe8a6bdbbae89596ef305d317816d73625df4db1b",
+      "S.png": "ca19948b2b46ad0143c894f49759097957de2baba6cd41119197d0ab0ef1bdc5",
+      "spec.json": "274b0c998787ddc1faf87da434787e71e92102aa906fd9704826cba307774fd5",
+      "headings.json": "51cb9ae655211cc444500d6fb4f20db6a4ff9f355f5138af0f2b9df2c57f9c21",
+      "N.png": "7ec224e6f1ab6c5e46db64aec13ba46e2cc66bb234f2794b5b408376d664ce42",
+      "accommodation.json": "4c4812e6541f09981f9d635bf906b6886f16c9c0d0bacc233006e90cfccb3d04",
+      "NE.png": "392c0d867beda04bb6af734bb5c7315c0a68a8ac78a06ef076259d41224494a7",
+      "E.png": "a311cb377ebe1c4cf1bbf13ed880820ee3af210f53e8d5c97c6f01158dab30fb",
+      "NW.png": "5672147a76afe2aab378b0639555bf17383c66c5b6c6448308c960eef6b86c76",
+      "W.png": "e003d49fa1e79832d9824d1b81d163bf1bf86355577849787d1d6680e7ecc4ed"
+    }
+  },
+  {
+    "id": "barge-rhine-g3-44-v3",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 length derivative",
+    "description": "Rhine / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "rhine",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "bbeafb8ef68321b602b65df769aa8b0fe69bf50711d2c3268b8c5f95aafe18b4",
+      "mesh.npz": "9d3dce70c86c15117547d5c40bc105c7e24fc5fc3a9abbcc7e24822ef1be4dd6",
+      "SE.png": "0637a13612c02a2d38ec90911cde8de44cf20330eccd757e1ff393a9913b8178",
+      "S.png": "83555e5e9150f5205b4998dbb778a348e0966b17912a1f46c7c202a9db6b6d13",
+      "spec.json": "2aca92f5d6be91d3a5ee0a12602b6bcf068f21eb3def55426889982695ec5ae7",
+      "headings.json": "fab359d73bd06cf0903e2d90d49f6f97865083323d4fe9fb7ae62db686af028c",
+      "N.png": "9baacd9c7a8143af44fc4a1f9203159b3a0425026dd95b7f5d2439e609ff77ec",
+      "accommodation.json": "404865eac5a5a93ea216ee56d802c723b3cf6b2c3fd78e05ca1062ff25554594",
+      "NE.png": "c29b86462b9a60ca6916ea549c628a0debda4d0fb67fe2b1cb98dd485a709ea7",
+      "E.png": "9a4ab35cc687bcbf1ca8111e471e6c6b26419602c08dae0c9429abc0cd64fb2e",
+      "NW.png": "3daa512c5e288ef426bd4f4b764c846b017823a1475a57ea9533c72f0bdc855d",
+      "W.png": "78f1207d5a91a924166d1f9031c495f79c264413f6025b0011fa4390bc8aa338"
+    }
+  },
+  {
+    "id": "barge-rhine-g3-64-v3",
+    "generation": 3,
+    "length_px": 64,
+    "status": "reviewed",
+    "description": "Rhine / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "rhine",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "3d2eaa71d7b18f4c37af63807f886c192902df0c16fe2039010a89537f775420",
+      "mesh.npz": "1d951a9f298f6ce5723ced4e726e674c87acffbcac381c34a2b80690b30ccca7",
+      "SE.png": "4bdb9eae20d62c2daa62ca731e2c80978c95282da14e8799acfe4b275f6f2726",
+      "S.png": "a010cc818d5467670c70bb2f60b8b0153a72bb0137adec7e7925b4f8bc163536",
+      "spec.json": "7c3e3a1ff7b75216587bf5b60743be7d64b8f42b5075e5da89ad78bb3f36b40e",
+      "headings.json": "004d6528ae17b97a173953bcb20130c18e55fda868342f2b05fae0c8f9c7ddcb",
+      "N.png": "855509d5a2d4b7598a05949479fdee41a5cd3dccf4caf3c53ad15b7118cf9682",
+      "accommodation.json": "199747e8bbd1428f24e5c7d252936e6e40ae109cef9f8772cd41ece0ef6a7b54",
+      "NE.png": "7441d1b43da5d383b055da9ef73a915be88f5ad3bdeeb4574208c7038059c2f9",
+      "E.png": "8feebf1a626220371865355fdb4462b69a7f8c59607d61afaa54ec6c480de225",
+      "NW.png": "1d41a39aabebb4c8b432d3709e4ce5d185ed366e630c97e4432b1a1a63f5ece4",
+      "W.png": "ef0c2ed4d1dc0ac1b56c557b967bbea1933b066135eec33960b3a195eb000234"
+    }
+  },
+  {
+    "id": "barge-rhine-g3-80-v3",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 length derivative",
+    "description": "Rhine / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "rhine",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "ab34140e8e7e72ecd485192ebf7d1d2347d8d5a90dce79b446203eeaf96026fd",
+      "mesh.npz": "e95cc4e365a17f5e64e33b5981a2c04d9abcb558a0008886bd029449a95a0e59",
+      "SE.png": "8f0f99884bf3fa766a14b1564d3eba3a157570908ddebeb7bdce2bfe4bd9423e",
+      "S.png": "910d47e982830ca66a4e582094a1e8e11ac6d104d45656b43c65066aa60b48c7",
+      "spec.json": "ed98f1a2bcf5c4d1f497f0891702096fb461e4da5cac3bffb51d805458828dbd",
+      "headings.json": "d2ef73160ac6dfded731e275df7cc02b0e85bfcedc0d745dae9b912f553cfdc0",
+      "N.png": "7c54f10f97f0df85262779b2f5d625167394a2dc06332049357f9679447ab1bf",
+      "accommodation.json": "47bbb50bcc105566eddb8f3af9756f06c109fb68ce8225595389e61ac9c16ba9",
+      "NE.png": "fa9eb258f95f51cc2485c75b6cc3df8388bc757a7994af24fad41754eac2be0e",
+      "E.png": "0a56dcd88ba9bd2063c16c6ae5852b57ed5e8bb44206188bedbadeaa740d7244",
+      "NW.png": "43c74b2e70d0de78d3581f0b93864484f65144308dc08be73c36da6836c52a17",
+      "W.png": "26971fb6c5f58da5b2ae273bccfc2fecb32c3cbdaf0f9646c6852457a18c34dd"
+    }
+  },
+  {
+    "id": "barge-rhine-g3-96-v3",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 length derivative",
+    "description": "Rhine / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "rhine",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "fcaf839e91adb8071fe907693c542d17ee14aa32553f9a6c2d4c44ced2c78482",
+      "mesh.npz": "3fa3e6b8fccb99319055efa5cfa0f65ce416260d806cba72cdfc1f7c0db3846a",
+      "SE.png": "41de2b4e16e7e60292a458c476f1f4cb8e292e82cb9855d4c6d664bfd69bf43c",
+      "S.png": "b5ec14383a89d3e560be4a4e02527d80a1602a2ef7ae071fd9d3d6746b3de6b5",
+      "spec.json": "e920114475e1dd477684b0414e0180c36d38263a08b5b1755d90c0a9785b45c5",
+      "headings.json": "ffd7b5c82e948c5a9bf98b32ecadd372617a23186b27ddc9d0b2c272a3af3e88",
+      "N.png": "cafd89825aeaace90368fbd57bb37e17b30c0856cace2aee115ab82903b9d830",
+      "accommodation.json": "4db58ed811da1c0020b8587f13d7d8aa6d7a04b4a05949f560c9f0abf67196e8",
+      "NE.png": "3dd59912ef3ad96d01352dca5e4c5cdabe9b1bbddb80311f156d922c615ff641",
+      "E.png": "006b37a96aece771a584901c8bf37b3bc973ade783e3c051e1ea744582b8ae32",
+      "NW.png": "3369f979a47cbabb058a8ff2ccc69f6e9260489e93230d334fe93a0a73a0c5ed",
+      "W.png": "c2bf75bb73285fe1cca77da4aedc28079c8d15e5994c9e64503669dee9e5d720"
+    }
+  },
+  {
+    "id": "barge-rhine-g3-112-v3",
+    "generation": 3,
+    "length_px": 112,
+    "status": "reviewed",
+    "description": "Rhine / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "rhine",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "a03a0413f7cfb60df7594e54cef1f5bab7a07779f3b3edc48be0bb9bbd0315cc",
+      "mesh.npz": "7586ae764735b76b65e91714fbbf05a601400c151ecaaadda387af58bf32793c",
+      "SE.png": "a4ba579e1208fd0537fd09c35e6e73045cb1781715d15ee60f5147b11354a81b",
+      "S.png": "ae5c22e8826e9b4766386629e2afd64bf394777195a515b6b5644c215d65bf7e",
+      "spec.json": "582c40f7fb5c0c715b43c83503a7e5cfcbe809932909570c80982215ab48e1a5",
+      "headings.json": "dba7ff435a5e0610291cb663aa742cbe17c23c6c6c30a239273c435aad3c3b00",
+      "N.png": "7415c8fc2b97c67186b342b25630087b8fe5aa7dc3b6dbd1f1e9f48b51f80c27",
+      "accommodation.json": "43cc4233129385a6b0cf042407c1bf2ee80af70c581ae251590762bbe49fdf82",
+      "NE.png": "5f4e6460c4ac4ea8fbc00dabd840583276fdc0d33e12ebe7cd168f248049f370",
+      "E.png": "6485710086adfee70fdd3068ebdbae7ac968c491cb7c30b43bb4ccc07220fa0c",
+      "NW.png": "faacdbe6bb6660176526760684d1a9e1069a3bfdebb98ddbde6edc772990d203",
+      "W.png": "2e4cd6c96e34d47991b54c1d1375381ad0dc7f5505ba588bea95e24c4c041403"
+    }
+  },
+  {
+    "id": "barge-rhine-g3-128-v3",
+    "generation": 3,
+    "length_px": 128,
+    "status": "trial \u2014 length derivative",
+    "description": "Rhine / level fore bulwark and rounded stern",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "rhine",
+    "house_library": "accommodation.json",
+    "sha256": {
+      "SW.png": "d4153034b364652d4c352dc739f78b69ac91e52b9399602fec851729eb41be56",
+      "mesh.npz": "e0f4b0d11c87eb8fe06d72b009e7ce20906cc523d87bd237efa88062c5ac4127",
+      "SE.png": "968c14f9150cd6c610757db66665663daa5b865965c7b8943885210b4e2b9bba",
+      "S.png": "dd0f34a701d1d7f0f0e1c3efc7aa544a5dc6f62646703116c726be4b2ad6898b",
+      "spec.json": "197702c2d278d6016e4b177e02ea2bb3881556357708433c2c52cd63d08029cd",
+      "headings.json": "4a240967622e81be27e24f6f9105581c987a61dd9d3ebbf69d3710de009cebc3",
+      "N.png": "ff2991fde32bf3eec5e6cdd24a616d9be0830d2594ac053fd406f478ee3ce81a",
+      "accommodation.json": "2ea0e50f906c714464134b144bd814b76c8d4cf85bd9bbb605d9ca8741abf961",
+      "NE.png": "3d630a10b99a2e8c778c5333bf1b950e13a33875757d8bfd007cf70d43c99951",
+      "E.png": "c361b020802f5c7ea8ef11749bd289d6fa2007d386a601e0252c1a2c75ea0b71",
+      "NW.png": "c2b99851de7690a9cedc7e59a28371069f74ad1ef3779639a8068427181fde55",
+      "W.png": "9b422571a3c85883037e741299fb79d24db7f0a01c853da796c28dbd9e853011"
+    }
+  },
+  {
+    "id": "hover-g3-44a-single",
+    "generation": 3,
+    "length_px": 44,
+    "status": "study anchor \u2014 provisional",
+    "description": "rounded hovercraft, 20px beam",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-rounded",
+    "hover": true,
+    "beam_px": 20,
+    "wide_review": false,
+    "sha256": {
+      "SW.png": "cfa22c38a4cf857e93e09512f3431e56cc821e89e94d2a117c14a8614dd286f3",
+      "mesh.npz": "ca14aa8b9ef92ce8964a4f7468c734e95ceb6b7d2833ffcc30e2456065604073",
+      "SE.png": "c08172e545a801a868eef06baae96969f39bcaece526d20be6d19f7e08fcfb94",
+      "S.png": "482dce43a3b16231b9b6600a47f0996ff29edcec42e723c0ecc3b4cb57b2ece5",
+      "spec.json": "90fcc6c72b545d41579a97ebdc5ccd6d3bee0327e47f4981375063869e34f3be",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "482dce43a3b16231b9b6600a47f0996ff29edcec42e723c0ecc3b4cb57b2ece5",
+      "NE.png": "cfa22c38a4cf857e93e09512f3431e56cc821e89e94d2a117c14a8614dd286f3",
+      "E.png": "ba013a99a391efe427df3a31f18da423e48e38aca15d0a24176bdeceef180121",
+      "NW.png": "a248f26fb8be98852b49f39d985dd88377c7bd9c10cb6956ff243b51ee7dfe6a",
+      "W.png": "ba013a99a391efe427df3a31f18da423e48e38aca15d0a24176bdeceef180121"
+    }
+  },
+  {
+    "id": "hover-g3-44b-twin",
+    "generation": 3,
+    "length_px": 44,
+    "status": "study anchor \u2014 provisional",
+    "description": "broad hovercraft, 23px beam",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-broad",
+    "hover": true,
+    "beam_px": 23,
+    "wide_review": false,
+    "sha256": {
+      "SW.png": "16beae497f80c074b32f8e486cb8b0bbfcef4d6d8a3d245fca8a34eebbd5a7b0",
+      "mesh.npz": "e33dfb30218e5cd38d4ae97c06d48b515db7606a43d8e02fd459b5f1f0ec28f2",
+      "SE.png": "2ea015faa5ec07edfb3039a39a5bf3e08c8a781790f769b8add0b19884811378",
+      "S.png": "48e8b1ffaa36c59e7682f4b6ef48bdebcf8445cc0659b8f7fa7e22034c5520e8",
+      "spec.json": "e082097b1ff4a6cd095ee89b1660d159809e76f54489d9918ef2902dadfbf2b5",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "48e8b1ffaa36c59e7682f4b6ef48bdebcf8445cc0659b8f7fa7e22034c5520e8",
+      "NE.png": "42ea3a02cbeefd7702bc9a085bf8a42c8098bb92d31ac0ee0c71cf0c9a63503f",
+      "E.png": "854de6b9e7411f3a8449aeb521fef808db668da997da913044af2f98654630bd",
+      "NW.png": "2ea015faa5ec07edfb3039a39a5bf3e08c8a781790f769b8add0b19884811378",
+      "W.png": "854de6b9e7411f3a8449aeb521fef808db668da997da913044af2f98654630bd"
+    }
+  },
+  {
+    "id": "hover-g3-64a-passenger",
+    "generation": 3,
+    "length_px": 64,
+    "status": "study anchor \u2014 provisional",
+    "description": "rounded hovercraft, 25px beam",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-rounded",
+    "hover": true,
+    "beam_px": 25,
+    "wide_review": false,
+    "sha256": {
+      "SW.png": "f302b76c6b75c457299bdfbdc798df0fd9fc279e83d453c922bd8bb6bcf0056c",
+      "mesh.npz": "4ca1e540820ed2d2722342c639df28dbdc7fba1e9f978d39e8ba0a2e3edd0bfe",
+      "SE.png": "333689bec9fedeeb96ca541399fc25eff596cdd753eff4652c005d8b312bc177",
+      "S.png": "5fb22b7230ea70d1971263032832032ee9895b713894695a4b816d6352439a75",
+      "spec.json": "f884f597d39f86a13ca419e41b13de8cdb18f5f06a828616330eb2df7835881c",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "5fb22b7230ea70d1971263032832032ee9895b713894695a4b816d6352439a75",
+      "NE.png": "c18bea366133fc56118760c4d7a5f30241527a6cfc8d56e59af5aeb86f4a4be2",
+      "E.png": "716d50ae71ba7fb0d5642ec04063dfdb67ca99a3f5442368e961d81ddc5756ef",
+      "NW.png": "333689bec9fedeeb96ca541399fc25eff596cdd753eff4652c005d8b312bc177",
+      "W.png": "716d50ae71ba7fb0d5642ec04063dfdb67ca99a3f5442368e961d81ddc5756ef"
+    }
+  },
+  {
+    "id": "hover-g3-64b-utility",
+    "generation": 3,
+    "length_px": 64,
+    "status": "study anchor \u2014 provisional",
+    "description": "broad hovercraft, 28px beam",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-broad",
+    "hover": true,
+    "beam_px": 28,
+    "wide_review": false,
+    "sha256": {
+      "SW.png": "99dd5b1445b62f424f329084c2fe488683e30e489d3ea4faac1cae99a384fe98",
+      "mesh.npz": "93f6c0078dd10d304b3750c4a47601a020a877d8869403d991cd998297cb0261",
+      "SE.png": "9a8e3d0462b56cc1a5f3fbba40875c57abc385a053cfd167e1f31b59d79ded6f",
+      "S.png": "db809665602d7a276d84df6f1e7f83df05ad4653fafb9ba91767a3470b21493e",
+      "spec.json": "50bba5940ca0e78fd5219a0ba5a781889c4ec1e0c336f1791c2145428ec602e4",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "db809665602d7a276d84df6f1e7f83df05ad4653fafb9ba91767a3470b21493e",
+      "NE.png": "b145637907c1b4fbd4e457cba2749faeec4da38477e7c2b25379a35c32ba6413",
+      "E.png": "ee41cb438b9b7d5f5828b8af1e87a3d5c9920a7d0cbdef23af1bf5408cc3c3c2",
+      "NW.png": "556a2af85cfc80581e451916e665d4b8402933ea0f015f0a6d25644e27c2463b",
+      "W.png": "ee41cb438b9b7d5f5828b8af1e87a3d5c9920a7d0cbdef23af1bf5408cc3c3c2"
+    }
+  },
+  {
+    "id": "hover-g3-80a-island",
+    "generation": 3,
+    "length_px": 80,
+    "status": "study anchor \u2014 provisional",
+    "description": "rounded hovercraft, 28px beam",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-rounded",
+    "hover": true,
+    "beam_px": 28,
+    "wide_review": false,
+    "sha256": {
+      "SW.png": "08a91c0a4eab10276df8a56b777326df6b578049830542f52f858fa8d7b0e05c",
+      "mesh.npz": "a4116e9aa68e3fe9138b2a401efc33ba112b8454ff0b3131bf8b21563a14859e",
+      "SE.png": "48b59cfb2baaa8d6aca729d2ac477000adb778f478c708be9d254d9f71db48b9",
+      "S.png": "bddd070f4f892bd9723f7962a2186b012bda66da61467d52f41f10697bb3644c",
+      "spec.json": "f82f117573671a1ebea349ecb793b260f11854151e7600e635f0b7404c13bb6b",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "bddd070f4f892bd9723f7962a2186b012bda66da61467d52f41f10697bb3644c",
+      "NE.png": "08a91c0a4eab10276df8a56b777326df6b578049830542f52f858fa8d7b0e05c",
+      "E.png": "db910d940e8e766006d99d8c0938edddb9544f7050ae96abe26eb94499b0668e",
+      "NW.png": "e1b5eb98ed19d731cfcd640acf39178603594120902e69623330ab7873ea120a",
+      "W.png": "db910d940e8e766006d99d8c0938edddb9544f7050ae96abe26eb94499b0668e"
+    }
+  },
+  {
+    "id": "hover-g3-80b-vehicle",
+    "generation": 3,
+    "length_px": 80,
+    "status": "study anchor \u2014 provisional",
+    "description": "broad hovercraft, 32px beam \u2014 widened review cells",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-broad",
+    "hover": true,
+    "beam_px": 32,
+    "wide_review": true,
+    "sha256": {
+      "SW.png": "d2ab42100463075e3bcc8d546dd3aaa6630cbbfd3b9138b37ec15459ed23cb29",
+      "mesh.npz": "3fd127fa36532a4418df78ef63f44873afa50b22f8e887dbbaeda2c88b0b145b",
+      "SE.png": "63c8faaed77b27b30c01465242fdb6f17f39478e4df07da595b3df4893f1a7ad",
+      "S.png": "765f8fa6b8233b1bf04284cf7d1183d32b286b3f47a19d87eae74042658fe527",
+      "spec.json": "2e6a05c0526cebf4e4808478188fbbb8a3f6b8d1b3bd9be88415bab880a46076",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "765f8fa6b8233b1bf04284cf7d1183d32b286b3f47a19d87eae74042658fe527",
+      "NE.png": "01094a6127478b8ba215322428a37018456e5120d33f069b77363bc21a480d7b",
+      "E.png": "dc6d82ee6b7c8817d3ff943b92bd1661457ee94d58589a7af1dc64014cc96199",
+      "NW.png": "0ae828732c86bd5e902f0ed343347d1f819ac1dc553f09ece733b5283f0332c0",
+      "W.png": "dc6d82ee6b7c8817d3ff943b92bd1661457ee94d58589a7af1dc64014cc96199"
+    }
+  },
+  {
+    "id": "hover-g3-96a-channel",
+    "generation": 3,
+    "length_px": 96,
+    "status": "study anchor \u2014 provisional",
+    "description": "broad hovercraft, 37px beam \u2014 widened review cells",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-broad",
+    "hover": true,
+    "beam_px": 37,
+    "wide_review": true,
+    "sha256": {
+      "SW.png": "cfa8228ac374db15a19afada7c41ee3afe5bd3de72fae627eed4836c826a4cf7",
+      "mesh.npz": "507ea74da6cfcc69943c6bbd6308ca1ff8ad1404c479450903f5e59b41680359",
+      "SE.png": "b7ca6565ee47431134eff2c279fa1eadc0a83dd212a5f82ed1acdb95ed1f853c",
+      "S.png": "32f781304a97c17f86e5f17bd6920808a7ff7785bd48f267a8fde6ff5dd7ff10",
+      "spec.json": "1e82c2ac024bf246b4481caf0118607a969ed56e67623518cfec1dae88b14752",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "32f781304a97c17f86e5f17bd6920808a7ff7785bd48f267a8fde6ff5dd7ff10",
+      "NE.png": "64e3d64ad733507c14987263583cd7113854c35bb5e4d5bdf8abe2ce3db76b25",
+      "E.png": "52b262377768e203a926eef90057ae2e384cc8109cf9e2684d80be2039dadbab",
+      "NW.png": "b7ca6565ee47431134eff2c279fa1eadc0a83dd212a5f82ed1acdb95ed1f853c",
+      "W.png": "52b262377768e203a926eef90057ae2e384cc8109cf9e2684d80be2039dadbab"
+    }
+  },
+  {
+    "id": "hover-g3-96b-coastal",
+    "generation": 3,
+    "length_px": 96,
+    "status": "study anchor \u2014 provisional",
+    "description": "rounded hovercraft, 28px beam",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-rounded",
+    "hover": true,
+    "beam_px": 28,
+    "wide_review": false,
+    "sha256": {
+      "SW.png": "ea9ba509d43c1e1b8255ebbb6868a8979d715a355a57e9aa0d81b330383aecca",
+      "mesh.npz": "f42417934a789a2ad6cd4c4f8f1b27d7978dd0903890188a45d80300e7b0bad9",
+      "SE.png": "6381c3b8bf524b117d0eb6746033d2f776baa9edd60ea0a5eaafc7e6343e13f0",
+      "S.png": "ac64933a8072c4d2fe13e62f86daaea1247d28592db1ab834adac69c0b3993b5",
+      "spec.json": "9644d981c56f31bdcfee05bc557c9c133603ce6fbd4134eafd2eb7e7d0b8f4a4",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "ac64933a8072c4d2fe13e62f86daaea1247d28592db1ab834adac69c0b3993b5",
+      "NE.png": "156a8324ea2cf12e68990703378b1da5bc4e3669f8a9cf68bb4a07205c2fc048",
+      "E.png": "3f24c3de9b276548d264fe6b0c8fd36808c201e06b346e24b84089854418fdab",
+      "NW.png": "555343763db9740370f359d666b60d79d8bd22f6c10b3bf4103d533e0c5381db",
+      "W.png": "3f24c3de9b276548d264fe6b0c8fd36808c201e06b346e24b84089854418fdab"
+    }
+  },
+  {
+    "id": "hover-g3-112-coastal",
+    "generation": 3,
+    "length_px": 112,
+    "status": "trial \u2014 large derivative",
+    "description": "rounded hovercraft, 36px beam \u2014 widened review cells",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-rounded",
+    "hover": true,
+    "beam_px": 36,
+    "wide_review": true,
+    "sha256": {
+      "SW.png": "79378f017300f8ad3cfdd746cd4b18930c1da167d55753a99a1d33aac7c1b6bf",
+      "mesh.npz": "1888fc9f91907e2f7479ae3fe476d99c3eb2f507fe44f802f30ce157841de1ba",
+      "SE.png": "07cdbff7287aaefebb79cf0f28238d74214d1309472f0a0e53cf96f201ede9f3",
+      "S.png": "2fcae564c350097689c22748b1a4420db3e35eeac67207d53438c02442c4170c",
+      "spec.json": "4b422e2aaea180a0262329f2fa120df79f7b30921b89d5eb54ac970a544fe579",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "2fcae564c350097689c22748b1a4420db3e35eeac67207d53438c02442c4170c",
+      "NE.png": "76ea823ebe7cdab6548c462c892a4df1753dd23686d99ea8acfc4d4858137d4e",
+      "E.png": "f6f86c25825dc9c5e93cb781abbd9794aa4956d13d73e3ee652f93679ef33205",
+      "NW.png": "7840840bc5f4ed34e44a5c41fc9594647e8421e4edd1160dbda2d5a0909d2928",
+      "W.png": "f6f86c25825dc9c5e93cb781abbd9794aa4956d13d73e3ee652f93679ef33205"
+    }
+  },
+  {
+    "id": "hover-g3-112-channel",
+    "generation": 3,
+    "length_px": 112,
+    "status": "trial \u2014 large derivative",
+    "description": "broad hovercraft, 44px beam \u2014 widened review cells",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-broad",
+    "hover": true,
+    "beam_px": 44,
+    "wide_review": true,
+    "sha256": {
+      "SW.png": "7afa73b35b038b3fdf15588fd6219792fa7e87af0be807911e29be4ff7f8ead1",
+      "mesh.npz": "f54ceda4244a10594c80c2894430ce551378d7159a8d3a9e111d46209d36694d",
+      "SE.png": "b17c4082c4a9abc4768f8d9fb0b0f3c928e6bcb6ac22b7dcbe47781009fd522d",
+      "S.png": "2607b6ea3ec8eb6edf48424d8d830aeb292dcec19e267d2c69447147dc49c6e6",
+      "spec.json": "d6d04b24b87616549a686411b769270de4c5ece5647d4280304853f51971e654",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "2607b6ea3ec8eb6edf48424d8d830aeb292dcec19e267d2c69447147dc49c6e6",
+      "NE.png": "15bdeb26930c06ef856dd13e6eac417dcc3fc440d8597b6564bd10a7fd8b828d",
+      "E.png": "95897de6e8f4be1df2c224ea2272d4def8123af36677fef84f4b0be7ec8235b6",
+      "NW.png": "bd8e611d732c98c6453247debe12eaf8a6883f5b2fc530d6f9b1b4c05906a533",
+      "W.png": "95897de6e8f4be1df2c224ea2272d4def8123af36677fef84f4b0be7ec8235b6"
+    }
+  },
+  {
+    "id": "hover-g3-128-coastal",
+    "generation": 3,
+    "length_px": 128,
+    "status": "trial \u2014 large derivative",
+    "description": "rounded hovercraft, 40px beam \u2014 widened review cells",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-rounded",
+    "hover": true,
+    "beam_px": 40,
+    "wide_review": true,
+    "sha256": {
+      "SW.png": "213fd3ffea1d2acaa716b028969639f1a5690a33163003d8d97c0a63e3300a0b",
+      "mesh.npz": "c53928912287c74b67cc6d1df28a4ce8bc27a52d95afde33f8194405575bebd1",
+      "SE.png": "9d5dabc67e0868d7f9da5dd5e6a55bc8733223a5dd6c24a61824cb28f54bbb66",
+      "S.png": "e0da6a90321cee369419f116489bde35571e9e2137a321963c9abdee7045c4fa",
+      "spec.json": "4d5857744a6bee14e7f0177f2c197a50a12488bd55575c1c5ec7c0a903ac1a70",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "e0da6a90321cee369419f116489bde35571e9e2137a321963c9abdee7045c4fa",
+      "NE.png": "0989deeb264f7b3c55321146e48c3e89f4dab9157ea469f51b5add2494bff2a9",
+      "E.png": "2e7e71924592e43921507c9a4580cf31d72241345c27980b48cae743140c0c37",
+      "NW.png": "a26470196200c4c6fbc40b7708c3caf7f1acae3068e0348c70673828fec5d40e",
+      "W.png": "2e7e71924592e43921507c9a4580cf31d72241345c27980b48cae743140c0c37"
+    }
+  },
+  {
+    "id": "hover-g3-128-channel",
+    "generation": 3,
+    "length_px": 128,
+    "status": "trial \u2014 large derivative",
+    "description": "broad hovercraft, 48px beam \u2014 widened review cells",
+    "families": [
+      "hover-pax",
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-broad",
+    "hover": true,
+    "beam_px": 48,
+    "wide_review": true,
+    "sha256": {
+      "SW.png": "e2fc76f12453810efd931b26305649660eb01e30c32a645da3c57c743a04cbb5",
+      "mesh.npz": "c3f008e8c958cdd67ee17627697dc0fd445ce93110b5071ec724148b1663a253",
+      "SE.png": "00e22f22d302930988762c88831ff06d463c9e5e23a1510036a161ec31fccda6",
+      "S.png": "3974e880acaef67cf5ac4f12bc4de3c2e99a1dd034a22a43644d9e9a157d088e",
+      "spec.json": "58e38574d46a79b5ae9f06589d74904e9cb1e4d8b9561de5887bb7de0c170f62",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "3974e880acaef67cf5ac4f12bc4de3c2e99a1dd034a22a43644d9e9a157d088e",
+      "NE.png": "a1fbd0b3aa64a7ae92af0ccf1bfb7f9b9357a336dfaac77cdc3a0caed917821f",
+      "E.png": "9c7f08c8548920370397c4ad271de06c6b81f0e1f989db5643da8540af4537ac",
+      "NW.png": "208232cb87fa1c6453370459e09881193fcb2ada66c3b48cd5339d3903a45437",
+      "W.png": "9c7f08c8548920370397c4ad271de06c6b81f0e1f989db5643da8540af4537ac"
+    }
+  },
+  {
+    "id": "hover-g3-44-platform",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 new platform",
+    "description": "platform hovercraft, 24px beam",
+    "families": [
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-platform",
+    "hover": true,
+    "beam_px": 24,
+    "wide_review": false,
+    "sha256": {
+      "SW.png": "aff2c4c5b17edf11d73d477f8e81a393ad1ce7b0fdde7acdef375b4e362a8848",
+      "mesh.npz": "7c69f20df8ff4283c55b1f056edd8d163591c3370e9aa10dcb7df3889bf2b2e4",
+      "SE.png": "d3708a9483904329d5a481590daa3a81360389071b2c8aad1ae322734b38741a",
+      "S.png": "68407cb622bb8ca99a88438891cc2e2d56308b3e5a62d033ac1dbb7b50359233",
+      "spec.json": "88aa6ce12691b4c89c991c1642de7a8d5d0adc85bcbd3063835dc7954ce5fa92",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "68407cb622bb8ca99a88438891cc2e2d56308b3e5a62d033ac1dbb7b50359233",
+      "NE.png": "9c7bd3e3eaa0d6f304ad2efa6588b31512d3ab22bc0f9993f879ba1b6f14ed43",
+      "E.png": "276f0187ffe6bb27359425b5f5efac3b4cc6c7e226366f19963918f89caacf71",
+      "NW.png": "e4d903fce099570487f262ca6581df98874d577135ea0ae41799624b4f1b5926",
+      "W.png": "276f0187ffe6bb27359425b5f5efac3b4cc6c7e226366f19963918f89caacf71"
+    }
+  },
+  {
+    "id": "hover-g3-64-platform",
+    "generation": 3,
+    "length_px": 64,
+    "status": "trial \u2014 new platform",
+    "description": "platform hovercraft, 30px beam \u2014 widened review cells",
+    "families": [
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-platform",
+    "hover": true,
+    "beam_px": 30,
+    "wide_review": true,
+    "sha256": {
+      "SW.png": "65855ac085c26bf45c7ccfb2354d1c42b3ad3a10f89ad4009ddcde87c035fb61",
+      "mesh.npz": "9a76f23dc369c1f437f7e546b442cd77f577e09a2051e8aab47e7716fc2d1f2e",
+      "SE.png": "ef8248fb9e6e54cd5a5b69517a9cfa2b5b31c68888ab9ab562d72c97de16794b",
+      "S.png": "efe9802c56a6eb7ae01bf543653c9386af661550598bc6e5527f43ea47cc2c74",
+      "spec.json": "cca59aca1214e2dafe8cd9813bee22440473472231a49161f3269ea00129fbf1",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "efe9802c56a6eb7ae01bf543653c9386af661550598bc6e5527f43ea47cc2c74",
+      "NE.png": "0471b76e5483577c99152782918058441d3855269cf005501c5a7ead3de027df",
+      "E.png": "b243f83d37e16d1d6764645cc90a1ed24aabc54655ee56fd8a3d762cb936025e",
+      "NW.png": "34adc8a292b8a802f82677fa2cdd1bea34dfe9b5045e3aaa79d12ccbf1f52c07",
+      "W.png": "b243f83d37e16d1d6764645cc90a1ed24aabc54655ee56fd8a3d762cb936025e"
+    }
+  },
+  {
+    "id": "hover-g3-80-platform",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 new platform",
+    "description": "platform hovercraft, 34px beam \u2014 widened review cells",
+    "families": [
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-platform",
+    "hover": true,
+    "beam_px": 34,
+    "wide_review": true,
+    "sha256": {
+      "SW.png": "c1a0d912c8b2941e2c37313f8eb885c96a1d565be79300c4fefb3b152f9b4482",
+      "mesh.npz": "5812943da47243ae9dedf287043b3c8768dd63d55a44c6d4ed8c35871e4a0bd2",
+      "SE.png": "edaccaafce798063ecaee0426bdde973011d8acd22539616ea97fa0f4a4923ee",
+      "S.png": "290fc41ca81ea8505c99cc38352be5254da6362a4ef645280ef60379c583320b",
+      "spec.json": "80fb314fca1025c456e433c784bbcd58acef9d712796f6635685f7ddecceba6b",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "290fc41ca81ea8505c99cc38352be5254da6362a4ef645280ef60379c583320b",
+      "NE.png": "54907ac034dfc00bc2d0fe54a4357861c1e07d491060976aefda52c261ac7a7b",
+      "E.png": "130d01a2718aef2c987e59e683f7b0f07373cccdd1d8ce739b2e37400608cf1a",
+      "NW.png": "6cf838addf7a3a2a5b777bd93565c8261fcdf1447738b93e11fb7d315d97cd51",
+      "W.png": "130d01a2718aef2c987e59e683f7b0f07373cccdd1d8ce739b2e37400608cf1a"
+    }
+  },
+  {
+    "id": "hover-g3-96-platform",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 new platform",
+    "description": "platform hovercraft, 38px beam \u2014 widened review cells",
+    "families": [
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-platform",
+    "hover": true,
+    "beam_px": 38,
+    "wide_review": true,
+    "sha256": {
+      "SW.png": "0391f26a1016eebcd654d780bedd203f7b8afa79a2757e0ca846e78fc7e98ed0",
+      "mesh.npz": "81074eb3c5909ffeb3f52f7e9cee1aed698d523ed03b9a205f6ad11babdf3c9e",
+      "SE.png": "78cd03289ccf077e6e2b176daa89339f9dc3951e45723452e90876f67949a9f4",
+      "S.png": "939be8ec4308d569d7b162135f0b53274201323ed178e3b40f976f480d095eb3",
+      "spec.json": "f66571bee389714bdecd895867233a719ac95a7ea2cd9ba47ac4f7f9d984b933",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "939be8ec4308d569d7b162135f0b53274201323ed178e3b40f976f480d095eb3",
+      "NE.png": "d5ba139c4be0bdbf5bbf657c9844151b73dd5ba115d3885b12a5ba70d6fe014f",
+      "E.png": "fe5481c22eef675e9918f3604a99cbe49648bd000f99fc4973a4689425f12a20",
+      "NW.png": "5f1f85ed02e51dd4c619a71510fe7c257d8ce67ecfea6c175da4bd56ecad9d12",
+      "W.png": "fe5481c22eef675e9918f3604a99cbe49648bd000f99fc4973a4689425f12a20"
+    }
+  },
+  {
+    "id": "hover-g3-112-platform",
+    "generation": 3,
+    "length_px": 112,
+    "status": "trial \u2014 new platform",
+    "description": "platform hovercraft, 44px beam \u2014 widened review cells",
+    "families": [
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-platform",
+    "hover": true,
+    "beam_px": 44,
+    "wide_review": true,
+    "sha256": {
+      "SW.png": "f8b10946185130c037fdd49fb1289ef3cbc6e19498fc66a483e0082ff18a415b",
+      "mesh.npz": "b5bd7f052c27ff4a679882731bdf147e64115a3cd7fecd733ed2a59e4abe3ea1",
+      "SE.png": "4a0ae77b30dec50bf23a7caae21e812d2dfd2436c754c39fdb9e9e5ce91a0160",
+      "S.png": "7b4b5c018e89990f7cbe2e755afa1ccf687e0efc2b7078355e5d2e9de812588f",
+      "spec.json": "a37e7defea72dfb8401f89a30a5e2c225c2901175c1239f42162810ca7d97b8f",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "7b4b5c018e89990f7cbe2e755afa1ccf687e0efc2b7078355e5d2e9de812588f",
+      "NE.png": "0835ed61ca549690da891a28e6eb39228c4988f85bab72322f1f0476c9db8610",
+      "E.png": "a954fe507a5b7f4af799f490bf6b06a7d3f12bc4072aa16099ffa35b8b9b3c39",
+      "NW.png": "f207a8c6e10e62f8dd8927139ed27ca6d210682d53b0e6da9026e1b1a4489b69",
+      "W.png": "a954fe507a5b7f4af799f490bf6b06a7d3f12bc4072aa16099ffa35b8b9b3c39"
+    }
+  },
+  {
+    "id": "hover-g3-128-platform",
+    "generation": 3,
+    "length_px": 128,
+    "status": "trial \u2014 new platform",
+    "description": "platform hovercraft, 48px beam \u2014 widened review cells",
+    "families": [
+      "hover-utility",
+      "hover-freight"
+    ],
+    "archetype": "hover-platform",
+    "hover": true,
+    "beam_px": 48,
+    "wide_review": true,
+    "sha256": {
+      "SW.png": "8b86d009e0634ac378dcf440c9d12e57603521d2255dbe7dd519deeeaec5f3d8",
+      "mesh.npz": "8aeb038fab782e37d7ad4ac6046aeb90185bbd1cd4ebb14af8fd26987948b665",
+      "SE.png": "c527a667f9dd76683e0a2f335132f09b73a3775587b3b72a484e60bd78170fe1",
+      "S.png": "bdec22a54b3360120690246089a39ba1b0ab94995be6ce87ef70c25878b29317",
+      "spec.json": "264aa2ff3cdc10122107967f419db5e9792df361fb44de8142f23270464902c5",
+      "headings.json": "d700894e387eb6c341770f1205a61b6c32f4a40cf9494b163453f5107a4cba13",
+      "N.png": "bdec22a54b3360120690246089a39ba1b0ab94995be6ce87ef70c25878b29317",
+      "NE.png": "7ed59e831c128715d88a94a2d867b5e5bcac5bd293db5f2c5c41dc8baeaf642e",
+      "E.png": "b88a610a99860b22e865c27a4bc48f130008fbfabe39de96178127fa25a8963b",
+      "NW.png": "62762ce1b59b777a295ed416bbe7cc8d76ec128deca40ef5cd7c12c2a9761279",
+      "W.png": "b88a610a99860b22e865c27a4bc48f130008fbfabe39de96178127fa25a8963b"
+    }
+  },
+  {
+    "id": "fishing-g2-44a-steam",
+    "generation": 2,
+    "length_px": 44,
+    "status": "trial \u2014 refined study anchor",
+    "description": "compact steam fishing boat / 17 px beam",
+    "families": [
+      "trawler"
+    ],
+    "archetype": "fishing-round",
+    "fishing": true,
+    "beam_px": 17,
+    "sha256": {
+      "mesh.npz": "89284458af76585fc2f6726fa0674cb5f2980d6ef74429032659874fd39b78bc",
+      "SE.png": "e1d1f3653d0243dfaa7d8c72340d4491dc39eebac3c980c8c347e866c0106191",
+      "SW.png": "94f7d92df6fc39712c8e94576fce183934e800d169fa682fad4e9c0836fb449b",
+      "spec.json": "a36f6bd05a6f00b77df5a0d83c5b133276241798bf8bbe8740769f0001183e7a",
+      "S.png": "762bc1ebfa5b698d73e61a174ba3b241aac935a2746230e280a3246e8ffdb678",
+      "N.png": "8ceae4b6d0a16d8d2907e23d8c100019a724cea17cec27df111cf7fd6c9cd829",
+      "E.png": "afe4738cdb613eb524ee92bcad194c0bf4929da48d1ecd355c560bd46653f321",
+      "NW.png": "870e7c516ef9dfd8229e941449efb43292147a18528f22fd5f85706f489788bd",
+      "W.png": "016ac82feab11af105dcefadcde4a53d6a1b43ecc9b6920ad528966034e86d64",
+      "NE.png": "c8453d934036538dfb137cc7ce78deda4abd7fa133393aee2d2c1b45a6a505b8",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+    }
+  },
+  {
+    "id": "fishing-g3-44b-inshore",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 refined study anchor",
+    "description": "inshore motor boat / 18 px beam",
+    "families": [
+      "trawler"
+    ],
+    "archetype": "fishing-full",
+    "fishing": true,
+    "beam_px": 18,
+    "sha256": {
+      "mesh.npz": "75a3ada39832951fd6d54a1cdd27b26ae2b451eaacdbed6a11da865a2a607568",
+      "SE.png": "137b00aa6d1f0e9d6c282c08ed4970b3f5eeea67feb2d3883952e99d0dcb6e34",
+      "SW.png": "297f276e70db7bc134b2bdaf801407eacc761940c284919c05921d13da5daf98",
+      "spec.json": "3a2a9076762a53c1d24852a113bc5f0c7930a6087b9c98abc018e3f4e3cdb2d9",
+      "S.png": "a3db712072833f7e0613753c10d41c91fb5d03ffd7a5ad29d9af45a841ce58e8",
+      "N.png": "1a8c95bef9c9a99917102df3b8f59cfe440920a7d4e2c735b4d364e2e5767021",
+      "E.png": "13be73eaad17fda076b2a658647fbbdda93ac43ccbfa10c1486b345c68b106ec",
+      "NW.png": "9c2ccce3b9da1df590bb52f7dca1ca201f8ff32a851de1f60cbf7822ad0c4755",
+      "W.png": "ce242d18028893a6ab8b94ef3d5b48c17f9a51902be7102361774bd1082792fe",
+      "NE.png": "2f1f986825f49a87a4f532771d534a8179ad6d7f82eca2d2493232b0b0e2a38d",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+    }
+  },
+  {
+    "id": "fishing-g2-64a-sirius",
+    "generation": 2,
+    "length_px": 64,
+    "status": "trial \u2014 refined study anchor",
+    "description": "traditional steam trawler / 20 px beam",
+    "families": [
+      "trawler"
+    ],
+    "archetype": "fishing-round",
+    "fishing": true,
+    "beam_px": 20,
+    "sha256": {
+      "mesh.npz": "bebe42449ecbfe5727c5882bb7233bd795e5fd5c637e485d4a96f553461fcfb8",
+      "SE.png": "5d5795e3c8973ceee251e2a9af66d4ca498d791e76e184ce05419b0f4dcaecff",
+      "SW.png": "088013f9b62f0fb2107116976bf52ff65e9e7ec873c2f0b09639e52ce0501bd2",
+      "spec.json": "bae0f8c1ee495bf774f413594c0b90148f9db8727cfa46a148bcd4af98a704be",
+      "S.png": "95d53208d8106f1010f49136ec40d2befeeeae098818ebf7b4738846cd6c3df3",
+      "N.png": "40b8190fd7fec7000a915af180c88c08e26e5f282cf97caa12bb0f35ac54af91",
+      "E.png": "3f1c7f8ec52b735fac3bf8d40780faf26e91f368c5836486f1aa1fc362b3a595",
+      "NW.png": "d772aaf7d1a00b3c62524ac29158e0255f0992b3a759ba2858ab55e6516ebd9b",
+      "W.png": "1af22d403a957fe17b7125b86973c64aedbef02130b84a78c1da8cf697b878b8",
+      "NE.png": "3cc09691d40a4af309e88ddb8262ebaf27f7973b5630f2fe25df8f88927f212c",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+    }
+  },
+  {
+    "id": "fishing-g3-64b-aft-crabber",
+    "generation": 3,
+    "length_px": 64,
+    "status": "trial \u2014 refined study anchor",
+    "description": "aft-house crabber / 22 px beam",
+    "families": [
+      "trawler"
+    ],
+    "archetype": "fishing-full",
+    "fishing": true,
+    "beam_px": 22,
+    "sha256": {
+      "mesh.npz": "cd49d210c1b394a5d2909e0f7dfd44d7054279d49db350db02b4cefc698593eb",
+      "SE.png": "eacf63f3694232593cb3bdd427a628dbe71df129cbcf9c71629ba9e03fc7e302",
+      "SW.png": "f61a7c0df73fe6229b1e7d15a6c40f39d68f50e32b75e448e3a40bcefb5650c7",
+      "spec.json": "e574d3c6acba1cef0508ec816e1669538a1b96e710a692654a6aa2ee5283be8d",
+      "S.png": "ecda538d5e06da6c118a67c104736d238f2ff96346e62c0fd97a5e5d09283c6b",
+      "N.png": "20ff1358085d59d44a384174f6bfe3d46d2b3bc01d43e584df2881de5e4cf14e",
+      "E.png": "d2bc577d4ef138148ff3a853849365aaeab5131451676f8e48b7df870760fad0",
+      "NW.png": "1cb14cb543a6c51df541eb45c0538e500aea080911f34db7a3209acd3ab9a0c0",
+      "W.png": "26d38b961f58d02c8f1019fb3cf2e168bc3aa39d80b01e9b5936ac74f6026ccb",
+      "NE.png": "895ce4724fd9ca60881946966abc4ce45b85cc3742e12e1e2463c3059ef2fa23",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+    }
+  },
+  {
+    "id": "fishing-g2-80a-side-fishing",
+    "generation": 2,
+    "length_px": 80,
+    "status": "trial \u2014 refined study anchor",
+    "description": "steam side trawler / 23 px beam",
+    "families": [
+      "trawler"
+    ],
+    "archetype": "fishing-round",
+    "fishing": true,
+    "beam_px": 23,
+    "sha256": {
+      "mesh.npz": "4f6dc6f8362017fa95e7e63350c7fe3f73f591db516f550e107135b117aa3456",
+      "SE.png": "18ac7f9fb0f5f2f7e7bcb81fb2d3fa15191bdff1938d41d4a84c1dda1f280d9e",
+      "SW.png": "9d9247d377355bc94f7f98d6222dd25def5dc7a0ba35ac362164976ef5e5e83d",
+      "spec.json": "0c0146c689fe9124ae8140fc061be0170427405108b20193bf924e150f76a92d",
+      "S.png": "2053ce0bd424cb32b30a8fab5ebfa12a96b9e8858a79c4a5761e98855e46f748",
+      "N.png": "6edb3cc06f820b7344ea25c5981c2ab9fb098b3ce31fe7d4dc43455afdd9c2ac",
+      "E.png": "07774fe94ceabb75ad81374c47943e4b1a69479b341384fff9a560f704fe4d95",
+      "NW.png": "1c41a970aa06333a6088a9a57223febce32f2714918c3766a7fbe35b7b623d34",
+      "W.png": "36e44e452865b80cb3af628294ffed8f769b75818cbab1db27d18a160ef789dc",
+      "NE.png": "e0c2a789bffe4814e85c13842e3b0cfdac3435720287634ecf93a9df9f80347b",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+    }
+  },
+  {
+    "id": "fishing-g3-80b-bering-forward",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 refined study anchor",
+    "description": "forward-house heavy crabber / 25 px beam",
+    "families": [
+      "trawler"
+    ],
+    "archetype": "fishing-full",
+    "fishing": true,
+    "beam_px": 25,
+    "sha256": {
+      "mesh.npz": "98d21071569eb21fdc0dc424e064b75dd0b17ef61b80f71e2db45b6ee88a2984",
+      "SE.png": "c1c9e5ae9b02db7493917e291ffa9c78c419bbb0966f1200b726b4c5f00ec7a9",
+      "SW.png": "477122929381f7b007ee87c53b342dceafb6b4c87d6ac234c96769e1e1d1deb9",
+      "spec.json": "da4a79339e5e2c4f9449f8c8104583752559b1315f7edc7b4072569bab3b12f1",
+      "S.png": "2bceb921997be5971592dff59838466d402b3c74d6d7998c94b3148662fc461a",
+      "N.png": "47c9703ad8ca8ea1da7ae8fc80733022c95e7635f5d14cbd238a5d714893f17c",
+      "E.png": "cc425246272cafb223e70b7279f805ba6fc8fe963419682135285cdede1ddca0",
+      "NW.png": "4b5f12dfd53690749de09043f05076ba35d055487e746970f97875325a9a7606",
+      "W.png": "d7d7ac247153d160e9ccd76f39cc0a9f0337adf387a4fad150fb9eb90a9a75b0",
+      "NE.png": "38d78985c647ac1b9b65c410ffa097521935020765310451c91b2c695a84519e",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+    }
+  },
+  {
+    "id": "fishing-g2-96a-heavy-steam",
+    "generation": 2,
+    "length_px": 96,
+    "status": "trial \u2014 refined study anchor",
+    "description": "heavy steam trawler / 26 px beam",
+    "families": [
+      "trawler"
+    ],
+    "archetype": "fishing-round",
+    "fishing": true,
+    "beam_px": 26,
+    "sha256": {
+      "mesh.npz": "07e50df955c525d4c3d1400ecb2b3d326c15b370ddf762f2dd9ec4287ea06441",
+      "SE.png": "d3ebe85da6a907055f7c48dd7a82708fad78d530a9bf6ec95565dc593c987f31",
+      "SW.png": "a8ea5fe3341cddfdffe6e994f1999651b5ebb1387bd45d84d29f2285de9010eb",
+      "spec.json": "31754a5a3a3c92a5124e1234fbf60aa926694806c176fb61d9368c4267deed80",
+      "S.png": "c34694bf58b03d2007c9a3492a5d1bca85e38234d0aac56cf171b17185b84aae",
+      "N.png": "ce6abb3329a602618659eb5be81c32db9ef807d1eb8fe27d2432fa692419a5ec",
+      "E.png": "5fd8be23824934ccf5306c8336da285d125d15d1b4b28cdf2716e65b5cfe3f6e",
+      "NW.png": "069d4523fce8b1a2a6122c0aa8efc546bfeaba0acaed4912660d683e5f515c29",
+      "W.png": "2a59e3ede2eee6693f2da9c46b6676fc5494b68faebccf9cfd2e3150df5356b2",
+      "NE.png": "8a6e768da3596e5050c425b21b845624bfe4057acf1af0eff42d6797569ab80e",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+    }
+  },
+  {
+    "id": "fishing-g3-96b-stern-trawler",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 refined study anchor",
+    "description": "industrial stern trawler / 27 px beam",
+    "families": [
+      "trawler"
+    ],
+    "archetype": "fishing-transom",
+    "fishing": true,
+    "beam_px": 27,
+    "sha256": {
+      "mesh.npz": "f80e649620936c22fd5ee91c76b42e27cae21dad149527c674d8cc60b67213bb",
+      "SE.png": "d65274a3a68888f30e3d2c039ee674f4e30c1e6dd89e0896fb576c424b06ec09",
+      "SW.png": "20fc69f410dc757063a510625ce84f58a0f4a12f6a7f2aba67a0e105e57a3578",
+      "spec.json": "b0c0d878084d8795380616c177f11054e0a37f6c422dfe6f7baa8bfd4ab97297",
+      "S.png": "b0c1ca4afd3a7593ebb8a207de705952f3c9337ac921618923b6521e17fcd714",
+      "N.png": "071f8109ffd9af747989026d9d8685addc3eda7943ffb0665289087ff4eb3635",
+      "E.png": "67f1f5bd3fd20c8fade78e4c793deb42b4cf52b748fb103c63a4d7f00d378cfc",
+      "NW.png": "b34c9a90221963c8e68a6b52ce757057a7abd9c44fba87f404eb425be2c7d238",
+      "W.png": "395127af86cd0d7bcccc819bb5485540a7b25afd96e3b8db58d8a6a1acdce5ba",
+      "NE.png": "df9a99eeab56b5c201d109f649f3232e5c17948bb5c67d9bf30f7b352cc78b80",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+    }
+  },
+  {
+    "id": "fishing-g3-44c-potter",
+    "generation": 3,
+    "length_px": 44,
+    "status": "trial \u2014 refined study anchor",
+    "description": "coastal potter / 19 px beam",
+    "families": [
+      "trawler"
+    ],
+    "archetype": "fishing-full",
+    "fishing": true,
+    "beam_px": 19,
+    "sha256": {
+      "mesh.npz": "6bec103bc51542948657e42ab4c967799f64d8f304b960885fe9b45a4d0936b9",
+      "SE.png": "146455956eabcfb470838fcf3ba63ed304c675da42900e3876dc2a8c914f4547",
+      "SW.png": "8139a4ab4b54251dffa751113c5adfa909d7d05ec39a4f041865ca3b16ea36ff",
+      "spec.json": "52d6ffe4840c98548f69ccf8cf81472d8b3d6d99d32a73e3d834a639846ec161",
+      "S.png": "e163e9bbf88826054f2994c57fa833603ad92aba3f97d902afb1f2e960374000",
+      "N.png": "6ed1cc8e57145666eb3069a53aa66b2c9dd7069a7cb047ced84276fb909629a9",
+      "E.png": "75383626c1a89e765fc84c609d6011074463730825ad53f87e40c8ac764cbc37",
+      "NW.png": "1c2edc0a74e838f9efd9afb3e7900740d5e4e1540364b091c4a6369e8148c9ef",
+      "W.png": "63e66c5a916dab8747703dcb2de29833900724b0d9392a96fb4ebeff87f39489",
+      "NE.png": "09a912ec7fb9598af1d0d0971f698b9f4075f579d1fefc41ce53d4d3113ed56c",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+    }
+  },
+  {
+    "id": "fishing-g3-80c-seiner",
+    "generation": 3,
+    "length_px": 80,
+    "status": "trial \u2014 refined study anchor",
+    "description": "coastal seiner / 25 px beam",
+    "families": [
+      "trawler"
+    ],
+    "archetype": "fishing-full",
+    "fishing": true,
+    "beam_px": 25,
+    "sha256": {
+      "mesh.npz": "f96143a297ab10e39500702a5be40d9e0f962b5c1411b2ef97d11f7ae66b314d",
+      "SE.png": "2c75102eb6489e42b9afdbb67c951d6075be872a98aa6aecbab2cf98ed2ed698",
+      "SW.png": "0e9a64fca2877e1bb8cdf353cce11d182f0f04598a29144682f895288ce1c0a3",
+      "spec.json": "ebbcd985b379dc8ff48f87929b66cc47225f447dd36b1776f064dc084b4f45e5",
+      "S.png": "42844d2318c30304629742f2b8711a63a43b7d7c8f757cc7c5d8ed1299e2c216",
+      "N.png": "0e380861dda7c98aab7e4a7454ed6708c150079e3fefa7a402460159a8664a16",
+      "E.png": "0c3edba4fc707daf15945b8654de9dfe42953cdc4c6c435b7e610e38b540aff9",
+      "NW.png": "7502805e5c00c2f1302f8adbcd995762805243a861779e115557cd3e3f541630",
+      "W.png": "17dfedeac762bf969737d6745c4bbfc8a45e31f9f852ce074f500a8ee0848b2d",
+      "NE.png": "34be303ab5d0561ddc8fdffeba225926a4afc5c6ae71001efa58a63e16ceff5c",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+    }
+  },
+  {
+    "id": "fishing-g3-96c-aft-crabber",
+    "generation": 3,
+    "length_px": 96,
+    "status": "trial \u2014 refined study anchor",
+    "description": "aft-house heavy crabber / 27 px beam",
+    "families": [
+      "trawler"
+    ],
+    "archetype": "fishing-full",
+    "fishing": true,
+    "beam_px": 27,
+    "sha256": {
+      "mesh.npz": "f9ae8aca5efd5a2a4be79f3e0db590210f8d7b6e39e10366a12b747632573760",
+      "SE.png": "a1ae81a40bfa702fe6cd93fe627ea842155a45df6796e9e8797efd3d8ec813e8",
+      "SW.png": "17f8f58e2558fd9d76a9dde37cc043e6c958bad15f077542766d657661f094fb",
+      "spec.json": "07f3ab02d163311cc0b28fc6625476773a3b90a964a7cab32ac549d28b40ed3f",
+      "S.png": "d8d9e71497a02faedf777f08938cf7d3db4405a171615ed176ad92e684407c16",
+      "N.png": "bb148192f472527abb74ca43adf4eace80b53c250ad2ea0782361f16a7f79677",
+      "E.png": "b08d0bcc399a87c85169d9104e213fc3510386d8d39964c115e73cefefdbcea4",
+      "NW.png": "1ded3d501500280f6bd57a66b8c1911b2025fd7c73d6dccb1aaaa3ba4f2f99a8",
+      "W.png": "ca84c46c1e143f625a00e6ba1934d57dcd5a88779846f91afe12771ea5194fdd",
+      "NE.png": "fd4cdbe28efd102566f6c3e09fd0e08afa0f2dc9abbad07e4ba10880100fcbec",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+    }
+  },
+  {
+    "id": "deck-cargo-g3-44-gulf",
+    "generation": 3,
+    "length_px": 44,
+    "beam_px": 18,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-work",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "Gulf supply boat",
+    "sha256": {
+      "NE.png": "c8b1b6044643f075348fc2c47025c6501718a1b67fbe3ecb02697508f7dce96f",
+      "NW.png": "7913c4cb68959d58b563501fed2c7e0f241d5fcb87467db5eb647bbd1618fea9",
+      "W.png": "f40204ac7b5bf987387cedfa9c7b6abf9ed3ca9f800bf80d3989af6a482e4a39",
+      "SW.png": "07ceaf02af23b9080806acc0c03577454c8d310f2cfd47cefd958926fab30bc2",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "b908603666a3509de75336b442a0aaa1b4592c552ec848a947c79c324d317cf5",
+      "SE.png": "f73b7788b5da6cf38347129c23a69f33832f43b0f1c65316a11016474690d3e4",
+      "N.png": "63f5b801283ae4a4c1073458bfdd977e008895d253a41249c38005d025ea9cd4",
+      "mesh.npz": "7388ed7f994a27b3886581ca7d338bcc73e2cb3ac4a81f92489d689430d94ad0",
+      "S.png": "65526137f4ad9f624fdb63dc21b8417d90bb9a4656222d3fdebd1d1aff11e21b",
+      "E.png": "4db80b91cd0db116cdf3d93c5483798a66bc64a44fa60dc7c055134622a330bb"
+    }
+  },
+  {
+    "id": "deck-cargo-g3-64-supply",
+    "generation": 3,
+    "length_px": 64,
+    "beam_px": 22,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-work",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "Coastal supply vessel",
+    "sha256": {
+      "NE.png": "c53f51fb2f5dc7d4c90d98c6797862394f490bb77d639a56fa62ca7c27553436",
+      "NW.png": "1b889f733bac6cf88a345a6de290ac04008f0fe2945e94cfb93a3483d4f6f801",
+      "W.png": "5d7b73b9c89184d9d83558554802bd94cad749fdd0a8522f6d66b1277e0498ab",
+      "SW.png": "3f444125f100d60aae84746e5defd525de7de113051b6d7a283d34f73a0c998c",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "45b1f2403c4e60d4620c4754dae83427c54b19c71939609bb65a5e5d252f9a89",
+      "SE.png": "6f2f150f9890febbcca5eb344b52f1d5799f3b1ebed72a640ce6375c4c6f304b",
+      "N.png": "faab84f3dda2230d74df1bcac3c3fd8bc234c691888917a4609767b7669655ef",
+      "mesh.npz": "3a943bb51d93d7913c8a8535260d7854ccbeed9c37a0123ea7083b3a3916050c",
+      "S.png": "11e747976f4254913cc29d669661c5a7a6fe7faec149f354d48c86838904a0f9",
+      "E.png": "5a3ce61aae19fe4c5841ca51f6ed227da9bce70ea655c1939db20e641f93704c"
+    }
+  },
+  {
+    "id": "deck-cargo-g3-80-deck-lighter",
+    "generation": 3,
+    "length_px": 80,
+    "beam_px": 26,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-rounded-carrier",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "Low deck lighter",
+    "sha256": {
+      "NE.png": "cdff7a021166eb05441073f5a9e93ad3c3e34b1576c298b12a623a1445b99ffc",
+      "NW.png": "dd77c54039db75de413e6484278e66216bcd098bda996bad278be00ca2a3b40b",
+      "W.png": "52cef6052f19985fb60503ce84d2a126a0bb09676f526dd333746224698a52c3",
+      "SW.png": "9ac21c1a681c35712bdc95a7a7507cf40f6a30c4b6ad0c6f267aa4d6110bc1de",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "432c76dfd57dcd50f955271cbe68acbd3a321c71cd3cc864464da0ad10035c7b",
+      "SE.png": "0b1d34b47fd2cb35e0d7cce831cf3ddfe65cce2a479816c9e13a615b035fb67a",
+      "N.png": "f145a86fa6a27c1759bd823fcb35cea9a30244c7ae3aa411be0c9db6d4a7f53a",
+      "mesh.npz": "ea95bead35d7bc28c2744dedb1d8d9db69ace9bce2ca2587f5b9bf2b44ebd443",
+      "S.png": "974683b459dd6cc869aa9038dff5190890a4b0f66395f08891e838871fb1f624",
+      "E.png": "6ddc99753c030cef28772b26198db66163cd3bb4eae4bef512d8bee17f449650"
+    }
+  },
+  {
+    "id": "deck-cargo-g3-80-northsea",
+    "generation": 3,
+    "length_px": 80,
+    "beam_px": 26,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-offshore",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "North Sea supply vessel",
+    "sha256": {
+      "NE.png": "d207eaed434bcb73745f8d0859ea814aefa02d6258844b04596c11089a0b7e31",
+      "NW.png": "e0e9943e907709654a3ba4ba1f71b0592551b81d4c048353ab18c9aa50478e9f",
+      "W.png": "8ee9b89cb7b8e726e5bb2153a14bbad342717c4ed9270a4d7719e7636af62d8d",
+      "SW.png": "d72686074e8d9bd369503572ed6627b785f2e1f1cc96a901de77d2939f62278b",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "184f90e5da9df71bd7293c187d652dcf1b6bb8f7fbeea63f6b5da324508b4f4d",
+      "SE.png": "0666507dea43b7ecc1078826e8724f5fde1cec9ec9779822dcc02317d98bd331",
+      "N.png": "f51d10860bf7a1b7a50c02ac256c99d0533d8eb854495430ea3632048d4ff651",
+      "mesh.npz": "71545fbe9d5793503d4eae6b774db1751262e85e1490351e06df3845a69829f7",
+      "S.png": "dcf8fc16bc7243d01c0f1fb01d28465a87511a5d7a4dfe77df61a88d6ce22f39",
+      "E.png": "5cb683517b6f8bdd7b32883d93bc4a3132309e4442a83520d23f3b536dea9868"
+    }
+  },
+  {
+    "id": "deck-cargo-g3-96-deck-carrier",
+    "generation": 3,
+    "length_px": 96,
+    "beam_px": 27,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-rounded-carrier",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "Deck cargo carrier",
+    "sha256": {
+      "NE.png": "18d0a4548d000dbf57a1cdd5eabce08281c20d240d5d9b9daddffa14f3f802d3",
+      "NW.png": "f6dcd2362ca4b0e9640bf8d9c89c7ef878d07c1e29704288920aef4696605222",
+      "W.png": "691067fb9130ee20dea4476a8ca0a9498950710ded1dd9722b088f2ea8263c11",
+      "SW.png": "4f6e04a23708976eceedc70dc5d8f9555779745d934f4f9ee3dc661d770c5904",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "e56fe87b4c0d41a513daef41f389bad2f21d8dc00e9c4a784ad33b50f9211a2d",
+      "SE.png": "db2078d9a147cd8b636c735b3a1f312516fd8ac4ceae136afcfa706247b32cfa",
+      "N.png": "b6a6d1313d033c3dc55cda0ac973c1d7d7c4ab00bf9fb6c3da8a21e5623d1257",
+      "mesh.npz": "143f0a6bc6cb2f05dd98097ba65bb7ccfe344df87356d9bdea515113c10feb00",
+      "S.png": "499fafde24f743bc944d8a0fcabac087fd6a1865f82f05426b49e6ff310ed955",
+      "E.png": "0bc8fe6f2a5094e704c6c3f81b16eb7395ba4fa421f1329f49b2d341b37c6442"
+    }
+  },
+  {
+    "id": "deck-cargo-g3-112-project",
+    "generation": 3,
+    "length_px": 112,
+    "beam_px": 28,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-carrier",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "Project cargo vessel",
+    "sha256": {
+      "NE.png": "cd8d864d6a6b54ec54fc0d0f3b3b88b10e7ecf13fbb29888c0cbe3248e40e985",
+      "NW.png": "240196fec9d528078f02b162a851823671ab989ef273f8a48d13b665eb67fc81",
+      "W.png": "603cb3e48455b8b1bbaa529c8846eca9fd12aef8bf3014aa7cf4e800f662521d",
+      "SW.png": "7cd718927a5e7395f79c07a6c56f7ef78fdc959e82228340c49820f436f63d4e",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "31442b536233c334e1dc258340a1c776c857767d8cc8d8fe36811e7c47768ff9",
+      "SE.png": "e887bc077c037043615d501f5062ac7c1ea9ab333077276878d91b279eaece65",
+      "N.png": "cfeddc8ea0226b6ae88c487ed6d330f2d2ab92c513a2de9a713155e8ff8eedf6",
+      "mesh.npz": "cca6ba528156f05457de506bd9955331e9ebafd9efba10bda5f512fbbb9af7b6",
+      "S.png": "d8a76abd9d4e8f569014fa6f42ab7b4fa71c5c01f4cd86fa8a38ddf5e575c5f2",
+      "E.png": "04ce84f6338fd7c46af645889465534925ceb17e14e44c9ae3b3455f701177ba"
+    }
+  },
+  {
+    "id": "deck-cargo-g4-64-compact",
+    "generation": 4,
+    "length_px": 64,
+    "beam_px": 24,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-work",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "Compact supply vessel",
+    "sha256": {
+      "NE.png": "ffb89244d5638c512ae2a53ecedcb9938dfada0e5c2d69d132f2a1172570a284",
+      "NW.png": "b6475722a0b09c60a7f1097f42da3acb884e9d1a5deec16ec33c4dd675c55d48",
+      "W.png": "e2837cc22d1ac8935a39934e8b626109b9eab984301077c1aa9ee12e44736f6d",
+      "SW.png": "a4060d3cd978d501d7751ec9b164a9b2084fbd65d1f01ba751cf52dcb2590b7e",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "fdbb93bb6a5788a5a14c919b29747990d04e3bfc61b8d418c21f5d8e4edb7461",
+      "SE.png": "014809b46a8d91f5fedaa6fcf706cf250d2694413246e79d635c6c7fc499c319",
+      "N.png": "f5781a7e34b1cd0a30e304efbcd38db54de2a5c092ed8e05736ee4173e15349f",
+      "mesh.npz": "79e50f4ad3756de23523f4dee340111d858c91557525b4c2f686da779e5b0b43",
+      "S.png": "0c52fc3e50606dac88af7a1f2f8a0f895fad7628b635790567802d9bf3332595",
+      "E.png": "39876a7e2e4f0476bf00ab2cfa4e6a9c58c787732f03e1fdd2f68685f0755635"
+    }
+  },
+  {
+    "id": "deck-cargo-g4-80-psv",
+    "generation": 4,
+    "length_px": 80,
+    "beam_px": 27,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-offshore",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "Platform supply vessel",
+    "sha256": {
+      "NE.png": "4bad7a6dc819796e466e3d0afb16f93f6633644ec2d63934ed795a8a0fbce10d",
+      "NW.png": "a318bb699cc9b91cd16d795f8aa58215050f41457d8fadf9d301e299b0fe97ff",
+      "W.png": "730552098dc365481eed5c7c9b4d2c713828bb909d167940d3b3a0f9a819c66d",
+      "SW.png": "da904c98ed422fdd7bd05a0f4b60592b34c22f0bdbc683a798db22e7dc68e92e",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "7cfe75bc502e29d80460bbaf8780dcd7a0ae81d62985ff13ec5a5102d074fa8f",
+      "SE.png": "5f28f825838c3126dc3b3aab013e5be8e25ca9f9883de15a48f9c3812da89091",
+      "N.png": "46dfa5468a0447836347fe8faf632dc93c91d6e6dd0428f24d80e89ba6723ced",
+      "mesh.npz": "2e9ae133fbde840a3a190a85a086fb1701859e32f6b74d674d760b7fbb883b54",
+      "S.png": "749f18be022a9909452b1008b709e2cac76d87fba15f7d72e39ef98dace6f8d8",
+      "E.png": "35ba4caa28e3491689245c6e4d67da4dc99f8b27723c30af0f3d5fe87cb7e9d3"
+    }
+  },
+  {
+    "id": "deck-cargo-g4-96-multipurpose",
+    "generation": 4,
+    "length_px": 96,
+    "beam_px": 28,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-offshore",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "Multipurpose service vessel",
+    "sha256": {
+      "NE.png": "922b888dd77a2df3a78706cfd5448d97f4a23b8ae4891471d6801260a19d9532",
+      "NW.png": "5f569119e929799d0f4679c45a39d541e7f843c9292b21bbc1eafb0e0cc0f32b",
+      "W.png": "6e9e6d47bc16a48b9c6ccd57dcbf9389f63381c60501b8223068ac12640f0152",
+      "SW.png": "3dbc6fbcaf68f9063e120b2f0c135194813f54c87411e004d3cf42b57a675172",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "2bd8a9ebd23fca1a6efbe1c9cbaf10dae2b710567ec1d51e51270feef890b1ba",
+      "SE.png": "c189a30eb6c2ec1e48599ab8cd1388f2d74b2bd5480cf620b992924d7ddf9051",
+      "N.png": "dbd5b813b8f1443cc84bee15b520d4023d4f754855af16f4d536c0feeb418cc0",
+      "mesh.npz": "140d5ea557c2232b64984d7d9dc70fc76e30cd73a3b57caae59f5006c92f5d07",
+      "S.png": "5836d835879bb3eae7055c0ad853a11b3c7f007bba97f3a97c60318ef23c1245",
+      "E.png": "b733ef859a60a4bbbfced19f5af40af185ed1c3d8d68bfa41736a16a3ae1713a"
+    }
+  },
+  {
+    "id": "deck-cargo-g4-112-module",
+    "generation": 4,
+    "length_px": 112,
+    "beam_px": 28,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-rounded-carrier",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "Module carrier",
+    "sha256": {
+      "NE.png": "a73c9095970c1c0e6fce2194f3e33ae56c4755ea4313e1b845ac07392f83b878",
+      "NW.png": "01f069b7377ebb5939146a7974c730361cdb71861180f4c2169880a2d976e30f",
+      "W.png": "ff6250bbec8263489692f68281607d69523845f2b039f00b42b795f84a6ea970",
+      "SW.png": "33c94d0d6bc0152e7b411d1c480b6eb1f7446256814fbab79a96fd9d6ff14553",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "8e3add5a03beb9d00229815a97740cd277c0ee57c3beeb3eacedbf187cf6edbc",
+      "SE.png": "f8b930ab494bdc9d69d4f1e5adff9c9697c84cbe0e492aaf8eefd79b03a9c33e",
+      "N.png": "fe969d6bf6106b9f06206f1ee8a83bb95a674d736791427a04e488065e572a10",
+      "mesh.npz": "8111fa525b916055ece853802f515775b8c1a8052e11032c5c16aee354fc55ff",
+      "S.png": "6683c229748b1a80ec3043fc4e70fae71ad11cf95841336b143deebe46606c5b",
+      "E.png": "99ed3159b00c9df9f18b899b4033c21ac208b973172f3145f2c882ee6f8cafe6"
+    }
+  },
+  {
+    "id": "deck-cargo-g4-112-offshore-service",
+    "generation": 4,
+    "length_px": 112,
+    "beam_px": 28,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-offshore",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "Heavy offshore service vessel",
+    "sha256": {
+      "NE.png": "5399d613c9e4aef3c0f5792f6bd6d94bf65f2935807f455f978b61b8e57db898",
+      "NW.png": "0dc676955292eee491383f0c244e8ba506d2192d27a041f89940dcffef8ec752",
+      "W.png": "27a108ed0b34f5fc3ff626461a52aa7bbad7f7aa8b9714d772af26c34e1beba0",
+      "SW.png": "2bf63eb126bc7312c4872d8089573f88f0bee7f62b5f102b59befe9384fb654a",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "db195f6a3787846331fc1036b3a27fcb7a8a397bd81fe5bfd71a236ff07b5a1c",
+      "SE.png": "914c97c9cb73dcdea1b158f6ffdc55a7ac18bd3e426b4b94b2870279b3024586",
+      "N.png": "6d34892baecaf9f3f8a2449b4323dd9738bcc8da3956ebb98dabed64255882fd",
+      "mesh.npz": "505b9761971dd937d27f9807383e479713f5218017e1e84a157e0a14852f363e",
+      "S.png": "db92002d0ce8d5bbf14a7a80d111984dbd54645ca27cafdbd1b1043c2cbfcbf4",
+      "E.png": "14d4a7846f754a6fb7157bd4f21f44e3def213177b5ac24466fddb35a6bc999a"
+    }
+  },
+  {
+    "id": "deck-cargo-g4-128-heavy",
+    "generation": 4,
+    "length_px": 128,
+    "beam_px": 28,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-carrier",
+    "deck_cargo": true,
+    "status": "trial \u2014 study v2 anchor",
+    "description": "Heavy-lift deck carrier",
+    "sha256": {
+      "NE.png": "0c5115ed1ea2520488fcdd85a68fead81a8ad44519c8b741cc2a7e36b276e56a",
+      "NW.png": "b76e840ae193fdddc642945061cc3fa0cc165dec9ce465f14899e818e6b73d6b",
+      "W.png": "d010caf108531ae2090d5fabf8343d0583bc2dc628920124f547e2d370ea75ad",
+      "SW.png": "9b88f66949274fddc68ba5435f88e3db66a752c059e5d5ee8de1caa11923ff70",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "676b590c65edb88d2ae4ac66a72d5504f21b6d51c7b1b8139e2a46b9ae5dcfbb",
+      "SE.png": "b72dabc572d2ae1722b9ad052ac7e4c21bf00281e11d04a58cab8049cee24582",
+      "N.png": "dadb7060079cce8b358b229f89aea8c55f833b9607301213b17d71add10c9e02",
+      "mesh.npz": "3be98becb4d7e9a7a66bbe40cac4082dc651a70cccd915861eb671b1d929efa9",
+      "S.png": "d1ef0bcf31d41380a77e8bea7bb9d3545d26cc2acb6ff12e832cb2edc20a8d57",
+      "E.png": "32012b65146a9b1b54ad230df8b7d6375ed1152a10ad72e50fe8a55d9874919c"
+    }
+  },
+  {
+    "id": "deck-cargo-g3-128-project",
+    "generation": 3,
+    "length_px": 128,
+    "beam_px": 28,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-rounded-carrier",
+    "deck_cargo": true,
+    "status": "legacy 28-unit beam",
+    "description": "Traditional heavy project carrier",
+    "sha256": {
+      "NE.png": "ab3be5714480a914b0b66424ae41a8414be696a82e81621bb78a8cb0c18f463b",
+      "NW.png": "4d9d461769166dc4fc74e411865fcf599a47f93cd10f057c099273216f47a939",
+      "W.png": "0370eece3b44430a434d9fce253e5559b573e113cf5c2b883eab586e89893f06",
+      "SW.png": "9eb77a4fff176ae165ea2bf7e6f6981debfe21b98fa89b62148a41f14983493d",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "fbd5784c7e6a3e848f9360a24c9ba51ce10733f915ca496655fe0863e4df0bae",
+      "SE.png": "74f121a5435b4d70d591cc146c7c95f09c1c48f3a35e6bd50828c37f56549b06",
+      "N.png": "ae7a85f3c55c1e5f0948beacfcdc04591922bbd75ee08ca955fcd7e0d804e9ee",
+      "mesh.npz": "f4d6cb536aad7775329604221073b558937879f58b9032b732a3b2984530a5a8",
+      "S.png": "2f5f8849e9afad0b52b5af29c3db676f9d502b0ba50e84f3003174913d9c7986",
+      "E.png": "c2424b2b98a5f69bef3a929eb240512df57d09a1b1a157e5f027f85bb7e6fc50"
+    },
+    "auto_eligible": false,
+    "superseded_by": "deck-cargo-g3-128-project-24"
+  },
+  {
+    "id": "deck-cargo-g3-128-project-24",
+    "generation": 3,
+    "length_px": 128,
+    "beam_px": 24,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-rounded-carrier",
+    "deck_cargo": true,
+    "status": "reviewed 24-unit beam",
+    "description": "Traditional heavy project carrier",
+    "sha256": {
+      "E.png": "4299b9bfbd7cef8f2b1ff6ad38fe24e5f9d5b272800c69c93a1fd06c3520fc80",
+      "N.png": "b1600e22ec495289f13532437966635e6a2c0f492050a8d540924c011f85c01c",
+      "NE.png": "136cbb7ae5975cbaf5c57a35980ac911a965f8030e142badfc9244602697d23c",
+      "NW.png": "34c88fa60617ab6153cf2460cfe79b9d14d4f3a784e687bd2168dfaf764d2e9b",
+      "S.png": "61ea84fd470c8b0fb66b9db97d8a773ffb91efd5611d35b96b7c4dd2dae3039c",
+      "SE.png": "8b8fa32b86ef3cefaff95f013e2b9b4ccc6b56de5bfbab8e9b77ddda031930ae",
+      "SW.png": "c25292e0141ec82e51735360e254c8619ab0548ef31df7340163134a9d8ca9ad",
+      "W.png": "5952c3c33826b2442589683080a36b0a3291f12e72c67db12016f2590295abc1",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "mesh.npz": "25418e7d07c194234f355dc1d1d71fe1a2bb05f9a0477491093396ea7272ab7c",
+      "spec.json": "fd3c21ee3a6a1f617148f6115e0c9e5a288d0036d8dc1241b6010ddf0c138377"
+    }
+  },
+  {
+    "id": "deck-cargo-g4-44-workboat",
+    "generation": 4,
+    "length_px": 44,
+    "beam_px": 20,
+    "families": [
+      "deck-cargo"
+    ],
+    "archetype": "deck-cargo-work",
+    "deck_cargo": true,
+    "status": "trial \u2014 0.5.7 size anchor",
+    "description": "Compact modern workboat",
+    "sha256": {
+      "NE.png": "d7f576886f093fc6b7ab161408680f3c142a79fc5be25ad61ef17647f211b62c",
+      "NW.png": "8ff6bcf4f0cd832506fcca66b0f5d26a5acf172ff8b30ccc6577ab73fb0007a7",
+      "W.png": "36c67fa85fcf7b92e4e71a52fd6b7013d236f6492ee57df23421844fb9db324a",
+      "SW.png": "31103c0feeb99bb2ee2284dcf9166bc0d783e624126c9a50028abcda96527fcf",
+      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
+      "spec.json": "94a562a4efe70def49ec5c0511470e843f0e1cf407190ae9d7618a532f50dc8d",
+      "SE.png": "cb2e9720dfb6f64b3884f1ab17540fd63a9157b5725117d53d27f973a8bbc569",
+      "N.png": "788702ac749cf7af620bac2305c9b5dc4fcf71f514adfaf6759102562bcecccc",
+      "mesh.npz": "6a80e1907a4e5615ef85178fefa8ad6b08b4a8d6bb940044699a8c71102f2044",
+      "S.png": "50a290e72681f900a9dcd99b2c0ea490c0aea5b4097870d6d84cb318e3527edf",
+      "E.png": "b470dee06d4feb9ce2328287f02a310a9a85830ef0857354bb4345eab757f0a3"
+    }
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.0658645629882812,
+      "bounds": [
+        52,
+        45,
+        76,
+        120
+      ],
+      "width": 24,
+      "height": 75,
+      "file": "bidi-g3-128-v1/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        22,
+        58,
+        106,
+        105
+      ],
+      "width": 84,
+      "height": 47,
+      "file": "bidi-g3-128-v1/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        0,
+        73,
+        128,
+        92
+      ],
+      "width": 128,
+      "height": 19,
+      "file": "bidi-g3-128-v1/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        22,
+        58,
+        106,
+        105
+      ],
+      "width": 84,
+      "height": 47,
+      "file": "bidi-g3-128-v1/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0658645629882812,
+      "bounds": [
+        52,
+        45,
+        76,
+        120
+      ],
+      "width": 24,
+      "height": 75,
+      "file": "bidi-g3-128-v1/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        22,
+        58,
+        106,
+        105
+      ],
+      "width": 84,
+      "height": 47,
+      "file": "bidi-g3-128-v1/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        0,
+        73,
+        128,
+        92
+      ],
+      "width": 128,
+      "height": 19,
+      "file": "bidi-g3-128-v1/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        22,
+        58,
+        106,
+        105
+      ],
+      "width": 84,
+      "height": 47,
+      "file": "bidi-g3-128-v1/W.png"
+    }
+  ]
+}
