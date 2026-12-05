@@ -125,16 +125,15 @@ def overlay_options(r,q,old=None):
  if r.get('hover'):
   r['overlays']['gear']=False;r['overlays']['masts']=False
  if r.get('deck_cargo'):r['overlays']['masts']=False
+ if r.get('steam_pax'):
+  r['overlays']['hatches']=False;r['overlays']['gear']=False
  hint=q.get('pixel_hints',source.get('pixel_hints','semantic'))
  if hint not in (True,False,'semantic','off'):raise ValueError('Invalid pixel hint mode')
  r['pixel_hints']='semantic' if hint in (True,'semantic') and (not r.get('hover') or r.get('reviewed_hover')) else 'off'
  r['deck_colour']=q.get('deck_colour',source.get('deck_colour','warm'))
  if r['deck_colour'] not in ('warm','grey'):raise ValueError('Invalid deck colour')
- if q.get('family_study',source.get('family_study',False)) and not r.get('family_study'):
-  from src.house_design.family_study import apply_family_study
-  apply_family_study(r)
- style=q.get('decal_style',source.get('decal_style','standard'))
- if r.get('family_study') and r['family'] in ('mail','pax'):
+ style=q.get('decal_style',source.get('decal_style',r.get('decal_style','standard')))
+ if r.get('steam_pax'):
   style='grouped-bays'
  if style not in ('standard','grouped-bays'):raise ValueError('Invalid decal style')
  if style=='grouped-bays' and r['family'] not in ('mail','pax'):
@@ -233,6 +232,9 @@ class Handler(BaseHTTPRequestHandler):
     r=read_recipe(q['run'],q['id']);layer=q['layer']
     if r.get('deck_cargo'):
      deck_cargo.reroll(r,layer,int(q['seed']));return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
+    if layer=='windows' and r.get('steam_pax'):
+     from src.house_design.steam_glazing import reroll
+     reroll(r,int(q['seed']));return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
     if layer=='windows' and r.get('ferry_house'):
      from src.house_design.operations import rng
      from src.house_design.resolved import build_resolved_parts

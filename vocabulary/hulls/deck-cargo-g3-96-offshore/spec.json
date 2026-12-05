@@ -1,0 +1,44 @@
+{
+  "deck_cargo_base": {
+    "id": "g3-96-offshore",
+    "gen": 3,
+    "L": 96,
+    "B": 27,
+    "deck": 7.7,
+    "profile": "offshore",
+    "fore_end": 34,
+    "fore_h": 3.9,
+    "house": [
+      14,
+      41,
+      20,
+      5.0
+    ],
+    "upper": [
+      16,
+      34,
+      16.5,
+      2.8
+    ],
+    "helm": [
+      16,
+      30,
+      21.5,
+      4.7
+    ],
+    "stack": [
+      36,
+      5.1,
+      9.5,
+      1
+    ],
+    "rail": 2.5,
+    "gear": "crane",
+    "form": "stepped",
+    "rectangular_deck": true
+  },
+  "generation": 3,
+  "length_px": 96,
+  "beam_px": 27,
+  "geometry": "Frozen 96 px offshore derivative of retained 80 and 112 px anchors"
+}

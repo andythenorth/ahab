@@ -142,13 +142,15 @@ def small_ferry_limit(r,n,f):
  r['height_limit_px']=cap
  return r
 
-def generate(g,f,n,hull_choice,seed,index,strength=1):
+def _generate(g,f,n,hull_choice,seed,index,strength=1):
  options=compatible(g,f,n)
  if hull_choice=='auto':options=[h for h in options if h.get('auto_eligible',True)]
  elif hull_choice.startswith('archetype:'):options=[h for h in options if h.get('archetype')==hull_choice.split(':',1)[1] and not h.get('superseded_by')]
  elif hull_choice=='continuous':options=[h for h in options if h.get('deck_profile')=='continuous' and h.get('profile_version')==2]
  else:options=[h for h in options if h['id']==hull_choice]
  if not options:raise ValueError('No compatible frozen hull for selection')
+ if g==2 and f=='pax' and hull_choice in ('auto','continuous'):
+  options=[h for h in options if h.get('steam_pax')] or options
  # The reviewed passenger hull is the default for the new Gen 3 grammar.
  if g==3 and f=='pax' and hull_choice=='auto':
   options=[h for h in compatible(g,f,n) if h['id']==f'coastal-g3-{n}-continuous-v2'] or options
@@ -162,6 +164,9 @@ def generate(g,f,n,hull_choice,seed,index,strength=1):
   return ferry.compose(h,f,seed,index,strength,hull_choice)
  if f in hovercraft.FAMILIES:
   return hovercraft.compose(h,f,seed,index,strength,hull_choice)
+ if g==2 and f=='pax' and h.get('steam_pax'):
+  from .house_design import steam_pax
+  return steam_pax.compose(h,seed,index,strength,hull_choice)
  if (g==2 and f=='pax') or (g in (2,3) and f=='mail'):
   from .house_design.passenger import compose_passenger
   return compose_passenger(h,f,seed,index,strength,hull_choice)
@@ -250,3 +255,11 @@ def compose_vehicle(g,f,n,rng,layout):
  if up:chosen['upper']=up['id']
  if tp:chosen['top']=tp['id']
  return dict(vehicle_top=top,label=layout['name']+' / '+br['style'],architecture=layout['name'],main=[a/n,b/n,main['width'],main['height']],upper=upper,bridge=bridges[0],bridges=bridges,stacks=[[x/n,st,fp['diameter'],fp['height']] for x in xs],extra=None,vehicle=True,vehicle_plan=f,open_vehicle=False,stern_reach=False,window_pitch=rng.choice([3,4,5]),window_style='panes',chamfer_px=0,main_windows=False,primitive_ids=chosen,bridge_width=br['width'],wing_width=br['wing_width'],wing_height=br['wing_height'],bridge_chamfer=br['chamfer'],upper_chamfer=up['chamfer'] if up else 0,casing_chamfer=0)
+
+
+def generate(g,f,n,hull_choice,seed,index,strength=1):
+    """Normal generation includes the former optional family rules."""
+    recipe=_generate(g,f,n,hull_choice,seed,index,strength)
+    from .house_design.family_study import apply_family_grammar
+    apply_family_grammar(recipe)
+    return recipe

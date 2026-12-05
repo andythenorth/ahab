@@ -167,7 +167,7 @@ CASES = {
     'peniche': (3, 'barge', 80, 'barge-peniche-g3-80-v3'),
     'fishing-44': (3, 'trawler', 44),
     'fishing-96': (2, 'trawler', 96),
-    'deck-80': (3, 'deck-cargo', 80, 'deck-cargo-g3-80-deck-lighter'),
+    'deck-80': (3, 'deck-cargo', 80, 'deck-cargo-g3-80-northsea'),
     'project-112': (3, 'deck-cargo', 112),
     'project-128': (3, 'deck-cargo', 128),
     'project-legacy': (3, 'deck-cargo', 128, 'deck-cargo-g3-128-project'),

@@ -14,12 +14,10 @@ DATA=[
  ('g3-44-gulf',3,44,16,5.2,'work',0,0,(8,22,10.5,3.5),None,(9,17,11.5,4.1),(19,2.8,4.2,1),1.2,'none'),
  ('g3-64-supply',3,64,20,6.2,'work',19,2.2,(10,27,14,4.0),None,(11,21,15.5,4.6),(24,3.5,5.8,1),1.6,'winch'),
  ('g3-80-northsea',3,80,24,7.5,'offshore',28,3.7,(13,34,17,5.2),(14,30,15.2,3.0),(15,28,19,4.8),(31,4,7,1),2.1,'winch'),
- ('g3-96-deck-carrier',3,96,25,5.5,'carrier',0,0,(14,34,17,4.5),None,(15,28,19,5.0),(30,4.0,6.0,1),.8,'none'),
  ('g3-112-project',3,112,27,7.0,'carrier',30,2.5,(16,37,18,5.0),(17,32,16,2.7),(18,30,20,4.8),(34,4.5,7.0,1),1.2,'crane'),
  ('g4-64-compact',4,64,22,6.0,'work',23,2.5,(10,29,16,4.4),None,(11,23,17.5,5.0),(25,3,5.7,2),1.6,'none'),
  ('g4-80-psv',4,80,25,7.0,'offshore',30,3.2,(13,35,19,5.3),(14,31,17,3.0),(15,29,21,4.9),(32,3.3,6.8,2),2.3,'winch'),
  ('g4-96-multipurpose',4,96,26,7.3,'offshore',32,3.2,(14,37,20,5.0),(15,33,18,3.5),(16,31,22,5.0),(34,3.7,7.2,2),1.9,'crane'),
- ('g4-112-module',4,112,28,5.5,'carrier',0,0,(15,36,18,4.8),(16,33,16,2.8),(17,30,20,4.5),(33,3.7,6,2),.65,'none'),
  ('g4-128-heavy',4,128,28,7.4,'carrier',36,2.5,(16,42,20,5.5),(17,37,18,3.2),(19,35,22,5),(38,4,7.5,2),1.0,'heavy-crane'),
 ]
 RECIPES=[dict(zip('id gen L B deck profile fore_end fore_h house upper helm stack rail gear'.split(),x)) for x in DATA]
@@ -28,12 +26,10 @@ UPDATES={
  'g3-44-gulf':dict(house=(8,23,10.5,2.5),helm=(9,16,10.5,3.6),stack=(20,3.1,6.0,1)),
  'g3-64-supply':dict(house=(10,29,14,3.4),helm=(10,20,14.5,4.1),stack=(25,4.1,7.3,1)),
  'g3-80-northsea':dict(fore_end=31,fore_h=4.1,house=(14,37,17,4.2),upper=(15,30,15.2,2.8),helm=(14,27,20,4.4),stack=(33,4.6,8.2,1)),
- 'g3-96-deck-carrier':dict(house=(13,37,18,3.2),helm=(15,25,16.5,4.4),stack=(32,4.5,7.3,1)),
  'g3-112-project':dict(house=(16,39,18,3.9),upper=None,helm=(17,31,20,5.0),stack=(35,5,8,1)),
  'g4-64-compact':dict(house=(10,30,15.5,3.6),helm=(12,26,18,4.8),stack=(27,3,6.7,2)),
  'g4-80-psv':dict(house=(13,36,19,4.1),upper=(16,31,16,4.3),helm=(15,29,21.5,5.1),stack=(32,3.7,8.4,2)),
  'g4-96-multipurpose':dict(house=(13,41,20,4.5),upper=(17,35,17.5,3.4),helm=(18,33,22,5.3),stack=(37,4.2,8.4,2)),
- 'g4-112-module':dict(house=(15,39,20,3.6),upper=None,helm=(17,30,21.5,4.2),stack=(34,4,7,2)),
  'g4-128-heavy':dict(house=(17,45,21,5),upper=(20,39,17.5,3.4),helm=(19,35,23,5.3),stack=(40,4.2,9.0,2)),
 }
 for r in RECIPES:r.update(UPDATES[r['id']])
@@ -42,18 +38,15 @@ REFINEMENTS={
  'g3-44-gulf':dict(B=18,deck=5.4,house=(8,24,12,3.2),helm=(8,16,11.5,4.1),stack=(20,3.5,6.0,1),rail=1.5,form='traditional'),
  'g3-64-supply':dict(B=22,fore_end=22,fore_h=2.5,house=(10,29,16,4.4),helm=(10,21,16.5,4.5),stack=(25,4.1,7.5,1),rail=2.3,form='traditional'),
  'g3-80-northsea':dict(B=26,fore_end=34,fore_h=4.8,house=(13,39,19,5.0),upper=(15,33,16,3.0),helm=(15,29,21.5,4.6),stack=(34,4.8,9.7,1),rail=3.3,form='stepped'),
- 'g3-96-deck-carrier':dict(B=27,deck=6.1,house=(14,42,20,4.0),helm=(22,34,15.0,4.2),stack=(37,4.8,7.4,1),rail=1.15,form='setback',profile='rounded-carrier'),
  'g3-112-project':dict(B=28,deck=7.8,fore_end=34,fore_h=3.0,house=(15,43,21,5.0),upper=(17,34,17,2.6),helm=(17,31,21.5,4.8),stack=(38,5.4,9.2,1),rail=1.7,form='stepped',gear='crane'),
  'g4-64-compact':dict(B=24,fore_end=24,fore_h=3.0,house=(10,30,18,4.0),helm=(11,25,20,4.9),stack=(27,3.6,6.5,2),rail=2.4,form='integrated'),
  'g4-80-psv':dict(B=27,fore_end=33,fore_h=4.5,house=(12,38,21,5.0),upper=(15,33,17,4.1),helm=(15,30,23,5.0),stack=(34,4.3,9.5,2),rail=3.4,form='integrated'),
  'g4-96-multipurpose':dict(B=28,fore_end=34,fore_h=4.0,house=(14,43,22,4.8),upper=(17,36,19,3.6),helm=(19,34,23,5.4),stack=(38,4.6,9.2,2),rail=3.0,form='stepped',gear='knuckle'),
- 'g4-112-module':dict(B=28,deck=6.3,house=(13,43,22,4.4),upper=(18,37,17,3.2),helm=(21,33,20,4.4),stack=(38,4.6,7.8,2),rail=1.0,form='setback',profile='rounded-carrier'),
  'g4-128-heavy':dict(B=28,deck=8.2,fore_end=40,fore_h=3.2,house=(16,49,23,5.5),upper=(20,43,20,3.6),helm=(22,39,24,5.0),stack=(44,4.7,10,2),rail=1.8,form='integrated',gear='heavy-crane'),
 }
 for r in RECIPES:r.update(REFINEMENTS[r['id']])
 # Same-size architectural alternatives, not new mechanical classes.
 RECIPES += [
- dict(id='g3-80-deck-lighter',gen=3,L=80,B=26,deck=5.5,profile='rounded-carrier',fore_end=0,fore_h=0,house=(12,35,20,3.4),upper=None,helm=(23,32,14,4.8),stack=(17,4.4,5.8,1),rail=1.0,gear='none',form='setback'),
  dict(id='g4-112-offshore-service',gen=4,L=112,B=28,deck=8.0,profile='offshore',fore_end=41,fore_h=4.9,house=(13,48,23,5.1),upper=(15,42,21,4.3),helm=(15,32,24,5.2),stack=(43,5,11,2),rail=3.6,gear='knuckle',form='integrated'),
 ]
 RECIPES.sort(key=lambda r:(r['gen'],r['L'],r['id']))
@@ -63,6 +56,9 @@ RECIPES += [
  dict(id='g3-128-project',gen=3,L=128,B=28,deck=8.0,profile='rounded-carrier',fore_end=38,fore_h=3.3,house=(16,47,22,5.2),upper=(18,37,18,3.0),helm=(18,33,22,4.8),stack=(42,5.6,10.0,1),rail=1.8,gear='heavy-crane',form='stepped'),
  dict(id='g4-44-workboat',gen=4,L=44,B=20,deck=5.4,profile='work',fore_end=15,fore_h=1.6,house=(7,21,13.5,3.5),upper=None,helm=(8,16,15,4.2),stack=(19,2.7,5.3,2),rail=1.8,gear='none',form='integrated'),
 ]
+
+RECIPES.append({'id': 'g3-96-offshore', 'gen': 3, 'L': 96, 'B': 27, 'deck': 7.7, 'profile': 'offshore', 'fore_end': 34, 'fore_h': 3.9, 'house': [14, 41, 20, 5.0], 'upper': [16, 34, 16.5, 2.8], 'helm': [16, 30, 21.5, 4.7], 'stack': [36, 5.1, 9.5, 1], 'rail': 2.5, 'gear': 'crane', 'form': 'stepped', 'rectangular_deck': True})
+RECIPES.sort(key=lambda r:(r["gen"],r["L"],r["id"]))
 
 PLANS={
  'work':[(0,.035),(.025,.27),(.06,.57),(.12,.87),(.20,.98),(.32,1),(.60,1),(.82,.98),(.91,.92),(.96,.79),(.985,.56),(1,.30)],

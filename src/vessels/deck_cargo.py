@@ -9,8 +9,7 @@ from ..paths import APP_ROOT as ROOT
 from ..sheets import ROW
 from . import deck_cargo_geometry as dg
 WINDOWS=('original','divided','wide')
-TRADITIONAL_HOUSE_ONLY = {'g3-80-deck-lighter', 'g3-96-deck-carrier'}
-LABELS=dict(zip([r['id'] for r in dg.RECIPES], [ 'Gulf supply boat','Coastal supply vessel','Low deck lighter','North Sea supply vessel','Deck cargo carrier','Project cargo vessel','Compact supply vessel','Platform supply vessel','Multipurpose service vessel','Module carrier','Heavy offshore service vessel','Heavy-lift deck carrier','Traditional heavy project carrier','Compact modern workboat']))
+LABELS={'g3-44-gulf': 'Gulf supply boat', 'g3-64-supply': 'Coastal supply vessel', 'g3-80-northsea': 'North Sea supply vessel', 'g3-96-offshore': 'Offshore deck cargo vessel', 'g3-112-project': 'Project cargo vessel', 'g4-64-compact': 'Compact supply vessel', 'g4-80-psv': 'Platform supply vessel', 'g4-96-multipurpose': 'Multipurpose service vessel', 'g4-112-offshore-service': 'Heavy offshore service vessel', 'g4-128-heavy': 'Heavy-lift deck carrier', 'g3-128-project': 'Traditional heavy project carrier', 'g4-44-workboat': 'Compact modern workboat'}
 # Two discrete house treatments per anchor. The anchor is exactly study v2;
 # the alternate uses a shorter/narrower wheelhouse and stepped or setback profile.
 def alternate(r):
@@ -22,7 +21,7 @@ def compose(h,seed,index,strength,selection):
     r=copy.deepcopy(spec['deck_cargo_base']);anchor=r['id'];g,L=r['gen'],r['L']
     seed_hull=spec.get('derived_from',h['id'])
     rng=random.Random(f'{seed}:{seed_hull}:{index}')
-    alt = anchor in TRADITIONAL_HOUSE_ONLY or bool(
+    alt = bool(
         (random.Random(f'{seed}:{seed_hull}:house').randrange(2) + (index if strength else 0)) % 2
     )
     if alt:alternate(r)
