@@ -14,6 +14,8 @@ from ..composer import hull_input
 D={44:(41,10,6,6.5,3.8),64:(59,11.5,8,7.5,4.0),80:(73,12.4,7.6,8.4,4.15),96:(90,15.5,9.5,8.8,6.15),112:(101,15.5,9.5,8.0,4.4),128:(117,17,11,9,4.7)}
 
 def compose(h,f,seed,index,strength,selection,*,study=False):
+    if h['generation']==3 and f in ('gcv','bulker','tanker'):
+        return compose_motor(h,f,seed,index,strength,selection)
     s,_=hull_input(h); n=h['length_px'];g=h['generation'];B=s['beam']*SCALE
     end,ml,sl,bl,bh=D[n]
     role_seed=f'{seed}:{index if strength else 0}'
@@ -29,13 +31,13 @@ def compose(h,f,seed,index,strength,selection,*,study=False):
     fw=(3.6 if n>=80 else 3.0) if g==2 else (2.1 if n>=80 else 1.7)
     fw*= {'slender':.9,'standard':1,'stout':1.08}[stack];fh=(8.85 if n>=80 else 7.6) if g==2 else (4.1 if n>=80 else 3.5)
     fh+=choose('stack-height',(-.4,0,.45),0)
-    if study and f=='tanker':
+    if study and f=='tanker' and g==2:
         plan='aft'
-        ml*=.76 if g==2 else .88
-        sl*=.82 if g==2 else .93
+        ml*=.76
+        sl*=.82
         bl*=.86
         bw*=.91
-        height*=.87 if g==2 else .95
+        height*=.87
     if g==3 and f=='packet':
         plan='forward'
     if plan=='aft':a=end-ml-sl
@@ -62,3 +64,47 @@ def compose(h,f,seed,index,strength,selection,*,study=False):
     parts=build_parts(s,graph)
     label=f'{plan} {"steam" if g==2 else "motor"} house / {envelope} / {bridge}'
     return dict(id=f'g{g}-{f}-{n}-{index:04d}',generation=g,family=f,length_px=n,hull_id=h['id'],hull_selection=selection,seed=seed,ordinal=index,strength=strength,variant='generated',grammar_version=2,architecture=label,label=label,architecture_family=f,house_graph=graph,preview_parts=parts,freight_house=True,primitive_ids=dict(envelope=envelope,plan=plan,bridge=bridge,stack=stack))
+
+
+# Gen 3 conventional freighters: aft-only, full accommodation tiers,
+# progressively larger native-pixel volumes (not elongated low shoulders).
+# base length, lower/upper/bridge height, bridge length, stack diameter/height.
+MOTOR={44:(13,3.3,0,3.8,6,1.8,4.0),
+       64:(16,4.0,0,4.0,7,2.2,4.7),
+       80:(19,4.2,3.3,4.1,7.5,2.5,4.8),
+       96:(22,4.6,3.8,4.5,8.5,2.8,5.1),
+       112:(25,5.0,4.3,4.8,9.5,3.1,5.5),
+       128:(28,5.4,4.7,5.1,10.5,3.4,6.0)}
+
+def compose_motor(h,f,seed,index,strength,selection):
+    s,_=hull_input(h);n=h['length_px'];B=s['beam']*SCALE
+    ml,h1,h2,h3,bl,fw,fh=MOTOR[n]
+    # Share role streams across all three conventional cargo families.
+    def choose(role,opts,default):
+        return rng(f'{seed}:{index}', 'motor-freight',n,role).choice(opts) if strength else default
+    envelope=choose('envelope',('compact','standard','full'),'standard')
+    ml+= {'compact':-1.5,'standard':0,'full':1.5}[envelope]
+    end=D[n][0];a=end-ml
+    width=B*choose('base-width',(.78,.83,.88),.83)
+    h1+=choose('base-height',(-.25,0,.35),0)
+    tiered=n>=96 or (n==80 and choose('tiers',(2,3),3)==3)
+    nodes=[dict(id='main-saloon',on='hull',role='base',span=[a,end],width=width,height=h1,fit_stern=True,decals=dict(glazing='cabin',door='side',roof='deck'))]
+    parent='main-saloon';start=a;stop=end;pw=width
+    if tiered:
+        start=a+choose('upper-setback',(.65,1.5,2.1),1.5)
+        stop=end-choose('aft-terrace',(2.0,3.5,4.5),3.5)
+        pw=width*choose('upper-width',(.83,.9,.95),.9)
+        h2+=choose('upper-height',(-.2,0,.3),0)
+        nodes.append(dict(id='upper-accommodation',on=parent,role='accommodation',span=[start,stop],width=pw,height=h2,decals=dict(glazing='cabin',door='side',roof='deck')))
+        parent='upper-accommodation'
+    bridge=choose('bridge',('standard','wide'),'standard')
+    fw*=choose('stack-width',(.92,1,1.1),1);fh+=choose('stack-height',(-.4,0,.4),0)
+    ba=start+.4;bb=min(ba+bl+choose('bridge-length',(-.5,0,.65),0),stop-fw-.45)
+    bw=pw*({'standard':.92,'wide':1.0}[bridge]);h3+=choose('bridge-height',(-.25,0,.35),0)
+    nodes.append(dict(id='bridge',on=parent,role='bridge',span=[ba,bb],width=bw,height=h3,decals=dict(facade='wheelhouse',roof='deck')))
+    x=(bb+stop)/2
+    nodes.append(dict(id='stack',on=parent,role='funnel',span=[x-fw/2-.05,x+fw/2+.05],width=fw,height=fh))
+    graph=dict(version=1,archetype='motor-freight-aft',hull_id=h['id'],family=f,nodes=nodes)
+    parts=build_parts(s,graph)
+    label=f'aft {3 if tiered else 2}-storey motor house / {envelope} / {bridge}'
+    return dict(id=f'g3-{f}-{n}-{index:04d}',generation=3,family=f,length_px=n,hull_id=h['id'],hull_selection=selection,seed=seed,ordinal=index,strength=strength,variant='generated',grammar_version=2,architecture=label,label=label,architecture_family=f,house_graph=graph,preview_parts=parts,freight_house=True,primitive_ids=dict(envelope=envelope,plan='aft',bridge=bridge,stack='motor',storeys=3 if tiered else 2))

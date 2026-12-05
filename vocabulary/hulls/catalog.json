@@ -3466,32 +3466,6 @@
     }
   },
   {
-    "id": "deck-cargo-g3-80-deck-lighter",
-    "generation": 3,
-    "length_px": 80,
-    "beam_px": 26,
-    "families": [
-      "deck-cargo"
-    ],
-    "archetype": "deck-cargo-rounded-carrier",
-    "deck_cargo": true,
-    "status": "trial \u2014 study v2 anchor",
-    "description": "Low deck lighter",
-    "sha256": {
-      "NE.png": "cdff7a021166eb05441073f5a9e93ad3c3e34b1576c298b12a623a1445b99ffc",
-      "NW.png": "dd77c54039db75de413e6484278e66216bcd098bda996bad278be00ca2a3b40b",
-      "W.png": "52cef6052f19985fb60503ce84d2a126a0bb09676f526dd333746224698a52c3",
-      "SW.png": "9ac21c1a681c35712bdc95a7a7507cf40f6a30c4b6ad0c6f267aa4d6110bc1de",
-      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
-      "spec.json": "432c76dfd57dcd50f955271cbe68acbd3a321c71cd3cc864464da0ad10035c7b",
-      "SE.png": "0b1d34b47fd2cb35e0d7cce831cf3ddfe65cce2a479816c9e13a615b035fb67a",
-      "N.png": "f145a86fa6a27c1759bd823fcb35cea9a30244c7ae3aa411be0c9db6d4a7f53a",
-      "mesh.npz": "ea95bead35d7bc28c2744dedb1d8d9db69ace9bce2ca2587f5b9bf2b44ebd443",
-      "S.png": "974683b459dd6cc869aa9038dff5190890a4b0f66395f08891e838871fb1f624",
-      "E.png": "6ddc99753c030cef28772b26198db66163cd3bb4eae4bef512d8bee17f449650"
-    }
-  },
-  {
     "id": "deck-cargo-g3-80-northsea",
     "generation": 3,
     "length_px": 80,
@@ -3518,29 +3492,29 @@
     }
   },
   {
-    "id": "deck-cargo-g3-96-deck-carrier",
+    "id": "deck-cargo-g3-96-offshore",
     "generation": 3,
     "length_px": 96,
     "beam_px": 27,
     "families": [
       "deck-cargo"
     ],
-    "archetype": "deck-cargo-rounded-carrier",
+    "archetype": "deck-cargo-offshore",
     "deck_cargo": true,
-    "status": "trial \u2014 study v2 anchor",
-    "description": "Deck cargo carrier",
+    "status": "trial \u2014 0.6.25 size anchor",
+    "description": "Offshore deck cargo vessel",
     "sha256": {
-      "NE.png": "18d0a4548d000dbf57a1cdd5eabce08281c20d240d5d9b9daddffa14f3f802d3",
-      "NW.png": "f6dcd2362ca4b0e9640bf8d9c89c7ef878d07c1e29704288920aef4696605222",
-      "W.png": "691067fb9130ee20dea4476a8ca0a9498950710ded1dd9722b088f2ea8263c11",
-      "SW.png": "4f6e04a23708976eceedc70dc5d8f9555779745d934f4f9ee3dc661d770c5904",
+      "E.png": "bfad6ef0cea5f44205c746e4d01fadd1123dfe304687ef2a285708b22f3a1884",
+      "N.png": "55b262d9cf14a7ba58bc3716481e196b154d8f24fe4cd63a858bdabb97bfde16",
+      "NE.png": "dff5dd4c958b81f96717daba15bfd175bc3c7f8083d7a4bb7d6df764191fb847",
+      "NW.png": "fc9eae0cfe2b6a754da21c79fff5baea5c8788db9f5aae44a4181343257d575c",
+      "S.png": "210ef879815839947dcadaa0ca20dff1bf8f272aeebc50d5c83fe29ed63c70b8",
+      "SE.png": "e9ba3ee080b8fc3b3a007f5b13c814e76767c0a89cf5c2aece3c55c7f2d449c7",
+      "SW.png": "980216cb0fe17fcc2b55eefb6ab3f5a4e38c0ae3e3a8f7c568d250a7efe6de1b",
+      "W.png": "ef88293bc1876f288d5b4a5edd2496b640c0800e412331c0047e7b2d2d471474",
       "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
-      "spec.json": "e56fe87b4c0d41a513daef41f389bad2f21d8dc00e9c4a784ad33b50f9211a2d",
-      "SE.png": "db2078d9a147cd8b636c735b3a1f312516fd8ac4ceae136afcfa706247b32cfa",
-      "N.png": "b6a6d1313d033c3dc55cda0ac973c1d7d7c4ab00bf9fb6c3da8a21e5623d1257",
-      "mesh.npz": "143f0a6bc6cb2f05dd98097ba65bb7ccfe344df87356d9bdea515113c10feb00",
-      "S.png": "499fafde24f743bc944d8a0fcabac087fd6a1865f82f05426b49e6ff310ed955",
-      "E.png": "0bc8fe6f2a5094e704c6c3f81b16eb7395ba4fa421f1329f49b2d341b37c6442"
+      "mesh.npz": "675c92caa359652a48580e3ec0fe03da6813d418dd7ec7a42551f021cc49a2aa",
+      "spec.json": "f54baaeef521c7f9f26f8315f9df4472cbf222aa890762f8b8c288b1368878e0"
     }
   },
   {
@@ -3645,32 +3619,6 @@
       "mesh.npz": "740edc031e4c678f880313c186a5191090f6b2fbd36cf2d8591c4aad21d83844",
       "S.png": "2ef12c976f0e0e5fa9d726cff858441ad2785e78ab35028d3a130e91bf09bfe9",
       "E.png": "088eda218acc8c1a2125130d39fcd41fdce49f19182327b62ff7b3a94e87e853"
-    }
-  },
-  {
-    "id": "deck-cargo-g4-112-module",
-    "generation": 4,
-    "length_px": 112,
-    "beam_px": 28,
-    "families": [
-      "deck-cargo"
-    ],
-    "archetype": "deck-cargo-rounded-carrier",
-    "deck_cargo": true,
-    "status": "trial \u2014 study v2 anchor",
-    "description": "Module carrier",
-    "sha256": {
-      "NE.png": "a73c9095970c1c0e6fce2194f3e33ae56c4755ea4313e1b845ac07392f83b878",
-      "NW.png": "01f069b7377ebb5939146a7974c730361cdb71861180f4c2169880a2d976e30f",
-      "W.png": "ff6250bbec8263489692f68281607d69523845f2b039f00b42b795f84a6ea970",
-      "SW.png": "33c94d0d6bc0152e7b411d1c480b6eb1f7446256814fbab79a96fd9d6ff14553",
-      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c",
-      "spec.json": "8e3add5a03beb9d00229815a97740cd277c0ee57c3beeb3eacedbf187cf6edbc",
-      "SE.png": "f8b930ab494bdc9d69d4f1e5adff9c9697c84cbe0e492aaf8eefd79b03a9c33e",
-      "N.png": "fe969d6bf6106b9f06206f1ee8a83bb95a674d736791427a04e488065e572a10",
-      "mesh.npz": "8111fa525b916055ece853802f515775b8c1a8052e11032c5c16aee354fc55ff",
-      "S.png": "6683c229748b1a80ec3043fc4e70fae71ad11cf95841336b143deebe46606c5b",
-      "E.png": "99ed3159b00c9df9f18b899b4033c21ac208b973172f3145f2c882ee6f8cafe6"
     }
   },
   {
@@ -4116,5 +4064,389 @@
       "mesh.npz": "b30ea2765df5a5cea3b8a67096ca4c616a4798281877c52f3669494aeb84d85f",
       "spec.json": "1a9140b8c15f5c37822079f7fa7b579ab0f796d248936516bb2a1a2f9b4884f6"
     }
+  },
+  {
+    "id": "pax-g2-44-white-g",
+    "generation": 2,
+    "length_px": 44,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation G / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-44-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "G",
+    "sha256": {
+      "E.png": "1885230dd0ce1758ab9f35cd0b072917ea629c726c7af5dd6f815db977381df0",
+      "N.png": "31d27d8b29b839f2d91e573d59c130eca8057acb5bfa8d8c1a5d8af30e865b44",
+      "NE.png": "b5ddad4b5862df2991e1682987436574820f21a1f244424c54d1a51c5bb6bd1d",
+      "NW.png": "774761eea7ca6f679c0f09e63e767791f085046cc3f01b6aba60df263f6524d5",
+      "S.png": "261d6f830492463a06cc41f15b7deb9a066bd1c1b71246678ebc01d2c45bbb74",
+      "SE.png": "f2815dbb103a579b28af81d358bc87e148bf609e8fc9891be30fbf528c03825c",
+      "SW.png": "eb3297856d01b0445a12b9ec7794411153e853e1a9763cab07db024144279b25",
+      "W.png": "72615d1e5360bcb766f0ff1962336a68fecc6208836ce8bb81afaf96ea754e74",
+      "foundation.json": "4d3d005b21470371427621ca47a90cb340bca50a8cb0c30b191debdc54662010",
+      "headings.json": "40c0cd33ada4e9b1b74765f4ea2b7c7ade71be2fd98735b6ead561ea3c94ddc6",
+      "mesh.npz": "86509e4784b959b576e66519eab6e51728078792f0c8a274241a0bc3e3d485f4",
+      "spec.json": "4aab7f1a1f9ea34eff3cfe6d4f4bbdfa240e2129b9f62dd92430d0c587e3d83f"
+    },
+    "steam_beam_ratio": 0.8461538461538461,
+    "steam_geometry": "E"
+  },
+  {
+    "id": "pax-g2-44-white-h",
+    "generation": 2,
+    "length_px": 44,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation H / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-44-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "H",
+    "sha256": {
+      "E.png": "a83c48ccad34deff7cf2f73e2c151077955bcc26ddb7f01620816bff8c6343db",
+      "N.png": "b4532bfc26ac760cc0910c4e1e2042c2662972f866c057f3779e5263e779a4e6",
+      "NE.png": "f7947def40e6ffe1873f73ce9a58b2845ea021c9b1467284db8c9e9048a2d41f",
+      "NW.png": "5c4cc779c8239b9cf57f6ccd70d0162ac3bcf8401bb9d2d42bcb3c96c91c2f11",
+      "S.png": "f1464d4f0ce840fb4498bc950cac13f4d5a7ec7b3bbefc772302e2a907cb82b2",
+      "SE.png": "fdd1c32e305e15b94899f0fdce4cad53d91bb8958dc87afd330bac1c4ae2e796",
+      "SW.png": "bb7d6515b147866e74f050f1691b5ebe13a933b52aae7b8f958c2b4f11537418",
+      "W.png": "b5b53687770bb1ef922fe908c32770f47da7bdc8f86dcc3841621d1d2557f68e",
+      "foundation.json": "d65547f8279641c130b2c3513bf23e79a24fbed9ee3f0c2d71090900742bb780",
+      "headings.json": "eeae75652017c5e3fff029eada1d3a90abf57170c7b28a31305d0474f6ae0463",
+      "mesh.npz": "7a46941d28ef4b05b6c933bd3121de9ed4f8271615fa7bba349cd1eadb01b421",
+      "spec.json": "6e28defde5151021ff0237cbf24b336bce13513e17c1cacc15adb595abe4be7e"
+    },
+    "steam_beam_ratio": 0.8461538461538461,
+    "steam_geometry": "E"
+  },
+  {
+    "id": "pax-g2-64-white-g",
+    "generation": 2,
+    "length_px": 64,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation G / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-64-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "G",
+    "sha256": {
+      "E.png": "7a547cc60c84c1fff871c2447dd1217ab827735ae1148b2895e5558c5d5a00e7",
+      "N.png": "abc1f76b762279c13ab30da0cdf1722c9dcba52ba49c37538b544c5f899081e2",
+      "NE.png": "9f20cc36794ce5ffea2d27e760567740d610823128ba1f3c9260a126c9e977fc",
+      "NW.png": "d47a5f79d558efd790aa095db2c76c0c0a518b02e799431b7a8566e6b3c7b12a",
+      "S.png": "acf0fdd85cfd325958b3b310efe2f8fd074a64756679ff4daaf99c144102e680",
+      "SE.png": "5e970fecd53c48cb362bacfbe716c563f721187e6d45927376412a180d956430",
+      "SW.png": "d9af408899e43eb4ce2afbe06a3e23fdb20657cd77abbce4976dca837cb8ad53",
+      "W.png": "8849fcb17609b4c0411c3a60c44181df6dc80e554bb41a88a0cdac2a38eb3e1e",
+      "foundation.json": "8440e02f287c23abada63166e9e2e4fa33fa0b21d52eca996e4ce038e14496eb",
+      "headings.json": "b3bb1fbd0efe6265bf727c519686636865e2fea1a0d5e5ad63b950d8bb7d4680",
+      "mesh.npz": "915a2c019fe7d0b14fd39cc550df56a63df7f11ecbe2ff5d5ede33f0d5b363e0",
+      "spec.json": "e76e096fa91ac8fc7f0176b9115a6c06a753b1c5058d04da00d4dac07527149c"
+    },
+    "steam_beam_ratio": 0.8709677419354839,
+    "steam_geometry": "E"
+  },
+  {
+    "id": "pax-g2-64-white-h",
+    "generation": 2,
+    "length_px": 64,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation H / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-64-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "H",
+    "sha256": {
+      "E.png": "9130c995e2e9d2f63ad508e74e43fae47b0991ca9121fedb09cfebaeec57d363",
+      "N.png": "63a400293bf38c54176402b9c96d981d0d8f37aa3637bdc1abbdf01e057d8488",
+      "NE.png": "16f94fb3cfeb5469eb284ba80f5b148645bfd3575c10cea8131c43bdc7af20b5",
+      "NW.png": "67e57ec909f6cc58fbefc02ef8208237f18ae1763c3043a45b8f31a89afaf9f5",
+      "S.png": "f8b7d78c296159adfa9324c4d0cfdfc360b348a7ab9013c426d3b0c6b681405c",
+      "SE.png": "99ecada8fa9b1754e43d0c28f99233cff7f4eaa7c2c91c9d6aa28464fb2f71e4",
+      "SW.png": "b1c538efea555294a842f05f8038fe7a1fb92c920be61ac0de394764f98e40d6",
+      "W.png": "9eced54da2604b5e0f467f8e3ecdf508cbfda095dfead97e2f67489cf5f5da93",
+      "foundation.json": "b7bcb1340176cacad665c47935b4334b72356764c121f0cf5db98df38e57b28c",
+      "headings.json": "b598b88798603de801003b4b455e4bb5e20c58c2fab8c00c293d75a2c17f8edb",
+      "mesh.npz": "551103bab0db8f8843a8f5f55f41f75d029a2c67167c8d99ee067d232419c009",
+      "spec.json": "d47602e542de938da0648fa3d96fb9707f3ef0275326dd1f20ee732e1df5304f"
+    },
+    "steam_beam_ratio": 0.8709677419354839,
+    "steam_geometry": "E"
+  },
+  {
+    "id": "pax-g2-80-white-g",
+    "generation": 2,
+    "length_px": 80,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation G / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-80-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "G",
+    "sha256": {
+      "E.png": "f9e53e56fd29a0a28f480c39b925d8a6bccd67fc31349188c7924f7c8f4222d8",
+      "N.png": "fc70fa7ae60ef93ef917d2a76420ba1834a08e117b04206faa366121e02b13d3",
+      "NE.png": "aa8f065d1b8bebd0267279b4cc9b7c1a731a91e4fba3f5ec2fd7816935e71960",
+      "NW.png": "e5696bc4ac27b24408f565d1011010e1d3dd8c61d61a0be279095178d343367e",
+      "S.png": "865163af9a27cd9c6eb5202d638430713896b3e882614ada9789366b55a5861c",
+      "SE.png": "7a2d8abc40fd34c5589ba407a6126a1be156e16db658d7b815c8ce3f3cccee2a",
+      "SW.png": "b39f9bec765a366089511cceffe960b574c0514d9915702b16f28296f5fdc5dd",
+      "W.png": "d87c5e1dab03b17de05c8e105a58b2a39c991a1c2f3ab1419b8d9d1e8015fd5a",
+      "foundation.json": "d007c5748cd29def258838c594f7fbbebefec5a8830f107af94e0f59f5b0f71a",
+      "headings.json": "a64f2456bea67d1e5f4eb8a71d78bde5f28d429eb325487ad5fc6efd9d1a5d97",
+      "mesh.npz": "594eb6baf948a42918486fd2bb3504744786199e3e83c15453961ac5f358b62b",
+      "spec.json": "54cb2618ad0cd20749c264b2caac5c2eebe8aabbd78ef7e92411537bbb568d58"
+    },
+    "steam_beam_ratio": 0.8726114649681529,
+    "steam_geometry": "E"
+  },
+  {
+    "id": "pax-g2-80-white-h",
+    "generation": 2,
+    "length_px": 80,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation H / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-80-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "H",
+    "sha256": {
+      "E.png": "c1fa36e82b53dcd3aa014b8935f95ffb769cad8cc39b43df4a79a104e1407d38",
+      "N.png": "789cd4eeb45f61aff05097bd1691692e52b93447ceaf0e589f0c967bc2f4f9b8",
+      "NE.png": "ae37fbd48121ae7392b349407502c855351ed2487c36ab2e6d5f87a5fc3fb919",
+      "NW.png": "a35857952c1c4227808860543d28f78ccd50c6b83f03271455e163caddd04ca6",
+      "S.png": "be5e9156648fb7c9dfae520f6b3c99cbd3bb3184a5b80375d85646a16c68b3e4",
+      "SE.png": "dd6cb54d905b15c2f5d6824b53c9dcf84964fe5c3d67ad832c765b8dbf04d2db",
+      "SW.png": "338ddf7dcff0ec6af5a8487e89322d473e6075310131bae50a6a388bff08971a",
+      "W.png": "e882d22f00af600fc6f61eeebe76b8e8e435497200cc3cee374b0535c1eee95c",
+      "foundation.json": "e6eff8e4bc28fae008fde1bfb111e914a661dc7f41041621495e6e93bf1edb08",
+      "headings.json": "d76619361a170092cd6485abf169cde1489289b83328aed7541088fc17426c63",
+      "mesh.npz": "9a091ce8e4368e855a2a7fbb115e3e672097f0ba15bd952d8347540ed29dc654",
+      "spec.json": "7b5c090206fff6614afec2dac7e6145c270da4b4995573f73378b1a03286199b"
+    },
+    "steam_beam_ratio": 0.8726114649681529,
+    "steam_geometry": "E"
+  },
+  {
+    "id": "pax-g2-96-white-g",
+    "generation": 2,
+    "length_px": 96,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation G / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-96-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "G",
+    "sha256": {
+      "E.png": "043a4454324cea5118262c5929fbd1f0844c796f7fccfb7c2f98aa86dca6b7d2",
+      "N.png": "3b5bdf0d77c3edc7c854616f639982ebcd6da6ec83bed323813501eb5d4141f1",
+      "NE.png": "bb5be21cc05c41abb8bd62a34f9cbee8c962bc08899512c0b3289a4a8005a9ec",
+      "NW.png": "4dbb34c13d6dc2f9bebea994f5ae8f817dd289d2e7f2c013cdbdc7c9baa7745e",
+      "S.png": "06e10dbcb139228d179c2e16e7f4bebe2cb8c3d5ca6ea0d1c115f78bb9981fd0",
+      "SE.png": "642f9af08fd6988d413556bdc1764bfd413cdd02f861724c5e3e12e10af8005f",
+      "SW.png": "a972e90bfea73f365a95092aacff33fdcd707e27000cb8188413c7df22600aed",
+      "W.png": "f074583ea861df60a32857608a00159464d33b39f46dbcffe6a377fd494da3ef",
+      "foundation.json": "4ac3c3f762ca2f8db18f0cf9fb87cbd174f30d9909d112acda6d18468cc90413",
+      "headings.json": "e7eb97ff407159190849375f4efcced6b88c305d430ce50e7fa1b95a5722575c",
+      "mesh.npz": "51f22fc00d6df8b7ea005a73395687fa9479f622f95dca4a8728129d0b84f706",
+      "spec.json": "c320d47aa09bab92cebf06e9a7f72c8750f654708043a28fbaaf95463c54dcb1"
+    },
+    "steam_beam_ratio": 0.8823529411764706,
+    "steam_geometry": "E"
+  },
+  {
+    "id": "pax-g2-96-white-h",
+    "generation": 2,
+    "length_px": 96,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation H / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-96-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "H",
+    "sha256": {
+      "E.png": "a73785dc5d1f4354b42543e03ba893ee5c246a865cb2be51f92d7f0f3dfd8b15",
+      "N.png": "af8acf558557d73432f6eed309237ec21ac3685ce0381bd8634bfee84c07062b",
+      "NE.png": "b7e7791d48ed686a5835d43e76a0c209a306b24ba710490bb7dbcb2f6e45e106",
+      "NW.png": "ec7fb567b605e5ddfad0a8245602607b1a65f2abaf4caeb9b029cc32f4c6533f",
+      "S.png": "30ab289a723188b08a277a6cb5569751349720f1af1c46176ab4ab8cf8e4811f",
+      "SE.png": "74cdde8456eaf15aa63947feb39f8fe00c054060b869d37a0d3b00749ade1dbc",
+      "SW.png": "83d199bd01d50906f3a03df3da9c3d1e5f0abbc8cf04d15b9f460ec5d8943793",
+      "W.png": "330f0d52b98031854e3737de1c02c76202010c4112c06810c5eadee2905d8edc",
+      "foundation.json": "82a7c409049e46ef94b8e8f9ae4c2a9c228f791e0648d1c3e47a20a359ab901c",
+      "headings.json": "d46b974b829a802581176b18cdfc4e8d19e7c1eb4c10daeaa0c1bae859a8d31c",
+      "mesh.npz": "62ee8ed5f4f09d7aed3c7d8ec8ad679637349dfa8745712f6e549ad4c4f478e0",
+      "spec.json": "a3642c6a03c4ffcc9a85d890f49fba87197b37bb64f818fbcd61f9544994ef09"
+    },
+    "steam_beam_ratio": 0.8823529411764706,
+    "steam_geometry": "E"
+  },
+  {
+    "id": "pax-g2-112-white-g",
+    "generation": 2,
+    "length_px": 112,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation G / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-112-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "G",
+    "sha256": {
+      "E.png": "a0b29dcab5868784b05051e185d89ef3cd7e18f8fc79e2700b4687261e33d353",
+      "N.png": "276267c93facc265838ccc2923235cb7c334911a7383762050c281dc6532e9d1",
+      "NE.png": "a5916a00364ca257b25476e30fffcbcd37fa1ba442c0dba20684a05a27251b24",
+      "NW.png": "ac47121a70d2535858e5c5ddad31d5c8517e71d9f03084da430965924314f082",
+      "S.png": "2b111a965059a86bc6f930b13eb3240ee161e05a4e4cdf068d36b4a53bb47787",
+      "SE.png": "5ec8d1c71d6589e81eb21c0e0f1ab753509781c26075c680d69823a91f90b587",
+      "SW.png": "a098e299c6c390666ef4f4b103c6571509007b658d8fe3043167eff9b99aef21",
+      "W.png": "e9f52d6364d91f6ec295ae49b521311a9c9178f063f1fb926ac0c9397489c857",
+      "foundation.json": "3d9b5bf2dfb98ef1284b62e4dc22b9a460cb5306ba51d4de810041449bb6a0f3",
+      "headings.json": "4283f41f9249dd711c7d04938a0596d7cdbe8af412d3adcd7494b2e77660f83d",
+      "mesh.npz": "622db3d7e20473a3b312611c66f03f68684ac98d74f0daf7983aeadcdd20a84b",
+      "spec.json": "34c8e1b62cecbb72d0fb0a77c2c788cfc1005f1127a53b337e9ff834c1b02069"
+    },
+    "steam_beam_ratio": 0.8947368421052632,
+    "steam_geometry": "E"
+  },
+  {
+    "id": "pax-g2-112-white-h",
+    "generation": 2,
+    "length_px": 112,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation H / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-112-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "H",
+    "sha256": {
+      "E.png": "3da0598ab6d55b7773251d68bffdf26fe2b37106ae5bea08702cb9aaf73a57ad",
+      "N.png": "44f60375996ad40589bb27c3627cace11c88d42408ec57dc35e12a60d2a40f67",
+      "NE.png": "3fa32370fefb8af5501ea791a6d832ff1da1d9361185ad8b1d5abdc61d33e6e9",
+      "NW.png": "778107709f8068823dd0624a2ca11a7199a6af8745bda1a1d73fb72e36c047a6",
+      "S.png": "53fb3c92c518924395bf6d897ee5b1789cebd044daea3924dc7ee554ed26ab04",
+      "SE.png": "16872a071d3080a98013fd0c7cfc9c99f1f68ab296cdc71ce208b44441d3bad4",
+      "SW.png": "36f032dd20c4398b2c54fa1ec7ddf2139fa5320a43102d4400969ed66c2ed8d0",
+      "W.png": "5e5ac8d9debd94756620c8cb7a6e5c6286706484044a44ba48e6f5db1e572081",
+      "foundation.json": "b31e6876592bfcafae292bad6182250921e6a299f759d572144a7a237e2dfd2c",
+      "headings.json": "88c734f75ab3827ef64aa6d266abba6bff4ef0d34949a09ce81d8016208a87f8",
+      "mesh.npz": "6f0aff234e3c1c66e38cff77dfcf1c5b1fa1bd1a1eb36431eeab294c253aa131",
+      "spec.json": "cdb8e09c195178c932585df35390440d6dc4ddf3ebfa02f9d8ff192c6c29624f"
+    },
+    "steam_beam_ratio": 0.8947368421052632,
+    "steam_geometry": "E"
+  },
+  {
+    "id": "pax-g2-128-white-g",
+    "generation": 2,
+    "length_px": 128,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation G / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-128-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "G",
+    "sha256": {
+      "E.png": "b37a4daa0cce5e1659b3f0d7ddf046968da142d7a07c74c7214cdbced70056bf",
+      "N.png": "7d2c067ec6c08234441aec288324fc0ecc698fe0507de3a838e3b13c27c60ffa",
+      "NE.png": "a2d0818954b15ba9cae3586f297975845768b131caa4fe390a68b92e64f191ac",
+      "NW.png": "13618814e6fbf20636ce852eb75364f42ebf1f8de74c3846df3452ac848b8950",
+      "S.png": "2cd29fbfa5865058e329462665615bd4c97034a1db11e76061deed4e01cafd7e",
+      "SE.png": "a5a59709332c67e0add9fa9047fa56fdf318aeae3ed58008f267b18df706d751",
+      "SW.png": "64e90bda1300b9e81c200a8424af68a5a97b9342fb3b4d58bbcf844aa770aaec",
+      "W.png": "5374f3b5ca4baadc2c367c369b335030b953c8c40db06b1cadac26a28de2346f",
+      "foundation.json": "e28be3d0ff59df12f44bad6c8702e6fc975b36503e93f420f6f167a5ec565ab3",
+      "headings.json": "b3730ab02cb632b0cd5f5bd2aa90c976559254a0d14339b49e813635a25348f1",
+      "mesh.npz": "83a5ebbf0b90a6e3c153a2d1dbe9f24e27803bf3989340d76a307fafa53adc99",
+      "spec.json": "6900086bfe8b10a4a4847748ab4da4db7e39a69304507d3bb3fe30bcb066310a"
+    },
+    "steam_beam_ratio": 0.9,
+    "steam_geometry": "E"
+  },
+  {
+    "id": "pax-g2-128-white-h",
+    "generation": 2,
+    "length_px": 128,
+    "status": "reviewed \u2014 0.6.28",
+    "description": "Passenger continuous white side-wall foundation H / narrow beam, upright stem",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "coastal-g2-128-continuous-v2",
+    "families": [
+      "pax"
+    ],
+    "steam_pax": true,
+    "foundation": "H",
+    "sha256": {
+      "E.png": "db273f1a6bc708f92d0858c61c20f908970d9ed9bb10f53945e2f08f2899b96b",
+      "N.png": "4d8c38782b2148d7243abc10bc9c73b93225133c6561b477afdcaa3d2fcc0b18",
+      "NE.png": "8fb962b46174935bdf49a044fa70d65fa37668bff306eb6ed3fdfc7a98baec87",
+      "NW.png": "5c913b9a9bcefa9d4e0d828f249d4d04daebfe2b50af43555d846b7d9483f8fb",
+      "S.png": "fae1bc6212e7e9cc1211d1cb6c9d0c0f049ce7f32db1aee335dd60a6e3758cdf",
+      "SE.png": "e21a5855e0f20dd318d7a965cb0ebae085dcf47a901258af0825a38122d4e032",
+      "SW.png": "9591f5fd445010390d8b2c6e36a0b8de6d04800ae51ec725eded9b3f7d84985d",
+      "W.png": "75d377818a287368dbc1c4f0c8863617d15a4f0a18f83883afed098e987b296f",
+      "foundation.json": "38952d68de715732b768b1ac92767e9d8cbd67f6e13f579f4c918bf101e98f0f",
+      "headings.json": "e2635bf77128a67b3e53651d9c9d7705bbca8ec4781493945406216db26917fe",
+      "mesh.npz": "344d715416630e1aac1bc4d38cee5d2af198768f5c0d64147b81ec79e15b888a",
+      "spec.json": "2163bcefe94cca3b09e61f2298dc91eed0642a999a8ff8a61bedd8e106eb1530"
+    },
+    "steam_beam_ratio": 0.9,
+    "steam_geometry": "E"
   }
 ]

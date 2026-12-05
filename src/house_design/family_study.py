@@ -1,11 +1,11 @@
-"""Family-specific layout studies, applied before the normal renderer."""
+"""Previously optional family rules, now part of ordinary generation."""
 
 from ..composer import HULLS
 from . import freight
 from .operations import rng
 
 
-def apply_family_study(recipe):
+def apply_family_grammar(recipe):
     family=recipe['family']
     g=recipe['generation']
     n=recipe['length_px']
@@ -21,8 +21,13 @@ def apply_family_study(recipe):
         _deck_cargo(recipe)
     elif family=='mail':
         recipe['gear_style_override']='derrick' if g==2 else 'crane'
-    recipe['family_study']=True
-    recipe['label']+=' / family study'
+    recipe['family_grammar']=True
+    if family in ('pax','mail'):
+        recipe['decal_style']='grouped-bays'
+        if recipe.get('house_graph'):recipe['house_graph']['decal_style']='grouped-bays'
+
+# Compatibility for older external study scripts.
+apply_family_study=apply_family_grammar
 
 
 def _deck_cargo(recipe):

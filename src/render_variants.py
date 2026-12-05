@@ -99,7 +99,9 @@ def design(s,r):
 def mesh(parts,scale):
  faces=[]
  for p in parts:
-  if 'box' in p:
+  if 'sweep' in p:
+   rings=np.asarray(p['sweep'])/SCALE
+  elif 'box' in p:
    a,b,c,d,e,f=p['box'];t=p['ch'];poly=[(a,c),(b,c),(b,d),(a,d)] if t==0 else [(a+t,c),(b-t,c),(b,c+t),(b,d-t),(b-t,d),(a+t,d),(a,d-t),(a,c+t)];poly=p.get('poly',poly);rings=[[(x/SCALE,y/SCALE,z/SCALE) for x,y in poly] for z in (e,f)]
   else:
    x,y,z,r,h=p['cylinder'];th=np.arange(p['segments'])*2*np.pi/p['segments'];rx=r/(scale if p['fixed'] else 1);rings=[[( (x+rx*np.cos(t))/SCALE,(y+r*np.sin(t))/SCALE,zz/SCALE) for t in th] for zz in (z,z+h)]
@@ -167,6 +169,8 @@ def task(pair):
     for i,p in enumerate(ps):
      mask=visible&(ids==i+1)
      if not mask.any():continue
+     if p.get('rail_colour'):
+      pixels[mask]=np.array([8,11,13,14] if p['rail_colour']=='white' else [137,138,140,142],np.uint8)[shade[mask]]
      if p.get('roof_style')=='inland':pixels[mask]=np.array([5,7,9,12],np.uint8)[shade[mask]]
      if p['name']=='vehicle-landing':pixels[mask]=np.where(bn[...,2][mask]>.9,6,4)
      if p['name'].startswith('vehicle-deck'):
@@ -204,13 +208,13 @@ def task(pair):
        pt=np.array([x/SCALE,y/SCALE,(z+h)/SCALE]);pt[0]=centre[0]+(pt[0]-centre[0])*scale;pt=(pt-centre)@rot.T+centre;q=(pt-origins[0,0])@right*SCALE;phase=.5 if k==13 or round(2*r)%2==0 else 0.;delta=((round(q-phase)+phase-q)*right)@rot;delta[0]/=scale;x+=delta[0];y+=delta[1]
       if p['smooth']:
        xx=(loc[...,0]-x)*scale;yy=loc[...,1]-y;rx=r*(1 if p['fixed'] else scale);rad=np.stack((xx/(rx*rx),yy/(r*r),np.zeros_like(xx)),axis=-1)@rot.T;rad/=np.maximum(np.linalg.norm(rad,axis=-1,keepdims=True),1e-12);norm=np.where(roof[...,None],bn,rad)
-      dot=norm[...,0]*.78+norm[...,1]*.47;fs=np.clip(np.floor((dot+1)*1.9),0,3).astype(int);pixels[mask]=(np.array([40,42,43,44],np.uint8) if recipe.get("ferry_house") else FUNNEL)[fs[mask]];cap=mask&((loc[...,2]>z+h-min(1.8,h*.23))|roof);pixels[cap]=CAP[np.where(roof[cap],0,np.clip(fs[cap]//2,0,1)+1)];funnel_mask|=mask;fc=int(mask.sum());tc=int((mask&roof).sum());fw=int(np.ptp(np.where(mask)[1])+1);funnel_widths.append(fw)
+      dot=norm[...,0]*.78+norm[...,1]*.47;fs=np.clip(np.floor((dot+1)*1.9),0,3).astype(int);pixels[mask]=(np.array([40,42,43,44],np.uint8) if recipe.get("ferry_house") else np.array([62,63,64,65],np.uint8) if p.get("steam_funnel") else FUNNEL)[fs[mask]];cap=mask&((loc[...,2]>z+h-min(1.8,h*.23))|roof);pixels[cap]=CAP[np.where(roof[cap],0,np.clip(fs[cap]//2,0,1)+1)];funnel_mask|=mask;fc=int(mask.sum());tc=int((mask&roof).sum());fw=int(np.ptp(np.where(mask)[1])+1);funnel_widths.append(fw)
     unpainted=None
     if any(p.get('house_decals') for p in ps):
      unpainted=pixels.copy()
      landing = (orig != 0) & (hn[...,2] > .85) & ~visible
      painted = paint_faces(pixels, np.where(visible, ids, 0), bn@rot, loc, ps, landing,
-                           grouped_family=recipe['family'] if recipe.get('decal_style')=='grouped-bays' else None)
+                           grouped_family=recipe['family'] if recipe.get('decal_style')=='grouped-bays' else None, deck_colour=recipe.get('deck_colour','warm'))
      windows |= painted
      wc += int(painted.sum())
     assert np.array_equal(pixels[~visible],base_pixels[~visible]);assert np.all(pixels[visible]!=0)

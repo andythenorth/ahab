@@ -10,6 +10,8 @@ HATCH=[97,99,101,103]; COAMING=[96,97,98,100]; HOLD=[40,41,42,43]; GEAR=[61,63,6
 
 def rect(name,a,b,c,d,e,f,ch=0):return dict(name=name,box=[float(x) for x in (a,b,c,d,e,f)],ch=ch,window=False)
 def make(s,r,parts):
+ if r.get('steam_study'):
+  return steam_study_equipment(s,r,parts)
  if r.get("gen4_cargo"):
   from .vessels import gen4_cargo
   return gen4_cargo.equipment(s,r,parts)
@@ -27,12 +29,12 @@ def make(s,r,parts):
  for a,b in sorted(busy)+[(end,n)]:
   if min(a-1.5,end)-start>=6:free.append((start,min(a-1.5,end)))
   start=max(start,b+1.5)
- cargo=source in ('gcv','bulker','packet','barge') or f=='trawler' or (f in ('pax','mail') and 'island' in r.get('architecture','').lower())
+ cargo=f!='tanker' and (source in ('gcv','bulker','packet','barge') or f=='trawler' or (f in ('pax','mail') and 'island' in r.get('architecture','').lower()))
  hatch=[];solids=[];lines=[];masts=[];descriptions=[]
  if f=='tanker' and 'tank_deck' in r:
   from .house_design.tanker import tank_equipment
   tank_equipment(free,deck,beam,yc,opt,r['tank_deck'],hatch,lines)
- elif f=='tanker' and r.get('family_study'):
+ elif f=='tanker' and (r.get('family_grammar') or r.get('family_study')):
   for i,(a,b) in enumerate(free):
    if b-a<10:continue
    start,stop=a+3,b-2
@@ -47,7 +49,7 @@ def make(s,r,parts):
     for j,x in enumerate((start,stop)):
      z=deck(x)
      solids.append(rect(f'tank-vent-{i}-{j}',x-.58,x+.58,y-.55,y+.55,z-.12,z+1.72,.12))
- if f=='mail' and r.get('family_study'):
+ if f=='mail' and (r.get('family_grammar') or r.get('family_study')):
   # The cargo role belongs to the largest clear space, not every gap.
   free=sorted(free,key=lambda span:span[1]-span[0],reverse=True)[:1]
   cargo=True
@@ -57,7 +59,7 @@ def make(s,r,parts):
  for i,(a,b) in enumerate(free):
   if b-a<9 or not cargo:continue
   x=a+1.4;z=deck(x);span=b-a;h=(8 if n<=44 else 11 if n<=64 else 14 if n<=96 else 16);h+=gr.choice([-1,0,1]);l=a+4;rgt=b-.8
-  count=1 if f=='barge' or (f=='mail' and r.get('family_study')) or rgt-l<21 else rng.choice([1,2]) if rgt-l<36 else rng.choice([2,3]);gap=2.4;step=(rgt-l-(count-1)*gap)/count
+  count=1 if f=='barge' or (f=='mail' and (r.get('family_grammar') or r.get('family_study'))) or rgt-l<21 else rng.choice([1,2]) if rgt-l<36 else rng.choice([2,3]);gap=2.4;step=(rgt-l-(count-1)*gap)/count
   if opt.get('hatches'):
    style=rng.choice(['open','covered']) if f=='barge' and s.get('fore_bulwark') else 'open' if f in ('barge','bulker') else 'platform' if source=='packet' and g==3 else 'covered'
    for j in range(count):
@@ -131,3 +133,24 @@ def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
  ge=strokes(spec['gear_lines'],solids(spec['gear_solids'],lambda p:GEAR));ma=strokes(spec['mast_lines'],np.zeros_like(base))
  # If a nearer later layer occludes prior layers, painting in order is exact.
  return ha,ge,ma
+
+
+def steam_study_equipment(s,r,parts):
+ n=s['length_px'];B=s['beam']*SCALE;yc=B/2;opt=r['overlays'];rings=np.asarray(hull_rings(s))*SCALE
+ def deck(x):return float(np.interp(x,rings[:,0,0],rings[:,0,2]))
+ hatch=[];lines=[];masts=[]
+ for i,q in enumerate(r['mail_holds']):
+  a,b=q['span'];w=q['width'];z=min(deck(a),deck(b))-.15;zt=max(deck(a),deck(b))+1.55
+  if opt.get('hatches'):hatch.append(rect('cover-'+str(i),a,b,yc-w/2,yc+w/2,z,zt,.3))
+  if opt.get('gear'):
+   x=q['crane'];z=deck(x);h=7 if n<=64 else 10
+   lines.extend([([x,yc,z],[x,yc,z+h],2 if r.get('steam_iteration') and n>=96 else 1,63),([x,yc,z+1.8],[q['reach'],yc,z+h*.72],1,64)])
+ # One restrained navigation mast; mail uses the derrick posts in addition.
+ if opt.get('masts'):
+  p=next(p for p in parts if p['name']=='wheelhouse');x=(p['box'][0]+p['box'][1])/2;z=p['box'][5];h=4.5 if n<=64 else 6.5
+  if r.get('steam_iteration') and r['family']=='pax':
+   base=next(p for p in parts if p['name']=='lower-house');x=max(3,base['box'][0]-2.5);z=deck(x);h=9 if n<=64 else 13 if n<=96 else 16
+  for cap in parts:
+   if cap['name'].startswith('weather-deck-') and cap['box'][0]<=x<=cap['box'][1]:z=max(z,cap['box'][5])
+  masts.append(([x,yc,z-.1],[x,yc,z+h],1,63))
+ return dict(hatches=hatch,gear_solids=[],gear_lines=lines,mast_lines=masts,styles=['mail derricks'] if lines else [],hatch_ramp=[6,8,10,11])

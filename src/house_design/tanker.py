@@ -10,7 +10,15 @@ from ..render_variants import rect
 
 def compose(hull, seed, index, strength, selection):
     generation, length = hull['generation'], hull['length_px']
-    recipe = freight.compose(hull, 'tanker', seed, index, strength, selection, study=True)
+    if generation == 3:
+        # Share the complete aft-house grammar and role seeds with Gen 3 mini bulkers.
+        # Keep tanker identity and its independent cargo-deck equipment.
+        recipe = freight.compose(hull, 'bulker', seed, index, strength, selection)
+        recipe.update(id=f'g3-tanker-{length}-{index:04d}', family='tanker',
+                      architecture_family='bulker')
+        recipe['house_graph']['family'] = 'tanker'
+    else:
+        recipe = freight.compose(hull, 'tanker', seed, index, strength, selection, study=True)
     recipe['tank_deck'] = 'parcel' if generation == 3 and strength and (int(seed) + index) % 2 else 'standard'
     if generation == 2 and length >= 96:
         add_bridge_island(hull, recipe, forward=bool(strength and (int(seed) + index) % 2))

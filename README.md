@@ -71,3 +71,39 @@ Production hints include the reviewed roof and propulsion treatment and distinct
 Ordinary Gen 3 Studio utility generation now uses six bounded, independently seeded massing topologies: patrol, survey, compact response, split-bridge forward well, bow-loading and side-loading. Eligibility is determined from the frozen deck footprint, length and beam. Larger rear-house response variants are excluded from automatic generation to avoid duplicating freight. Split-bridge and lateral access geometries remain symmetric.
 
 Reviewed round-2 face decals and roof/propeller shading are used, with grouped glazing, closed cargo-door panels, stowed ramp geometry and distinct working/service/loading deck textures. Glazing rerolls do not change geometry. An optional low cargo proxy is restricted to a clear work or service zone, independent of the permanent mesh; it is not a reviewed mission-equipment or ISO-container model. Cargo doors are face decals, not apertures. Saved historical recipes retain their existing renderer. Passenger and freight generators and frozen hulls are unchanged.
+
+## 0.6.23
+
+- Gen 3 tankers share the complete seeded aft-house grammar of Gen 3 mini bulkers and the conventional GCV hull catalogue. Tank access and pipework remain tanker-specific.
+- Removed the Gen 3 80 px Low deck lighter from the active catalogue, geometry vocabulary and review sheets. The North Sea supply vessel remains available.
+
+## 0.6.24
+
+- Gen 3 GCV, mini bulker and tanker share an aft-only, size-dependent motor-freighter house grammar. Two storeys at 44–64 px, two or three at 80 px, three at 96–128 px. Lower and intermediate accommodation scale in native dimensions; independently seeded envelope, tier setbacks, breadth, bridge and funnel geometry. No extended/inset low-house layouts. Tanker deck equipment remains separate.
+- Retired the Gen 3 96 px deck carrier and Gen 4 112 px module carrier. Gen 3 deck cargo has no 96 px hull until a replacement is approved.
+
+## 0.6.25
+
+- Restores Gen 3 96 px deck cargo with a newly authored offshore hull between the retained 80 and 112 px references. 27 px beam, deck elevation 7.7, raised forecastle 3.9, working-deck bulwarks 2.5. Both retired lighter silhouettes stay deleted. Uses existing deck cargo house and overlay machinery.
+
+## 0.6.26 — Gen 2 passenger recovery grammar
+
+Gen 2 passenger automatic and continuous-hull selection use the G/H recovery-study foundations at 44–128 px. Twelve new passenger-only frozen hulls preserve the reviewed lower saloon and swept white full-storey side walls; all previous hulls remain available by explicit selection. The original taller 44 px design is deliberately provisional, retained by request. The later narrow/single-storey experiments are excluded.
+
+`src/house_design/steam_pax.py` generates I/J upperworks on G and K/L on H, with independent component seeds and bounded support fitting. One funnel at 44–64 px; one or two at 80–128 px. Funnel positions are fitted to available roof footprints. The underlying study generator is retained as executable production code, not a collection of final recipes. Cargo and crane overlays are disabled for these passenger vessels; the navigation mast is optional. Period funnel colours, swept side-wall geometry and face-native decals are opt-in by part/recipe. Mail and other families retain their previous grammar. Some original dark hull/bulwark junction marks remain. The full eight-heading regression run did not complete within the available time.
+
+## 0.6.27 — passenger weather decks and family grammar defaults
+
+The Family grammar study checkbox is retired. Its mail cargo/gear rules, grouped passenger/mail glazing defaults, Gen 3 packet service structure and deck-cargo massing/service marks are now part of ordinary composition; the separate House decals selector remains available. Old recipe flags remain readable for cargo equipment compatibility.
+
+The Gen 2 G/H passenger foundations are unchanged on disk. `steam_weather.revise_foundation` lowers the first white storey by 1–2 native geometry pixels before the I–L upperworks and funnels are resolved. Side-wall windows are vertically centred against the local deck height. Solid fore and aft weather-deck plates close the open ends, with an inset working surface and a shallow white perimeter instead of fine rails. The inset is clamped vertically at shallow ends to keep the plate above the original deck. The warm/grey deck selector applies to these surfaces. Optional navigation masts are seated on the new weather deck. The 44 px hull remains the previously retained taller foundation.
+
+Run `PYTHONPATH=. python tools/study_0627_pax.py OUTPUT` to compare the four 1/2 px reduction/inset combinations with the unchanged control and production defaults. The comparison uses one G/J arrangement per size, seed 42, SW and S headings, no masts. Production settings use size-dependent reductions and inset values. No frozen hull meshes have changed.
+
+## 0.6.28 — Gen 2 passenger geometry E and period glazing
+
+The twelve G/H passenger-only frozen hulls now have 2 native pixels less beam and a near-vertical stem (0.5 px longitudinal rake displacement). Their IDs and heading scales are retained; their hull checksums and preview sheets have been regenerated. Other frozen hulls are unchanged. The original foundation JSON remains in authoring coordinates: `steam_beam.fit_recipe` fits the resolved geometry, including polygons, swept side walls, weather-deck outlines and funnel centres, to the revised hull. Funnel diameters, storey heights and longitudinal architecture are unchanged. Do not reuse recipes or cached runs from 0.6.27 with these revised hull IDs.
+
+`steam_glazing` adds separate first-storey and second-storey face patterns, based on the small lower lights and denser tall upper panes of the supplied steamer references. Regular and grouped patterns are selected independently of architecture; Studio's Reroll windows action switches between them without changing mesh vertices. The more open pattern remains available for studies only. Bridge glazing and roof treatments are unchanged. No new dependency.
+
+The decal study uses four treatments on six saved geometry-E recipes, in SW and S views. All 48 views rendered. The new geometry and glazing tests passed; the wider regression run timed out. No full Studio HTTP/export or all-heading assembled-vessel regression is claimed.

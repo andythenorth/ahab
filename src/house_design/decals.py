@@ -1,7 +1,7 @@
 """Paint role-specific details on visible projected faces."""
 import numpy as np
 
-ROOF = {'deck': (71, 72), 'warm': (71, 73), 'cargo-grey': (8, 9)}
+ROOF = {'steam-deck': (8, 9), 'steam-roof': (10, 11), 'deck': (71, 72), 'warm': (71, 73), 'cargo-grey': (8, 9)}
 
 
 def _span(mask):
@@ -33,7 +33,7 @@ def _windows(row, span, width, gap, reserved):
     return painted
 
 
-def paint_faces(pixels, hits, normals, world, parts, landing, *, grouped_family=None):
+def paint_faces(pixels, hits, normals, world, parts, landing, *, grouped_family=None, deck_colour="warm"):
     """Paint before equipment occlusion. Inputs are visible IDs and hull-local hits.
 
     Reserve door and light spans before placing windows. The returned
@@ -52,7 +52,36 @@ def paint_faces(pixels, hits, normals, world, parts, landing, *, grouped_family=
                 pixels[roof] = 13
                 y,x = np.where(inside)
                 pixels[y,x] = np.asarray(ROOF[spec['roof']])[(x+y)%2]
+        if spec.get('roof') == 'weather-deck':
+            x,y,z = world.transpose(2,0,1)
+            outline=np.asarray(spec['side_outline'])
+            left=np.interp(x,outline[:,0],outline[:,1]); right=np.interp(x,outline[:,0],outline[:,2])
+            edge=np.minimum(y-left,right-y)
+            # A solid pale edge stands in for railings at sprite scale.
+            deck=roof & (edge>=spec['edge_inset'])
+            pixels[roof]=13
+            rr,cc=np.where(deck)
+            pixels[rr,cc]=np.asarray((109,110) if deck_colour=='warm' else (8,9))[(rr+cc)%2]
+            continue
         facade = spec.get('facade')
+        if spec.get('steam_glazing'):
+            from .steam_glazing import paint as steam_paint
+            windows |= steam_paint(pixels, visible, normals, world, part)
+            continue
+        if facade == 'full-storey-bulwark':
+            a,b,top = spec['saloon_span_top']
+            x,y,z = world.transpose(2,0,1)
+            side = visible & (abs(normals[...,1])>.82) & (abs(normals[...,2])<.2)
+            u=(x-a)/(b-a)
+            panes=side & (u>.07)&(u<.94)&~((u>.44)&(u<.49)) & ((x-a-2.)%3.65<2.1)&(z>top-2.5)&(z<top-.65)
+            if spec.get('centred_storey'):
+                profile=np.asarray(spec['centred_storey']); base=np.interp(x,profile[:,0],profile[:,1]); wall_top=part['box'][5]
+                height=wall_top-base; centre=(base+wall_top)*.5
+                half=np.minimum(.95,np.maximum(.42,height*.30))
+                panes=side & (u>.07)&(u<.94)&~((u>.44)&(u<.49)) & ((x-a-2.)%3.65<2.1)&(abs(z-centre)<half)
+            pixels[panes]=17
+            windows |= panes
+            continue
         if spec.get('roof') == 'aft-terrace':
             aft = world[...,0] > part['box'][1]-5.4
             pixels[_interior(roof) & aft] = 73
@@ -221,6 +250,17 @@ def _grouped_bays(pixels, visible, normals, world, part, role, family, *, allow_
         else:
             uok=(u>.15)&(u<.37)
             cadence=4.6
-        panes=side & uok & ((x-a-2.0)%cadence<1.25) & (z>=base+1.60)&(z<base+2.55)
+        if part.get('house_decals',{}).get('centred_storey'):
+            profile=np.asarray(part['house_decals']['centred_storey']); base=np.interp(x,profile[:,0],profile[:,1]); height=top-base; centre=(base+top)*.5
+            half=np.minimum(.95,np.maximum(.42,height*.30))
+            panes=side & (u>.07)&(u<.94)&~((u>.44)&(u<.49)) & ((x-a-2.)%3.65<2.1)&(abs(z-centre)<half)
+        elif part.get('house_decals',{}).get('steam_refined'):
+            cadence=3.65 if family=='pax' else 5.2
+            it=part.get('house_decals',{}).get('steam_iterated')
+            if it and family=='pax':
+                uok=(u>.07)&(u<.94)&~((u>.44)&(u<.49))
+            panes=side & uok & ((x-a-2.0)%cadence<((2.1 if it else 1.65) if family=='pax' else 1.1)) & (z>top-(2.5 if it and family=='pax' else 2.05))&(z<top-.65)
+        else:
+            panes=side & uok & ((x-a-2.0)%cadence<1.25) & (z>=base+1.60)&(z<base+2.55)
         pixels[panes]=17
     return panes
