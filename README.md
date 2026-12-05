@@ -57,3 +57,17 @@ Each family/generation/size view has its own browser-persisted gallery and gener
 The new browser state stores run/recipe references instead of full geometry. It migrates the 0.6.16 saved gallery, setting both Keep and Export for previously selected candidates. Keep the existing `runs/` directory when updating the local checkout. If saved run files are unavailable, the Studio reports the missing candidate count and restores those still present. The old storage key is left intact. Galleries and exports remain scoped to the active size view. The generator and renderer APIs are unchanged.
 
 Optional UI regression (requires Playwright and Chromium, separate from runtime requirements): `python tools/test_studio_ui.py`. This exercises the real HTML in Chromium against fixture API responses; it does not replace the renderer regression suite.
+
+## 0.6.21 reviewed hoverzellepins
+
+Passenger and freight studies are integrated into ordinary Gen 3 Studio generation at all six lengths. Passenger architectures are selected by the frozen hull's length and beam: compact single-duct, coastal twin-duct or broad channel open-propeller. The original 80B vehicle hull remains explicitly selectable with the legacy generator. Utility craft and saved historical recipes retain their existing renderer.
+
+Automatic freight generation selects the platform hull for the requested length. Smaller craft have compact centred rear houses and a substantial forward loading deck; wider craft at 96–128 px have mirrored continuous or stepped side machinery and raised forward bridges. Alternative compatible hulls remain selectable. The composer uses deterministic component seeds and validates deck support, cargo reservation, propulsion clearance (including compressed headings), collisions and symmetry.
+
+Production hints include the reviewed roof and propulsion treatment and distinct cargo/service deck surfaces. Enable **Hatches / holds / deck cargo** for the optional proxy payload. Exports include `permanent-mesh.npz`, the combined `mesh.npz`, `cargo-mesh.npz` when loaded, face decals, separate hint layers and unloaded/loaded cargo overlay sprites. The payload is an illustrative freight proxy, not calibrated ISO cargo. No new dependencies or frozen hull changes.
+
+## 0.6.22 reviewed utility hoverzellepins
+
+Ordinary Gen 3 Studio utility generation now uses six bounded, independently seeded massing topologies: patrol, survey, compact response, split-bridge forward well, bow-loading and side-loading. Eligibility is determined from the frozen deck footprint, length and beam. Larger rear-house response variants are excluded from automatic generation to avoid duplicating freight. Split-bridge and lateral access geometries remain symmetric.
+
+Reviewed round-2 face decals and roof/propeller shading are used, with grouped glazing, closed cargo-door panels, stowed ramp geometry and distinct working/service/loading deck textures. Glazing rerolls do not change geometry. An optional low cargo proxy is restricted to a clear work or service zone, independent of the permanent mesh; it is not a reviewed mission-equipment or ISO-container model. Cargo doors are face decals, not apertures. Saved historical recipes retain their existing renderer. Passenger and freight generators and frozen hulls are unchanged.

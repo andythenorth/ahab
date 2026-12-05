@@ -56,7 +56,8 @@ def build(r):
   duct(f,name,x,y,top,radius,1.25 if D<10 else 1.6,6.4 if D<10 else 7.4)
  return base,body,f
 
-def shade(r,m,heading,scale):
+def shade(r,m,heading,scale,*,paint=None,surface_data=False):
+ paint=PAINT if paint is None else paint
  L=r['L'];c=np.array([L/2/S,0,0]);a=np.radians(HEAD[heading]);rot=np.array([[np.cos(a),-np.sin(a),0],[np.sin(a),np.cos(a),0],[0,0,1.]])
  v=m.vertices.copy();n=m.normals.copy();v[:,:,0]=c[0]+(v[:,:,0]-c[0])*scale;n[:,:,0]/=scale
  for i,name in enumerate(m.component_names,1):
@@ -68,14 +69,14 @@ def shade(r,m,heading,scale):
  vis=np.isfinite(dep);loc=(orig-np.where(vis,dep,0)[...,None]*CAM-c)@rot;loc[...,0]/=scale;loc=(loc+c)*S;ln=n@rot
  light=np.clip((n[...,0]*.5+n[...,1]*.25+n[...,2]*.85+.85)/1.85,0,1);p=np.zeros(ids.shape,np.uint8);windows=np.zeros_like(p);vents=np.zeros_like(p)
  def apply(mask,kind,tone=light):
-  ramp=np.array(PAINT[kind],np.uint8);q=np.clip(np.floor(tone*len(ramp)),0,len(ramp)-1).astype(int);p[mask]=ramp[q[mask]]
+  ramp=np.array(paint[kind],np.uint8);q=np.clip(np.floor(tone*len(ramp)),0,len(ramp)-1).astype(int);p[mask]=ramp[q[mask]]
  for i,name in enumerate(m.component_names,1):
   mask=ids==i;kind=name.split('-')[-1] if name.startswith('fan') else name
   if not np.any(mask):continue
   if kind=='skirt':
    h=4.5 if L<64 else 5.2 if L<96 else 6;zt=loc[...,2]/h;soft=np.clip(1-abs(zt-.57)*1.7,0,1)
    apply(mask,'skirt',np.clip(light*.43+soft*.57,0,1));p[mask&(zt<.14)]=1
-  elif kind in PAINT:
+  elif kind in paint:
    apply(mask,kind)
    if kind=='inner':
     apply(mask,kind,light*.65)
@@ -92,7 +93,7 @@ def shade(r,m,heading,scale):
     spec=next(q for q in r.get('assembly',ASSEMBLIES.get(r['id'],[])) if q[0]=='vehicle-roof')
     inner_width=r['B']*r.get('passage_halfwidth',.19 if 'vehicle' in r['id'] else .10)
     inside=mask&(loc[...,0]>L*spec[1]+.4)&(loc[...,0]<L*spec[2]-.4)&(abs(loc[...,1])<inner_width)
-    p[inside]=PAINT[kind][0]
+    p[inside]=paint[kind][0]
   else:
    pilot=name in ('pilot','pilot-port','pilot-starboard');roof=mask&(ln[...,2]>.66);wall=mask&~roof
    apply(wall,'pylon' if name=='aft-machine-house' else 'wall',np.clip(light*.85+.07,0,1));apply(roof,'pilot-roof' if pilot else 'roof',np.clip(light*.76+.1,0,1))
@@ -102,7 +103,7 @@ def shade(r,m,heading,scale):
     sel=wall&(abs(ln[...,1])>.88)&(u>2)&(u<span-2)&(loc[...,2]>lo[2]+1.4)&(loc[...,2]<lo[2]+3.8)&((u-2)%7<4.5)
     vents[sel]=np.where(light[sel]>.48,26,24)
     continue
-   if name in ('vehicle-roof','freight-shed','machine-house'):continue
+   if name in ('vehicle-roof','freight-shed','machine-house') or (surface_data and name.startswith('machine-house-')):continue
    verts=m.vertices[m.component_ids==i].reshape(-1,3)*S;lo=verts.min(axis=0);hi=verts.max(axis=0);top=hi[2];height=top-lo[2]
    side=abs(ln[...,1])>.88;fore=ln[...,0]<-.42 if pilot else ln[...,0]<-.88;back=ln[...,0]>.88;vertical=abs(ln[...,2])<.20
    zlo=top-min(height-.55,3.65 if pilot else 2.55);zhi=top-(.80 if pilot else .72)
@@ -124,5 +125,6 @@ def shade(r,m,heading,scale):
     sidewin=side&(u>1.1)&(u<span-1.1)&((u-1.1)%7<5.5)
    sel=wall&vertical&(loc[...,2]>zlo)&(loc[...,2]<zhi)&(sidewin|endwin);windows[sel]=np.where(light[sel]>.55,130,128)
  assert np.array_equal(p!=0,vis)
+ if surface_data:return p,ids,vents,windows,loc,ln,light
  return p,np.where(windows!=0,windows,np.where(vents!=0,vents,p)).astype(np.uint8),ids,vents,windows
 

@@ -57,7 +57,13 @@ def start_job(recipes,headings,export=False):
        rows={k:'/runs/'+Path(v).relative_to(RUNS).as_posix() for k,v in rendered['rows'].items()};paths={d:'/runs/'+(dest/r['id']/(d+'-composite.png')).relative_to(RUNS).as_posix() for d in j[3]}
        item=dict(recipe={k:v for k,v in r.items() if not k.startswith('_render_')},images=paths,sheet=rows['composite'],sheet_size=rendered['size'],geometry=rendered['geometry'],layer_sheets=rows)
        candidate=dest/r['id']
-       if all((candidate/f'{d}-pixel-hinted.png').is_file() for d in j[3]):
+       if r.get('reviewed_hover') and (r.get('pixel_hints')=='semantic' or r.get('_render_pixel_hints')):
+        hint_files={d:'/runs/'+(candidate/f'{d}-pixel-hinted.png').relative_to(RUNS).as_posix() for d in j[3]}
+        overlay_files={d:'/runs/'+(candidate/f'{d}-pixel-hints.png').relative_to(RUNS).as_posix() for d in j[3]}
+        included=r.get('pixel_hints')=='semantic'
+        item['pixel_hints']=dict(mode='semantic',base_sheet=item['sheet'],hinted_sheet=rows['pixel-hinted'],overlay_sheet=rows['pixel-hints'],overlay_files=overlay_files,hinted_files=hint_files,sheet_size=rendered['size'],details={},included=included)
+        if included:item.update(production_sheet=rows['pixel-hinted'],production_images=hint_files)
+       elif not r.get('reviewed_hover') and all((candidate/f'{d}-pixel-hinted.png').is_file() for d in j[3]):
         add_hint_sheets(item,r,candidate,{d:candidate/f'{d}-pixel-hinted.png' for d in j[3]},
                         {d:candidate/f'{d}-pixel-hints.png' for d in j[3]},
                         {role:{d:candidate/f'{d}-hint-{role}.png' for d in j[3]}
@@ -121,7 +127,7 @@ def overlay_options(r,q,old=None):
  if r.get('deck_cargo'):r['overlays']['masts']=False
  hint=q.get('pixel_hints',source.get('pixel_hints','semantic'))
  if hint not in (True,False,'semantic','off'):raise ValueError('Invalid pixel hint mode')
- r['pixel_hints']='semantic' if hint in (True,'semantic') and not r.get('hover') else 'off'
+ r['pixel_hints']='semantic' if hint in (True,'semantic') and (not r.get('hover') or r.get('reviewed_hover')) else 'off'
  r['deck_colour']=q.get('deck_colour',source.get('deck_colour','warm'))
  if r['deck_colour'] not in ('warm','grey'):raise ValueError('Invalid deck colour')
  if q.get('family_study',source.get('family_study',False)) and not r.get('family_study'):
@@ -243,7 +249,9 @@ class Handler(BaseHTTPRequestHandler):
      r['window_style']=random.Random(int(q['seed'])).choice([v for v in fishing.WINDOWS if v!=r['window_style']]);return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
     if layer=='windows' and r.get('hover'):
      import random
-     options=hovercraft.WINDOWS if r['family']=='hover-pax' else hovercraft.WINDOWS[:3];r['window_style']=random.Random(int(q['seed'])).choice([v for v in options if v!=r['window_style']]);return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
+     options=hovercraft.WINDOWS if r['family']=='hover-pax' else hovercraft.WINDOWS[:3];r['window_style']=random.Random(int(q['seed'])).choice([v for v in options if v!=r['window_style']])
+     if r['family']=='hover-utility' and r.get('reviewed_hover'):r['utility_glazing']={'divided':'reviewed','small-panes':'small-panes','wraparound':'wraparound'}[r['window_style']]
+     return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
     if r.get('hover'):
      raise ValueError('Hovercraft: only windows can be rerolled independently; cargo proxy follows working deck')
     if layer=='windows':
@@ -260,7 +268,7 @@ class Handler(BaseHTTPRequestHandler):
     r=read_recipe(q['run'],q['id']);return self.send_json({'job':start_job([r],DIRS)})
    if p=='/api/pixel-hints':
     r=read_recipe(q['run'],q['id'])
-    if r.get('hover'):raise ValueError('Pixel hints are unavailable for hovercraft')
+    if r.get('hover') and not r.get('reviewed_hover'):raise ValueError('Pixel hints are unavailable for legacy hovercraft')
     r['_render_pixel_hints']='semantic'
     return self.send_json({'job':start_job([r],DIRS)})
    if p=='/api/preview-sheet':
@@ -274,7 +282,7 @@ class Handler(BaseHTTPRequestHandler):
     for i,x in enumerate(refs):
      r=read_recipe(x['run'],x['id'])
      if x.get('pixel_hints',r.get('pixel_hints')=='semantic'):
-      if r.get('hover'):raise ValueError('Pixel hints are unavailable for hovercraft')
+      if r.get('hover') and not r.get('reviewed_hover'):raise ValueError('Pixel hints are unavailable for legacy hovercraft')
       r['pixel_hints']='semantic'
      else:r['pixel_hints']='off'
      r['id']=f'{r["id"]}-export{i:02d}'

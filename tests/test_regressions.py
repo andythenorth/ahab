@@ -224,3 +224,25 @@ class PackagedStudio(unittest.TestCase):
             self.assertEqual(sum(name.endswith('/house-mesh.npz') for name in archive.namelist()),2)
             self.assertEqual(sum(name.endswith('/house-geometry/'+item['recipe']['id']+'-export00/graph.json') for name in archive.namelist()),1)
             self.assertTrue(any(name.endswith('/house-decals.png') for name in archive.namelist()))
+
+    def test_reviewed_hover_studio_workflow(self):
+        refs=[]
+        for family in ('hover-pax','hover-freight'):
+            state=self.studio.job('generate',dict(generation=3,family=family,size=112,count=2,seed=1904,hull='auto',pixel_hints=True,overlays=dict(hatches=True)))
+            item=state['items'][0]
+            self.assertTrue(item['recipe']['reviewed_hover'])
+            self.assertTrue(item['pixel_hints']['included'])
+            self.assertEqual(item['production_images'],item['pixel_hints']['hinted_files'])
+            ref=dict(run=state['id'],id=item['recipe']['id']);refs.append(ref)
+            inspected=self.studio.job('inspect',ref)['items'][0]
+            self.assertEqual(set(inspected['production_images']),HEADINGS)
+            for d in HEADINGS:
+                np.testing.assert_array_equal(apply_overlay(self.png(inspected['images'][d]),self.png(inspected['pixel_hints']['overlay_files'][d])),self.png(inspected['production_images'][d]))
+            reroll=self.studio.job('reroll-overlay',dict(ref,layer='windows',seed=392))['items'][0]
+            self.assertEqual(reroll['recipe']['assembly'],item['recipe']['assembly'])
+            self.assertNotEqual(reroll['recipe']['window_style'],item['recipe']['window_style'])
+        exported=self.studio.job('export',dict(items=refs))
+        with ZipFile(io.BytesIO(self.studio.get(exported['download']))) as archive:
+            self.assertIsNone(archive.testzip())
+            self.assertEqual(sum(n.endswith('/permanent-mesh.npz') for n in archive.namelist()),2)
+            self.assertEqual(sum(n.endswith('/cargo-mesh.npz') for n in archive.namelist()),1)

@@ -152,6 +152,10 @@ def generate(g,f,n,hull_choice,seed,index,strength=1):
  # The reviewed passenger hull is the default for the new Gen 3 grammar.
  if g==3 and f=='pax' and hull_choice=='auto':
   options=[h for h in compatible(g,f,n) if h['id']==f'coastal-g3-{n}-continuous-v2'] or options
+ if g==3 and f=='hover-freight' and hull_choice=='auto':
+  options=[h for h in options if h['id'].endswith('-platform')] or options
+ if g==3 and f=='hover-pax' and hull_choice=='auto':
+  options=[h for h in options if '80b-vehicle' not in h['id']] or options
  rng=random.Random(f'{seed}:{g}:{f}:{n}:{index}');h=rng.choice(options)
  if g==3 and f in ('pax','roro','bidi'):
   from .house_design import ferry
