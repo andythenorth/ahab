@@ -13,7 +13,7 @@ from ..composer import hull_input
 # sizes extrapolate within the same component language, not scaled sprites.
 D={44:(41,10,6,6.5,3.8),64:(59,11.5,8,7.5,4.0),80:(73,12.4,7.6,8.4,4.15),96:(90,15.5,9.5,8.8,6.15),112:(101,15.5,9.5,8.0,4.4),128:(117,17,11,9,4.7)}
 
-def compose(h,f,seed,index,strength,selection):
+def compose(h,f,seed,index,strength,selection,*,study=False):
     s,_=hull_input(h); n=h['length_px'];g=h['generation'];B=s['beam']*SCALE
     end,ml,sl,bl,bh=D[n]
     role_seed=f'{seed}:{index if strength else 0}'
@@ -29,6 +29,15 @@ def compose(h,f,seed,index,strength,selection):
     fw=(3.6 if n>=80 else 3.0) if g==2 else (2.1 if n>=80 else 1.7)
     fw*= {'slender':.9,'standard':1,'stout':1.08}[stack];fh=(8.85 if n>=80 else 7.6) if g==2 else (4.1 if n>=80 else 3.5)
     fh+=choose('stack-height',(-.4,0,.45),0)
+    if study and f=='tanker':
+        plan='aft'
+        ml*=.76 if g==2 else .88
+        sl*=.82 if g==2 else .93
+        bl*=.86
+        bw*=.91
+        height*=.87 if g==2 else .95
+    if g==3 and f=='packet':
+        plan='forward'
     if plan=='aft':a=end-ml-sl
     elif plan=='midships':a=n*.43;end=a+ml+sl
     else:a=n*.18;end=a+ml+sl
@@ -36,6 +45,13 @@ def compose(h,f,seed,index,strength,selection):
     nodes=[dict(id='main-saloon',on='hull',role='base',span=[a,b],width=width,height=height,fit_stern=True,decals=dict(glazing='cabin',door='side',roof='deck')),
            dict(id='bridge',on='main-saloon',role='bridge',span=[a+.55,a+min(bl+.55,ml-1)],width=bw,height=bh,decals=dict(glazing='bridge',running_light=True,roof='deck')),
            dict(id='aft-saloon-step',on='hull',role='base',span=[b-.06,end],width=B*.86,height=2.9 if g==2 else 2.8,fit_stern=True,decals=dict(glazing='cabin',door='side',roof='deck'))]
+    if study and f=='packet' and n>=112:
+        service_start=a+min(bl+.55,ml-1)+.12
+        if b-service_start>=3:
+            nodes.append(dict(id='service-room',on='main-saloon',role='service',
+                              span=[service_start,b-.22],width=width*.52,height=2.2,
+                              decals=dict(roof='warm',glazing='cabin')))
+        nodes[0]['decals']['passage']=dict(span=[a+1,min(b-.8,a+10)],post=True)
     if plan=='forward' and n>=112:
         ca=n*.83;ce=n*.94
         nodes.append(dict(id='aft-casing',on='hull',role='service',span=[ca,ce],width=B*.47,height=3.4,decals=dict(roof='deck')))

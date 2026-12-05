@@ -29,12 +29,35 @@ def make(s,r,parts):
   start=max(start,b+1.5)
  cargo=source in ('gcv','bulker','packet','barge') or f=='trawler' or (f in ('pax','mail') and 'island' in r.get('architecture','').lower())
  hatch=[];solids=[];lines=[];masts=[];descriptions=[]
+ if f=='tanker' and 'tank_deck' in r:
+  from .house_design.tanker import tank_equipment
+  tank_equipment(free,deck,beam,yc,opt,r['tank_deck'],hatch,lines)
+ elif f=='tanker' and r.get('family_study'):
+  for i,(a,b) in enumerate(free):
+   if b-a<10:continue
+   start,stop=a+3,b-2
+   if opt.get('hatches'):
+    count=max(1,int((stop-start)/9))
+    for j,x in enumerate(np.linspace(start,stop,count+2)[1:-1]):
+     z=deck(x)
+     hatch.append(rect(f'tank-access-{i}-{j}',x-1.35,x+1.35,yc-1.45,yc+1.45,z-.18,z+.62,.28))
+   if opt.get('gear'):
+    y=yc-min(2.65,beam(start,stop)*.25)
+    lines.append(([start,y,deck(start)+.72],[stop,y,deck(stop)+.72],1,65))
+    for j,x in enumerate((start,stop)):
+     z=deck(x)
+     solids.append(rect(f'tank-vent-{i}-{j}',x-.58,x+.58,y-.55,y+.55,z-.12,z+1.72,.12))
+ if f=='mail' and r.get('family_study'):
+  # The cargo role belongs to the largest clear space, not every gap.
+  free=sorted(free,key=lambda span:span[1]-span[0],reverse=True)[:1]
+  cargo=True
+
  # Reserve a 3px working strip ahead of each hold, irrespective of layer toggles;
  # rerolling equipment cannot shift or intersect the hatch footprint.
  for i,(a,b) in enumerate(free):
   if b-a<9 or not cargo:continue
   x=a+1.4;z=deck(x);span=b-a;h=(8 if n<=44 else 11 if n<=64 else 14 if n<=96 else 16);h+=gr.choice([-1,0,1]);l=a+4;rgt=b-.8
-  count=1 if f=='barge' or rgt-l<21 else rng.choice([1,2]) if rgt-l<36 else rng.choice([2,3]);gap=2.4;step=(rgt-l-(count-1)*gap)/count
+  count=1 if f=='barge' or (f=='mail' and r.get('family_study')) or rgt-l<21 else rng.choice([1,2]) if rgt-l<36 else rng.choice([2,3]);gap=2.4;step=(rgt-l-(count-1)*gap)/count
   if opt.get('hatches'):
    style=rng.choice(['open','covered']) if f=='barge' and s.get('fore_bulwark') else 'open' if f in ('barge','bulker') else 'platform' if source=='packet' and g==3 else 'covered'
    for j in range(count):

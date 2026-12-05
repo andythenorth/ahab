@@ -78,6 +78,8 @@ def main():
         parts = build_resolved_parts(graph)
         recipe = dict(id=candidate, family=family, hull_id=hull['id'], generation=spec['generation'],
                       length_px=spec['length_px'], preview_parts=parts, deck_colour='warm', pixel_hints='semantic')
+        if graph.get('decal_style') == 'grouped-bays' and family in ('mail', 'pax'):
+            recipe['decal_style'] = graph['decal_style']
         recipes.append(recipe)
         _write(args.output / f'{candidate}-graph.json', graph)
         mesh_save(mesh(parts, 1), args.output / f'{candidate}-house.npz')

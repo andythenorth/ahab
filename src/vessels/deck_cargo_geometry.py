@@ -201,6 +201,15 @@ def paint(r,m,d,*,surface_data=False,with_surface_data=False):
             sel=mask&(abs(ln[...,2])<.15)&(loc[...,2]>hi[2]-(3.4 if pilot else 2.4))&(loc[...,2]<hi[2]-.65)&(u>.7)&(u<span-.7)&((u-.7)%pitch<width)&(front|back|side)
             if not pilot:sel&=side
             win[sel]=np.where(light[sel]>.5,130,128)
+            if r.get('study_service_marks') and name=='house' and hi[0]-lo[0]>9:
+                wall=mask&side&(abs(ln[...,2])<.14)&(loc[...,2]>lo[2]+.35)
+                door=wall&(abs(loc[...,0]-hi[0]+2.45)<.72)&(loc[...,2]<lo[2]+2.75)
+                jamb=wall&(abs(loc[...,0]-hi[0]+2.45)<1.65)&(loc[...,2]<lo[2]+3)
+                win[jamb]=0
+                win[door]=np.where(loc[...,2][door]>lo[2]+1.2,71,70)
+                grille=wall&(abs(loc[...,0]-hi[0]+6.0)<1.16)&(loc[...,2]>lo[2]+1.5)&(loc[...,2]<lo[2]+2.5)
+                win[grille]=8
+
     assert np.array_equal(pix!=0,vis)
     return (pix,win,(ids,n,loc,m.component_names)) if with_surface_data else (pix,win)
 

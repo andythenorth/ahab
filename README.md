@@ -16,7 +16,7 @@ Open the [Studio](http://127.0.0.1:8765/).
 
 In the development checkout, run `make test` after installing the requirements.
 
-Generate a 128 px coastal freighter with **Pixel hints (production)** checked (the default). Check that the gallery shows the hinted sprites and Inspect shows eight headings for both base and hinted versions. Select **Keep** and export. Check `production/<candidate>/` in the ZIP for the eight indexed production sprites and `sheet.png`, alongside the original base and editable indexed overlays.
+Generate a 128 px coastal freighter with **Pixel hints (production)** checked (the default). Check that the gallery shows the hinted sprites and Inspect shows eight headings for both base and hinted versions. Select **Export** on the candidate and export; **Keep** independently protects the candidate. Check `production/<candidate>/` in the ZIP for the eight indexed production sprites and `sheet.png`, alongside the original base and editable indexed overlays.
 
 ## Further information
 
@@ -44,6 +44,16 @@ Freighter support-graph sampling no longer emits duplicate longitudinal stations
 
 ## 0.6.16 production pixel hints
 
-Pixel hints are applied by default when generating supported vessels, including fishing and deck cargo. Hovercraft use their existing unhinted renderer. Uncheck **Pixel hints (production)** before generating a diagnostic batch without hints. Rerolls and eight-heading inspection inherit the candidate recipe's mode; exports use that mode automatically. Existing runs retain their original recipe settings. The base and editable overlay files remain available, and the export includes a `production/` directory containing the final sprites and sheet for each vessel. The `/api/generate` parameter `pixel_hints` accepts a boolean or `semantic`/`off`; the legacy `/api/pixel-hints` diagnostic route remains available.
+Pixel hints are applied by default when generating supported vessels, including fishing and deck cargo. Hovercraft use their existing unhinted renderer. Under **Generation options**, uncheck **Pixel hints (production)** before generating a diagnostic batch without hints. Rerolls and eight-heading inspection inherit the candidate recipe's mode; exports use that mode automatically. Existing runs retain their original recipe settings. The base and editable overlay files remain available, and the export includes a `production/` directory containing the final sprites and sheet for each vessel. The `/api/generate` parameter `pixel_hints` accepts a boolean or `semantic`/`off`; the legacy `/api/pixel-hints` diagnostic route remains available.
 
 Frozen hull ray-hit maps are cached lazily per hull, heading and renderer revision in `.ahab-cache/hull-surfaces/`. This cache is reusable across runs and server restarts, never included in the distribution or exports, and can be deleted while the server is stopped. Geometry and renderer changes invalidate the maps. Fishing and deck-cargo renderers additionally reuse the final mesh's existing surface hits. Hint painting still runs for each candidate, and diagnostic layers are retained.
+
+## 0.6.17 Studio workflow
+
+The Studio starts with the catalogue's supported family/generation matrix and the full-range view (four variants per size). The single-size view defaults to 16 variants. Generation remains explicit. The routine controls sit above the gallery; hull overrides, composition, seed, overlays, hint diagnostics, eight-heading generation and reroll hull policy are under **Generation options**. Native-resolution previews are unchanged, with production hints on by default. The full-range table retains one column per size; single-size candidates use a wrapping grid. **More** exposes individual layer rerolls and recipe labels. Vocabulary pages and eight-heading Inspect are retained.
+
+Each family/generation/size view has its own browser-persisted gallery and generation settings. Returning to a family/generation restores its most recently used size. **Keep** protects a slot from both Generate and Reroll; **Export** selects it for export independently. Regeneration retains kept candidates, even if the requested count decreases. Replacing a candidate clears its export selection. Rerolls inherit the source recipe's composition and heading count; the keep-hull control is an explicit reroll policy. Generate uses the displayed seed; use **New seed** or Reroll for new random samples.
+
+The new browser state stores run/recipe references instead of full geometry. It migrates the 0.6.16 saved gallery, setting both Keep and Export for previously selected candidates. Keep the existing `runs/` directory when updating the local checkout. If saved run files are unavailable, the Studio reports the missing candidate count and restores those still present. The old storage key is left intact. Galleries and exports remain scoped to the active size view. The generator and renderer APIs are unchanged.
+
+Optional UI regression (requires Playwright and Chromium, separate from runtime requirements): `python tools/test_studio_ui.py`. This exercises the real HTML in Chromium against fixture API responses; it does not replace the renderer regression suite.

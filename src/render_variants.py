@@ -209,7 +209,8 @@ def task(pair):
     if any(p.get('house_decals') for p in ps):
      unpainted=pixels.copy()
      landing = (orig != 0) & (hn[...,2] > .85) & ~visible
-     painted = paint_faces(pixels, np.where(visible, ids, 0), bn@rot, loc, ps, landing)
+     painted = paint_faces(pixels, np.where(visible, ids, 0), bn@rot, loc, ps, landing,
+                           grouped_family=recipe['family'] if recipe.get('decal_style')=='grouped-bays' else None)
      windows |= painted
      wc += int(painted.sum())
     assert np.array_equal(pixels[~visible],base_pixels[~visible]);assert np.all(pixels[visible]!=0)
@@ -261,7 +262,13 @@ def task(pair):
     cap=funnel_mask&np.isin(pixels,CAP)&~equipment
     fittings=pixel_hints.fitting_paint(recipe,paint,hint_surface_ids,hint_loc,hint_normals@rot,
                                       ~blockers,s['beam']*SCALE/2,deck_z)
-    texture,details=pixel_hints.finish(final_pixels,paint,blockers,roof,cap,fittings)
+    terrace=None
+    if recipe['family']=='mail' or (recipe['family']=='pax' and s['generation']==2):
+     terrace_ids=[i for i,p in enumerate(ps,1)
+                  if p['name'] in ('lower-house','upper-saloon','aft-return')
+                  and not p.get('house_decals',{}).get('roof')]
+     terrace=pixel_hints.terrace_paint(ids,visible&(bn[...,2]>.9)&~equipment&~windows,terrace_ids)
+    texture,details=pixel_hints.finish(final_pixels,paint,blockers,roof,cap,fittings,terrace=terrace)
     hinted=pixel_hints.apply_overlay(final_pixels,texture)
     hint_dir=layerdir/'pixel-hints';hint_dir.mkdir(parents=True,exist_ok=True)
     overlay_path=hint_dir/(heading+'.png');overlay_im=Image.fromarray(texture,'P');overlay_im.putpalette(pal);overlay_im.save(overlay_path,transparency=0)
