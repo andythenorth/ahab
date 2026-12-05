@@ -161,6 +161,9 @@ def generate(g,f,n,hull_choice,seed,index,strength=1):
  if (g==2 and f=='pax') or (g in (2,3) and f=='mail'):
   from .house_design.passenger import compose_passenger
   return compose_passenger(h,f,seed,index,strength,hull_choice)
+ if g in (2,3) and f=='tanker':
+  from .house_design import tanker
+  return tanker.compose(h,seed,index,strength,hull_choice)
  if g in (2,3) and f in ('gcv','bulker','packet'):
   from .house_design import freight
   return freight.compose(h,f,seed,index,strength,hull_choice)

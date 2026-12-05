@@ -218,13 +218,28 @@ def fitting_paint(recipe, paint, ids, loc, local_normals, eligible, centre_y, de
     return out
 
 
-def finish(base, painted, blocked, roof, cap, fittings):
+def terrace_paint(ids, eligible, part_ids):
+    """Give each exposed terrace a warm interior and retain its pale perimeter."""
+    paint = np.zeros(ids.shape, np.uint8)
+    parity = np.indices(ids.shape).sum(axis=0) % 2
+    for part_id in part_ids:
+        visible = eligible & (ids == part_id)
+        interior = visible & ~_near4(~visible)
+        paint[interior] = 71 + parity[interior]
+    return paint
+
+
+def finish(base, painted, blocked, roof, cap, fittings, *, terrace=None):
     marker, cap_paint = structure_paint(roof, cap)
     overlay = delta(base, painted, blocked)
-    for layer in (cap_paint, marker, fittings):
+    layers = (cap_paint, marker, fittings) if terrace is None else (terrace, cap_paint, marker, fittings)
+    for layer in layers:
         visible = (layer != 0) & (base != 0)
         overlay[visible] = layer[visible]
-    return overlay, {'roof-marker': marker, 'fittings': fittings}
+    details = {'roof-marker': marker, 'fittings': fittings}
+    if terrace is not None:
+        details['terrace-roof'] = terrace
+    return overlay, details
 
 
 def special_layers(recipe, hull_data, full_data, composite, windows, deck_height, draft, heading):

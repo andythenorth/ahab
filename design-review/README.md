@@ -26,3 +26,8 @@ The command renders SW and S by default and writes the resolved recipe, sprites 
 The opt-in mesh and paint entry points are in `src/house_design/`. The example is a study recipe for a small steam coaster. Trondheim decisions are evidence for a larger stepped cargo-liner house. Ferry and passenger layouts need their own review.
 
 For passenger and mail storey variations and ferry exports, see [the passenger grammar](passenger-grammar.md).
+
+- [Family-specific massing and deck studies](family-studies.md)
+- [Barge and trawler massing](working-boat-grammar.md)
+- [Passenger and mail decal studies](cases/passenger-decals/README.md)
+- [Studio generation routes](generation-routes.md)

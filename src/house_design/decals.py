@@ -33,7 +33,7 @@ def _windows(row, span, width, gap, reserved):
     return painted
 
 
-def paint_faces(pixels, hits, normals, world, parts, landing):
+def paint_faces(pixels, hits, normals, world, parts, landing, *, grouped_family=None):
     """Paint before equipment occlusion. Inputs are visible IDs and hull-local hits.
 
     Reserve door and light spans before placing windows. The returned
@@ -59,6 +59,9 @@ def paint_faces(pixels, hits, normals, world, parts, landing):
         if spec.get('roof') == 'bridge-marker':
             pixels[roof] = 42
             pixels[_interior(roof)] = 43
+        if grouped_family and facade in ('lower-mail', 'lower-pax', 'saloon'):
+            windows |= _grouped_bays(pixels, visible, normals, world, part, facade, grouped_family)
+            continue
         if facade:
             a,b,left,right,base,top=part['box']
             x,y,z=world.transpose(2,0,1)
@@ -147,10 +150,10 @@ def paint_faces(pixels, hits, normals, world, parts, landing):
                 width = 2 if spec['glazing']=='bridge' and len(span)>=7 else 1
                 painted = _windows(pixels[y],span[1:-1],width,1 if spec['glazing']=='bridge' else 2,spare)
                 windows[y,painted] = True
-    return paint_ferry_faces(pixels,hits,normals,world,parts,windows)
+    return paint_ferry_faces(pixels,hits,normals,world,parts,windows,grouped_family=grouped_family)
 
 
-def paint_ferry_faces(pixels,hits,normals,world,parts,windows):
+def paint_ferry_faces(pixels,hits,normals,world,parts,windows,*,grouped_family=None):
  x,y,z=world.transpose(2,0,1)
  for i,p in enumerate(parts,1):
   sp=p.get('ferry_decal')
@@ -158,6 +161,8 @@ def paint_ferry_faces(pixels,hits,normals,world,parts,windows):
   a,b,l,r,z0,z1=p['box'];v=hits==i;side=v&(abs(normals[...,1])>.86)&(abs(normals[...,2])<.22);end=v&(abs(normals[...,0])>.72)&(abs(normals[...,2])<.22);roof=v&(normals[...,2]>.88);role=sp['role'];h=z1-z0
   if role=='vehicle':
    pixels[side&(z>z1-.62)]=10;vents=side&(x>a+1.5)&(x<b-1.5)&((x-a-1.5)%8<4.1)&(z>z0+h*.48)&(z<z0+h*.74);pixels[vents]=4
+  elif role=='saloon' and grouped_family:
+   windows|=_grouped_bays(pixels,v,normals,world,p,'saloon',grouped_family,allow_door=False)
   elif role=='saloon':
    margin=1.6;pitch=4.5 if b-a>22 else 3.8;opening=2.5 if b-a>22 else 2.05;dx=b-2.35
    if sp.get("glazing")=="wide":pitch+=.65;opening+=.45
@@ -176,3 +181,46 @@ def paint_ferry_faces(pixels,hits,normals,world,parts,windows):
    inside=_interior(roof);pixels[roof]=12;rr,cc=np.where(inside);pixels[rr,cc]=np.asarray((109,110) if sp['roof']=='warm' else (8,9))[(rr+cc)%2]
  return windows
 
+
+
+def _grouped_bays(pixels, visible, normals, world, part, role, family, *, allow_door=True):
+    """Project the selected composed-bay study onto eligible visible walls."""
+    a,b,_,_,base,top=part['box']
+    x,_,z=world.transpose(2,0,1)
+    wall=visible & (abs(normals[...,2])<.1)
+    side=wall & (abs(normals[...,1])>.92)
+    span=b-a
+    u=(x-a)/span
+    panes=np.zeros_like(visible)
+    if role=='saloon' and family=='pax':
+        ranges=[(.075,.43),(.53,.88)]
+        for start,stop in ranges:
+            start,stop=a+span*start,a+span*stop
+            n=max(1,int((stop-start)/3.4))
+            pitch=(stop-start)/n
+            selected=side & (x>=start)&(x<stop) & ((x-start)%pitch<pitch*.69)
+            panes|=selected & (z>=base+.87)&(z<=top-.45)
+            sill=selected & (z>base+.42)&(z<base+.87)
+            pixels[sill]=12
+        pixels[panes]=np.where(z[panes]>top-1.18,18,16)
+    elif role=='saloon':
+        # Passenger cabin ahead; the solid aft bay reads as service space.
+        panes=side & (u>.10)&(u<.55)&((x-a-1.1)%3.45<1.8)&(z>base+.85)&(z<top-.55)
+        pixels[panes]=np.where(z[panes]>top-1.17,18,16)
+        if allow_door and span>=8:
+            # Single framed recess terminating the wall at the usable lower roof.
+            frame=side & (abs(x-b+2.1)<1.03) & (z>=base+.18)&(z<min(top-.4,base+2.72))
+            door=frame & (abs(x-b+2.1)<.62) & (z<min(top-.58,base+2.24))
+            pixels[frame]=12
+            pixels[door]=np.where(z[door]>base+1.4,71,70)
+    else:
+        # Passenger lower hull gets discrete portholes. Mail gets one cabin group.
+        if family=='pax':
+            uok=(u>.11)&(u<.89)
+            cadence=5.8
+        else:
+            uok=(u>.15)&(u<.37)
+            cadence=4.6
+        panes=side & uok & ((x-a-2.0)%cadence<1.25) & (z>=base+1.60)&(z<base+2.55)
+        pixels[panes]=17
+    return panes

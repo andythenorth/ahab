@@ -80,7 +80,7 @@ def start_job(recipes,headings,export=False):
                        {x['heading']:dest/x['pixel_hint_applied'] for x in hint_records},
                        {x['heading']:dest/x['pixel_hint_overlay'] for x in hint_records},
                        {role:{x['heading']:dest/x['pixel_hint_details'][role] for x in hint_records}
-                        for role in ('roof-marker','fittings')})
+                        for role in hint_records[0]['pixel_hint_details']})
       item.setdefault('production_sheet',item['sheet']);item.setdefault('production_images',item['images']);items.append(item)
      with LOCK:state['items'].extend(items);state['done']+=len(items)
    if export:
@@ -124,6 +124,28 @@ def overlay_options(r,q,old=None):
  r['pixel_hints']='semantic' if hint in (True,'semantic') and not r.get('hover') else 'off'
  r['deck_colour']=q.get('deck_colour',source.get('deck_colour','warm'))
  if r['deck_colour'] not in ('warm','grey'):raise ValueError('Invalid deck colour')
+ if q.get('family_study',source.get('family_study',False)) and not r.get('family_study'):
+  from src.house_design.family_study import apply_family_study
+  apply_family_study(r)
+ style=q.get('decal_style',source.get('decal_style','standard'))
+ if r.get('family_study') and r['family'] in ('mail','pax'):
+  style='grouped-bays'
+ if style not in ('standard','grouped-bays'):raise ValueError('Invalid decal style')
+ if style=='grouped-bays' and r['family'] not in ('mail','pax'):
+  raise ValueError('Grouped bays require a mail or passenger house')
+ if style!='standard':r['decal_style']=style
+ else:r.pop('decal_style',None)
+ if r.get('house_graph') and style!='standard':
+  r['house_graph']['decal_style']=style
+ elif r.get('house_graph'):
+  r['house_graph'].pop('decal_style',None)
+ if q.get('working_massing',source.get('working_massing',False)) and not r.get('working_massing'):
+  from src.house_design.working_boats import apply_massing
+  h=next(h for h in HULLS if h['id']==r['hull_id'])
+  if (r['family']=='barge' and h.get('house_library')) or r.get('fishing'):
+   spec=json.loads((ROOT/'vocabulary/hulls'/h['id']/'spec.json').read_text())
+   apply_massing(r,spec)
+   r['working_massing']=True
  for k in ('hatch_seed','gear_seed','mast_seed'):r[k]=source.get(k,0)
  return r
 
