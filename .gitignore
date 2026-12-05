@@ -1,0 +1,16 @@
+# Generated vessels, renders and exports
+/runs/
+/output/
+
+# Persistent renderer cache
+/.ahab-cache/
+
+# Python environment and caches
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS metadata
+.DS_Store
+__MACOSX/
