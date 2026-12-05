@@ -8,10 +8,11 @@ from types import SimpleNamespace
 import numpy as np
 from PIL import Image
 from .hull import hull_rings, ship_faces, HEADING_DEGREES,W,H,SCALE
-from .mesh import compile_faces,sweep_rings,trace
+from .mesh import compile_faces,sweep_rings,trace,mesh_save
 from .palette import load_palette
 from .experiment import render_candidates
-from . import deck_gear, inland_windows, pixel_hints
+from . import deck_gear, inland_windows, pixel_hints, hull_surface_cache
+from .house_design import paint_faces
 from .paths import APP_ROOT as ROOT
 
 BASE=ROOT/'baseline'; OUT=ROOT/'renders'
@@ -110,13 +111,22 @@ def task(pair):
  OUT=Path(out);n=s['length_px'];pal=load_palette();hull=SimpleNamespace(**dict(np.load(s['_mesh'],allow_pickle=False))) if '_mesh' in s else compile_faces(ship_faces(s));centre=np.array([n/(2*SCALE),s['beam']/2,0.]);cam=np.array([np.sqrt(.75)/np.sqrt(2),-np.sqrt(.75)/np.sqrt(2),.5]);right=np.array([1,1,0])/np.sqrt(2);up=np.cross(cam,right);sx,sy=np.meshgrid((np.arange(W)+.5-W/2)/SCALE,(H/2-np.arange(H)-.5)/SCALE);origins=np.array([centre[0],centre[1],.43])+sx[...,None]*right+sy[...,None]*up+cam*3
  hint_requested=any(pixel_hints.requested(r) for r in recipes)
  hint_mesh=None
- if hint_requested:
-  hint_faces=ship_faces(s);hint_compiled=compile_faces(hint_faces)
-  surface_ids=pixel_hints.classify_hull_faces(s,hint_faces,hull_rings)
-  # Use authored face order for the semantic ID map. Frozen meshes can have
-  # the same triangles in a different order, so IDs must travel with this mesh.
-  hint_mesh=SimpleNamespace(vertices=hint_compiled.vertices,normals=hint_compiled.normals,materials=hint_compiled.materials,component_ids=surface_ids)
+ cache_key=hull_surface_cache.frozen_key(s['_hull_dir'],'conventional',{'spec':{k:v for k,v in s.items() if not k.startswith('_')},'headings':idx}) if '_hull_dir' in s and not s.get('new_hull') else None
+ def semantic_mesh():
+  nonlocal hint_mesh
+  if hint_mesh is None:
+   hint_faces=ship_faces(s);hint_compiled=compile_faces(hint_faces)
+   surface_ids=pixel_hints.classify_hull_faces(s,hint_faces,hull_rings)
+   # Preserve authored face order; frozen mesh order may differ.
+   hint_mesh=SimpleNamespace(vertices=hint_compiled.vertices,normals=hint_compiled.normals,materials=hint_compiled.materials,component_ids=surface_ids)
+  return hint_mesh
  jobs=[(r['id'],'P-adaptive') for r in recipes];defs={(r['id'],'P-adaptive'):design(s,r) for r in recipes};records=[]; recipe_map={r['id']:r for r in recipes};gear_defs={(c,v):deck_gear.make(s,recipe_map[c],defs[c,v]) for c,v in jobs if 'overlays' in recipe_map[c]}
+ # Export canonical, unpainted house mesh and the graph alongside each recipe.
+ for c,v in jobs:
+  if recipe_map[c].get('house_graph'):
+   folder=OUT/'house-geometry'/c;folder.mkdir(parents=True,exist_ok=True)
+   mesh_save(mesh(defs[c,v],1),folder/'house-mesh.npz')
+   (folder/'graph.json').write_text(json.dumps(recipe_map[c]['house_graph'],indent=2))
  for rec in idx['sprites']:
   heading=rec['heading'];
   if heading not in headings:continue
@@ -131,14 +141,22 @@ def task(pair):
      q=(pt-origins[0,0])@right*SCALE;phase=.5 if k==13 or round(2*r)%2==0 else 0.;delta=(round(q-phase)+phase-q)/SCALE*right
      vv[m.component_ids==ii+1]+=delta
    return SimpleNamespace(vertices=vv,normals=nn@rot.T,materials=m.materials,component_ids=m.component_ids)
-  orig=np.asarray(render_candidates(s,heading,scale)['H-bulwark-lip']).copy() if s.get('new_hull') else np.asarray(Image.open(Path(s['_hull_dir'])/Path(rec['file']).name if '_hull_dir' in s else BASE/rec['file'])).copy();hd,hn,_,_=trace(trans(hull),origins,-cam,affine_grid=True);assert np.array_equal(np.isfinite(hd),orig!=0)
+  orig=np.asarray(render_candidates(s,heading,scale)['H-bulwark-lip']).copy() if s.get('new_hull') else np.asarray(Image.open(Path(s['_hull_dir'])/Path(rec['file']).name if '_hull_dir' in s else BASE/rec['file'])).copy()
+  def base_maps():
+   hd,hn,_,_=trace(trans(hull),origins,-cam,affine_grid=True)
+   return hd,hn
+  hd,hn=hull_surface_cache.maps(cache_key,heading+'-base',base_maps)
+  assert np.array_equal(np.isfinite(hd),orig!=0)
   if hint_requested:
-   hint_depth,hint_normals,_,hint_surface_ids=trace(trans(hint_mesh),origins,-cam,affine_grid=True)
+   def semantic_maps():
+    hint_depth,hint_normals,_,hint_surface_ids=trace(trans(semantic_mesh()),origins,-cam,affine_grid=True)
+    hit=origins-np.where(hint_surface_ids!=0,hint_depth,0)[...,None]*cam
+    hint_loc=(hit-centre)@rot
+    hint_loc[...,0]/=scale
+    hint_loc=(hint_loc+centre)*SCALE
+    return hint_surface_ids,hint_normals,hint_loc
+   hint_surface_ids,hint_normals,hint_loc=hull_surface_cache.maps(cache_key,heading+'-semantic',semantic_maps)
    if not np.array_equal(hint_surface_ids!=0,orig!=0):raise ValueError(f'{heading}: semantic surface map differs from hull silhouette')
-   hit=origins-np.where(hint_surface_ids!=0,hint_depth,0)[...,None]*cam
-   hint_loc=(hit-centre)@rot
-   hint_loc[...,0]/=scale
-   hint_loc=(hint_loc+centre)*SCALE
   for c,v in jobs:
    k=VARIANTS.index(v);recipe=recipe_map[c];ps=defs[c,v];bd,bn,_,ids=trace(trans(mesh(ps,scale),ps,k),origins,-cam,affine_grid=True);base_pixels=np.zeros_like(orig) if recipe.get('isolated_preview') else orig.copy();
    if recipe.get('deck_colour')=='warm':
@@ -186,15 +204,26 @@ def task(pair):
        pt=np.array([x/SCALE,y/SCALE,(z+h)/SCALE]);pt[0]=centre[0]+(pt[0]-centre[0])*scale;pt=(pt-centre)@rot.T+centre;q=(pt-origins[0,0])@right*SCALE;phase=.5 if k==13 or round(2*r)%2==0 else 0.;delta=((round(q-phase)+phase-q)*right)@rot;delta[0]/=scale;x+=delta[0];y+=delta[1]
       if p['smooth']:
        xx=(loc[...,0]-x)*scale;yy=loc[...,1]-y;rx=r*(1 if p['fixed'] else scale);rad=np.stack((xx/(rx*rx),yy/(r*r),np.zeros_like(xx)),axis=-1)@rot.T;rad/=np.maximum(np.linalg.norm(rad,axis=-1,keepdims=True),1e-12);norm=np.where(roof[...,None],bn,rad)
-      dot=norm[...,0]*.78+norm[...,1]*.47;fs=np.clip(np.floor((dot+1)*1.9),0,3).astype(int);pixels[mask]=FUNNEL[fs[mask]];cap=mask&((loc[...,2]>z+h-min(1.8,h*.23))|roof);pixels[cap]=CAP[np.where(roof[cap],0,np.clip(fs[cap]//2,0,1)+1)];funnel_mask|=mask;fc=int(mask.sum());tc=int((mask&roof).sum());fw=int(np.ptp(np.where(mask)[1])+1);funnel_widths.append(fw)
+      dot=norm[...,0]*.78+norm[...,1]*.47;fs=np.clip(np.floor((dot+1)*1.9),0,3).astype(int);pixels[mask]=(np.array([40,42,43,44],np.uint8) if recipe.get("ferry_house") else FUNNEL)[fs[mask]];cap=mask&((loc[...,2]>z+h-min(1.8,h*.23))|roof);pixels[cap]=CAP[np.where(roof[cap],0,np.clip(fs[cap]//2,0,1)+1)];funnel_mask|=mask;fc=int(mask.sum());tc=int((mask&roof).sum());fw=int(np.ptp(np.where(mask)[1])+1);funnel_widths.append(fw)
+    unpainted=None
+    if any(p.get('house_decals') for p in ps):
+     unpainted=pixels.copy()
+     landing = (orig != 0) & (hn[...,2] > .85) & ~visible
+     painted = paint_faces(pixels, np.where(visible, ids, 0), bn@rot, loc, ps, landing)
+     windows |= painted
+     wc += int(painted.sum())
     assert np.array_equal(pixels[~visible],base_pixels[~visible]);assert np.all(pixels[visible]!=0)
-    return pixels,visible,windows,funnel_mask,wc,fc,fw,tc,funnel_widths
-   pixels,visible,windows,funnel_mask,wc,fc,fw,tc,funnel_widths=shade_structure(bd,bn,ids,ps)
+    return pixels,visible,windows,funnel_mask,wc,fc,fw,tc,funnel_widths,unpainted
+   pixels,visible,windows,funnel_mask,wc,fc,fw,tc,funnel_widths,unpainted=shade_structure(bd,bn,ids,ps)
    assert visible.any()
    dest=OUT/'sprites'/f'g{s["generation"]}'/v;dest.mkdir(parents=True,exist_ok=True);name=f'{c}-{n}-{heading}.png';im=Image.fromarray(pixels,mode='P');im.putpalette(pal);im.save(dest/name,transparency=0);records.append(dict(size=n,cls=c,variant=v,heading=heading,file=f'sprites/g{s["generation"]}/{v}/{name}',window_pixels=wc,funnel_pixels=fc,funnel_top_pixels=tc,funnel_screen_width=fw,funnel_widths=funnel_widths,structure_pixels=int(visible.sum())))
    layerdir=OUT/'layers'/f'g{s["generation"]}'/v/name.removesuffix('.png');layerdir.mkdir(parents=True,exist_ok=True)
    def save_layer(name,mask,source):
     data=np.where(mask,source,0).astype(np.uint8);im=Image.fromarray(data,mode='P');im.putpalette(pal);im.save(layerdir/name,transparency=0);return data
+   if unpainted is not None:
+    decal=save_layer('house-decals.png',visible & (unpainted!=pixels),pixels)
+    save_layer('mesh-only.png',unpainted!=0,unpainted)
+    assert np.array_equal(np.where(decal!=0,decal,unpainted),pixels)
    # Hull retains all pixels, including those occluded by the superstructure.
    save_layer('hull.png',base_pixels!=0,base_pixels);house=save_layer('house.png',visible&~funnel_mask,pixels);funnel=save_layer('funnel.png',funnel_mask,pixels);save_layer('windows-mask.png',windows,np.full_like(pixels,15));save_layer('structure-mask.png',visible,np.full_like(pixels,15))
    # A component ID map for downstream editing, not a display sprite.
@@ -210,6 +239,8 @@ def task(pair):
       nd,nn,_,ni=trace(trans(mesh(houselist,scale),houselist,k),origins,-cam,affine_grid=True)
       bare,*_=shade_structure(nd,nn,ni,houselist)
      else:bare=pixels.copy()
+    if unpainted is not None:
+     bare=np.where(funnel_mask,bare,pixels)
     assert np.array_equal(np.where(funnel!=0,funnel,bare),pixels)
     save_layer('base-no-funnel.png',bare!=0,bare)
     save_layer('base.png',pixels!=0,pixels);save_layer('hatches.png',ha!=0,ha);save_layer('gear.png',ge!=0,ge);save_layer('masts.png',ma!=0,ma)
@@ -223,9 +254,9 @@ def task(pair):
     deck_z=s['deck_z']*SCALE
     paint=pixel_hints.paint(hint_surface_ids,hint_normals,hint_loc,s['draft']*SCALE,deck_z,ps,
                            grey=recipe.get('deck_colour')=='grey',blocked=blockers,
-                           generation=s['generation'],heading=heading)
+                           generation=s['generation'],heading=heading, breaks=pixel_hints.deck_breaks(s))
     equipment=(ha!=0)|(ge!=0)|(ma!=0) if (c,v) in gear_defs else np.zeros_like(visible)
-    roof_ids=[i for i,p in enumerate(ps,1) if p['name'].startswith(('wheelhouse','helm'))]
+    roof_ids=[i for i,p in enumerate(ps,1) if p['name'].startswith(('wheelhouse','helm')) and not p.get('house_decals', {}).get('roof')]
     roof=visible&np.isin(ids,roof_ids)&(bn[...,2]>.85)&~windows&~equipment
     cap=funnel_mask&np.isin(pixels,CAP)&~equipment
     fittings=pixel_hints.fitting_paint(recipe,paint,hint_surface_ids,hint_loc,hint_normals@rot,

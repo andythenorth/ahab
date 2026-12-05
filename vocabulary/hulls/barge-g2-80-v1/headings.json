@@ -18,12 +18,12 @@
       "scale": 0.7477612197399139,
       "bounds": [
         39,
-        70,
+        69,
         88,
         97
       ],
       "width": 49,
-      "height": 27,
+      "height": 28,
       "file": "barge-g2-80-v1/N.png"
     },
     {
@@ -31,12 +31,12 @@
       "scale": 1.0,
       "bounds": [
         24,
-        78,
+        77,
         104,
         91
       ],
       "width": 80,
-      "height": 13,
+      "height": 14,
       "file": "barge-g2-80-v1/NE.png"
     },
     {
@@ -83,12 +83,12 @@
       "scale": 1.0,
       "bounds": [
         24,
-        78,
+        77,
         104,
         91
       ],
       "width": 80,
-      "height": 13,
+      "height": 14,
       "file": "barge-g2-80-v1/SW.png"
     },
     {
@@ -96,12 +96,12 @@
       "scale": 0.7477612197399139,
       "bounds": [
         40,
-        70,
+        69,
         89,
         97
       ],
       "width": 49,
-      "height": 27,
+      "height": 28,
       "file": "barge-g2-80-v1/W.png"
     }
   ]

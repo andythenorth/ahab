@@ -29,7 +29,8 @@
     ],
     "rail": 1.8,
     "gear": "none",
-    "form": "integrated"
+    "form": "integrated",
+    "rectangular_deck": true
   },
   "generation": 4,
   "length_px": 44,

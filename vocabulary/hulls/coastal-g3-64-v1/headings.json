@@ -5,12 +5,12 @@
       "scale": 1.042272835969925,
       "bounds": [
         56,
-        64,
+        65,
         72,
         102
       ],
       "width": 16,
-      "height": 38,
+      "height": 37,
       "file": "coastal-g3-64-v1/SE.png"
     },
     {
@@ -43,13 +43,13 @@
       "heading": "E",
       "scale": 0.7086427509784698,
       "bounds": [
-        44,
-        71,
+        45,
+        72,
         83,
         95
       ],
-      "width": 39,
-      "height": 24,
+      "width": 38,
+      "height": 23,
       "file": "coastal-g3-64-v1/E.png"
     },
     {
@@ -70,12 +70,12 @@
       "scale": 0.7086427509784698,
       "bounds": [
         45,
-        71,
-        84,
+        72,
+        83,
         95
       ],
-      "width": 39,
-      "height": 24,
+      "width": 38,
+      "height": 23,
       "file": "coastal-g3-64-v1/S.png"
     },
     {

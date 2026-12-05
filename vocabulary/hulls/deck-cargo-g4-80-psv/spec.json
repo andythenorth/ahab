@@ -34,7 +34,8 @@
     ],
     "rail": 3.4,
     "gear": "winch",
-    "form": "integrated"
+    "form": "integrated",
+    "rectangular_deck": true
   },
   "generation": 4,
   "length_px": 80,

@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "kind": "resolved-house",
+  "hull_id": "bidi-g3-44-v1",
+  "family": "bidi",
+  "candidate": "g3-bidi-44-0005",
+  "layout": {
+    "description": "Open double-ended deck; side saloon and side helm",
+    "vehicle_lane": {
+      "span": [
+        0,
+        44
+      ],
+      "clear_width": 8.59,
+      "open_ends": [
+        "bow",
+        "stern"
+      ],
+      "open": true
+    },
+    "seed": "1958142109:5:1",
+    "components": {
+      "envelope": "standard",
+      "breadth": "wide",
+      "lower_height": "high",
+      "plan": "taper",
+      "upper_coverage": "extended",
+      "upper_height": "high",
+      "division": "split",
+      "annex": "service",
+      "glazing": "regular",
+      "split": "fore-return / central-saloon / aft-return",
+      "bridge": "tall-compact",
+      "exhaust": "casing",
+      "annex_resolved": "none"
+    }
+  },
+  "nodes": [
+    {
+      "id": "side-saloon-fore-return",
+      "on": "hull",
+      "part": {
+        "name": "side-saloon-fore-return",
+        "box": [
+          9.68,
+          16.578672,
+          9.875850000000002,
+          14.430150000000001,
+          6.449999999999999,
+          9.799999999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            11.379999999999999,
+            9.875850000000002
+          ],
+          [
+            16.578672,
+            9.875850000000002
+          ],
+          [
+            16.578672,
+            14.430150000000001
+          ],
+          [
+            11.379999999999999,
+            14.430150000000001
+          ],
+          [
+            9.68,
+            13.974720000000001
+          ],
+          [
+            9.68,
+            10.331280000000001
+          ]
+        ]
+      }
+    },
+    {
+      "id": "side-saloon-central-saloon",
+      "on": "hull",
+      "part": {
+        "name": "side-saloon-central-saloon",
+        "box": [
+          16.578672,
+          27.421328,
+          9.756,
+          14.55,
+          6.449999999999999,
+          10.799999999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            16.578672,
+            9.756
+          ],
+          [
+            27.421328,
+            9.756
+          ],
+          [
+            27.421328,
+            14.55
+          ],
+          [
+            16.578672,
+            14.55
+          ]
+        ]
+      }
+    },
+    {
+      "id": "side-saloon-aft-return",
+      "on": "hull",
+      "part": {
+        "name": "side-saloon-aft-return",
+        "box": [
+          27.421328,
+          34.32,
+          9.875850000000002,
+          14.430150000000001,
+          6.449999999999999,
+          9.799999999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            32.62,
+            9.875850000000002
+          ],
+          [
+            34.32,
+            10.331280000000001
+          ],
+          [
+            34.32,
+            13.974720000000001
+          ],
+          [
+            32.62,
+            14.430150000000001
+          ],
+          [
+            27.421328,
+            14.430150000000001
+          ],
+          [
+            27.421328,
+            9.875850000000002
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wheelhouse",
+      "on": "side-saloon-central-saloon",
+      "part": {
+        "name": "wheelhouse",
+        "box": [
+          18.39,
+          25.61,
+          9.806000000000001,
+          14.5,
+          10.719999999999999,
+          14.549999999999999
+        ],
+        "ch": 0.65,
+        "window": false,
+        "ferry_decal": {
+          "role": "bridge",
+          "roof": "grey",
+          "double": true,
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      }
+    },
+    {
+      "id": "funnel-0",
+      "on": "side-saloon-fore-return",
+      "part": {
+        "name": "funnel-0",
+        "cylinder": [
+          11.58,
+          12.153,
+          9.719999999999999,
+          0.85,
+          2.8
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      }
+    },
+    {
+      "id": "funnel-1",
+      "on": "side-saloon-aft-return",
+      "part": {
+        "name": "funnel-1",
+        "cylinder": [
+          32.42,
+          12.153,
+          9.719999999999999,
+          0.85,
+          2.8
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      }
+    },
+    {
+      "id": "opposite-rail",
+      "on": "hull",
+      "part": {
+        "name": "opposite-rail",
+        "box": [
+          9.68,
+          34.32,
+          0.4500000000000002,
+          1.1700000000000002,
+          6.4799999999999995,
+          7.699999999999999
+        ],
+        "ch": 0.09,
+        "window": false
+      }
+    }
+  ]
+}

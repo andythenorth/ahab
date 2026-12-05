@@ -34,7 +34,8 @@
     ],
     "rail": 3.0,
     "gear": "knuckle",
-    "form": "stepped"
+    "form": "stepped",
+    "rectangular_deck": true
   },
   "generation": 4,
   "length_px": 96,

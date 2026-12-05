@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.0679137408733368,
+      "bounds": [
+        54,
+        44,
+        74,
+        117
+      ],
+      "width": 20,
+      "height": 73,
+      "file": "bulker-g4-128-arklow/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        23,
+        59,
+        101,
+        104
+      ],
+      "width": 78,
+      "height": 45,
+      "file": "bulker-g4-128-arklow/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        0,
+        72,
+        128,
+        92
+      ],
+      "width": 128,
+      "height": 20,
+      "file": "bulker-g4-128-arklow/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        23,
+        57,
+        101,
+        103
+      ],
+      "width": 78,
+      "height": 46,
+      "file": "bulker-g4-128-arklow/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0638153851032257,
+      "bounds": [
+        54,
+        43,
+        74,
+        118
+      ],
+      "width": 20,
+      "height": 75,
+      "file": "bulker-g4-128-arklow/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        27,
+        57,
+        105,
+        103
+      ],
+      "width": 78,
+      "height": 46,
+      "file": "bulker-g4-128-arklow/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        0,
+        72,
+        128,
+        92
+      ],
+      "width": 128,
+      "height": 20,
+      "file": "bulker-g4-128-arklow/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7886061370372772,
+      "bounds": [
+        27,
+        59,
+        105,
+        104
+      ],
+      "width": 78,
+      "height": 45,
+      "file": "bulker-g4-128-arklow/W.png"
+    }
+  ]
+}

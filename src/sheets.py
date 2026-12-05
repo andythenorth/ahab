@@ -31,7 +31,9 @@ def write_layer_sheets(records,root,destination):
     import numpy as np
     from pathlib import Path
     ds={r['heading']:r for r in records};slots=ROW if set(ds)==set(ORDER) else (('SW',10,128,48),('S',150,113,66));size=(900,109) if set(ds)==set(ORDER) else (273,86)
-    names=('base','base-no-funnel','funnel','hatches','gear','masts','composite');pal=load_palette();canvases={k:Image.new('P',size,255 if k in ('base','base-no-funnel','composite') else 0) for k in names}
+    names=('base','base-no-funnel','funnel','hatches','gear','masts','composite');
+    if all((Path(root)/r['layer_dir']/'house-decals.png').is_file() for r in records):names+=('mesh-only','house-decals')
+    pal=load_palette();canvases={k:Image.new('P',size,255 if k in ('base','base-no-funnel','composite','mesh-only') else 0) for k in names}
     for im in canvases.values():im.putpalette(pal)
     for d,x,w,h in slots:
         r=ds[d];base=Path(root);comp=Image.open(base/r['file']);l,t,rr,b=comp.getbbox()
@@ -45,9 +47,10 @@ def write_layer_sheets(records,root,destination):
     destination=Path(destination);destination.mkdir(parents=True,exist_ok=True)
     out={}
     for k,im in canvases.items():
-        p=destination/(k+'.png');im.save(p,**({'transparency':0} if k not in ('base','base-no-funnel','composite') else {}));out[k]=p
+        p=destination/(k+'.png');im.save(p,**({'transparency':0} if k not in ('base','base-no-funnel','composite','mesh-only') else {}));out[k]=p
     a={k:np.asarray(v) for k,v in canvases.items()};res=a['base'].copy()
     assert np.array_equal(np.where(a['funnel']!=0,a['funnel'],a['base-no-funnel']),res), 'Funnel layer row mismatch'
     for k in ('hatches','gear','masts'):res=np.where(a[k]!=0,a[k],res)
     assert np.array_equal(res,a['composite']), 'Layer row mismatch'
+    if 'mesh-only' in a:assert np.array_equal(np.where(a['house-decals']!=0,a['house-decals'],a['mesh-only']),a['base']), 'Face decal row mismatch'
     return out

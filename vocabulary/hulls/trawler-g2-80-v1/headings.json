@@ -31,12 +31,12 @@
       "scale": 1.0,
       "bounds": [
         24,
-        72,
+        71,
         104,
         91
       ],
       "width": 80,
-      "height": 19,
+      "height": 20,
       "file": "trawler-g2-80-v1/NE.png"
     },
     {
@@ -83,12 +83,12 @@
       "scale": 1.0,
       "bounds": [
         24,
-        72,
+        71,
         104,
         91
       ],
       "width": 80,
-      "height": 19,
+      "height": 20,
       "file": "trawler-g2-80-v1/SW.png"
     },
     {

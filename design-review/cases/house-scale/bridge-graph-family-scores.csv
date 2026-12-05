@@ -1,0 +1,22 @@
+group,hull,candidate,direction_0_to_3,massing_0_to_3,ship_type_0_to_3,total
+Small steam puffer,coastal-g2-44-v1,Compact base,2,2,2,6
+Small steam puffer,coastal-g2-44-v1,Lower stern shoulder,3,2,2,7
+Small steam puffer,coastal-g2-44-v1,Casing over short shoulder,2,2,2,6
+Small motor launch,coastal-g3-44-continuous-v2,Plain cabin,3,2,2,7
+Small motor launch,coastal-g3-44-continuous-v2,Cabin and service room,2,2,2,6
+Small motor launch,coastal-g3-44-continuous-v2,Low exhaust behind bridge,2,2,2,6
+Gen 2 stern coaster,coastal-g2-80-v1,Short prominent house,3,2,2,7
+Gen 2 stern coaster,coastal-g2-80-v1,Long base and lowered tail,3,3,2,8
+Gen 2 stern coaster,coastal-g2-80-v1,Compact house with shelter,3,2,2,7
+Gen 2 contrasting layouts,coastal-g2-112-v1,Aft steam house,3,3,2,8
+Gen 2 contrasting layouts,coastal-g2-112-v1,"Midships house, divided deck",3,2,2,7
+Gen 2 contrasting layouts,coastal-g2-112-v1,"Forward house, separate machinery",3,3,2,8
+Passenger ferry,coastal-g3-112-continuous-v2,stepped stern-reaching ferry / winged,3,3,2,8
+Passenger ferry,coastal-g3-112-continuous-v2,low aft promenade ferry / inset,2,2,2,6
+Passenger ferry,coastal-g3-112-continuous-v2,Claymore-style mixed-traffic ferry / inset,3,2,2,7
+Vehicle ferry,roro-g3-112-v1,Default vehicle ferry,2,1,1,4
+Vehicle ferry,roro-g3-112-v1,"Lower bridge, same vehicle deck",2,1,1,4
+Vehicle ferry,roro-g3-112-v1,Ventilated vehicle deck,2,2,2,6
+Double-ended ferry,bidi-g3-96-v1,central bridge — through vehicle deck / inset,3,2,2,7
+Double-ended ferry,bidi-g3-96-v1,paired end bridges — continuous saloon / enclosed,2,2,2,6
+Double-ended ferry,bidi-g3-96-v1,central tower — open loading ends / winged,3,3,2,8

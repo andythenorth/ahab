@@ -29,7 +29,8 @@
     ],
     "rail": 2.3,
     "gear": "winch",
-    "form": "traditional"
+    "form": "traditional",
+    "rectangular_deck": true
   },
   "generation": 3,
   "length_px": 64,

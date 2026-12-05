@@ -33,6 +33,9 @@ def add_hint_sheets(item, recipe, folder, hinted, overlays, details):
   overlay_files={d:url(p) for d,p in overlays.items()},
   hinted_files={d:url(p) for d,p in hinted.items()},sheet_size=dims,details=detail_sheets,
   included=recipe.get('pixel_hints')=='semantic')
+ if item['pixel_hints']['included']:
+  item['production_sheet']=item['pixel_hints']['hinted_sheet']
+  item['production_images']=item['pixel_hints']['hinted_files']
 
 def start_job(recipes,headings,export=False):
  jid=uuid.uuid4().hex[:16]; folder=RUNS/jid;folder.mkdir();write_json(folder/'recipes.json',recipes)
@@ -59,7 +62,7 @@ def start_job(recipes,headings,export=False):
                         {d:candidate/f'{d}-pixel-hints.png' for d in j[3]},
                         {role:{d:candidate/f'{d}-hint-{role}.png' for d in j[3]}
                          for role in ('roof-marker','fittings')})
-       items.append(item)
+       item.setdefault('production_sheet',item['sheet']);item.setdefault('production_images',item['images']);items.append(item)
       with LOCK:state['items'].extend(items);state['done']+=len(items)
       continue
      for r in j[2]:
@@ -78,9 +81,16 @@ def start_job(recipes,headings,export=False):
                        {x['heading']:dest/x['pixel_hint_overlay'] for x in hint_records},
                        {role:{x['heading']:dest/x['pixel_hint_details'][role] for x in hint_records}
                         for role in ('roof-marker','fittings')})
-      items.append(item)
+      item.setdefault('production_sheet',item['sheet']);item.setdefault('production_images',item['images']);items.append(item)
      with LOCK:state['items'].extend(items);state['done']+=len(items)
    if export:
+    # A single unambiguous production output per candidate, alongside the
+    # original base, overlays and diagnostic layers for editing.
+    import shutil
+    for item in state['items']:
+     production=folder/'production'/item['recipe']['id'];production.mkdir(parents=True,exist_ok=True)
+     shutil.copyfile(RUNS/item['production_sheet'][6:],production/'sheet.png')
+     for d,url in item['production_images'].items():shutil.copyfile(RUNS/url[6:],production/(d+'.png'))
     out=folder/'export.zip'
     with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as z:
      for p in folder.rglob('*'):
@@ -94,6 +104,7 @@ def start_job(recipes,headings,export=False):
      if any(r.get('hover') for r in recipes):z.write(ROOT/'vocabulary/hovercraft.json','vocabulary/hovercraft.json')
      if any(r.get('fishing') for r in recipes):z.write(ROOT/'vocabulary/fishing.json','vocabulary/fishing.json')
      if any(r.get('deck_cargo') for r in recipes):z.write(ROOT/'vocabulary/deck-cargo.json','vocabulary/deck-cargo.json')
+     z.writestr('manifest.json',json.dumps(dict(state,status='complete',download=f'/runs/{jid}/export.zip'),indent=2))
      z.writestr('frozen-hulls/catalog.json',json.dumps([h for h in HULLS if h['id'] in groups],indent=2))
     state['download']=f'/runs/{jid}/export.zip'
    state['status']='complete'
@@ -108,6 +119,9 @@ def overlay_options(r,q,old=None):
  if r.get('hover'):
   r['overlays']['gear']=False;r['overlays']['masts']=False
  if r.get('deck_cargo'):r['overlays']['masts']=False
+ hint=q.get('pixel_hints',source.get('pixel_hints','semantic'))
+ if hint not in (True,False,'semantic','off'):raise ValueError('Invalid pixel hint mode')
+ r['pixel_hints']='semantic' if hint in (True,'semantic') and not r.get('hover') else 'off'
  r['deck_colour']=q.get('deck_colour',source.get('deck_colour','warm'))
  if r['deck_colour'] not in ('warm','grey'):raise ValueError('Invalid deck colour')
  for k in ('hatch_seed','gear_seed','mast_seed'):r[k]=source.get(k,0)
@@ -191,6 +205,17 @@ class Handler(BaseHTTPRequestHandler):
     r=read_recipe(q['run'],q['id']);layer=q['layer']
     if r.get('deck_cargo'):
      deck_cargo.reroll(r,layer,int(q['seed']));return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
+    if layer=='windows' and r.get('ferry_house'):
+     from src.house_design.operations import rng
+     from src.house_design.resolved import build_resolved_parts
+     graph=r['house_graph'];parts=graph['nodes'];current=next((q['part']['ferry_decal'].get('glazing','regular') for q in parts if q['part'].get('ferry_decal',{}).get('role') in ('bridge','saloon')),'regular')
+     style=rng(int(q['seed']),r['family'],r['length_px'],'glazing').choice([x for x in ('regular','paired','wide') if x!=current])
+     for node in parts:
+      spec=node['part'].get('ferry_decal',{})
+      if spec.get('role') in ('bridge','saloon'):spec['glazing']=style
+     graph['layout'].setdefault('components',{})['glazing']=style
+     r['preview_parts']=build_resolved_parts(graph);r['window_style']=style
+     return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
     if layer=='windows' and r.get('fishing'):
      import random
      r['window_style']=random.Random(int(q['seed'])).choice([v for v in fishing.WINDOWS if v!=r['window_style']]);return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
@@ -226,11 +251,13 @@ class Handler(BaseHTTPRequestHandler):
     rs=[]
     for i,x in enumerate(refs):
      r=read_recipe(x['run'],x['id'])
-     if x.get('pixel_hints'):
+     if x.get('pixel_hints',r.get('pixel_hints')=='semantic'):
       if r.get('hover'):raise ValueError('Pixel hints are unavailable for hovercraft')
       r['pixel_hints']='semantic'
-     else:r.pop('pixel_hints',None)
-     r['id']=f'{r["id"]}-export{i:02d}';rs.append(r)
+     else:r['pixel_hints']='off'
+     r['id']=f'{r["id"]}-export{i:02d}'
+     if r.get('house_graph',{}).get('kind')=='resolved-house':r['house_graph']['candidate']=r['id']
+     rs.append(r)
     return self.send_json({'job':start_job(rs,DIRS,True)})
    self.send_error(404)
   except Exception as e:self.send_json({'error':str(e)},400)

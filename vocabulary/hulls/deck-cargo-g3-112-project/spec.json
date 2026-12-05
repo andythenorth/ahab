@@ -34,7 +34,8 @@
     ],
     "rail": 1.7,
     "gear": "crane",
-    "form": "stepped"
+    "form": "stepped",
+    "rectangular_deck": true
   },
   "generation": 3,
   "length_px": 112,

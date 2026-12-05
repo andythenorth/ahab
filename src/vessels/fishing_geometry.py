@@ -72,7 +72,7 @@ def build(r,base_only=False,skip_base=False):
                 half=min(4.0,span*.13);box(gear,'pots',x-half,x+half,B*.28,z,(4.8 if L>=64 else 3.5)-(.8 if r.get('gear_seed',0)%2 else 0),y,front=.3,rear=.3)
         x=en-2 if st>b else st+2;top=z+10;beam(gear,(x,0,z),(x,0,top),2);beam(gear,(x,0,top),(mid,0,z+5),1.8)
     return f,body,gear
-def paint(r,m,d,*,surface_data=False):
+def paint(r,m,d,*,surface_data=False,with_surface_data=False):
     L=r['L'];sc=1 if d in ('NE','SW','NW','SE') else .7675
     a=np.radians(HEAD[d]);rot=np.array([[np.cos(a),-np.sin(a),0],[np.sin(a),np.cos(a),0],[0,0,1.]])
     c=np.array([L/(2*S),0,0]);v=m.vertices.copy();v[:,:,0]=c[0]+(v[:,:,0]-c[0])*sc;n=m.normals.copy();n[:,:,0]/=sc;n/=np.linalg.norm(n,axis=2,keepdims=True);n=n@rot.T;v=(v-c)@rot.T+c
@@ -97,5 +97,5 @@ def paint(r,m,d,*,surface_data=False):
             a,b,w,h=r['helm'];zh=z+r['house'][3]+h;front=ln[...,0]<-.5;back=ln[...,0]>.8;side=abs(ln[...,1])>.7;u=np.where(front|back,loc[...,1]+w/2,(loc[...,0]-a)*sc);span=np.where(front|back,w,(b-a)*sc)
             sel=mask&(abs(ln[...,2])<.15)&(loc[...,2]>zh-min(3.5,h-.6))&(loc[...,2]<zh-.6)&(u>.65)&(u<span-.65)&((u-.65)%({'panes':3.6,'wide':5.2,'divided':2.8}.get(r.get('window_style'),3.6))<({'panes':2.75,'wide':4.2,'divided':1.9}.get(r.get('window_style'),2.75)))&(front|back|side);win[sel]=np.where(light[sel]>.5,130,128)
     assert np.array_equal(pix!=0,vis)
-    return pix,win
+    return (pix,win,(ids,n,loc,m.component_names)) if with_surface_data else (pix,win)
 

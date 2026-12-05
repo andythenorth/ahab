@@ -115,6 +115,45 @@ class PackagedStudio(unittest.TestCase):
             )
             self.assertFalse(path.suffix == '.py' and len(path.parts) == 2, path)
 
+    def test_default_production_hints_and_cache(self):
+        config = dict(generation=3, family='gcv', size=96, count=1, seed=19,
+                      hull='auto', overlays=dict(hatches=True, gear=True))
+        first = self.studio.job('generate', config)
+        item = first['items'][0]
+        self.assertEqual(item['recipe']['pixel_hints'], 'semantic')
+        self.assertEqual(item['production_sheet'], item['pixel_hints']['hinted_sheet'])
+        self.assertEqual(item['production_images'], item['pixel_hints']['hinted_files'])
+        cache = self.studio.root/'.ahab-cache'/'hull-surfaces'
+        files = {p: p.stat().st_mtime_ns for p in cache.rglob('*.npz')}
+        self.assertTrue(files)
+        second = self.studio.job('generate', config)['items'][0]
+        self.assertEqual(files, {p: p.stat().st_mtime_ns for p in cache.rglob('*.npz')})
+        for d in ('SW', 'S'):
+            base = self.png(item['images'][d])
+            hinted = self.png(item['production_images'][d])
+            np.testing.assert_array_equal(apply_overlay(base, self.png(item['pixel_hints']['overlay_files'][d])), hinted)
+            np.testing.assert_array_equal(hinted, self.png(second['production_images'][d]))
+        ref = self.studio.reference(first)
+        reroll = self.studio.job('reroll', dict(ref,seed=42))['items'][0]
+        self.assertTrue(reroll['pixel_hints']['included'])
+        inspection = self.studio.job('inspect', ref)['items'][0]
+        self.assertEqual(set(inspection['production_images']), HEADINGS)
+        disabled = self.studio.job('generate', dict(config,pixel_hints=False))
+        off = disabled['items'][0]
+        self.assertNotIn('pixel_hints', off)
+        self.assertEqual(off['production_images'], off['images'])
+        off_reroll = self.studio.job('reroll', dict(self.studio.reference(disabled),seed=42))['items'][0]
+        self.assertNotIn('pixel_hints', off_reroll)
+        export = self.studio.job('export', {'items':[ref,self.studio.reference(disabled)]})
+        with ZipFile(io.BytesIO(self.studio.get(export['download']))) as archive:
+            self.assertIsNone(archive.testzip())
+            self.assertFalse(any('.ahab-cache' in name for name in archive.namelist()))
+            for candidate in export['items']:
+                name = candidate['recipe']['id']
+                for d in HEADINGS:
+                    self.assertEqual(archive.read(f'production/{name}/{d}.png'), self.studio.get(candidate['production_images'][d]))
+            self.assertEqual(sum('pixel_hints' in item for item in export['items']),1)
+
     def test_hint_and_mixed_export_workflow(self):
         barge = self.generate('barge', 96, 'barge-rhine-g3-96-v3')
         project = self.generate('deck-cargo', 128)
@@ -141,3 +180,47 @@ class PackagedStudio(unittest.TestCase):
             self.assertTrue(any(name.endswith('/hint-roof-marker-row.png')
                                 for name in archive.namelist()))
             self.assertIn('frozen-hulls/deck-cargo-g3-128-project-24/mesh.npz', archive.namelist())
+
+    def test_gen4_cargo_studio_workflow(self):
+        state = self.studio.job('generate', dict(generation=4, family='gcv', size='all', count=1, seed=19,
+            strength=0, hull='auto', deck_colour='grey', overlays=dict(hatches=True,gear=False,masts=True),all_headings=True))
+        self.assertEqual({i['recipe']['length_px'] for i in state['items']}, {44,64,80,96,112,128})
+        self.assertTrue(all(i['recipe']['gen4_cargo'] for i in state['items']))
+        item=next(i for i in state['items'] if i['recipe']['length_px']==112)
+        ref={'run':state['id'],'id':item['recipe']['id']}
+        hint=self.studio.job('pixel-hints',ref)['items'][0]
+        for d in HEADINGS:
+            np.testing.assert_array_equal(apply_overlay(self.png(hint['images'][d]),self.png(hint['pixel_hints']['overlay_files'][d])),self.png(hint['pixel_hints']['hinted_files'][d]))
+        reroll=self.studio.job('reroll-overlay',dict(ref,layer='hatches',seed=19,all_headings=True))['items'][0]
+        self.assertEqual(item['recipe']['preview_parts'],reroll['recipe']['preview_parts'])
+        export=self.studio.job('export',{'items':[dict(ref,pixel_hints=True)]})
+        with ZipFile(io.BytesIO(self.studio.get(export['download']))) as archive:
+            self.assertIsNone(archive.testzip())
+            self.assertIn('frozen-hulls/gcv-g4-112-arklow/mesh.npz',archive.namelist())
+            self.assertTrue(any(name.endswith('/hatches.png') for name in archive.namelist()))
+
+    def test_freighter_station_boundary_workflow(self):
+        state = self.studio.job('generate', dict(generation=3, family='gcv', size=80, count=4, seed=0,
+            strength=1, hull='auto', deck_colour='warm', overlays=dict(hatches=False,gear=True,masts=True),all_headings=True))
+        self.assertEqual(len(state['items']),4)
+        self.assertTrue(all(len(item['images'])==8 for item in state['items']))
+
+    def test_house_studio_workflow(self):
+        state = self.studio.job('generate', dict(generation=3, family='pax', size=112, count=1, seed=4100,
+            strength=1, hull='auto', deck_colour='grey', overlays=dict(hatches=False,gear=False,masts=False),all_headings=True))
+        item=state['items'][0];ref={'run':state['id'],'id':item['recipe']['id']}
+        self.assertTrue(item['recipe']['ferry_house'])
+        self.assertIn('house-decals',item['layer_sheets'])
+        self.assertIn('mesh-only',item['layer_sheets'])
+        reroll=self.studio.job('reroll-overlay',dict(ref,layer='windows',seed=19,all_headings=True))['items'][0]
+        def geometry(recipe):
+            return [{k:v for k,v in p.items() if k not in ('ferry_decal','house_decals')} for p in recipe['preview_parts']]
+        self.assertEqual(geometry(item['recipe']),geometry(reroll['recipe']))
+        freighter=self.studio.job('generate',dict(generation=2,family='gcv',size=80,count=1,seed=42,hull='auto',overlays=dict(hatches=True,gear=True,masts=True)))
+        freight=freighter['items'][0];self.assertTrue(freight['recipe']['freight_house'])
+        export=self.studio.job('export',{'items':[dict(ref,pixel_hints=True),dict(run=freighter['id'],id=freight['recipe']['id'],pixel_hints=True)]})
+        with ZipFile(io.BytesIO(self.studio.get(export['download']))) as archive:
+            self.assertIsNone(archive.testzip())
+            self.assertEqual(sum(name.endswith('/house-mesh.npz') for name in archive.namelist()),2)
+            self.assertEqual(sum(name.endswith('/house-geometry/'+item['recipe']['id']+'-export00/graph.json') for name in archive.namelist()),1)
+            self.assertTrue(any(name.endswith('/house-decals.png') for name in archive.namelist()))

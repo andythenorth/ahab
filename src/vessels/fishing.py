@@ -3,7 +3,7 @@ import copy,json,random
 from pathlib import Path
 import numpy as np
 from PIL import Image
-from .. import pixel_hints, sprites
+from .. import pixel_hints, sprites, hull_surface_cache
 from ..mesh import combine, mesh_load, mesh_save
 from ..paths import APP_ROOT as ROOT
 from ..sheets import ROW
@@ -53,17 +53,19 @@ def render(r,headings,dest):
     names=('base','house','hatches','gear','masts','windows','no-windows','composite');layers={k:{} for k in names};records=[]
     lut=np.arange(256,dtype=np.uint8)
     if r.get('deck_colour')=='grey':lut[[105,107,109,110]]=[5,7,9,11]
+    hints=pixel_hints.requested(r)
+    cache_key=hull_surface_cache.frozen_key(root,'fishing',r['L']) if hints else None
     for d in headings:
         a=lut[np.asarray(Image.open(root/(d+'.png')))];prior=a;parts=[]
         for m in meshes[1:]:
-            p,w=fg.paint(r,m,d);p=lut[p];parts.append(np.where(p!=prior,p,0).astype(np.uint8));prior=p
+            rendered=fg.paint(r,m,d,with_surface_data=hints and m is meshes[-1]);p,w=rendered[:2];p=lut[p];parts.append(np.where(p!=prior,p,0).astype(np.uint8));prior=p
         v=np.where(w!=0,w,p).astype(np.uint8);re=a.copy()
         for q in (*parts,w):re=np.where(q!=0,q,re)
         assert np.array_equal(re,v)
         for k,q in zip(names,(a,*parts,w,p,v)):layers[k][d]=q;sprites.save(q,dest/f'{d}-{k}.png')
-        if pixel_hints.requested(r):
-            hull_data=fg.paint(r,base,d,surface_data=True)
-            full_data=fg.paint(r,meshes[-1],d,surface_data=True)
+        if hints:
+            hull_data=(*hull_surface_cache.maps(cache_key,d,lambda: fg.paint(r,base,d,surface_data=True)[:3]),base.component_names)
+            full_data=rendered[2]
             overlay,details=pixel_hints.special_layers(r,hull_data,full_data,v,w,2.2+r['free'],2.2,d)
             sprites.save(overlay,dest/f'{d}-pixel-hints.png')
             sprites.save(pixel_hints.apply_overlay(v,overlay),dest/f'{d}-pixel-hinted.png')

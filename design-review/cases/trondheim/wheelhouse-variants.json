@@ -1,0 +1,564 @@
+[
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward cargo liner, machinery aft / enclosed",
+    "main": [
+      0.125,
+      0.31,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.125,
+      0.1953125,
+      5.5
+    ],
+    "stacks": [
+      [
+        0.88,
+        "extra",
+        4,
+        10
+      ]
+    ],
+    "extra": [
+      0.825,
+      0.935,
+      0.78,
+      3.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-30-low",
+      "bridge": "bridge-9-enclosed",
+      "casing": "casing-10-low",
+      "funnels": [
+        "funnel-g3-4x4"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward cargo liner, machinery aft",
+    "architecture_family": "packet",
+    "hull_selection": "coastal-g3-128-v1",
+    "id": "V",
+    "generation": 3,
+    "family": "packet",
+    "length_px": 128,
+    "hull_id": "coastal-g3-128-continuous-v2",
+    "seed": 1289708077,
+    "ordinal": 1,
+    "strength": 1,
+    "variant": "generated",
+    "grammar_version": 2,
+    "deck_colour": "warm",
+    "overlays": {
+      "hatches": false,
+      "gear": false,
+      "masts": false
+    },
+    "preview_parts": [
+      {
+        "name": "main-saloon",
+        "box": [
+          16.0,
+          31,
+          0.1,
+          19.9,
+          12.108480547865643,
+          17.266179337852392
+        ],
+        "ch": 0,
+        "window": false,
+        "poly": [
+          [
+            16.0,
+            0.6196629669734712
+          ],
+          [
+            16.32,
+            0.5784972252301038
+          ],
+          [
+            17.92,
+            0.5000000000000003
+          ],
+          [
+            18.400000000000002,
+            0.5000000000000003
+          ],
+          [
+            18.880000000000003,
+            0.5000000000000003
+          ],
+          [
+            19.36,
+            0.5000000000000003
+          ],
+          [
+            19.84,
+            0.5000000000000003
+          ],
+          [
+            20.64,
+            0.43750000000000033
+          ],
+          [
+            21.439999999999998,
+            0.29999999999999927
+          ],
+          [
+            22.24,
+            0.1625
+          ],
+          [
+            23.04,
+            0.1
+          ],
+          [
+            31.0,
+            0.1
+          ],
+          [
+            31.0,
+            19.9
+          ],
+          [
+            23.04,
+            19.9
+          ],
+          [
+            22.24,
+            19.8375
+          ],
+          [
+            21.439999999999998,
+            19.7
+          ],
+          [
+            20.64,
+            19.5625
+          ],
+          [
+            19.84,
+            19.5
+          ],
+          [
+            19.36,
+            19.5
+          ],
+          [
+            18.880000000000003,
+            19.5
+          ],
+          [
+            18.400000000000002,
+            19.5
+          ],
+          [
+            17.92,
+            19.5
+          ],
+          [
+            16.32,
+            19.421502774769895
+          ],
+          [
+            16.0,
+            19.380337033026528
+          ]
+        ]
+      },
+      {
+        "name": "upper-saloon",
+        "box": [
+          16.0,
+          30.85,
+          1.8000000000000007,
+          18.2,
+          17.14617933785239,
+          20.64617933785239
+        ],
+        "ch": 0.65,
+        "window": "saloon"
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          18.0,
+          23.83,
+          2.1999999999999993,
+          17.8,
+          20.52617933785239,
+          24.02617933785239
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "aft-casing",
+        "box": [
+          105.6,
+          119.68,
+          2.1999999999999993,
+          17.8,
+          11.95543211356406,
+          15.901404246320258
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          112.64,
+          10.0,
+          15.801404246320258,
+          2.0,
+          10
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      },
+      {
+        "name": "aft-saloon-step",
+        "box": [
+          30.9,
+          39.68,
+          0.1,
+          19.9,
+          12.108480547865643,
+          17.266179337852392
+        ],
+        "ch": 0,
+        "window": false,
+        "poly": [
+          [
+            30.9,
+            0.1
+          ],
+          [
+            39.68,
+            0.1
+          ],
+          [
+            39.68,
+            19.9
+          ],
+          [
+            30.9,
+            19.9
+          ]
+        ]
+      },
+      {
+        "name": "service-room",
+        "box": [
+          23.709999999999997,
+          32.85,
+          5.9,
+          14.1,
+          17.14617933785239,
+          23.02617933785239
+        ],
+        "ch": 0,
+        "window": false
+      }
+    ],
+    "pixel_hints": "semantic"
+  },
+  {
+    "coaming": null,
+    "motor_exhaust": false,
+    "stern_reach": false,
+    "label": "forward cargo liner, machinery aft / enclosed",
+    "main": [
+      0.125,
+      0.31,
+      0.86,
+      4.5
+    ],
+    "upper": null,
+    "bridge": [
+      0.125,
+      0.1953125,
+      5.5
+    ],
+    "stacks": [
+      [
+        0.88,
+        "extra",
+        4,
+        10
+      ]
+    ],
+    "extra": [
+      0.825,
+      0.935,
+      0.78,
+      3.5
+    ],
+    "vehicle": false,
+    "open_vehicle": false,
+    "window_pitch": 4,
+    "window_style": "panes",
+    "chamfer_px": 0.65,
+    "main_windows": false,
+    "primitive_ids": {
+      "main": "house-30-low",
+      "bridge": "bridge-9-enclosed",
+      "casing": "casing-10-low",
+      "funnels": [
+        "funnel-g3-4x4"
+      ]
+    },
+    "bridge_width": 0.78,
+    "wing_width": 0.82,
+    "wing_height": 1.5,
+    "bridge_chamfer": 0.65,
+    "upper_chamfer": 0,
+    "casing_chamfer": 0.65,
+    "architecture": "forward cargo liner, machinery aft",
+    "architecture_family": "packet",
+    "hull_selection": "coastal-g3-128-v1",
+    "id": "W",
+    "generation": 3,
+    "family": "packet",
+    "length_px": 128,
+    "hull_id": "coastal-g3-128-continuous-v2",
+    "seed": 1289708077,
+    "ordinal": 1,
+    "strength": 1,
+    "variant": "generated",
+    "grammar_version": 2,
+    "deck_colour": "warm",
+    "overlays": {
+      "hatches": false,
+      "gear": false,
+      "masts": false
+    },
+    "preview_parts": [
+      {
+        "name": "main-saloon",
+        "box": [
+          16.0,
+          31,
+          0.1,
+          19.9,
+          12.108480547865643,
+          17.266179337852392
+        ],
+        "ch": 0,
+        "window": false,
+        "poly": [
+          [
+            16.0,
+            0.6196629669734712
+          ],
+          [
+            16.32,
+            0.5784972252301038
+          ],
+          [
+            17.92,
+            0.5000000000000003
+          ],
+          [
+            18.400000000000002,
+            0.5000000000000003
+          ],
+          [
+            18.880000000000003,
+            0.5000000000000003
+          ],
+          [
+            19.36,
+            0.5000000000000003
+          ],
+          [
+            19.84,
+            0.5000000000000003
+          ],
+          [
+            20.64,
+            0.43750000000000033
+          ],
+          [
+            21.439999999999998,
+            0.29999999999999927
+          ],
+          [
+            22.24,
+            0.1625
+          ],
+          [
+            23.04,
+            0.1
+          ],
+          [
+            31.0,
+            0.1
+          ],
+          [
+            31.0,
+            19.9
+          ],
+          [
+            23.04,
+            19.9
+          ],
+          [
+            22.24,
+            19.8375
+          ],
+          [
+            21.439999999999998,
+            19.7
+          ],
+          [
+            20.64,
+            19.5625
+          ],
+          [
+            19.84,
+            19.5
+          ],
+          [
+            19.36,
+            19.5
+          ],
+          [
+            18.880000000000003,
+            19.5
+          ],
+          [
+            18.400000000000002,
+            19.5
+          ],
+          [
+            17.92,
+            19.5
+          ],
+          [
+            16.32,
+            19.421502774769895
+          ],
+          [
+            16.0,
+            19.380337033026528
+          ]
+        ]
+      },
+      {
+        "name": "upper-saloon",
+        "box": [
+          16.0,
+          30.85,
+          1.8000000000000007,
+          18.2,
+          17.14617933785239,
+          20.64617933785239
+        ],
+        "ch": 0.65,
+        "window": "saloon"
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          15.9,
+          23.83,
+          2.1999999999999993,
+          17.8,
+          20.52617933785239,
+          24.02617933785239
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "aft-casing",
+        "box": [
+          105.6,
+          119.68,
+          2.1999999999999993,
+          17.8,
+          11.95543211356406,
+          15.901404246320258
+        ],
+        "ch": 0.65,
+        "window": false
+      },
+      {
+        "name": "funnel-4",
+        "cylinder": [
+          112.64,
+          10.0,
+          15.801404246320258,
+          2.0,
+          10
+        ],
+        "segments": 24,
+        "fixed": true,
+        "smooth": true
+      },
+      {
+        "name": "aft-saloon-step",
+        "box": [
+          30.9,
+          39.68,
+          0.1,
+          19.9,
+          12.108480547865643,
+          17.266179337852392
+        ],
+        "ch": 0,
+        "window": false,
+        "poly": [
+          [
+            30.9,
+            0.1
+          ],
+          [
+            39.68,
+            0.1
+          ],
+          [
+            39.68,
+            19.9
+          ],
+          [
+            30.9,
+            19.9
+          ]
+        ]
+      },
+      {
+        "name": "service-room",
+        "box": [
+          23.709999999999997,
+          32.85,
+          5.9,
+          14.1,
+          17.14617933785239,
+          23.02617933785239
+        ],
+        "ch": 0,
+        "window": false
+      }
+    ],
+    "pixel_hints": "semantic"
+  }
+]

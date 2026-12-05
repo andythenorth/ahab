@@ -1,0 +1,178 @@
+"""Paint role-specific details on visible projected faces."""
+import numpy as np
+
+ROOF = {'deck': (71, 72), 'warm': (71, 73), 'cargo-grey': (8, 9)}
+
+
+def _span(mask):
+    xs = np.flatnonzero(mask)
+    if not xs.size:
+        return xs
+    return max(np.split(xs, np.flatnonzero(np.diff(xs) != 1)+1), key=len)
+
+
+def _interior(mask):
+    p = np.pad(mask, 1)
+    return mask & p[:-2,1:-1] & p[2:,1:-1] & p[1:-1,:-2] & p[1:-1,2:]
+
+
+def _windows(row, span, width, gap, reserved):
+    free = span[~reserved[span]]
+    painted = []
+    for group in np.split(free, np.flatnonzero(np.diff(free) != 1)+1):
+        count = (len(group)+gap)//(width+gap)
+        if not count:
+            continue
+        used = count*width+(count-1)*gap
+        start = (len(group)-used)//2
+        for j in range(count):
+            a = start+j*(width+gap)
+            cols = group[a:a+width]
+            row[cols] = 16
+            painted.extend(cols.tolist())
+    return painted
+
+
+def paint_faces(pixels, hits, normals, world, parts, landing):
+    """Paint before equipment occlusion. Inputs are visible IDs and hull-local hits.
+
+    Reserve door and light spans before placing windows. The returned
+    window mask lets the normal hint pass keep paint off the glazing.
+    """
+    windows = np.zeros(hits.shape, bool)
+    for i, part in enumerate(parts, 1):
+        spec = part.get('house_decals')
+        if not spec:
+            continue
+        visible = hits == i
+        roof = visible & (normals[...,2] > .9)
+        if spec.get('roof') in ROOF:
+            inside = _interior(roof)
+            if inside.any():
+                pixels[roof] = 13
+                y,x = np.where(inside)
+                pixels[y,x] = np.asarray(ROOF[spec['roof']])[(x+y)%2]
+        facade = spec.get('facade')
+        if spec.get('roof') == 'aft-terrace':
+            aft = world[...,0] > part['box'][1]-5.4
+            pixels[_interior(roof) & aft] = 73
+        if spec.get('roof') == 'bridge-marker':
+            pixels[roof] = 42
+            pixels[_interior(roof)] = 43
+        if facade:
+            a,b,left,right,base,top=part['box']
+            x,y,z=world.transpose(2,0,1)
+            lateral=visible & (abs(normals[...,1])>.88) & (abs(normals[...,2])<.2)
+            forward=visible & (normals[...,0]<-.64) & (abs(normals[...,2])<.2)
+            end=visible & (abs(normals[...,0])>.85) & (abs(normals[...,2])<.2)
+            if facade=='wheelhouse':
+                panes=(forward & (y>left+.6) & (y<right-.6) & ((y-left-.6)%2.8<2.0))
+                panes|=lateral & (x>a+.65) & (x<b-.7) & ((x-a-.65)%3.0<2.0)
+                panes&=(z>top-2.55)&(z<top-.50)
+                pixels[panes]=np.where(z[panes]>top-1.54,17,16)
+                windows|=panes
+                for sign in ((-1,1) if spec.get('lights',True) else ()):
+                    light=lateral & (normals[...,1]*sign>.88) & (abs(x-a-1.0)<1.45) & (abs(z-base-.68)<.73)
+                    if light.any():
+                        rr,cc=np.unravel_index(np.where(light,(x-a-1.0)**2+(z-base-.68)**2,np.inf).argmin(),light.shape)
+                        side=np.flatnonzero(lateral[rr] & (abs(np.arange(lateral.shape[1])-cc)==1))
+                        if side.size:
+                            pixels[rr,side[0]]=1
+                            pixels[rr,cc]=183 if sign<0 else 94
+                continue
+            if facade in ('lower-mail','lower-pax','saloon'):
+                regular=facade!='lower-mail'
+                margin=2.8 if facade.startswith('lower') else 1.5
+                pitch,opening=(3.8,2.25) if regular else (4.2,1.65)
+                usable=(x>a+margin)&(x<b-margin)
+                bay=spec.get('access')=='short-bay'
+                if bay:
+                    bay_length=spec.get('bay_length',7.2)
+                    baymask=lateral & (x>b-bay_length)&(x<b-.8)&(z>base+.35)&(z<top-.48)
+                    pixels[baymask]=7
+                    usable&=x<b-bay_length-1.25
+                panes=lateral & usable & ((x-a-margin)%pitch<opening) & (z>top-2.55)&(z<top-.85)
+                pixels[panes]=np.where(z[panes]>top-1.68,17,16)
+                windows|=panes
+                if spec.get('access')=='end-door':
+                    ym=(left+right)*.5
+                    door=end & (abs(y-ym)<.78)&(z>base+.60)&(z<base+3.05)
+                    pixels[door]=np.where(z[door]<base+1.43,70,71)
+                continue
+        for axis in (0,1):
+            face = visible & (abs(normals[...,axis]) > .85) & (abs(normals[...,2]) < .2)
+            ys = np.flatnonzero(face.any(axis=1))
+            if len(ys) < 2:
+                continue
+            y = int(ys[len(ys)//3])
+            span = _span(face[y])
+            if len(span) < 4:
+                continue
+            passage = spec.get('passage')
+            if axis == 1 and passage and len(ys) >= 3:
+                start, end = passage['span']
+                wall = face & (world[...,0] >= start) & (world[...,0] <= end)
+                if np.count_nonzero(wall[y]) >= 6:
+                    pixels[wall] = 5
+                    if passage.get('post'):
+                        columns = np.flatnonzero(wall[y])
+                        x = columns[len(columns)//2]
+                        pixels[wall[:,x],x] = 11
+                        face[:,x] = False
+            spare = np.zeros(hits.shape[1], bool)
+            if axis == 1 and spec.get('running_light') and len(span) >= 6:
+                indices = span[np.argsort(world[y,span,0])]
+                a,b = indices[:2]
+                port = normals[y,a,1] < 0
+                pixels[y,a],pixels[y,b] = (183 if port else 94),1
+                for x in (a,b):
+                    spare[max(0,x-1):x+2] = True
+            door = spec.get('door')
+            if door == ('end' if axis == 0 else 'side') and len(ys) >= 3:
+                bottom = int(ys[-1])
+                for x in span[1:-1]:
+                    if x < 1 or x + 1 >= face.shape[1]:
+                        continue
+                    if bottom+1 >= face.shape[0] or not landing[bottom+1,x-1:x+2].any():
+                        continue
+                    if spare[x-1:x+2].any() or not face[bottom-2:bottom+1,x].all():
+                        continue
+                    if not (face[bottom-1,x-1] and face[bottom-1,x+1]):
+                        continue
+                    pixels[bottom-2:bottom,x] = 40
+                    pixels[bottom,x] = 70
+                    spare[x-1:x+2] = True
+                    break
+            if spec.get('glazing') in ('bridge','cabin'):
+                width = 2 if spec['glazing']=='bridge' and len(span)>=7 else 1
+                painted = _windows(pixels[y],span[1:-1],width,1 if spec['glazing']=='bridge' else 2,spare)
+                windows[y,painted] = True
+    return paint_ferry_faces(pixels,hits,normals,world,parts,windows)
+
+
+def paint_ferry_faces(pixels,hits,normals,world,parts,windows):
+ x,y,z=world.transpose(2,0,1)
+ for i,p in enumerate(parts,1):
+  sp=p.get('ferry_decal')
+  if not sp:continue
+  a,b,l,r,z0,z1=p['box'];v=hits==i;side=v&(abs(normals[...,1])>.86)&(abs(normals[...,2])<.22);end=v&(abs(normals[...,0])>.72)&(abs(normals[...,2])<.22);roof=v&(normals[...,2]>.88);role=sp['role'];h=z1-z0
+  if role=='vehicle':
+   pixels[side&(z>z1-.62)]=10;vents=side&(x>a+1.5)&(x<b-1.5)&((x-a-1.5)%8<4.1)&(z>z0+h*.48)&(z<z0+h*.74);pixels[vents]=4
+  elif role=='saloon':
+   margin=1.6;pitch=4.5 if b-a>22 else 3.8;opening=2.5 if b-a>22 else 2.05;dx=b-2.35
+   if sp.get("glazing")=="wide":pitch+=.65;opening+=.45
+   elif sp.get("glazing")=="paired":pitch=3.5;opening=1.85
+   # Only reserve an end door where it can read as an opening.
+   if b-a<7:dx=b+.65
+   panes=side&(x>a+margin)&(x<dx-2.1)&((x-a-margin)%pitch<opening)&((sp.get("glazing")!="paired")|(((x-a-margin)//pitch)%3!=2))&(z>z1-2.6)&(z<z1-.8)&(z>z0+.65);pixels[panes]=np.where(z[panes]>z1-1.65,17,16);windows|=panes
+   if h>=2.8 and b-a>=8:
+    door=side&(abs(x-dx)<.8)&(z>z0+.25)&(z<min(z0+2.6,z1-.5));pixels[door]=np.where(z[door]<z0+.75,70,40)
+   panes=end&(y>l+.9)&(y<r-.9)&((y-l-.9)%3.8<1.65)&(z>z1-2.3)&(z<z1-.9)&(z>z0+.7);pixels[panes]=16;windows|=panes
+  elif role=='bridge':
+   ends=end if sp.get('double') else end&(normals[...,0]<-.65)
+   bp=3.1 if sp.get('glazing')=='wide' else 2.8; bw=2.05 if sp.get('glazing')=='wide' else 1.85
+   panes=(ends&(y>l+.55)&(y<r-.55)&((y-l-.55)%bp<bw))|(side&(x>a+.6)&(x<b-.6)&((x-a-.6)%3<1.95));panes&=(z>z1-2.6)&(z<z1-.48)&(z>z0+.4);pixels[panes]=np.where(z[panes]>z1-1.5,17,16);windows|=panes
+  if sp.get('roof'):
+   inside=_interior(roof);pixels[roof]=12;rr,cc=np.where(inside);pixels[rr,cc]=np.asarray((109,110) if sp['roof']=='warm' else (8,9))[(rr+cc)%2]
+ return windows
+

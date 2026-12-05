@@ -16,10 +16,34 @@ Open the [Studio](http://127.0.0.1:8765/).
 
 In the development checkout, run `make test` after installing the requirements.
 
-Generate a 128 px coastal freighter and choose **Render pixel hints**. Check that Inspect shows eight headings. Select **Keep** and **Include hints in export**, then export the candidate. Check the ZIP for the base and hinted sheets and editable indexed overlays.
+Generate a 128 px coastal freighter with **Pixel hints (production)** checked (the default). Check that the gallery shows the hinted sprites and Inspect shows eight headings for both base and hinted versions. Select **Keep** and export. Check `production/<candidate>/` in the ZIP for the eight indexed production sprites and `sheet.png`, alongside the original base and editable indexed overlays.
 
 ## Further information
 
 - Hull, equipment and primitive browsers are linked from the [Studio](http://127.0.0.1:8765/).
 - Recipe generation and supported hulls are defined in [composer.py](src/composer.py) and the [hull catalogue](vocabulary/hulls/catalog.json).
 - Preview and export routes are defined in [ui/__main__.py](ui/__main__.py).
+
+Mesh studies and agent prompts: [design review](design-review/README.md) (development checkout).
+
+## Gen 4 conventional cargo
+
+Choose **Generation 4 → Freighter (GCV) or Mini bulker → Default compatible hulls**. All six sizes are supported. **One arrangement**, grey deck, hatches on, cargo equipment off and navigation masts on reproduce the reviewed designs. Mixed arrangements vary the house within bounded dimensions. Hatches/holds are independent optional layers: switching them off does not change the hull or accommodation. Cargo equipment is available at 80 px and above.
+
+## Shared house grammar (0.6.14)
+
+Studio generation now uses house graphs for Gen 2/3 GCVs, mini bulkers and packet vessels; Gen 2 passenger vessels; Gen 2/3 mail vessels; and Gen 3 passenger, stern-loading and double-ended ferries. Gen 4 conventional cargo keeps its established support-graph implementation. Select the family normally: no study CLI is required. Install updated requirements (Shapely 2.x is now required for polygon validation and subdivision).
+
+For the reviewed Gen 3 ferry anchors choose **One arrangement**, grey deck, hatches/gear/masts off. In mixed mode, seed 4100 and the first candidate reproduce the corresponding round-4 arrangement on the reviewed default hull. Use **Reroll windows** to change glazing alone. Inspect includes unpainted mesh and face-decal rows; exported graph-based vessels include a canonical house NPZ mesh and the editable graph in `house-geometry/`. Holds and handling equipment remain independent layers.
+
+The older freighter grammar is an extrapolation from the retained steam-coaster studies, not a pixel-identical reproduction of every historical recipe. See `design-review/house-integration.md` in the development distribution for the scope and constraints.
+
+## 0.6.15 maintenance
+
+Freighter support-graph sampling no longer emits duplicate longitudinal stations when a computed footprint endpoint coincides numerically with a hull station. The mesh kernel still rejects invalid contours. The Studio version header is corrected.
+
+## 0.6.16 production pixel hints
+
+Pixel hints are applied by default when generating supported vessels, including fishing and deck cargo. Hovercraft use their existing unhinted renderer. Uncheck **Pixel hints (production)** before generating a diagnostic batch without hints. Rerolls and eight-heading inspection inherit the candidate recipe's mode; exports use that mode automatically. Existing runs retain their original recipe settings. The base and editable overlay files remain available, and the export includes a `production/` directory containing the final sprites and sheet for each vessel. The `/api/generate` parameter `pixel_hints` accepts a boolean or `semantic`/`off`; the legacy `/api/pixel-hints` diagnostic route remains available.
+
+Frozen hull ray-hit maps are cached lazily per hull, heading and renderer revision in `.ahab-cache/hull-surfaces/`. This cache is reusable across runs and server restarts, never included in the distribution or exports, and can be deleted while the server is stopped. Geometry and renderer changes invalidate the maps. Fishing and deck-cargo renderers additionally reuse the final mesh's existing surface hits. Hint painting still runs for each candidate, and diagnostic layers are retained.

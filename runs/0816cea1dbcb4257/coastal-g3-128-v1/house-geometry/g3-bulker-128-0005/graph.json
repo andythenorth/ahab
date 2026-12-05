@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "archetype": "motor-coaster-aft",
+  "hull_id": "coastal-g3-128-v1",
+  "family": "bulker",
+  "nodes": [
+    {
+      "id": "main-saloon",
+      "on": "hull",
+      "role": "base",
+      "span": [
+        90.5,
+        106.5
+      ],
+      "width": 15.8,
+      "height": 4.5,
+      "fit_stern": true,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "bridge",
+      "on": "main-saloon",
+      "role": "bridge",
+      "span": [
+        91.05,
+        100.05
+      ],
+      "width": 13.0,
+      "height": 4.65,
+      "decals": {
+        "glazing": "bridge",
+        "running_light": true,
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "aft-saloon-step",
+      "on": "hull",
+      "role": "base",
+      "span": [
+        106.44,
+        117
+      ],
+      "width": 17.2,
+      "height": 2.8,
+      "fit_stern": true,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "stack",
+      "on": "aft-saloon-step",
+      "role": "funnel",
+      "span": [
+        110.75500000000001,
+        112.74499999999999
+      ],
+      "width": 1.8900000000000001,
+      "height": 4.55
+    }
+  ]
+}

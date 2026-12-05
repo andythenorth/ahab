@@ -31,12 +31,12 @@
       "scale": 1.0,
       "bounds": [
         8,
-        73,
+        72,
         120,
         92
       ],
       "width": 112,
-      "height": 19,
+      "height": 20,
       "file": "roro-g3-112-v1/NE.png"
     },
     {
@@ -83,12 +83,12 @@
       "scale": 1.0,
       "bounds": [
         8,
-        73,
+        72,
         120,
         92
       ],
       "width": 112,
-      "height": 19,
+      "height": 20,
       "file": "roro-g3-112-v1/SW.png"
     },
     {
