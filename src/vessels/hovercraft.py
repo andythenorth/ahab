@@ -20,6 +20,13 @@ LAYOUTS={'hover-pax':['integrated saloon','raised cockpit','split saloon','vehic
 def scale(d):return 1 if d in ('NE','SW','NW','SE') else .78
 
 def compose(h, family, seed, index, strength, selection):
+ if family=='hover-utility':
+  from . import hover_utility
+  return hover_utility.compose(h,seed,index,strength,selection)
+ if family in ('hover-pax','hover-freight'):
+  from . import hover_reviewed
+  reviewed=hover_reviewed.compose(h,family,seed,index,strength,selection)
+  if reviewed is not None:return reviewed
  spec=json.loads((ROOT/'vocabulary/hulls'/h['id']/'spec.json').read_text());r=dict(spec['hover_base']);L,B=r['L'],r['B'];rng=random.Random(f'{seed}:{family}:{L}:{index}:{h["id"]}');
  # Passenger quad selection is unchanged. Working craft can use four fans
  # on broad 96–128 px bases, with a protected central working lane.
@@ -199,6 +206,9 @@ def validate_freight_revision(r):
 
 
 def build_parts(r):
+ if r.get('reviewed_hover'):
+  from . import hover_reviewed
+  return hover_reviewed.build_parts(r)
  validate_symmetry(r)
  validate_working_quad(r)
  validate_freight_revision(r)
@@ -222,6 +232,9 @@ def row_layout(r,headings):
  widths=[ew,113,128,113,ew,113,128,113];heights=[89,dh,bh,dh,89,dh,bh,dh];xs=[20,60,190,330,460,500,630,770] if not wide else list(np.cumsum([20]+[w+12 for w in widths[:-1]]));return list(zip(sprites.HEAD,xs,widths,heights)),(900 if not wide else int(xs[-1]+widths[-1]+17),109)
 
 def render(r,headings,dest):
+ if r.get('reviewed_hover'):
+  from . import hover_reviewed
+  return hover_reviewed.render(r,headings,dest)
  dest=Path(dest);dest.mkdir(parents=True,exist_ok=True);root=ROOT/'vocabulary/hulls'/r['hull_id'];base=mesh_load(root/'mesh.npz');body,fans,cargo=build_parts(r);bm=combine(base,body);fm=combine(bm,fans);cm=combine(fm,cargo)
  names=('base','cabin','propulsion','cargo','vents','windows','no-decals','no-windows','composite');layers={k:{} for k in names};records=[]
  for d in headings:

@@ -399,5 +399,43 @@
       ],
       "bridge_height_min_px": 6.4
     }
+  },
+  "reviewed_grammar_7": {
+    "passenger": {
+      "compact": "single duct, raised bridge",
+      "coastal": "twin aft ducts, long saloon and raised bridge",
+      "channel": "four open propellers, broad saloon, raised bridge; LOA >=112 and beam >=44",
+      "legacy_vehicle_hull": "hover-g3-80b-vehicle"
+    },
+    "freight": {
+      "rear_house": "compact centred aft accommodation and mirrored twin propulsion, reserved forward deck",
+      "central_well": "mirrored contiguous or stepped side machinery, raised forward bridges and twin rear ducts; LOA >=96 and beam >=36",
+      "automatic_hulls": "freight platforms",
+      "cargo_zone_units": "native sprite-space pixels",
+      "minimum_cargo_length_fraction": 0.45,
+      "symmetry": "longitudinal centreline",
+      "payload": "optional independent mesh and indexed overlays"
+    },
+    "hints": "face-specific roofs, propulsion, segmented freight deck",
+    "historical_recipes": "legacy renderer retained"
+  },
+  "reviewed_utility_grammar_8": {
+    "architectures": [
+      "patrol",
+      "survey",
+      "response",
+      "split",
+      "bow",
+      "side"
+    ],
+    "response_max_length_px": 80,
+    "split_min_length_px": 64,
+    "split_min_beam_px": 28,
+    "side_min_length_px": 64,
+    "side_min_beam_px": 25,
+    "symmetry": "longitudinal centreline",
+    "units": "native sprite-space pixels",
+    "decals": "reviewed R2 glazing, closed cargo doors and segmented working zones",
+    "payload": "optional low proxy, work/service zones only"
   }
 }
