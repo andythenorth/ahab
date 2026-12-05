@@ -1,0 +1,13 @@
+hull,role,candidate,direction_0_to_3,support_0_to_3,type_readability_0_to_3
+coastal-g2-64-v1,Steam puffer,short base,3,2,2
+coastal-g2-64-v1,Steam puffer,stern shoulder,3,3,2
+coastal-g2-64-v1,Steam puffer,low casing,3,2,2
+coastal-g2-96-v1,Steam coaster,plain base,2,2,1
+coastal-g2-96-v1,Steam coaster,low aft tail,3,3,2
+coastal-g2-96-v1,Steam coaster,covered access,3,2,2
+coastal-g3-96-continuous-v2,Motor coaster,plain base,2,2,1
+coastal-g3-96-continuous-v2,Motor coaster,service shoulder,3,3,2
+coastal-g3-96-continuous-v2,Motor coaster,low exhaust,3,3,2
+coastal-g3-128-continuous-v2,Forward cargo liner,two levels,2,2,1
+coastal-g3-128-continuous-v2,Forward cargo liner,three levels,3,2,2
+coastal-g3-128-continuous-v2,Forward cargo liner,service room,3,3,2

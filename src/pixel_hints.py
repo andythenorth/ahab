@@ -91,8 +91,19 @@ def requested(recipe):
     return bool(recipe.get('_render_pixel_hints') or recipe.get('pixel_hints') == 'semantic')
 
 
+def deck_breaks(spec):
+    """Find steep authored ramp segments in native hull coordinates."""
+    if not spec.get('rectangular_deck'):
+        return ()
+    length = spec['length_px']
+    draft = spec['draft'] * 64
+    return tuple((a[0] * length, b[0] * length)
+                 for a, b in zip(spec['stations'], spec['stations'][1:])
+                 if abs(b[5] - a[5]) * draft >= .12 * (b[0] - a[0]) * length)
+
+
 def paint(ids, normals, loc, draft, deck_height, parts=(), grey=False, *,
-          blocked=None, generation=3, heading=None, project=False):
+          blocked=None, generation=3, heading=None, project=False, breaks=()):
     """Study contact treatment. Heights and contact distances are in native pixels."""
     visible = ids != 0
     deck = ids == 2
@@ -121,6 +132,10 @@ def paint(ids, normals, loc, draft, deck_height, parts=(), grey=False, *,
     far = deck & _near4(~visible) & ~_near4(side)
     dark = deck & _near4(side | inner) & ~far
     bright = deck & ~(far | dark) & _near4(far | cap)
+    for part in parts:
+        if 'hull_side_run' in part:
+            start, end = part['hull_side_run']
+            lip &= ~((x >= start) & (x <= end) & (footprint(x, y, part) < .55))
     paint[lip] = np.where(light[lip] > 0, 142, 141)
     paint[far] = 141
     paint[bright] = (7 if grey else 72) + parity[bright]
@@ -129,7 +144,10 @@ def paint(ids, normals, loc, draft, deck_height, parts=(), grey=False, *,
         if 'box' in part:
             distance = footprint(x, y, part)
             contact |= deck & (abs(z - part['box'][4]) < 1.2) & (distance > 1e-6) & (distance < 1.65)
-    shadow = dark | (contact & ~far)
+    step_shadow = np.zeros_like(deck)
+    for start, end in breaks:
+        step_shadow |= (x >= start) & (x < end)
+    shadow = dark | ((contact | (deck & step_shadow)) & ~far)
     paint[shadow] = (5 if grey else 70) + parity[shadow]
 
     eligible = ~blocked if blocked is not None else visible
@@ -220,9 +238,11 @@ def special_layers(recipe, hull_data, full_data, composite, windows, deck_height
         if name == 'hull':
             surface[mask & (normals[..., 2] > .8) & (loc[..., 2] >= deck_height - .1)] = 2
     blocked = full_ids != ids
+    stop = recipe.get('fore_end', 0)
+    breaks = ((stop, stop + 1.25),) if recipe.get('deck_cargo') and stop else ()
     painted = paint(surface, normals, loc, draft, deck_height,
                     grey=recipe.get('deck_colour') == 'grey', blocked=blocked,
-                    generation=recipe['generation'], heading=heading,
+                    generation=recipe['generation'], heading=heading, breaks=breaks,
                     project=recipe.get('anchor') in ('g3-112-project', 'g3-128-project'))
     roof = (full_ids == full_names.index('roof')+1) & (full_normals[..., 2] > .85) if 'roof' in full_names else np.zeros_like(blocked)
     cap = (full_ids == full_names.index('cap')+1) if 'cap' in full_names else np.zeros_like(blocked)

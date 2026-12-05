@@ -34,7 +34,8 @@
     ],
     "rail": 3.3,
     "gear": "winch",
-    "form": "stepped"
+    "form": "stepped",
+    "rectangular_deck": true
   },
   "generation": 3,
   "length_px": 80,

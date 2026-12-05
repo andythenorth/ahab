@@ -1,0 +1,1975 @@
+{
+  "deck_equipment": {
+    "g3-bidi-44-0000/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    },
+    "g3-bidi-44-0001/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    },
+    "g3-bidi-44-0002/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    },
+    "g3-bidi-44-0003/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    },
+    "g3-bidi-44-0004/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    },
+    "g3-bidi-44-0005/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    },
+    "g3-bidi-44-0006/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    },
+    "g3-bidi-44-0007/P-adaptive": {
+      "hatches": [],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": []
+    }
+  },
+  "generation": 3,
+  "hull": {
+    "name": "bidi-g3-44-v1",
+    "length_px": 44,
+    "beam": 0.234375,
+    "draft": 0.04375,
+    "deck_z": 0.103125,
+    "bow_rake_ratio": 0,
+    "stern_overhang_ratio": 0,
+    "stations": [
+      [
+        0,
+        0.13,
+        0.27,
+        0.66,
+        0.69,
+        0,
+        0.38
+      ],
+      [
+        0.025,
+        0.24,
+        0.43,
+        0.81,
+        0.83,
+        0,
+        0.28
+      ],
+      [
+        0.065,
+        0.4,
+        0.63,
+        0.95,
+        0.97,
+        0,
+        0.13
+      ],
+      [
+        0.12,
+        0.6,
+        0.83,
+        1,
+        1,
+        0,
+        0.03
+      ],
+      [
+        0.2,
+        0.68,
+        0.9,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0.5,
+        0.68,
+        0.9,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0.8,
+        0.68,
+        0.9,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0.88,
+        0.6,
+        0.83,
+        1,
+        1,
+        0,
+        0.03
+      ],
+      [
+        0.935,
+        0.4,
+        0.63,
+        0.95,
+        0.97,
+        0,
+        0.13
+      ],
+      [
+        0.975,
+        0.24,
+        0.43,
+        0.81,
+        0.83,
+        0,
+        0.28
+      ],
+      [
+        1,
+        0.13,
+        0.27,
+        0.66,
+        0.69,
+        0,
+        0.38
+      ]
+    ],
+    "type": "Bi-directional ro-ro: symmetrical wide landing ends",
+    "era": "1950\u20131970",
+    "reference": "0.3 agent-authored trial naval grammar; no inverse fitting of Sam pixels",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.32,
+        0.035
+      ],
+      [
+        0.6,
+        0.18
+      ],
+      [
+        0.83,
+        0.52
+      ],
+      [
+        0.97,
+        0.86
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 3,
+    "deck_profile": "double-ended"
+  },
+  "length": 44,
+  "geometry": {
+    "g3-bidi-44-0000/P-adaptive": [
+      {
+        "name": "side-saloon",
+        "box": [
+          11.6512,
+          32.3488,
+          10.42716,
+          14.55,
+          6.449999999999999,
+          10.799999999999999
+        ],
+        "ch": 0.25,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          19.0236,
+          24.976399999999998,
+          10.512160000000002,
+          14.465,
+          10.719999999999999,
+          14.549999999999999
+        ],
+        "ch": 0.5929259999999997,
+        "window": false,
+        "ferry_decal": {
+          "role": "bridge",
+          "roof": "grey",
+          "double": true,
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      },
+      {
+        "name": "funnel-0",
+        "cylinder": [
+          13.2472,
+          12.48858,
+          10.719999999999999,
+          0.8567999999999998,
+          2.5199999999999996
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "funnel-1",
+        "cylinder": [
+          30.752799999999997,
+          12.48858,
+          10.719999999999999,
+          0.8567999999999998,
+          2.5199999999999996
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "opposite-rail",
+        "box": [
+          9.68,
+          34.32,
+          0.4500000000000002,
+          1.1700000000000002,
+          6.4799999999999995,
+          7.699999999999999
+        ],
+        "ch": 0.09,
+        "window": false
+      }
+    ],
+    "g3-bidi-44-0001/P-adaptive": [
+      {
+        "name": "side-saloon",
+        "box": [
+          9.68,
+          34.32,
+          9.756,
+          14.55,
+          6.449999999999999,
+          10.799999999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            9.68,
+            10.2354
+          ],
+          [
+            11.379999999999999,
+            9.756
+          ],
+          [
+            32.62,
+            9.756
+          ],
+          [
+            34.32,
+            10.2354
+          ],
+          [
+            34.32,
+            14.0706
+          ],
+          [
+            32.62,
+            14.55
+          ],
+          [
+            11.379999999999999,
+            14.55
+          ],
+          [
+            9.68,
+            14.0706
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          17.759999999999998,
+          26.240000000000002,
+          9.506,
+          14.8,
+          10.719999999999999,
+          13.549999999999999
+        ],
+        "ch": 0.65,
+        "window": false,
+        "ferry_decal": {
+          "role": "bridge",
+          "roof": "grey",
+          "double": true,
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      },
+      {
+        "name": "funnel-0",
+        "cylinder": [
+          11.58,
+          12.153,
+          10.719999999999999,
+          1.02,
+          2.5199999999999996
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "funnel-1",
+        "cylinder": [
+          32.42,
+          12.153,
+          10.719999999999999,
+          1.02,
+          2.5199999999999996
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "opposite-rail",
+        "box": [
+          9.68,
+          34.32,
+          0.4500000000000002,
+          1.1700000000000002,
+          6.4799999999999995,
+          7.699999999999999
+        ],
+        "ch": 0.09,
+        "window": false
+      }
+    ],
+    "g3-bidi-44-0002/P-adaptive": [
+      {
+        "name": "side-saloon",
+        "box": [
+          11.6512,
+          32.3488,
+          10.42716,
+          14.55,
+          6.449999999999999,
+          10.2
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            11.6512,
+            10.839444
+          ],
+          [
+            13.351199999999999,
+            10.42716
+          ],
+          [
+            30.648799999999998,
+            10.42716
+          ],
+          [
+            32.3488,
+            10.839444
+          ],
+          [
+            32.3488,
+            14.137716000000001
+          ],
+          [
+            30.648799999999998,
+            14.55
+          ],
+          [
+            13.351199999999999,
+            14.55
+          ],
+          [
+            11.6512,
+            14.137716000000001
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          18.673599999999997,
+          25.3264,
+          10.21216,
+          14.765,
+          10.120000000000001,
+          13.450000000000001
+        ],
+        "ch": 0.65,
+        "window": false,
+        "ferry_decal": {
+          "role": "bridge",
+          "roof": "grey",
+          "double": true,
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      },
+      {
+        "name": "wheelhouse-visor",
+        "box": [
+          18.453599999999998,
+          25.5464,
+          9.99216,
+          14.985000000000001,
+          13.370000000000001,
+          13.9
+        ],
+        "ch": 0.45,
+        "window": false,
+        "ferry_decal": {
+          "role": "visor",
+          "roof": "grey"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      },
+      {
+        "name": "funnel-0",
+        "cylinder": [
+          13.2472,
+          12.48858,
+          10.120000000000001,
+          0.7139999999999999,
+          2.8
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "funnel-1",
+        "cylinder": [
+          30.752799999999997,
+          12.48858,
+          10.120000000000001,
+          0.7139999999999999,
+          2.8
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "opposite-rail",
+        "box": [
+          9.68,
+          34.32,
+          0.4500000000000002,
+          1.1700000000000002,
+          6.4799999999999995,
+          7.699999999999999
+        ],
+        "ch": 0.09,
+        "window": false
+      }
+    ],
+    "g3-bidi-44-0003/P-adaptive": [
+      {
+        "name": "side-saloon",
+        "box": [
+          9.68,
+          34.32,
+          9.756,
+          14.55,
+          6.449999999999999,
+          10.2
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            9.68,
+            10.2354
+          ],
+          [
+            11.379999999999999,
+            9.756
+          ],
+          [
+            32.62,
+            9.756
+          ],
+          [
+            34.32,
+            10.2354
+          ],
+          [
+            34.32,
+            14.0706
+          ],
+          [
+            32.62,
+            14.55
+          ],
+          [
+            11.379999999999999,
+            14.55
+          ],
+          [
+            9.68,
+            14.0706
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          18.39,
+          25.61,
+          9.806000000000001,
+          14.5,
+          10.120000000000001,
+          13.950000000000001
+        ],
+        "ch": 0.65,
+        "window": false,
+        "ferry_decal": {
+          "role": "bridge",
+          "roof": "grey",
+          "double": true,
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      },
+      {
+        "name": "funnel-0",
+        "cylinder": [
+          11.58,
+          12.153,
+          10.120000000000001,
+          0.731,
+          3.55
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "funnel-1",
+        "cylinder": [
+          32.42,
+          12.153,
+          10.120000000000001,
+          0.731,
+          3.55
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "opposite-rail",
+        "box": [
+          9.68,
+          34.32,
+          0.4500000000000002,
+          1.1700000000000002,
+          6.4799999999999995,
+          7.699999999999999
+        ],
+        "ch": 0.09,
+        "window": false
+      }
+    ],
+    "g3-bidi-44-0004/P-adaptive": [
+      {
+        "name": "side-saloon-fore-return",
+        "box": [
+          9.68,
+          16.220399999999998,
+          10.139520000000001,
+          14.16648,
+          6.449999999999999,
+          10.049999999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "paired"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            9.93,
+            10.139520000000001
+          ],
+          [
+            16.220399999999998,
+            10.139520000000001
+          ],
+          [
+            16.220399999999998,
+            14.16648
+          ],
+          [
+            9.93,
+            14.16648
+          ],
+          [
+            9.68,
+            13.95648
+          ],
+          [
+            9.68,
+            10.34952
+          ]
+        ]
+      },
+      {
+        "name": "side-saloon-central-saloon",
+        "box": [
+          16.220399999999998,
+          27.779600000000002,
+          9.756,
+          14.55,
+          6.449999999999999,
+          10.799999999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "paired"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            16.220399999999998,
+            9.756
+          ],
+          [
+            27.779600000000002,
+            9.756
+          ],
+          [
+            27.779600000000002,
+            14.55
+          ],
+          [
+            16.220399999999998,
+            14.55
+          ]
+        ]
+      },
+      {
+        "name": "side-saloon-aft-return",
+        "box": [
+          27.779600000000002,
+          34.32,
+          10.139520000000001,
+          14.16648,
+          6.449999999999999,
+          10.049999999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "paired"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            34.07,
+            10.139520000000001
+          ],
+          [
+            34.32,
+            10.34952
+          ],
+          [
+            34.32,
+            13.95648
+          ],
+          [
+            34.07,
+            14.16648
+          ],
+          [
+            27.779600000000002,
+            14.16648
+          ],
+          [
+            27.779600000000002,
+            10.139520000000001
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          17.759999999999998,
+          26.240000000000002,
+          9.506,
+          14.8,
+          10.719999999999999,
+          13.549999999999999
+        ],
+        "ch": 0.65,
+        "window": false,
+        "ferry_decal": {
+          "role": "bridge",
+          "roof": "grey",
+          "double": true,
+          "glazing": "paired"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      },
+      {
+        "name": "funnel-0",
+        "cylinder": [
+          11.58,
+          12.153,
+          9.969999999999999,
+          0.731,
+          3.55
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "funnel-1",
+        "cylinder": [
+          32.42,
+          12.153,
+          9.969999999999999,
+          0.731,
+          3.55
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "opposite-rail",
+        "box": [
+          9.68,
+          34.32,
+          0.4500000000000002,
+          1.1700000000000002,
+          6.4799999999999995,
+          7.699999999999999
+        ],
+        "ch": 0.09,
+        "window": false
+      }
+    ],
+    "g3-bidi-44-0005/P-adaptive": [
+      {
+        "name": "side-saloon-fore-return",
+        "box": [
+          9.68,
+          16.578672,
+          9.875850000000002,
+          14.430150000000001,
+          6.449999999999999,
+          9.799999999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            11.379999999999999,
+            9.875850000000002
+          ],
+          [
+            16.578672,
+            9.875850000000002
+          ],
+          [
+            16.578672,
+            14.430150000000001
+          ],
+          [
+            11.379999999999999,
+            14.430150000000001
+          ],
+          [
+            9.68,
+            13.974720000000001
+          ],
+          [
+            9.68,
+            10.331280000000001
+          ]
+        ]
+      },
+      {
+        "name": "side-saloon-central-saloon",
+        "box": [
+          16.578672,
+          27.421328,
+          9.756,
+          14.55,
+          6.449999999999999,
+          10.799999999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            16.578672,
+            9.756
+          ],
+          [
+            27.421328,
+            9.756
+          ],
+          [
+            27.421328,
+            14.55
+          ],
+          [
+            16.578672,
+            14.55
+          ]
+        ]
+      },
+      {
+        "name": "side-saloon-aft-return",
+        "box": [
+          27.421328,
+          34.32,
+          9.875850000000002,
+          14.430150000000001,
+          6.449999999999999,
+          9.799999999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            32.62,
+            9.875850000000002
+          ],
+          [
+            34.32,
+            10.331280000000001
+          ],
+          [
+            34.32,
+            13.974720000000001
+          ],
+          [
+            32.62,
+            14.430150000000001
+          ],
+          [
+            27.421328,
+            14.430150000000001
+          ],
+          [
+            27.421328,
+            9.875850000000002
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          18.39,
+          25.61,
+          9.806000000000001,
+          14.5,
+          10.719999999999999,
+          14.549999999999999
+        ],
+        "ch": 0.65,
+        "window": false,
+        "ferry_decal": {
+          "role": "bridge",
+          "roof": "grey",
+          "double": true,
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      },
+      {
+        "name": "funnel-0",
+        "cylinder": [
+          11.58,
+          12.153,
+          9.719999999999999,
+          0.85,
+          2.8
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "funnel-1",
+        "cylinder": [
+          32.42,
+          12.153,
+          9.719999999999999,
+          0.85,
+          2.8
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "opposite-rail",
+        "box": [
+          9.68,
+          34.32,
+          0.4500000000000002,
+          1.1700000000000002,
+          6.4799999999999995,
+          7.699999999999999
+        ],
+        "ch": 0.09,
+        "window": false
+      }
+    ],
+    "g3-bidi-44-0006/P-adaptive": [
+      {
+        "name": "side-saloon-fore-return",
+        "box": [
+          11.6512,
+          17.37216448,
+          9.875850000000002,
+          14.430150000000001,
+          6.449999999999999,
+          9.0
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "wide"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            13.351199999999999,
+            9.875850000000002
+          ],
+          [
+            17.37216448,
+            9.875850000000002
+          ],
+          [
+            17.37216448,
+            14.430150000000001
+          ],
+          [
+            13.351199999999999,
+            14.430150000000001
+          ],
+          [
+            11.6512,
+            13.974720000000001
+          ],
+          [
+            11.6512,
+            10.331280000000001
+          ]
+        ]
+      },
+      {
+        "name": "side-saloon-central-saloon",
+        "box": [
+          17.37216448,
+          26.62783552,
+          9.756,
+          14.55,
+          6.449999999999999,
+          9.75
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "wide"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            17.37216448,
+            9.756
+          ],
+          [
+            26.62783552,
+            9.756
+          ],
+          [
+            26.62783552,
+            14.55
+          ],
+          [
+            17.37216448,
+            14.55
+          ]
+        ]
+      },
+      {
+        "name": "side-saloon-aft-return",
+        "box": [
+          26.62783552,
+          32.3488,
+          9.875850000000002,
+          14.430150000000001,
+          6.449999999999999,
+          9.0
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "wide"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            30.648799999999998,
+            9.875850000000002
+          ],
+          [
+            32.3488,
+            10.331280000000001
+          ],
+          [
+            32.3488,
+            13.974720000000001
+          ],
+          [
+            30.648799999999998,
+            14.430150000000001
+          ],
+          [
+            26.62783552,
+            14.430150000000001
+          ],
+          [
+            26.62783552,
+            9.875850000000002
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          18.393599999999996,
+          25.6064,
+          9.506,
+          14.8,
+          9.669999999999998,
+          12.499999999999998
+        ],
+        "ch": 0.65,
+        "window": false,
+        "ferry_decal": {
+          "role": "bridge",
+          "roof": "grey",
+          "double": true,
+          "glazing": "wide"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      },
+      {
+        "name": "funnel-0",
+        "cylinder": [
+          13.2472,
+          12.153,
+          8.919999999999998,
+          0.7139999999999999,
+          2.8
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "funnel-1",
+        "cylinder": [
+          30.752799999999997,
+          12.153,
+          8.919999999999998,
+          0.7139999999999999,
+          2.8
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "opposite-rail",
+        "box": [
+          9.68,
+          34.32,
+          0.4500000000000002,
+          1.1700000000000002,
+          6.4799999999999995,
+          7.699999999999999
+        ],
+        "ch": 0.09,
+        "window": false
+      }
+    ],
+    "g3-bidi-44-0007/P-adaptive": [
+      {
+        "name": "side-saloon-fore-return",
+        "box": [
+          9.68,
+          16.578672,
+          10.6126878,
+          14.3644722,
+          6.449999999999999,
+          9.0
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            11.379999999999999,
+            10.6126878
+          ],
+          [
+            16.578672,
+            10.6126878
+          ],
+          [
+            16.578672,
+            14.3644722
+          ],
+          [
+            11.379999999999999,
+            14.3644722
+          ],
+          [
+            10.445,
+            14.139365136
+          ],
+          [
+            9.68,
+            13.670392086
+          ],
+          [
+            9.68,
+            11.306767914
+          ],
+          [
+            10.445,
+            10.837794864
+          ]
+        ]
+      },
+      {
+        "name": "side-saloon-central-saloon",
+        "box": [
+          16.578672,
+          27.421328,
+          10.42716,
+          14.55,
+          6.449999999999999,
+          9.75
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            16.578672,
+            10.42716
+          ],
+          [
+            27.421328,
+            10.42716
+          ],
+          [
+            27.421328,
+            14.55
+          ],
+          [
+            16.578672,
+            14.55
+          ]
+        ]
+      },
+      {
+        "name": "side-saloon-aft-return",
+        "box": [
+          27.421328,
+          34.32,
+          10.6126878,
+          14.3644722,
+          6.449999999999999,
+          9.0
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        },
+        "poly": [
+          [
+            33.555,
+            10.837794864
+          ],
+          [
+            34.32,
+            11.306767914
+          ],
+          [
+            34.32,
+            13.670392086
+          ],
+          [
+            33.555,
+            14.139365136
+          ],
+          [
+            32.62,
+            14.3644722
+          ],
+          [
+            27.421328,
+            14.3644722
+          ],
+          [
+            27.421328,
+            10.6126878
+          ],
+          [
+            32.62,
+            10.6126878
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          18.04,
+          25.96,
+          10.21216,
+          14.765,
+          9.669999999999998,
+          12.999999999999998
+        ],
+        "ch": 0.65,
+        "window": false,
+        "ferry_decal": {
+          "role": "bridge",
+          "roof": "grey",
+          "double": true,
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      },
+      {
+        "name": "wheelhouse-visor",
+        "box": [
+          17.82,
+          26.18,
+          9.99216,
+          14.985000000000001,
+          12.919999999999998,
+          13.449999999999998
+        ],
+        "ch": 0.45,
+        "window": false,
+        "ferry_decal": {
+          "role": "visor",
+          "roof": "grey"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      },
+      {
+        "name": "funnel-0",
+        "cylinder": [
+          11.58,
+          12.48858,
+          8.919999999999998,
+          0.7309999999999999,
+          2.8
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "funnel-1",
+        "cylinder": [
+          32.42,
+          12.48858,
+          8.919999999999998,
+          0.7309999999999999,
+          2.8
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "opposite-rail",
+        "box": [
+          9.68,
+          34.32,
+          0.4500000000000002,
+          1.1700000000000002,
+          6.4799999999999995,
+          7.699999999999999
+        ],
+        "ch": 0.09,
+        "window": false
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0000",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0000-44-S.png",
+      "window_pixels": 13,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2,
+        2
+      ],
+      "structure_pixels": 111,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0000-44-S",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0000-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0000-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0000-44-S/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0000-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 282,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0001",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0001-44-S.png",
+      "window_pixels": 18,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2,
+        2
+      ],
+      "structure_pixels": 124,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0001-44-S",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0001-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0001-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0001-44-S/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0001-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 270,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0002",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0002-44-S.png",
+      "window_pixels": 14,
+      "funnel_pixels": 2,
+      "funnel_top_pixels": 0,
+      "funnel_screen_width": 1,
+      "funnel_widths": [
+        1,
+        1
+      ],
+      "structure_pixels": 97,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0002-44-S",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0002-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0002-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0002-44-S/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0002-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 283,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0003",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0003-44-S.png",
+      "window_pixels": 12,
+      "funnel_pixels": 3,
+      "funnel_top_pixels": 0,
+      "funnel_screen_width": 1,
+      "funnel_widths": [
+        1,
+        1
+      ],
+      "structure_pixels": 116,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0003-44-S",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0003-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0003-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0003-44-S/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0003-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 269,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0004",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0004-44-S.png",
+      "window_pixels": 16,
+      "funnel_pixels": 3,
+      "funnel_top_pixels": 0,
+      "funnel_screen_width": 1,
+      "funnel_widths": [
+        1,
+        1
+      ],
+      "structure_pixels": 119,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0004-44-S",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0004-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0004-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0004-44-S/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0004-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 268,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0005",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0005-44-S.png",
+      "window_pixels": 13,
+      "funnel_pixels": 5,
+      "funnel_top_pixels": 0,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2,
+        2
+      ],
+      "structure_pixels": 120,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0005-44-S",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0005-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0005-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0005-44-S/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0005-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 270,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0006",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0006-44-S.png",
+      "window_pixels": 10,
+      "funnel_pixels": 3,
+      "funnel_top_pixels": 0,
+      "funnel_screen_width": 1,
+      "funnel_widths": [
+        1,
+        1
+      ],
+      "structure_pixels": 92,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0006-44-S",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0006-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0006-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0006-44-S/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0006-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 276,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0007",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0007-44-S.png",
+      "window_pixels": 10,
+      "funnel_pixels": 3,
+      "funnel_top_pixels": 1,
+      "funnel_screen_width": 1,
+      "funnel_widths": [
+        1,
+        1
+      ],
+      "structure_pixels": 103,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0007-44-S",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0007-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0007-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0007-44-S/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0007-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 277,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0000",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0000-44-SW.png",
+      "window_pixels": 14,
+      "funnel_pixels": 4,
+      "funnel_top_pixels": 0,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2,
+        2
+      ],
+      "structure_pixels": 190,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0000-44-SW",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0000-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0000-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0000-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0000-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 436,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0001",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0001-44-SW.png",
+      "window_pixels": 28,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 0,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2,
+        2
+      ],
+      "structure_pixels": 220,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0001-44-SW",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0001-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0001-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0001-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0001-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 424,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0002",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0002-44-SW.png",
+      "window_pixels": 24,
+      "funnel_pixels": 3,
+      "funnel_top_pixels": 1,
+      "funnel_screen_width": 1,
+      "funnel_widths": [
+        1,
+        1
+      ],
+      "structure_pixels": 192,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0002-44-SW",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0002-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0002-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0002-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0002-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 434,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0003",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0003-44-SW.png",
+      "window_pixels": 19,
+      "funnel_pixels": 4,
+      "funnel_top_pixels": 1,
+      "funnel_screen_width": 1,
+      "funnel_widths": [
+        1,
+        1
+      ],
+      "structure_pixels": 216,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0003-44-SW",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0003-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0003-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0003-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0003-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 424,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0004",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0004-44-SW.png",
+      "window_pixels": 18,
+      "funnel_pixels": 4,
+      "funnel_top_pixels": 1,
+      "funnel_screen_width": 1,
+      "funnel_widths": [
+        1,
+        1
+      ],
+      "structure_pixels": 210,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0004-44-SW",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0004-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0004-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0004-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0004-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 424,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0005",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0005-44-SW.png",
+      "window_pixels": 18,
+      "funnel_pixels": 6,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2,
+        2
+      ],
+      "structure_pixels": 210,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0005-44-SW",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0005-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0005-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0005-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0005-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 428,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0006",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0006-44-SW.png",
+      "window_pixels": 12,
+      "funnel_pixels": 3,
+      "funnel_top_pixels": 1,
+      "funnel_screen_width": 1,
+      "funnel_widths": [
+        1,
+        1
+      ],
+      "structure_pixels": 164,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0006-44-SW",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0006-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0006-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0006-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0006-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 434,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "g3-bidi-44-0007",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/g3-bidi-44-0007-44-SW.png",
+      "window_pixels": 11,
+      "funnel_pixels": 3,
+      "funnel_top_pixels": 1,
+      "funnel_screen_width": 1,
+      "funnel_widths": [
+        1,
+        1
+      ],
+      "structure_pixels": 188,
+      "hatch_pixels": 0,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/g3-bidi-44-0007-44-SW",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/g3-bidi-44-0007-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/g3-bidi-44-0007-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/g3-bidi-44-0007-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/g3-bidi-44-0007-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 424,
+      "pixel_hints_included": true
+    }
+  ]
+}

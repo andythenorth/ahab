@@ -40,6 +40,7 @@ def build(destination, *, development=False):
     files = runtime_files(ROOT)
     if development:
         files.append(ROOT/'Makefile')
+        files.extend(path for path in (ROOT/'design-review').rglob('*') if path.is_file())
         files.extend((ROOT/'tools').glob('*.py'))
         files.extend((ROOT/'tests').glob('*.py'))
         files.extend(path for path in (ROOT/'tests/fixtures').iterdir() if path.is_file())

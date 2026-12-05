@@ -2,7 +2,7 @@
 import json, random, hashlib
 from . import inland_windows
 from .paths import APP_ROOT as ROOT
-from .vessels import deck_cargo, fishing, hovercraft
+from .vessels import deck_cargo, fishing, hovercraft, gen4_cargo
 SIZES=(44,64,80,96,112,128)
 FAMILIES={'gcv':'Freighter (GCV)','bulker':'Mini bulker','packet':'Packet cargo','mail':'Mail','pax':'Passenger','roro':'Vehicle ferry — single-direction','bidi':'Vehicle ferry — bi-di','barge':'Inland motor barge','trawler':'Fishing vessel','tanker':'General tanker'}
 FAMILIES.update(hovercraft.FAMILIES)
@@ -43,6 +43,11 @@ def compose(g,f,n,rng,layout,index,mode):
  ml=main['length'];a=round(end*n)-ml if stern else max(round(.10*n),min(round(.94*n)-ml,round(center*n-ml/2)));b=a+ml
  if layout['casing']: # reserve cargo gap and aft machinery footprint
   a=min(a,round(.65*n)-ml);a=max(round(.10*n),a);b=a+ml
+ # Gen 2 coastal accommodation should leave a visible side passage and read
+ # as a deckhouse instead of a full-beam block. Keep the older coastal house
+ # a little narrower; the common bridge primitives still provide the wings.
+ integrated_coastal_house=g==2 and f in ('gcv','packet')
+ main_width=min(main['width'],.78) if integrated_coastal_house else main['width']
  tiers=layout['tiers'];tier=tiers[rng.randrange(len(tiers))];upper=None;up=None
  if tier:
   # upper fits inside main with overpaint-friendly 1px margins
@@ -50,7 +55,7 @@ def compose(g,f,n,rng,layout,index,mode):
   if not opts and layout.get('upper_fraction'):
    opts=[p for p in pool('upper') if 8<=p['length']<=ml-2]
   if opts:
-   up=rng.choice(opts);chosen['upper']=up['id'];ul=up['length'];ua=a+1 if layout['bridge']=='front' else b-ul-1;ub=ua+ul;upper=[ua/n,ub/n,min(up['width'],main['width']-.06),up['height']]
+   up=rng.choice(opts);chosen['upper']=up['id'];ul=up['length'];ua=a+1 if layout['bridge']=='front' else b-ul-1;ub=ua+ul;upper=[ua/n,ub/n,min(up['width'],main_width-.06),up['height']]
  sa,sb=(ua,ub) if up else (a,b)
  # Reserve sufficient roof space for a funnel on the same roof; can use exposed lower deck.
  is_aft=layout['stack']=='aft';available=sb-sa
@@ -95,7 +100,7 @@ def compose(g,f,n,rng,layout,index,mode):
  if layout.get('stack_target') is not None:centers=[max(L+d/2+.5,min(H-d/2-.5,round(layout['stack_target']*n)))]
  stacks=[[max(L+d/2,min(H-d/2,x))/n,t,d,h] for x in centers];chosen['funnels']=[fp['id']]*len(stacks)
  coaming=None
- vehicle=bool(layout['vehicle']);return dict(coaming=coaming,motor_exhaust=f=='barge',stern_reach=stern,label=layout['name']+' / '+br['style'],main=[a/n,b/n,main['width'],main['height']+(1 if vehicle else 0)],upper=upper,bridge=[ba/n,bb/n,br['height']],stacks=stacks,extra=extra,vehicle=vehicle,open_vehicle=layout['vehicle']=='open',window_pitch=rng.choice([3,4,5]),window_style='panes',chamfer_px=main['chamfer'],main_windows='saloon' if f in ('mail','pax','barge','trawler') else False,primitive_ids=chosen,bridge_width=br['width'],wing_width=br['wing_width'],wing_height=br['wing_height'],bridge_chamfer=br['chamfer'],upper_chamfer=up['chamfer'] if up else 0,casing_chamfer=extra_p['chamfer'] if extra_p else 0,architecture=layout['name'])
+ vehicle=bool(layout['vehicle']);return dict(coaming=coaming,motor_exhaust=f=='barge',stern_reach=stern,label=layout['name']+' / '+br['style'],main=[a/n,b/n,main_width,main['height']+(1 if vehicle else 0)],upper=upper,bridge=[ba/n,bb/n,br['height']],stacks=stacks,extra=extra,vehicle=vehicle,open_vehicle=layout['vehicle']=='open',window_pitch=rng.choice([3,4,5]),window_style='panes',chamfer_px=main['chamfer'],main_windows='saloon' if f in ('mail','pax','barge','trawler') or integrated_coastal_house else False,primitive_ids=chosen,bridge_width=br['width'],wing_width=br['wing_width'],wing_height=br['wing_height'],bridge_chamfer=br['chamfer'],upper_chamfer=up['chamfer'] if up else 0,casing_chamfer=extra_p['chamfer'] if extra_p else 0,architecture=layout['name'])
 
 def compose_barge(g,n,rng,layout):
  """Low inland architecture, not a miniature coastal bridge assembly.
@@ -144,9 +149,23 @@ def generate(g,f,n,hull_choice,seed,index,strength=1):
  elif hull_choice=='continuous':options=[h for h in options if h.get('deck_profile')=='continuous' and h.get('profile_version')==2]
  else:options=[h for h in options if h['id']==hull_choice]
  if not options:raise ValueError('No compatible frozen hull for selection')
+ # The reviewed passenger hull is the default for the new Gen 3 grammar.
+ if g==3 and f=='pax' and hull_choice=='auto':
+  options=[h for h in compatible(g,f,n) if h['id']==f'coastal-g3-{n}-continuous-v2'] or options
  rng=random.Random(f'{seed}:{g}:{f}:{n}:{index}');h=rng.choice(options)
+ if g==3 and f in ('pax','roro','bidi'):
+  from .house_design import ferry
+  return ferry.compose(h,f,seed,index,strength,hull_choice)
  if f in hovercraft.FAMILIES:
   return hovercraft.compose(h,f,seed,index,strength,hull_choice)
+ if (g==2 and f=='pax') or (g in (2,3) and f=='mail'):
+  from .house_design.passenger import compose_passenger
+  return compose_passenger(h,f,seed,index,strength,hull_choice)
+ if g in (2,3) and f in ('gcv','bulker','packet'):
+  from .house_design import freight
+  return freight.compose(h,f,seed,index,strength,hull_choice)
+ if h.get("gen4_cargo"):
+  return gen4_cargo.compose(h,seed,index,strength,hull_choice)
  if h.get("deck_cargo"):
   return deck_cargo.compose(h,seed,index,strength,hull_choice)
  if h.get("fishing"):

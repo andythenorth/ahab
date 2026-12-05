@@ -1,0 +1,911 @@
+{
+  "id": "d8e8868f37d94a22",
+  "status": "complete",
+  "total": 1,
+  "done": 1,
+  "items": [
+    {
+      "recipe": {
+        "id": "g3-bulker-96-0005",
+        "generation": 3,
+        "family": "bulker",
+        "length_px": 96,
+        "hull_id": "coastal-g3-96-v1",
+        "hull_selection": "auto",
+        "seed": 1958142109,
+        "ordinal": 5,
+        "strength": 1.0,
+        "variant": "generated",
+        "grammar_version": 2,
+        "architecture": "aft motor house / extended / wide",
+        "label": "aft motor house / extended / wide",
+        "architecture_family": "bulker",
+        "house_graph": {
+          "version": 1,
+          "archetype": "motor-coaster-aft",
+          "hull_id": "coastal-g3-96-v1",
+          "family": "bulker",
+          "nodes": [
+            {
+              "id": "main-saloon",
+              "on": "hull",
+              "role": "base",
+              "span": [
+                63.5,
+                80.5
+              ],
+              "width": 13.43,
+              "height": 4.5,
+              "fit_stern": true,
+              "decals": {
+                "glazing": "cabin",
+                "door": "side",
+                "roof": "deck"
+              }
+            },
+            {
+              "id": "bridge",
+              "on": "main-saloon",
+              "role": "bridge",
+              "span": [
+                64.05,
+                72.85
+              ],
+              "width": 12.07,
+              "height": 4.65,
+              "decals": {
+                "glazing": "bridge",
+                "running_light": true,
+                "roof": "deck"
+              }
+            },
+            {
+              "id": "aft-saloon-step",
+              "on": "hull",
+              "role": "base",
+              "span": [
+                80.44,
+                90
+              ],
+              "width": 14.62,
+              "height": 2.8,
+              "fit_stern": true,
+              "decals": {
+                "glazing": "cabin",
+                "door": "side",
+                "roof": "deck"
+              }
+            },
+            {
+              "id": "stack",
+              "on": "aft-saloon-step",
+              "role": "funnel",
+              "span": [
+                84.25500000000001,
+                86.24499999999999
+              ],
+              "width": 1.8900000000000001,
+              "height": 3.6999999999999997
+            }
+          ]
+        },
+        "preview_parts": [
+          {
+            "name": "main-saloon",
+            "box": [
+              63.5,
+              80.5,
+              1.7850000000000001,
+              15.215,
+              8.45,
+              13.3385216
+            ],
+            "ch": 0,
+            "window": false,
+            "house_decals": {
+              "glazing": "cabin",
+              "door": "side",
+              "roof": "deck"
+            },
+            "poly": [
+              [
+                63.5,
+                1.7850000000000001
+              ],
+              [
+                67.19999999999999,
+                1.7850000000000001
+              ],
+              [
+                67.89,
+                1.7850000000000001
+              ],
+              [
+                68.58,
+                1.7850000000000001
+              ],
+              [
+                69.27,
+                1.7850000000000001
+              ],
+              [
+                69.96000000000001,
+                1.7850000000000001
+              ],
+              [
+                70.71000000000001,
+                1.7850000000000001
+              ],
+              [
+                71.46000000000001,
+                1.7850000000000001
+              ],
+              [
+                72.21000000000001,
+                1.7850000000000001
+              ],
+              [
+                72.96000000000001,
+                1.7850000000000001
+              ],
+              [
+                73.19999999999999,
+                1.7850000000000001
+              ],
+              [
+                73.44,
+                1.7850000000000001
+              ],
+              [
+                73.68,
+                1.7850000000000001
+              ],
+              [
+                73.92,
+                1.7850000000000001
+              ],
+              [
+                75.12,
+                1.7850000000000001
+              ],
+              [
+                76.32,
+                1.7850000000000001
+              ],
+              [
+                77.52,
+                1.7850000000000001
+              ],
+              [
+                78.72,
+                1.7850000000000001
+              ],
+              [
+                80.16,
+                1.7850000000000001
+              ],
+              [
+                80.5,
+                1.7850000000000001
+              ],
+              [
+                80.5,
+                15.215
+              ],
+              [
+                80.16,
+                15.215
+              ],
+              [
+                78.72,
+                15.215
+              ],
+              [
+                77.52,
+                15.215
+              ],
+              [
+                76.32,
+                15.215
+              ],
+              [
+                75.12,
+                15.215
+              ],
+              [
+                73.92,
+                15.215
+              ],
+              [
+                73.68,
+                15.215
+              ],
+              [
+                73.44,
+                15.215
+              ],
+              [
+                73.19999999999999,
+                15.215
+              ],
+              [
+                72.96000000000001,
+                15.215
+              ],
+              [
+                72.21000000000001,
+                15.215
+              ],
+              [
+                71.46000000000001,
+                15.215
+              ],
+              [
+                70.71000000000001,
+                15.215
+              ],
+              [
+                69.96000000000001,
+                15.215
+              ],
+              [
+                69.27,
+                15.215
+              ],
+              [
+                68.58,
+                15.215
+              ],
+              [
+                67.89,
+                15.215
+              ],
+              [
+                67.19999999999999,
+                15.215
+              ],
+              [
+                63.5,
+                15.215
+              ]
+            ]
+          },
+          {
+            "name": "wheelhouse",
+            "box": [
+              64.05,
+              72.85,
+              2.465,
+              14.535,
+              13.2585216,
+              17.9885216
+            ],
+            "ch": 0.45,
+            "window": false,
+            "house_decals": {
+              "glazing": "bridge",
+              "running_light": true,
+              "roof": "deck"
+            }
+          },
+          {
+            "name": "aft-saloon-step",
+            "box": [
+              80.44,
+              90.0,
+              1.1900000000000004,
+              15.809999999999999,
+              8.6885216,
+              11.6385216
+            ],
+            "ch": 0,
+            "window": false,
+            "house_decals": {
+              "glazing": "cabin",
+              "door": "side",
+              "roof": "deck"
+            },
+            "poly": [
+              [
+                80.44,
+                1.1900000000000004
+              ],
+              [
+                81.6,
+                1.1900000000000004
+              ],
+              [
+                83.03999999999999,
+                1.1900000000000004
+              ],
+              [
+                84.48,
+                1.1900000000000004
+              ],
+              [
+                85.68,
+                1.1900000000000004
+              ],
+              [
+                86.88,
+                1.1900000000000004
+              ],
+              [
+                88.08,
+                1.1900000000000004
+              ],
+              [
+                89.28,
+                1.1900000000000004
+              ],
+              [
+                90.0,
+                1.1900000000000004
+              ],
+              [
+                90.0,
+                15.809999999999999
+              ],
+              [
+                89.28,
+                15.809999999999999
+              ],
+              [
+                88.08,
+                15.809999999999999
+              ],
+              [
+                86.88,
+                15.809999999999999
+              ],
+              [
+                85.68,
+                15.809999999999999
+              ],
+              [
+                84.48,
+                15.809999999999999
+              ],
+              [
+                83.03999999999999,
+                15.809999999999999
+              ],
+              [
+                81.6,
+                15.809999999999999
+              ],
+              [
+                80.44,
+                15.809999999999999
+              ]
+            ]
+          },
+          {
+            "name": "funnel-stack",
+            "cylinder": [
+              85.25,
+              8.5,
+              11.5585216,
+              0.9450000000000001,
+              3.6999999999999997
+            ],
+            "segments": 24,
+            "fixed": false,
+            "smooth": true,
+            "window": false
+          }
+        ],
+        "freight_house": true,
+        "primitive_ids": {
+          "envelope": "extended",
+          "plan": "aft",
+          "bridge": "wide",
+          "stack": "slender"
+        },
+        "overlays": {
+          "hatches": false,
+          "gear": true,
+          "masts": true
+        },
+        "pixel_hints": "semantic",
+        "deck_colour": "warm",
+        "hatch_seed": 0,
+        "gear_seed": 0,
+        "mast_seed": 0
+      },
+      "images": {
+        "SE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/g3-bulker-96-0005-96-SE.png",
+        "N": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/g3-bulker-96-0005-96-N.png",
+        "NE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/g3-bulker-96-0005-96-NE.png",
+        "E": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/g3-bulker-96-0005-96-E.png",
+        "NW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/g3-bulker-96-0005-96-NW.png",
+        "S": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/g3-bulker-96-0005-96-S.png",
+        "SW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/g3-bulker-96-0005-96-SW.png",
+        "W": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/g3-bulker-96-0005-96-W.png"
+      },
+      "sheet": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/overlay-rows/g3-bulker-96-0005/composite.png",
+      "sheet_size": [
+        900,
+        109
+      ],
+      "geometry": [
+        {
+          "name": "main-saloon",
+          "box": [
+            63.5,
+            80.5,
+            1.7850000000000001,
+            15.215,
+            8.45,
+            13.3385216
+          ],
+          "ch": 0,
+          "window": false,
+          "house_decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          },
+          "poly": [
+            [
+              63.5,
+              1.7850000000000001
+            ],
+            [
+              67.19999999999999,
+              1.7850000000000001
+            ],
+            [
+              67.89,
+              1.7850000000000001
+            ],
+            [
+              68.58,
+              1.7850000000000001
+            ],
+            [
+              69.27,
+              1.7850000000000001
+            ],
+            [
+              69.96000000000001,
+              1.7850000000000001
+            ],
+            [
+              70.71000000000001,
+              1.7850000000000001
+            ],
+            [
+              71.46000000000001,
+              1.7850000000000001
+            ],
+            [
+              72.21000000000001,
+              1.7850000000000001
+            ],
+            [
+              72.96000000000001,
+              1.7850000000000001
+            ],
+            [
+              73.19999999999999,
+              1.7850000000000001
+            ],
+            [
+              73.44,
+              1.7850000000000001
+            ],
+            [
+              73.68,
+              1.7850000000000001
+            ],
+            [
+              73.92,
+              1.7850000000000001
+            ],
+            [
+              75.12,
+              1.7850000000000001
+            ],
+            [
+              76.32,
+              1.7850000000000001
+            ],
+            [
+              77.52,
+              1.7850000000000001
+            ],
+            [
+              78.72,
+              1.7850000000000001
+            ],
+            [
+              80.16,
+              1.7850000000000001
+            ],
+            [
+              80.5,
+              1.7850000000000001
+            ],
+            [
+              80.5,
+              15.215
+            ],
+            [
+              80.16,
+              15.215
+            ],
+            [
+              78.72,
+              15.215
+            ],
+            [
+              77.52,
+              15.215
+            ],
+            [
+              76.32,
+              15.215
+            ],
+            [
+              75.12,
+              15.215
+            ],
+            [
+              73.92,
+              15.215
+            ],
+            [
+              73.68,
+              15.215
+            ],
+            [
+              73.44,
+              15.215
+            ],
+            [
+              73.19999999999999,
+              15.215
+            ],
+            [
+              72.96000000000001,
+              15.215
+            ],
+            [
+              72.21000000000001,
+              15.215
+            ],
+            [
+              71.46000000000001,
+              15.215
+            ],
+            [
+              70.71000000000001,
+              15.215
+            ],
+            [
+              69.96000000000001,
+              15.215
+            ],
+            [
+              69.27,
+              15.215
+            ],
+            [
+              68.58,
+              15.215
+            ],
+            [
+              67.89,
+              15.215
+            ],
+            [
+              67.19999999999999,
+              15.215
+            ],
+            [
+              63.5,
+              15.215
+            ]
+          ]
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            64.05,
+            72.85,
+            2.465,
+            14.535,
+            13.2585216,
+            17.9885216
+          ],
+          "ch": 0.45,
+          "window": false,
+          "house_decals": {
+            "glazing": "bridge",
+            "running_light": true,
+            "roof": "deck"
+          }
+        },
+        {
+          "name": "aft-saloon-step",
+          "box": [
+            80.44,
+            90.0,
+            1.1900000000000004,
+            15.809999999999999,
+            8.6885216,
+            11.6385216
+          ],
+          "ch": 0,
+          "window": false,
+          "house_decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          },
+          "poly": [
+            [
+              80.44,
+              1.1900000000000004
+            ],
+            [
+              81.6,
+              1.1900000000000004
+            ],
+            [
+              83.03999999999999,
+              1.1900000000000004
+            ],
+            [
+              84.48,
+              1.1900000000000004
+            ],
+            [
+              85.68,
+              1.1900000000000004
+            ],
+            [
+              86.88,
+              1.1900000000000004
+            ],
+            [
+              88.08,
+              1.1900000000000004
+            ],
+            [
+              89.28,
+              1.1900000000000004
+            ],
+            [
+              90.0,
+              1.1900000000000004
+            ],
+            [
+              90.0,
+              15.809999999999999
+            ],
+            [
+              89.28,
+              15.809999999999999
+            ],
+            [
+              88.08,
+              15.809999999999999
+            ],
+            [
+              86.88,
+              15.809999999999999
+            ],
+            [
+              85.68,
+              15.809999999999999
+            ],
+            [
+              84.48,
+              15.809999999999999
+            ],
+            [
+              83.03999999999999,
+              15.809999999999999
+            ],
+            [
+              81.6,
+              15.809999999999999
+            ],
+            [
+              80.44,
+              15.809999999999999
+            ]
+          ]
+        },
+        {
+          "name": "funnel-stack",
+          "cylinder": [
+            85.25,
+            8.5,
+            11.5585216,
+            0.9450000000000001,
+            3.6999999999999997
+          ],
+          "segments": 24,
+          "fixed": false,
+          "smooth": true,
+          "window": false
+        }
+      ],
+      "layer_sheets": {
+        "base": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/overlay-rows/g3-bulker-96-0005/base.png",
+        "base-no-funnel": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/overlay-rows/g3-bulker-96-0005/base-no-funnel.png",
+        "funnel": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/overlay-rows/g3-bulker-96-0005/funnel.png",
+        "hatches": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/overlay-rows/g3-bulker-96-0005/hatches.png",
+        "gear": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/overlay-rows/g3-bulker-96-0005/gear.png",
+        "masts": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/overlay-rows/g3-bulker-96-0005/masts.png",
+        "composite": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/overlay-rows/g3-bulker-96-0005/composite.png",
+        "mesh-only": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/overlay-rows/g3-bulker-96-0005/mesh-only.png",
+        "house-decals": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/overlay-rows/g3-bulker-96-0005/house-decals.png"
+      },
+      "equipment_geometry": {
+        "hatches": [],
+        "gear_solids": [
+          {
+            "name": "pedestal-0",
+            "cylinder": [
+              10.4,
+              8.5,
+              9.986699999999999,
+              1.2,
+              2.7
+            ],
+            "segments": 16,
+            "fixed": true,
+            "smooth": true
+          },
+          {
+            "name": "crane-cab-0",
+            "box": [
+              8.9,
+              11.9,
+              7.0,
+              10.0,
+              12.586699999999999,
+              15.086699999999999
+            ],
+            "ch": 0.25,
+            "window": false
+          }
+        ],
+        "gear_lines": [
+          [
+            [
+              10.4,
+              8.5,
+              14.686699999999998
+            ],
+            [
+              24.4,
+              8.5,
+              21.386699999999998
+            ],
+            2,
+            65
+          ]
+        ],
+        "mast_lines": [
+          [
+            [
+              68.44999999999999,
+              8.5,
+              17.888521599999997
+            ],
+            [
+              68.44999999999999,
+              8.5,
+              26.9885216
+            ],
+            1,
+            66
+          ],
+          [
+            [
+              68.44999999999999,
+              7.0,
+              24.5585216
+            ],
+            [
+              68.44999999999999,
+              10.0,
+              24.5585216
+            ],
+            1,
+            65
+          ]
+        ],
+        "styles": [
+          "crane"
+        ]
+      },
+      "pixel_hints": {
+        "mode": "semantic",
+        "base_sheet": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/overlay-rows/g3-bulker-96-0005/composite.png",
+        "hinted_sheet": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sheets/g3-bulker-96-0005/pixel-hinted-row.png",
+        "overlay_sheet": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sheets/g3-bulker-96-0005/pixel-hints-row.png",
+        "overlay_files": {
+          "SE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-SE/pixel-hints/SE.png",
+          "N": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-N/pixel-hints/N.png",
+          "NE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-NE/pixel-hints/NE.png",
+          "E": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-E/pixel-hints/E.png",
+          "NW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-NW/pixel-hints/NW.png",
+          "S": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-S/pixel-hints/S.png",
+          "SW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-SW/pixel-hints/SW.png",
+          "W": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-W/pixel-hints/W.png"
+        },
+        "hinted_files": {
+          "SE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-SE.png",
+          "N": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-N.png",
+          "NE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-NE.png",
+          "E": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-E.png",
+          "NW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-NW.png",
+          "S": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-S.png",
+          "SW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-SW.png",
+          "W": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-W.png"
+        },
+        "sheet_size": [
+          900,
+          109
+        ],
+        "details": {
+          "roof-marker": {
+            "sheet": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sheets/g3-bulker-96-0005/hint-roof-marker-row.png",
+            "files": {
+              "SE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-SE/hint-roof-marker.png",
+              "N": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-N/hint-roof-marker.png",
+              "NE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-NE/hint-roof-marker.png",
+              "E": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-E/hint-roof-marker.png",
+              "NW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-NW/hint-roof-marker.png",
+              "S": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-S/hint-roof-marker.png",
+              "SW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-SW/hint-roof-marker.png",
+              "W": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-W/hint-roof-marker.png"
+            }
+          },
+          "fittings": {
+            "sheet": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sheets/g3-bulker-96-0005/hint-fittings-row.png",
+            "files": {
+              "SE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-SE/hint-fittings.png",
+              "N": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-N/hint-fittings.png",
+              "NE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-NE/hint-fittings.png",
+              "E": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-E/hint-fittings.png",
+              "NW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-NW/hint-fittings.png",
+              "S": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-S/hint-fittings.png",
+              "SW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-SW/hint-fittings.png",
+              "W": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/layers/g3/P-adaptive/g3-bulker-96-0005-96-W/hint-fittings.png"
+            }
+          }
+        },
+        "included": true
+      },
+      "production_sheet": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sheets/g3-bulker-96-0005/pixel-hinted-row.png",
+      "production_images": {
+        "SE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-SE.png",
+        "N": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-N.png",
+        "NE": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-NE.png",
+        "E": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-E.png",
+        "NW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-NW.png",
+        "S": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-S.png",
+        "SW": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-SW.png",
+        "W": "/runs/d8e8868f37d94a22/coastal-g3-96-v1/sprites/g3/P-adaptive/pixel-hints/g3-bulker-96-0005-96-W.png"
+      }
+    }
+  ],
+  "headings": [
+    "NE",
+    "N",
+    "SE",
+    "E",
+    "SW",
+    "S",
+    "NW",
+    "W"
+  ],
+  "error": null
+}

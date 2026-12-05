@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "archetype": "aft-steam-coaster",
+  "hull_id": "coastal-g2-80-v1",
+  "family": "gcv",
+  "nodes": [
+    {
+      "id": "accommodation", "role": "accommodation", "on": "hull",
+      "span": [53, 73], "width": 13, "height": 4.2, "fit_stern": true,
+      "decals": {"glazing": "cabin", "door": "side", "roof": "deck"}
+    },
+    {
+      "id": "bridge", "role": "bridge", "on": "accommodation",
+      "span": [53.5, 61], "width": 9.5, "height": 4,
+      "decals": {"glazing": "bridge", "running_light": true}
+    },
+    {
+      "id": "service", "role": "service", "on": "accommodation",
+      "span": [61, 71], "width": 7, "height": 2.2,
+      "decals": {"roof": "warm"}
+    },
+    {
+      "id": "stack", "role": "funnel", "on": "service",
+      "span": [66, 69], "width": 3, "height": 7.5
+    }
+  ]
+}

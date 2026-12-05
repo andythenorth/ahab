@@ -73,6 +73,13 @@ RAMPS={'hull':[198,199,200,201,202,203,204,205],'waterline':[40,41,42,43],'deck'
 
 def contour(r,end=None):
     p=np.array(PLANS[r['profile']])*[r['L'],r['B']/2]
+    if r.get('rectangular_deck') and r['fore_end']:
+        start = min(r['L'] * .20, r['fore_end'] - 1.)
+        finish = max(r['L'] * .76, r['fore_end'] + 1.)
+        xs = np.unique(np.r_[p[:, 0], start, r['fore_end'], finish])
+        widths = np.interp(xs, p[:, 0], p[:, 1])
+        widths[(xs >= start) & (xs <= finish)] = r['B'] / 2
+        p = np.column_stack((xs, widths))
     if end:
         width=np.interp(end,p[:,0],p[:,1]);p=np.r_[p[p[:,0]<end],[[end,width]]]
     return np.r_[p*[1,-1],p[::-1]]
@@ -168,7 +175,7 @@ def build(r,skip_base=False):
             if span-l>9:primitives.box(cargo,'cargo',x+l+2,end-1,B*.65,z,3.2,front=.4,rear=.4)
     return ([] if skip_base else hull(r)),body,gear,cargo
 
-def paint(r,m,d,*,surface_data=False):
+def paint(r,m,d,*,surface_data=False,with_surface_data=False):
     L,z=r['L'],r['deck'];sc=1 if d in ('NE','SW','NW','SE') else .7675
     a=np.radians(HEAD[d]);rot=np.array([[np.cos(a),-np.sin(a),0],[np.sin(a),np.cos(a),0],[0,0,1.]])
     c=np.array([L/(2*S),0,0]);v=m.vertices.copy();v[:,:,0]=c[0]+(v[:,:,0]-c[0])*sc;n=m.normals.copy();n[:,:,0]/=sc;n/=np.linalg.norm(n,axis=2,keepdims=True);n=n@rot.T;v=(v-c)@rot.T+c
@@ -195,7 +202,7 @@ def paint(r,m,d,*,surface_data=False):
             if not pilot:sel&=side
             win[sel]=np.where(light[sel]>.5,130,128)
     assert np.array_equal(pix!=0,vis)
-    return pix,win
+    return (pix,win,(ids,n,loc,m.component_names)) if with_surface_data else (pix,win)
 
 def mirror(m):
     pts={tuple(v) for v in np.round(m.vertices.reshape(-1,3)*S,5)}

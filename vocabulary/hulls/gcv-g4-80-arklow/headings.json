@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.0581798255443573,
+      "bounds": [
+        57,
+        60,
+        71,
+        106
+      ],
+      "width": 14,
+      "height": 46,
+      "file": "gcv-g4-80-arklow/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7477612197399139,
+      "bounds": [
+        39,
+        69,
+        86,
+        97
+      ],
+      "width": 47,
+      "height": 28,
+      "file": "gcv-g4-80-arklow/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        24,
+        77,
+        104,
+        90
+      ],
+      "width": 80,
+      "height": 13,
+      "file": "gcv-g4-80-arklow/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7477612197399139,
+      "bounds": [
+        39,
+        69,
+        86,
+        97
+      ],
+      "width": 47,
+      "height": 28,
+      "file": "gcv-g4-80-arklow/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0324461162090302,
+      "bounds": [
+        57,
+        60,
+        71,
+        106
+      ],
+      "width": 14,
+      "height": 46,
+      "file": "gcv-g4-80-arklow/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7477612197399139,
+      "bounds": [
+        42,
+        69,
+        89,
+        97
+      ],
+      "width": 47,
+      "height": 28,
+      "file": "gcv-g4-80-arklow/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        24,
+        77,
+        104,
+        90
+      ],
+      "width": 80,
+      "height": 13,
+      "file": "gcv-g4-80-arklow/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7477612197399139,
+      "bounds": [
+        42,
+        69,
+        89,
+        97
+      ],
+      "width": 47,
+      "height": 28,
+      "file": "gcv-g4-80-arklow/W.png"
+    }
+  ]
+}

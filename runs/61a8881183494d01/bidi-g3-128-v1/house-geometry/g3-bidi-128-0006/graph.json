@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "kind": "resolved-house",
+  "hull_id": "bidi-g3-128-v1",
+  "family": "bidi",
+  "candidate": "g3-bidi-128-0006",
+  "layout": {
+    "description": "Covered double-ended ferry with symmetric upperworks",
+    "vehicle_lane": {
+      "span": [
+        0,
+        128
+      ],
+      "covered_span": [
+        26.88,
+        101.12
+      ],
+      "clear_width": 19.7,
+      "clear_height": 5.65,
+      "open_ends": [
+        "bow",
+        "stern"
+      ]
+    },
+    "seed": "1958142109:6:0",
+    "components": {
+      "envelope": "compact",
+      "breadth": "wide",
+      "lower_height": "standard",
+      "plan": "taper",
+      "upper_coverage": "extended",
+      "upper_height": "low",
+      "division": "split",
+      "annex": "service",
+      "glazing": "regular",
+      "split": "fore-pavilion / central-return / aft-pavilion",
+      "bridge": "tall-compact",
+      "exhaust": "stout",
+      "annex_resolved": "none"
+    }
+  },
+  "nodes": [
+    {
+      "id": "vehicle-side-port",
+      "on": "hull",
+      "part": {
+        "name": "vehicle-side-port",
+        "box": [
+          26.88,
+          101.12,
+          0.6000000000000013,
+          2.1500000000000012,
+          10.280000000000001,
+          16.15
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "vehicle",
+          "roof": null
+        },
+        "house_decals": {
+          "study": true
+        }
+      }
+    },
+    {
+      "id": "vehicle-side-starboard",
+      "on": "hull",
+      "part": {
+        "name": "vehicle-side-starboard",
+        "box": [
+          26.88,
+          101.12,
+          21.85,
+          23.4,
+          10.280000000000001,
+          16.15
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "vehicle",
+          "roof": null
+        },
+        "house_decals": {
+          "study": true
+        }
+      }
+    },
+    {
+      "id": "vehicle-roof",
+      "on": "vehicle-side-port",
+      "part": {
+        "name": "vehicle-roof",
+        "box": [
+          26.88,
+          101.12,
+          0.6000000000000014,
+          23.4,
+          16.049999999999997,
+          16.9
+        ],
+        "ch": 0.25,
+        "window": false,
+        "ferry_decal": {
+          "role": "deck",
+          "roof": "warm"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      }
+    },
+    {
+      "id": "passenger-saloon-fore-pavilion",
+      "on": "vehicle-roof",
+      "part": {
+        "name": "passenger-saloon-fore-pavilion",
+        "box": [
+          33.827200000000005,
+          49.717248,
+          2.45364,
+          21.54636,
+          16.82,
+          20.7
+        ],
+        "poly": [
+          [
+            35.52720000000001,
+            2.45364
+          ],
+          [
+            49.717248,
+            2.45364
+          ],
+          [
+            49.717248,
+            21.54636
+          ],
+          [
+            35.52720000000001,
+            21.54636
+          ],
+          [
+            33.827200000000005,
+            19.637088
+          ],
+          [
+            33.827200000000005,
+            4.362912
+          ]
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      }
+    },
+    {
+      "id": "passenger-saloon-central-return",
+      "on": "vehicle-roof",
+      "part": {
+        "name": "passenger-saloon-central-return",
+        "box": [
+          49.717248,
+          78.282752,
+          3.3128124000000003,
+          20.6871876,
+          16.82,
+          19.45
+        ],
+        "poly": [
+          [
+            49.717248,
+            3.3128124000000003
+          ],
+          [
+            78.282752,
+            3.3128124000000003
+          ],
+          [
+            78.282752,
+            20.6871876
+          ],
+          [
+            49.717248,
+            20.6871876
+          ]
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      }
+    },
+    {
+      "id": "passenger-saloon-aft-pavilion",
+      "on": "vehicle-roof",
+      "part": {
+        "name": "passenger-saloon-aft-pavilion",
+        "box": [
+          78.282752,
+          94.1728,
+          2.45364,
+          21.54636,
+          16.82,
+          20.7
+        ],
+        "poly": [
+          [
+            92.47279999999999,
+            2.45364
+          ],
+          [
+            94.1728,
+            4.362912
+          ],
+          [
+            94.1728,
+            19.637088
+          ],
+          [
+            92.47279999999999,
+            21.54636
+          ],
+          [
+            78.282752,
+            21.54636
+          ],
+          [
+            78.282752,
+            2.45364
+          ]
+        ],
+        "ch": 0,
+        "window": false,
+        "ferry_decal": {
+          "role": "saloon",
+          "roof": "warm",
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      }
+    },
+    {
+      "id": "wheelhouse-fore",
+      "on": "passenger-saloon-fore-pavilion",
+      "part": {
+        "name": "wheelhouse-fore",
+        "box": [
+          33.827200000000005,
+          40.233200000000004,
+          1.5452399999999995,
+          22.45476,
+          20.62,
+          25.249999999999996
+        ],
+        "ch": 0.65,
+        "window": false,
+        "ferry_decal": {
+          "role": "bridge",
+          "roof": "grey",
+          "double": true,
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      }
+    },
+    {
+      "id": "wheelhouse-aft",
+      "on": "passenger-saloon-aft-pavilion",
+      "part": {
+        "name": "wheelhouse-aft",
+        "box": [
+          87.76679999999999,
+          94.1728,
+          1.5452399999999995,
+          22.45476,
+          20.62,
+          25.249999999999996
+        ],
+        "ch": 0.65,
+        "window": false,
+        "ferry_decal": {
+          "role": "bridge",
+          "roof": "grey",
+          "double": true,
+          "glazing": "regular"
+        },
+        "house_decals": {
+          "study": true,
+          "roof": "study"
+        }
+      }
+    },
+    {
+      "id": "funnel-central",
+      "on": "passenger-saloon-central-return",
+      "part": {
+        "name": "funnel-central",
+        "cylinder": [
+          64.0,
+          11.999999999999998,
+          19.37,
+          1.8143999999999996,
+          3.92
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      }
+    }
+  ]
+}

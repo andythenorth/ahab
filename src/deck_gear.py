@@ -10,6 +10,9 @@ HATCH=[97,99,101,103]; COAMING=[96,97,98,100]; HOLD=[40,41,42,43]; GEAR=[61,63,6
 
 def rect(name,a,b,c,d,e,f,ch=0):return dict(name=name,box=[float(x) for x in (a,b,c,d,e,f)],ch=ch,window=False)
 def make(s,r,parts):
+ if r.get("gen4_cargo"):
+  from .vessels import gen4_cargo
+  return gen4_cargo.equipment(s,r,parts)
  n=s['length_px'];B=s['beam']*SCALE;yc=B/2;g=r['generation'];f=r['family'];source=r.get('architecture_family',f);opt=r.get('overlays',{});rng=random.Random(f'{r.get("seed",0)}:{r.get("ordinal",0)}:{r.get("hatch_seed",0)}:hatch');gr=random.Random(f'{r.get("seed",0)}:{r.get("ordinal",0)}:{r.get("gear_seed",0)}:gear');mr=random.Random(f'{r.get("seed",0)}:{r.get("ordinal",0)}:{r.get("mast_seed",0)}:mast')
  rings=np.asarray(hull_rings(s))*SCALE;xs=rings[:,0,0];zs=rings[:,0,2];widths=abs(rings[:,-1,1]-rings[:,0,1]);
  def deck(x):return float(np.interp(x,xs,zs))
@@ -101,7 +104,7 @@ def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
      if 0<=xx<base.shape[1] and 0<=y<base.shape[0] and z<depth[y,xx]+.0005:
       out[y,xx]=col if dx==0 else 64;depth[y,xx]=z
   return out
- ha=solids(spec['hatches'],lambda p:HOLD if p['name'].startswith('hold') else COAMING if p['name'].startswith('coaming') else HATCH)
+ ha=solids(spec['hatches'],lambda p:HOLD if p['name'].startswith('hold') else spec.get('coaming_ramp',COAMING) if p['name'].startswith('coaming') else spec.get('hatch_ramp',HATCH))
  ge=strokes(spec['gear_lines'],solids(spec['gear_solids'],lambda p:GEAR));ma=strokes(spec['mast_lines'],np.zeros_like(base))
  # If a nearer later layer occludes prior layers, painting in order is exact.
  return ha,ge,ma

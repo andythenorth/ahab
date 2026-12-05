@@ -31,12 +31,12 @@
       "scale": 1.0,
       "bounds": [
         24,
-        78,
+        77,
         104,
         92
       ],
       "width": 80,
-      "height": 14,
+      "height": 15,
       "file": "barge-g3-80-v1/NE.png"
     },
     {
@@ -83,12 +83,12 @@
       "scale": 1.0,
       "bounds": [
         24,
-        78,
+        77,
         104,
         92
       ],
       "width": 80,
-      "height": 14,
+      "height": 15,
       "file": "barge-g3-80-v1/SW.png"
     },
     {

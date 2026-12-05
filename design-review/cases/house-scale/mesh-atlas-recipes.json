@@ -1,0 +1,734 @@
+[
+  {
+    "size": 44,
+    "style": "Forward",
+    "id": "44-forward",
+    "access": "Window treatment only at this size",
+    "images": [
+      "44/44-forward-round-1.png",
+      "44/44-forward-round-2.png",
+      "44/44-forward-round-3.png"
+    ],
+    "recipe": {
+      "id": "44-forward",
+      "architecture": "Forward",
+      "hull_id": "coastal-g3-44-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            6,
+            16,
+            1.2999999999999998,
+            11.7,
+            8.12858465032773,
+            12.428584650327728
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            6.65,
+            10.850000000000001,
+            2.34,
+            10.66,
+            12.328584650327729,
+            15.52858465032773
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  },
+  {
+    "size": 44,
+    "style": "Aft",
+    "id": "44-aft",
+    "access": "Window treatment only at this size",
+    "images": [
+      "44/44-aft-round-1.png",
+      "44/44-aft-round-2.png",
+      "44/44-aft-round-3.png"
+    ],
+    "recipe": {
+      "id": "44-aft",
+      "architecture": "Aft",
+      "hull_id": "coastal-g3-44-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            30,
+            39,
+            1.2999999999999998,
+            11.7,
+            7.998644949502952,
+            12.298644949502952
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            30.65,
+            34.65,
+            2.34,
+            10.66,
+            12.198644949502953,
+            15.398644949502952
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  },
+  {
+    "size": 64,
+    "style": "Forward",
+    "id": "64-forward",
+    "access": "Door and landing on the working-deck end",
+    "images": [
+      "64/64-forward-round-1.png",
+      "64/64-forward-round-2.png",
+      "64/64-forward-round-3.png"
+    ],
+    "recipe": {
+      "id": "64-forward",
+      "architecture": "Forward",
+      "hull_id": "coastal-g3-64-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            9,
+            23,
+            1.5499999999999998,
+            13.95,
+            8.831524414936368,
+            13.131524414936369
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            9.65,
+            15.530000000000001,
+            2.79,
+            12.71,
+            13.031524414936369,
+            16.23152441493637
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  },
+  {
+    "size": 64,
+    "style": "Aft",
+    "id": "64-aft",
+    "access": "Door and landing on the working-deck end",
+    "images": [
+      "64/64-aft-round-1.png",
+      "64/64-aft-round-2.png",
+      "64/64-aft-round-3.png"
+    ],
+    "recipe": {
+      "id": "64-aft",
+      "architecture": "Aft",
+      "hull_id": "coastal-g3-64-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            44,
+            56,
+            1.5499999999999998,
+            13.95,
+            8.697788206953401,
+            12.997788206953402
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            44.65,
+            49.69,
+            2.79,
+            12.71,
+            12.897788206953402,
+            16.097788206953403
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  },
+  {
+    "size": 80,
+    "style": "Forward",
+    "id": "80-forward",
+    "access": "Door and landing on the working-deck end",
+    "images": [
+      "80/80-forward-round-1.png",
+      "80/80-forward-round-2.png",
+      "80/80-forward-round-3.png"
+    ],
+    "recipe": {
+      "id": "80-forward",
+      "architecture": "Forward",
+      "hull_id": "coastal-g3-80-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            11,
+            29,
+            0.4710000000000001,
+            15.229,
+            9.480783742947857,
+            14.480783742947857
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "upper-saloon",
+          "box": [
+            11.7,
+            23.96,
+            2.5119999999999996,
+            13.187999999999999,
+            14.380783742947857,
+            17.980783742947857
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            11.65,
+            19.21,
+            2.8259999999999996,
+            12.873999999999999,
+            17.880783742947855,
+            21.580783742947855
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  },
+  {
+    "size": 80,
+    "style": "Aft",
+    "id": "80-aft",
+    "access": "Door and landing on the working-deck end",
+    "images": [
+      "80/80-aft-round-1.png",
+      "80/80-aft-round-2.png",
+      "80/80-aft-round-3.png"
+    ],
+    "recipe": {
+      "id": "80-aft",
+      "architecture": "Aft",
+      "hull_id": "coastal-g3-80-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            56,
+            70,
+            0.4710000000000001,
+            15.229,
+            9.269461000000002,
+            14.269461000000002
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "upper-saloon",
+          "box": [
+            56.7,
+            66.08,
+            2.5119999999999996,
+            13.187999999999999,
+            14.169461000000002,
+            17.769461000000003
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            56.65,
+            62.53,
+            2.8259999999999996,
+            12.873999999999999,
+            17.669461000000002,
+            21.369461
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  },
+  {
+    "size": 96,
+    "style": "Forward",
+    "id": "96-forward",
+    "access": "Door and landing on the working-deck end",
+    "images": [
+      "96/96-forward-round-1.png",
+      "96/96-forward-round-2.png",
+      "96/96-forward-round-3.png"
+    ],
+    "recipe": {
+      "id": "96-forward",
+      "architecture": "Forward",
+      "hull_id": "coastal-g3-96-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            13,
+            34,
+            0.5100000000000007,
+            16.49,
+            10.305224905217086,
+            15.305224905217086
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "upper-saloon",
+          "box": [
+            13.7,
+            28.119999999999997,
+            2.7199999999999998,
+            14.280000000000001,
+            15.205224905217086,
+            18.805224905217088
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            13.65,
+            22.47,
+            3.0599999999999996,
+            13.940000000000001,
+            18.705224905217086,
+            22.405224905217086
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  },
+  {
+    "size": 96,
+    "style": "Aft",
+    "id": "96-aft",
+    "access": "Door and landing on the working-deck end",
+    "images": [
+      "96/96-aft-round-1.png",
+      "96/96-aft-round-2.png",
+      "96/96-aft-round-3.png"
+    ],
+    "recipe": {
+      "id": "96-aft",
+      "architecture": "Aft",
+      "hull_id": "coastal-g3-96-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            67,
+            84,
+            0.5100000000000007,
+            16.49,
+            10.070006390339085,
+            15.070006390339085
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "upper-saloon",
+          "box": [
+            67.7,
+            79.24,
+            2.7199999999999998,
+            14.280000000000001,
+            14.970006390339085,
+            18.570006390339085
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            67.65,
+            74.79,
+            3.0599999999999996,
+            13.940000000000001,
+            18.470006390339087,
+            22.170006390339086
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  },
+  {
+    "size": 112,
+    "style": "Forward",
+    "id": "112-forward",
+    "access": "Door and landing on the working-deck end",
+    "images": [
+      "112/112-forward-round-1.png",
+      "112/112-forward-round-2.png",
+      "112/112-forward-round-3.png"
+    ],
+    "recipe": {
+      "id": "112-forward",
+      "architecture": "Forward",
+      "hull_id": "coastal-g3-112-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            16,
+            41,
+            0.5700000000000003,
+            18.43,
+            11.190869742647216,
+            16.190869742647216
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "upper-saloon",
+          "box": [
+            16.7,
+            34.0,
+            3.039999999999999,
+            15.96,
+            16.090869742647214,
+            19.690869742647216
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            16.65,
+            27.15,
+            3.42,
+            15.58,
+            19.590869742647214,
+            23.290869742647214
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "service-room",
+          "box": [
+            27.029999999999998,
+            32.15,
+            6.365,
+            12.635,
+            19.490869742647213,
+            21.790869742647214
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  },
+  {
+    "size": 112,
+    "style": "Aft",
+    "id": "112-aft",
+    "access": "Door and landing on the working-deck end",
+    "images": [
+      "112/112-aft-round-1.png",
+      "112/112-aft-round-2.png",
+      "112/112-aft-round-3.png"
+    ],
+    "recipe": {
+      "id": "112-aft",
+      "architecture": "Aft",
+      "hull_id": "coastal-g3-112-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            79,
+            99,
+            0.5700000000000003,
+            18.43,
+            10.971494346400016,
+            15.971494346400016
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "upper-saloon",
+          "box": [
+            79.7,
+            93.4,
+            3.039999999999999,
+            15.96,
+            15.871494346400016,
+            19.471494346400018
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            79.65,
+            88.05000000000001,
+            3.42,
+            15.58,
+            19.371494346400016,
+            23.071494346400016
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "service-room",
+          "box": [
+            87.93,
+            93.05000000000001,
+            6.365,
+            12.635,
+            19.271494346400015,
+            21.571494346400016
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  },
+  {
+    "size": 128,
+    "style": "Forward",
+    "id": "128-forward",
+    "access": "Door and landing on the working-deck end",
+    "images": [
+      "128/128-forward-round-1.png",
+      "128/128-forward-round-2.png",
+      "128/128-forward-round-3.png"
+    ],
+    "recipe": {
+      "id": "128-forward",
+      "architecture": "Forward",
+      "hull_id": "coastal-g3-128-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            18,
+            46,
+            0.6000000000000014,
+            19.4,
+            12.098944217266613,
+            17.098944217266613
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "upper-saloon",
+          "box": [
+            18.7,
+            38.16,
+            3.1999999999999993,
+            16.8,
+            16.99894421726661,
+            20.598944217266613
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            18.65,
+            29.65,
+            3.5999999999999996,
+            16.4,
+            20.49894421726661,
+            24.19894421726661
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "service-room",
+          "box": [
+            29.529999999999998,
+            34.65,
+            6.699999999999999,
+            13.3,
+            20.39894421726661,
+            22.69894421726661
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  },
+  {
+    "size": 128,
+    "style": "Aft",
+    "id": "128-aft",
+    "access": "Door and landing on the working-deck end",
+    "images": [
+      "128/128-aft-round-1.png",
+      "128/128-aft-round-2.png",
+      "128/128-aft-round-3.png"
+    ],
+    "recipe": {
+      "id": "128-aft",
+      "architecture": "Aft",
+      "hull_id": "coastal-g3-128-continuous-v2",
+      "generation": 3,
+      "family": "packet",
+      "preview_parts": [
+        {
+          "name": "main-saloon",
+          "box": [
+            90,
+            113,
+            0.6000000000000014,
+            19.4,
+            11.870645386425291,
+            16.87064538642529
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "upper-saloon",
+          "box": [
+            90.7,
+            106.56,
+            3.1999999999999993,
+            16.8,
+            16.77064538642529,
+            20.37064538642529
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            90.65,
+            100.31,
+            3.5999999999999996,
+            16.4,
+            20.27064538642529,
+            23.97064538642529
+          ],
+          "window": false,
+          "ch": 0.6
+        },
+        {
+          "name": "service-room",
+          "box": [
+            100.19,
+            105.31,
+            6.699999999999999,
+            13.3,
+            20.17064538642529,
+            22.47064538642529
+          ],
+          "window": false,
+          "ch": 0.6
+        }
+      ],
+      "deck_colour": "warm",
+      "grammar_version": 2
+    }
+  }
+]
