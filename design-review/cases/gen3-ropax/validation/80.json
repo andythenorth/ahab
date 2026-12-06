@@ -1,0 +1,1506 @@
+[
+  {
+    "size": 80,
+    "ordinal": 0,
+    "branch": "Island",
+    "options": {
+      "ramp": "grey",
+      "deck": "gcv",
+      "door": "aft",
+      "gear": "full",
+      "funnel": "rounded",
+      "mast": "radar",
+      "roof": "selected"
+    },
+    "bridge": {
+      "side": {
+        "start": 23.85315,
+        "z0": 14.903798384862247,
+        "z1": 17.21319946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 14.903798384862247,
+        "z1": 17.21319946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "6b111a2603650e9150434edeab2026bf96b990e4f54ad41b5a85459494888739",
+      "6ddc66f75278cdd71d28d596b8a7339c7967d0a2bd46f5183da04e2a72d68400",
+      "9ea276f71b54d7cddfa1673066e4733ecb182719a2f1f3f9a4a07d7dc962bbf3",
+      "6d86d00fd92fa127cb84a81046ed1775e2d00220ba60a2233ed9e2cc838f4b74",
+      "631e5cfb90fef14b4ab0b1793ad81aa389b2a245154f992301df1db5721c6d3f",
+      "ee31e2dbbc7a2eb4777ea531a95bc01af79b69f163e60933d883cb9d51011fa5",
+      "51fb4379a80c43652a18d5da114f7e6da3eb48a48203c32825bfca12cf0f96ea",
+      "c9b28def073d0d63310651e8ff257e99d03084fd29c417356edbf12ba58669a4"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 1,
+    "branch": "Coastal",
+    "options": {
+      "ramp": "grey",
+      "deck": "neutral",
+      "door": "alternate",
+      "gear": "full",
+      "funnel": "original",
+      "mast": "short",
+      "roof": "fore-only"
+    },
+    "bridge": {
+      "side": {
+        "start": 16.625799999999998,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "56955943841b180a51f2a12d676256ffed7b23ce5951f3d953b7d6206f643ccb",
+      "6389cb142058e9a54711b564f42db4dcb3c48a7da3e47b5405d25adf8cee09fa",
+      "600a0d976e8f05858d4009c8bb7c19570c81ea84305029811ce9002bc4460dec",
+      "54c89eb84e14cee607937f6673ec0b054f48e055796f261ae6216251d39e667b",
+      "ff3d546d0dd2fac70d52383d8742af5d494cbe9ca53fe30e8270639833b9ef4f",
+      "6796403456dc50970ab3dd4ba123182fe7c1e10ded74cbb33c4fa39956856bd2",
+      "0e80d6e05d4c56afc9430307cb1881a7fdf452d381407bed35cade5401319b74",
+      "a3d038f3d46c1ae9566fd6fcf9d4e2745b72a73e341f8742e5d172c872624e7b"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 2,
+    "branch": "Jura",
+    "options": {
+      "ramp": "grey",
+      "deck": "tan",
+      "door": "none",
+      "gear": "full",
+      "funnel": "raked",
+      "mast": "short",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 16.29465,
+        "z0": 15.193798384862246,
+        "z1": 17.50319946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.193798384862246,
+        "z1": 17.50319946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "1c14b77829582df2f96e1109a77398c47d9fedcc3873caeb6f829582bf65bbb4",
+      "2f7c30e8661491ede6d7749513e6cddff0bd9c79f75989380c4df1df60be2007",
+      "77ad81647c0638d42c8bf0aaff64071670f09f845d27994648a8e85a6519d21b",
+      "7000d352097a96e0fc597f14984e7ad2a45e8ce9c1242bc0eca767d9b412435e",
+      "29d7733195983ef0d56df0be0b256176308650a8018b3686550c71e40efba902",
+      "998a0e62f1ed5249c137ce86e8d2d53022a517de57f4a3d1b534bb82cf38a304",
+      "d2d73a85ccaa062560adb9e85d48442cecf4a6b6fdd80b92a0e7f3406c49c416",
+      "5470c7d736db745f123cbbf72f2dc56e17ee1163a4db7899a626569652b841ae"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 3,
+    "branch": "Compact",
+    "options": {
+      "ramp": "green",
+      "deck": "gcv",
+      "door": "aft",
+      "gear": "full",
+      "funnel": "rounded",
+      "mast": "short",
+      "roof": "selected"
+    },
+    "bridge": {
+      "side": {
+        "start": 19.398449999999997,
+        "z0": 15.62779838486225,
+        "z1": 17.937199461620754,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.62779838486225,
+        "z1": 17.937199461620754,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "a2c6321a1df908e9440cb136573558ac400626501ee9c51aee77d219c99189a1",
+      "51f292f973f7aef64650e665ef5fe21eccfd36fcbd188e43574aff5dff42440c",
+      "cc2c473d17cf3bf93ff421dc47a91bb66b415d42709d08abdd02b00a4d6efa86",
+      "7142eeccbf0642f77ac891b69c952452635f05eaff3ad37f7d5fbb15877a2799",
+      "2c8bdba5727f4766905a7743459c0cfaa23f56062469ca570cab7c9c87cc0d98",
+      "18704a1309748cfb474f465bbcf8993a747c474d6b764478e2a492fa34e00884",
+      "b39e644896647b8cd669284be98a879e7701c7afc5a59f3a1ab6e92b7cd3ddab",
+      "6f1cdc932767f509a68d65a56970dcb85a3c1727d5489ed0048b64b3b4d567e9"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 4,
+    "branch": "Island",
+    "options": {
+      "ramp": "green",
+      "deck": "gcv",
+      "door": "fore",
+      "gear": "light",
+      "funnel": "raked",
+      "mast": "short",
+      "roof": "fore-only"
+    },
+    "bridge": {
+      "side": {
+        "start": 22.925800000000002,
+        "z0": 15.47149838486225,
+        "z1": 17.780899461620752,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.47149838486225,
+        "z1": 17.780899461620752,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "bfdc5fc2c8f2556d99fb2f010059eda3f8cbbb54882522229e3a2c6045207c00",
+      "b992fef37d0b3286d7c4bcb5875e9068172b919475a0d9d58a3e7ff90edd51a1",
+      "0b86db99bd2e7e8a8b55e34aaf6ce34719fbae976b79d6333bae8ac73380955c",
+      "b54d78e1aafa846cb3bb2d79afbaad40edc554878440bb9f527fcd8bbd0a225b",
+      "47af8d6624f9aee1455eafebc21862cafa31c60f56f56829e9849772c238c234",
+      "837d2d7e16213a7a611f329d79520ffb24293f3da0c52d942c4bdaaf79819850",
+      "499f58477d332ff663ac98e100a57cb4003e87a47c93a0603f17cd2272b9c687",
+      "eccaa27ef761b6879a9f0629a0c310134782202a253f4d3308d56c129f57d48d"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 5,
+    "branch": "Coastal",
+    "options": {
+      "ramp": "grey",
+      "deck": "gcv",
+      "door": "none",
+      "gear": "light",
+      "funnel": "raked",
+      "mast": "short",
+      "roof": "fore-only"
+    },
+    "bridge": {
+      "side": {
+        "start": 18.04255,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 1,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "9a6384ebce0e104d853498f1155779810f83ef74f8047d2fdd579e7249cb201b",
+      "bd33db14d90f89f9e8526cd03de4110c77f964e28c3e82ce6fc95ccd98bb516a",
+      "4ef10b0232cbedfff58032b5f6502d33d35500f5cdbbd534910201b619bae3f7",
+      "54ff3f7c4bff3fb4308b7d8601d43ae44a8d294598df7d99d4c100a9393a4b6d",
+      "aadd7091f7477f71ebc0e2df71a5dc9b22f0125186a0860d8e2e47d0b3bd5572",
+      "c6fc0782d0131cb8bde8933148db988d86c99750ad9d1a58743e62017d0b585f",
+      "a364a7ff403c0b36b4636a8918153f31fc8267d1cab05164a7a98f2a1d016d0f",
+      "a1edf5ffab6e95dd9714748b5f89a754b5a97e4ac7f049c466a17d26aa94b106"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 6,
+    "branch": "Jura",
+    "options": {
+      "ramp": "grey",
+      "deck": "gcv",
+      "door": "alternate",
+      "gear": "light",
+      "funnel": "original",
+      "mast": "radar",
+      "roof": "selected"
+    },
+    "bridge": {
+      "side": {
+        "start": 16.00515,
+        "z0": 14.93579838486225,
+        "z1": 17.245199461620754,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 14.93579838486225,
+        "z1": 17.245199461620754,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "d0355f293c3a6d6415b39c2647e8c10defa2aee4bf80a73811e2077f1cfadf9a",
+      "4a7226ebb26884cc78c28c5712537748a4c97b7e78bb95e8c2b362fd6aab72a2",
+      "5259c1377c7c1b7a9dc8bf2195760c4fc202df094ab45642f1da8f6a4b13ee59",
+      "58d67ac0c9819665a3cfc5c8e6e7b868f36d9a5f5c98ace38616345f3e82300f",
+      "2fa7065a888a949e4530398cacde6c4c70590d85fd755e07139b2648ffd3c335",
+      "a479ee929142fadb39618ba3eb4c9af7cc1e2caffa15277e86dfaafb6d511471",
+      "e4c0fd4affece008179cda5cfa7f8fc0c914c6a79ad09ff5cf7c8b4a038678a5",
+      "b53ccb3a03a6b711cae721a3bae520d0dd86c3ee39d7acfd24a3fcb2dec5da37"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 7,
+    "branch": "Compact",
+    "options": {
+      "ramp": "grey",
+      "deck": "gcv",
+      "door": "fore",
+      "gear": "cowl",
+      "funnel": "rounded",
+      "mast": "short",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 19.286500000000004,
+        "z0": 15.16949838486225,
+        "z1": 17.478899461620752,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.16949838486225,
+        "z1": 17.478899461620752,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "e9e2338a110d0985193ac8a8189623c7360475ada1957eefe71b583deea91afe",
+      "318f2a7528303f713c85241eca8936f6d9778ede1c56ee1815fe706e99dac6a4",
+      "d69b76b4de719348dbedfa62ee596eb0439b46c07ab982c79abaa533c065a826",
+      "f0838595ec8f58772cd061c635b7e56541b0075892746ba1206a2122262e4452",
+      "b233644f14387e17e6b885e906979171befd53bc64d879e27c29080b5aa68f10",
+      "1867f73ca630cf78568e1ddb77db9908e658250bef95932f1d0fccb8c02ebf49",
+      "c2118833f82e6879dd414d78279b71fea7f6b05c9d9ee3e9adceb06a677a8683",
+      "d5c52d88c7bba88c716b94b87b9abf12d11084b364f33d81b560540276a3266e"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 8,
+    "branch": "Jura",
+    "options": {
+      "ramp": "green",
+      "deck": "tan",
+      "door": "alternate",
+      "gear": "full",
+      "funnel": "rounded",
+      "mast": "radar",
+      "roof": "selected"
+    },
+    "bridge": {
+      "side": {
+        "start": 16.40375,
+        "z0": 15.094498384862247,
+        "z1": 17.40389946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.094498384862247,
+        "z1": 17.40389946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "554290b7f26b9eb100d2b13f8f10d485e6deff5056eebd15e49bcb4e67c244d0",
+      "48045721a24e2d1e1ab0be75480e5423bf76d30f74468622e9d821a4b59b619d",
+      "c3bfc6d68e969971c735010b7d0f22a5553c30c39bbe79f59ee8930cac66ab90",
+      "91bd621530d3d4d919dfd7e35b36dfabc211564c3cdbebc7f4ed10c2487f2d46",
+      "5dea6b323cab42a05cf8866da79b623d7afe9b8ea0118a4a41d33c4c815397d7",
+      "a724750a151c2e69419e5011455419f321a274eb8dc8bfed51e4c803f40fcfe0",
+      "c811669071e0a50d9369c2ddc1f63be4abcfc0993f5641583c732408c573987a",
+      "1d73d58aa2330a6dc230e3849acce23d84e0af8f42b0671e8ebe8608422e51a7"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 9,
+    "branch": "Compact",
+    "options": {
+      "ramp": "grey",
+      "deck": "tan",
+      "door": "none",
+      "gear": "full",
+      "funnel": "rounded",
+      "mast": "short",
+      "roof": "fore-only"
+    },
+    "bridge": {
+      "side": {
+        "start": 17.5516,
+        "z0": 15.555598384862249,
+        "z1": 17.86499946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.555598384862249,
+        "z1": 17.86499946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "a16d3236f502be11c08d3bb731d41e0a0d2fa24b27c7c9a5c7b19374fabb3675",
+      "e4a81f39feaaa1890a34e6678bd19e0df9639c88567bf714ed92f6f5fcca86b4",
+      "9bcd5821b2d0ffd0f4cf5347f60d2b6b455716391330e6d8ca6c33023141220f",
+      "4f5d87929aaf1d9ddc1045d61262a7a1aca1f92275a06e38c13db7f61230bfdd",
+      "f3fa354d074796ddaf2fdbd91ce6d10a5834ba313b7f630a86e02dc06b1a5a01",
+      "af0896390984c82ceeba05fab84add7f547074457d90b0c007eb90265fe9792a",
+      "0bc149350e4e7ab6487e19b555c618435998b694034cd3ec2c1d87168a3e49ae",
+      "bc72c1a65611935b212f5656d221ebd18ec67d05556553e830e7d075019c8952"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 10,
+    "branch": "Island",
+    "options": {
+      "ramp": "green",
+      "deck": "tan",
+      "door": "none",
+      "gear": "light",
+      "funnel": "original",
+      "mast": "radar",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 22.238949999999996,
+        "z0": 15.020498384862249,
+        "z1": 17.32989946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.020498384862249,
+        "z1": 17.32989946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "77d127a010195b86b0766628df8dcfebfa4bed185dfe49578657e3f4b882eb79",
+      "a5fc2609956f2f5b1595ac9408d8041e4d8864777aaa51e04728a7d49a35ec5e",
+      "a7101d6456f34492aee3c4df6c5efba453fac3682236ef14a6dd7eddb480a46d",
+      "a716b763f47a6ab6aa44ac524bfc21409084cc9878e921bd9c0e1a050f8ad582",
+      "1503dfeff6901b069b891e6a075bdbf77d83aeb2f4facafb91ed0b346484fa3a",
+      "2702d435f20901b61560e13f7c92c861941cf120888a38a1604002556c0f0c75",
+      "9cf204a608d20477d0d410a4158d42e4b5d4999405abb418a581e1a72b782482",
+      "24a7f633293034ca9be3cb96593cb3b3b7559c34935cda72d418c99c6761805e"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 11,
+    "branch": "Coastal",
+    "options": {
+      "ramp": "grey",
+      "deck": "gcv",
+      "door": "alternate",
+      "gear": "full",
+      "funnel": "original",
+      "mast": "short",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 16.3366,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "8543f2da15004a09c8a56f6f080aa604680bd2b5d40cbeca12d6001610680147",
+      "b7cbd22bc5958f9cd44be377e9e9d959855f03193ef97d9588d31e872c6ddc5f",
+      "4dec52f8fd040aadeeb0846c2f20673aecdc287314bb81970a67dbabfcd42a98",
+      "554b70d53f02b14f2ee07844c45762e4340ac587659a310f8c961449719ec9d5",
+      "7dba79ce8cc596ddcd5838657b4dfff36df521f14cbed774530e40a486a23721",
+      "7fe016217b5b96f8e8b2700859dc1c5dc47880466d5b5a928a6f06892bdda06c",
+      "c034e2f624e1db92cb2a0565f7c635c97271917bacf3746143be262612994678",
+      "5c80bfd64f81783218905af13e5de8c0fbcc8254ffadee0fa87dce94d41408ff"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 12,
+    "branch": "Jura",
+    "options": {
+      "ramp": "grey",
+      "deck": "neutral",
+      "door": "aft",
+      "gear": "full",
+      "funnel": "rounded",
+      "mast": "short",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 14.695150000000002,
+        "z0": 15.331498384862249,
+        "z1": 17.64089946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.331498384862249,
+        "z1": 17.64089946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "786c6b948219c8195b8a8fed08f1d7ce55ae83da04429787031d657c8d0700e2",
+      "dd623076767ef5c7542460ce24bada75d0718bfed5bde66286046ebf5d8c7fc8",
+      "3a051850539453287a322878857306e8fe2e88aa2991302078f791b33afb4b39",
+      "98b0154848f07fb19059c3d1d7c6137042256b7842d8fd09bb7a6c2391c446a7",
+      "570f75c481e05b86d84c6770675ae737a0b6914ef600e6b7eca054e64c7e874d",
+      "ffbfb27d86920f1f8545da57ff6b4c016504062463652f4766c1af6e4e257cfb",
+      "9b14daef91dc4616ddb265ae4a5f4ee9cbfc8e51a48d8ab62b01f93ecb5c0443",
+      "c82f336c7bf1c4fd0ef5f834acb1cee514726571d46174b087352fd8accb8a0c"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 13,
+    "branch": "Compact",
+    "options": {
+      "ramp": "grey",
+      "deck": "gcv",
+      "door": "none",
+      "gear": "full",
+      "funnel": "rounded",
+      "mast": "radar",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 19.6233,
+        "z0": 15.13699838486225,
+        "z1": 17.446399461620754,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.13699838486225,
+        "z1": 17.446399461620754,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "945c73618404ebacc666f9862f1bf53869a29d4d2f4ae960d0f83055210879f7",
+      "d125253710d1dfc03f9d06e95ace7adb75c37a9bf854a4452f8511ec126e0120",
+      "e14c6d500b2208cbdd868027b9523b6250cbcc7bf7f0ce90f4a0c78470b9ade0",
+      "55a38537a0ff23cc210aa8e7f03fe1f97bad4a3e8df2276c3bc41314e7733941",
+      "5a1f339337d200051b885ef2c621d2f3e01da4c47e1f5f7cbee4a5cf52d6f03f",
+      "72fb92b39f061712a6cd17d0c63213f6f9076cfbcc7f84c16dab642911d85b37",
+      "7a7bbf29561094fca83b1ffd92324daea44ab81d30ca4ea0d2f3606598292177",
+      "697179f105474d149d3cff4cff8c4351b85b0e9839e18758b6a244a69ccce7e4"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 14,
+    "branch": "Island",
+    "options": {
+      "ramp": "green",
+      "deck": "gcv",
+      "door": "alternate",
+      "gear": "full",
+      "funnel": "original",
+      "mast": "radar",
+      "roof": "fore-only"
+    },
+    "bridge": {
+      "side": {
+        "start": 22.87005,
+        "z0": 15.280498384862247,
+        "z1": 17.58989946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.280498384862247,
+        "z1": 17.58989946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "0bb41b9b2a01f2f5e214197039da90faa36f02c696f5af3004b9b458136a4936",
+      "ea42e10795bbbfc64662136d553c5257c42bf1e10f5fe1266caa46f4f3f24582",
+      "3d549dc52395b2bf08177599a022462db2aff0a59ca5212a2525e2b3d1f0245b",
+      "a020c8bdf9f45c8a6675221049dc50325eeda7e2bd2ce9d9e656f1382d3a0b80",
+      "79666b4161899e7b761b1c35e8c5cb847409976ab7b5614547166c014c11b434",
+      "c41234560690a8f4f34f07423d275a30d0ca9fac108ba783304666817b8c468a",
+      "570b51dc1d28e4510c945bf83161aadbe839a66c033fc8a903a862e26108d1fc",
+      "fea36e283fbaa0cfd487288c7b5bc0cf3656e2dd6c6baeea4c26b4c4a4847f7a"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 15,
+    "branch": "Coastal",
+    "options": {
+      "ramp": "green",
+      "deck": "gcv",
+      "door": "fore",
+      "gear": "full",
+      "funnel": "original",
+      "mast": "radar",
+      "roof": "selected"
+    },
+    "bridge": {
+      "side": {
+        "start": 17.882199999999997,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "8ad3f09932ca32d37c309272c4bc8d31b6f0d4fcc30d461b62f5d31ebb9b8b28",
+      "d61e3d9e58de47f8068b55bf5aab1b2201ac16e757cb07afb6bce957cfba63b9",
+      "388fb0cb047df1590252b4a574f942d47196610dc8796c87344627c9e0c88677",
+      "d5fa9ab9a291b0da2374dedc8c717b9aec88acca15cb897c6140253b034f7e88",
+      "39419c947a22b9dd5a5aabfb3d94ea7656fdc377e529fc8857e92e216d4204f8",
+      "a4962c89842121a2b366f585be864814dc5dc1cfe41a57e5be8c220c5319458d",
+      "a093e002758c9e05f864b51732b0e7938dbcbbdc4e41ba942c30c1286c870761",
+      "cdba2725ce5718993185ec373111fcf91cfefedd932a4e66fc0fc978c400e7e9"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 16,
+    "branch": "Island",
+    "options": {
+      "ramp": "grey",
+      "deck": "gcv",
+      "door": "aft",
+      "gear": "light",
+      "funnel": "original",
+      "mast": "short",
+      "roof": "selected"
+    },
+    "bridge": {
+      "side": {
+        "start": 21.744349999999997,
+        "z0": 15.250498384862246,
+        "z1": 17.55989946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.250498384862246,
+        "z1": 17.55989946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "1dbe3917329e0e46fec95662946c9823fae3c02e1e60e34fd1751f4b9df91313",
+      "3d22fd1e38cc21362b4294b59216da4f57dd1f79b0afb23c31c32f8e69b04982",
+      "25adf2a8ff5565e8686c9a82bfae7d4b786eab97198c93719eac1ac35143e79a",
+      "4fb852853609ac70a2ae034d81bb945426048bb3e49eeaf5926df7e79902869c",
+      "578d3634fba4e1a637fd7a6d8571b8eed998ac354207e7c8bf51126dbe1de668",
+      "f01ba956479c834343f1a6ce51f68b767e6f326ed11b7fea9a85a661ea21d2a6",
+      "866be87dc3f8fc9b7ab6d865f5cfb829d67aff20bf332b794453f695dd9b8f83",
+      "89d4126f1982fcad18c76d0216a13c9fa8ca4b9b39cc1ca5b02077ece6ca6b68"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 17,
+    "branch": "Coastal",
+    "options": {
+      "ramp": "green",
+      "deck": "neutral",
+      "door": "none",
+      "gear": "light",
+      "funnel": "raked",
+      "mast": "radar",
+      "roof": "fore-only"
+    },
+    "bridge": {
+      "side": {
+        "start": 17.5018,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "982d331b6b3bdc79457540b152ea2af61cba10d9fdb0bb7b20f51d0024eb2f72",
+      "e3a81db1bd4cd6d5eb155c593eb5cfd11b4a7f03523212a3bc5961b9385cf0b3",
+      "b970c25029171d81f7831899e2b55db1065b437f8f37264d0f684f6297de3a8d",
+      "704fc3978bd4ac4ce7c1860f5718279aee715ea5a0dd2b523d1a99dcf0e1cccb",
+      "a04eb1b6aec1b1139858c0db9d55c1af373765ade7d819bccda6d1fed280acf4",
+      "846b7a9a2bbcc1599dccfe4a6b1edfaa42871ec11161b59939ca003cb6f572dd",
+      "3e6826495f224a12f18d44e6597530eccec891002928e89e9875dd7f7aeced01",
+      "fb372781d4967ac109b46e75f61b3fae8129ee9e5208adc4f4f9e449f5bd867d"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 18,
+    "branch": "Jura",
+    "options": {
+      "ramp": "grey",
+      "deck": "gcv",
+      "door": "alternate",
+      "gear": "full",
+      "funnel": "original",
+      "mast": "radar",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 16.6771,
+        "z0": 14.938298384862248,
+        "z1": 17.24769946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 14.938298384862248,
+        "z1": 17.24769946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "281e652b38c34414bee18302c441bd3af84c1dca38482d63563cfb3a5f689da9",
+      "69fb7da911e64fca2519d4f1233c47c95d8d1d82a11479722b245b836f200fb9",
+      "3afcf387a83c711fd239f2d75c771622bbc960e3d485a5971d8c9a0b6b7b6529",
+      "fee7d0d67e7c2fec8722d8140d13651d2cf4c47e345bdcf0b40d1f669ffad000",
+      "b030b8298c9627ecf94c9a2a90c826c2275cfcf63f84165f4dce1cf31cf83cfe",
+      "46a483be03ec3d032b8583a30363bd0d226791db399aaec84076bfe643d9649e",
+      "1fb911c3c13aef1b6a968131525b5ee278ad9a68fe41c5e5028adcdc88ef29b8",
+      "6bf819bb077dfa007331b634cba0104a30d5206a6b9021367b65f1d0529bdf01"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 19,
+    "branch": "Compact",
+    "options": {
+      "ramp": "green",
+      "deck": "gcv",
+      "door": "alternate",
+      "gear": "cowl",
+      "funnel": "rounded",
+      "mast": "short",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 17.3264,
+        "z0": 15.32919838486225,
+        "z1": 17.638599461620753,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.32919838486225,
+        "z1": 17.638599461620753,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "d3be7deb69c353bb05aeef0697cb2f5b10750f975a7535f47e17890ee66a0926",
+      "0520f058e6350b5d0dc1a830af70a595f63dff1ebec06cbc4c7081edcd0fcf13",
+      "97349d2078f49a7ff1eb41e6618c06dd9da39c3078ff0f38b70ba6fb6ff93ec9",
+      "d52e9be01fdd9afcf1d2708f1859ed350a36a6ef426d8fa5148f19ccd8bb5be0",
+      "9bf75ad7712909c54939d91799b725995cbc8c0cc22f088b08ebe97e9e904896",
+      "d57836c7960763b0536471b4194b1efdf827e97066ae7abb46825f4ccc6b6427",
+      "338169b8945868c3dee24f58796aeb11562836dc16f8768bf8382a7d1d52b3b8",
+      "91c8a82e4845fea90ccf35627d5688edecbf5b4dce718b3e267863d95b8184ac"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 20,
+    "branch": "Island",
+    "options": {
+      "ramp": "grey",
+      "deck": "gcv",
+      "door": "alternate",
+      "gear": "full",
+      "funnel": "rounded",
+      "mast": "radar",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 24.0395,
+        "z0": 15.432598384862251,
+        "z1": 17.741999461620754,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.432598384862251,
+        "z1": 17.741999461620754,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "bd47383196e6c443d3eb29d06c8184c2c5387d3149e33f1dad15bf9b82b6d4c3",
+      "224fdca14e8dcb40789d09b648827ebb14685de9eba3a3f1ba9704e6732796a7",
+      "bfb97f3862e30520cd4808852994d93e285fa94472217a86b52303315e126a80",
+      "bcd0262d5425548163210f84372ae73c5a8aaac1268f9dc4df06e3725ed2fca1",
+      "f5deba62526a7d4ab28034e3e4fd097f83fbbfb2d5104f03eed82d7a68d07340",
+      "96c0e7a47b9e1f8a9d79775359e087668ecb2b9f1695c0e9a78fa42f8053ea09",
+      "e5aa768d0c772326ca004b4305e0103fd42c61e868a68087e9f9077b7c98a9da",
+      "a14c302f753f6c09f9b3a25f341d1101482e958cfed82e5916c70acd910c4d2e"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 21,
+    "branch": "Coastal",
+    "options": {
+      "ramp": "green",
+      "deck": "neutral",
+      "door": "none",
+      "gear": "cowl",
+      "funnel": "raked",
+      "mast": "radar",
+      "roof": "fore-only"
+    },
+    "bridge": {
+      "side": {
+        "start": 15.747250000000001,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "654c77faa9d5be9099db63e016da7493c5630dc7addd2ec73788e6f6c2885d55",
+      "710bc05aea016897319066c4ddae520837c69fa62c73ef2c644449987237d149",
+      "3cb03f4132d3826983bd0bcbcc03a42e6f904490f50f7133d4bd1ababb2e95a0",
+      "96c445fa9838d349d954f5acbe78594d80acdb04a1ad8782dcac35823783ca32",
+      "c526844e922ac2696de526bb7852bdb5d50b63e882d3ed3d1eb1ec6759f97387",
+      "62e363fc6b60304f2378e80c0846f9a20e4a4814e7e85674305d1b9259231117",
+      "d821c616b7032702ee69dd6b49cd43d1bf556fc7ff9551e974ebd2b01b1b63d1",
+      "ecd9b15a51bda7125ff487c40d105287c9e05097259efaffac2879cbe5afa58c"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 22,
+    "branch": "Jura",
+    "options": {
+      "ramp": "green",
+      "deck": "neutral",
+      "door": "aft",
+      "gear": "full",
+      "funnel": "rounded",
+      "mast": "radar",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 14.433949999999996,
+        "z0": 15.321998384862246,
+        "z1": 17.63139946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.321998384862246,
+        "z1": 17.63139946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "245d84aa57acb621517eb397c7d40bebf2bb8316c733caeb8903d39e097bc913",
+      "3523810aa9c12ebfc72862cf38b247a482ca0802135de7a211d4ae5e5223295b",
+      "a09c1ea0a5a2df2cecd04af62989a1d5dfee00fcb17691fb0ca597658f4625bd",
+      "7eef44d038bb1bc98e85acdba48f6929049976a8c1e5218a4bcce4162ee8bc4a",
+      "8b3ee753199ae48929d690d7665d8ac3cd0bf6021cc73f1e51c483999b7e1a3b",
+      "419321a755d82f8228c3662b2f19c8c3d456a53e750947594f3081784d314f34",
+      "4616a75e78a5b12ad2d6996f85d446c7015c59498a0ae225f3bf074b4abda783",
+      "61bfc26f96c5a4a976713e2bd35b665442cfaf610692b1f17f3441857b370b41"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 23,
+    "branch": "Compact",
+    "options": {
+      "ramp": "green",
+      "deck": "neutral",
+      "door": "aft",
+      "gear": "light",
+      "funnel": "original",
+      "mast": "short",
+      "roof": "selected"
+    },
+    "bridge": {
+      "side": {
+        "start": 19.279849999999996,
+        "z0": 15.659198384862249,
+        "z1": 17.96859946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.659198384862249,
+        "z1": 17.96859946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "84e7f6d9375e61a57a31a525cb0cb9aba550f0efe7afbfe572407a6a2526294e",
+      "3240ed9a869b73bed1332fbed8a9d51fac92c4b730c04aa7d0f257d6deb18ba9",
+      "c4d87c7daf61f7d31f199931fdfa1a1ba8eac6d26ba2cc6b4f8a20a4e0411255",
+      "e063c2af6d4775e663278c9d5adfb2ffa575444b8e97ec58b9414d609efff41a",
+      "e071378943a8896880c5a822c330a2d9d505c3d8f2f0856ebe42375f1fb1fccf",
+      "38147121f659ae13649b329f10f78e1c78c8a89b8595398ba33d29b1b7f9dd4a",
+      "95486b0e91d2970657be492c6173e2d47816af9e10e8d602622680f66a742c07",
+      "b5649e0b14728d322c5153aec93024a01d77f382d5b492072d56128200b8ce58"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 24,
+    "branch": "Jura",
+    "options": {
+      "ramp": "green",
+      "deck": "gcv",
+      "door": "alternate",
+      "gear": "full",
+      "funnel": "raked",
+      "mast": "short",
+      "roof": "fore-only"
+    },
+    "bridge": {
+      "side": {
+        "start": 16.89535,
+        "z0": 14.927598384862248,
+        "z1": 17.23699946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 14.927598384862248,
+        "z1": 17.23699946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "7f85c1664d84d22b58f7e9868e5d73223fe477eeb46d4b7ad2ad7330794f7feb",
+      "9af5ca313342b62a5abc333251026cef01af908fa0965c05d81921864709cee3",
+      "bf6a800f1d1b4b16538c2651de1031e1101bb0a9a473f53d1d7fcdbda863dfd9",
+      "ae026e3d84568fe1d4dc558a95f4730bf5227d8f3d40bdd22494312779bafdb1",
+      "892b789e9f16cf2eb39c9394a6cb2bd408f01d792fdcd721a5c6e11e02768011",
+      "f38f98702c43c458468181c417b77ffd08326f8aa25dea38a21c8834c4256703",
+      "4bf1b3c1a6248e868ab6e6315257f475d55fea718a333b4a32b69c25e27b9cf6",
+      "2e0ae1f9554a7f4d5dc3dd9ebe73b56fd75bea889c69c4592e64f2f1b4711d9d"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 25,
+    "branch": "Compact",
+    "options": {
+      "ramp": "grey",
+      "deck": "gcv",
+      "door": "alternate",
+      "gear": "light",
+      "funnel": "original",
+      "mast": "radar",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 19.161299999999997,
+        "z0": 15.11579838486225,
+        "z1": 17.425199461620753,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.11579838486225,
+        "z1": 17.425199461620753,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "fef88a98467505528fdf732e3253a7cc9c3c99132b48c0b1e88bd81e91142084",
+      "3062e038e9154cbc8a05b674e3f480d855fc10324056c42741f756a388303b14",
+      "10b20da2c35910bbe9613a5a3da792d7cf3f9e5d0de640a883bcfd87eed979c0",
+      "02a0adcfeedc6c236e5fcfa851b368e7ed60547d8fbb55c745a37350e4112721",
+      "2522bcb27ef6c94c3b99684ef7196796a708f1aa9fcf3d03b60c8919de618513",
+      "774f90cab8e10156ea333c15ef18f1557bfb53f496311260d505540def17769e",
+      "67e6f55040c1c46b51773e8c366280f01ec41839d51d0615003f26280866fc78",
+      "ca2a25b1b21b3d622ad457fa50d5eb423e724f09e6be01b5cf78e673329bcdff"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 26,
+    "branch": "Island",
+    "options": {
+      "ramp": "green",
+      "deck": "gcv",
+      "door": "fore",
+      "gear": "full",
+      "funnel": "raked",
+      "mast": "short",
+      "roof": "selected"
+    },
+    "bridge": {
+      "side": {
+        "start": 21.863,
+        "z0": 14.81679838486225,
+        "z1": 17.126199461620754,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 14.81679838486225,
+        "z1": 17.126199461620754,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "b5cfa537701396f0b299ae6cfdaaa6f581c30b91325be3ddd5c00d023269b3ae",
+      "f9d50ca90498d7279e203d4e0c71e360a7978dcd6e02ff414b8a0d5a83fad587",
+      "72fe8736aac654a2273de513a35bb3f428a024d5a5606c821f37e4902f0ff488",
+      "693be757059c5d4850c5338f5cc2e44f574fb1933a678ca67d9a97eb3f46fa11",
+      "c6726407354096612af90e1c2c20c5035fc496f1d01afb7bbf466cca21fa4e20",
+      "9683f79029fee1f5e8ee3ea01e4e277698650271d15472f25b5dbb846589287c",
+      "3bda726e2addd062dca82f1625c6db059cd3aad1501a7c5a98db5649d43fc5be",
+      "73d99938ee58f57a49ba2ce435bd9cf296f463b54d11bd4eddae4269dfd377a3"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 27,
+    "branch": "Coastal",
+    "options": {
+      "ramp": "green",
+      "deck": "neutral",
+      "door": "alternate",
+      "gear": "full",
+      "funnel": "raked",
+      "mast": "short",
+      "roof": "extended"
+    },
+    "bridge": {
+      "side": {
+        "start": 15.57085,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "221adbace7e2c72adceb76993ceb58f97dc61d110b661b57f222adecb1557e7c",
+      "e7058a2c888219132c3211c6dfcf2106e67ef7522d5c0da9c781dfb0c9b8c7d9",
+      "761c2167a6fe9d98b4038609639dbf0175c4729e20eb59425766ada117f4f3cc",
+      "01a6066c35bde5c6a0926ef1f0b673ba9d56e43cb4c535ba9b03774e370da3a9",
+      "41df93fdcf48217abd7790bfec42526a1c19fc444d35a1ab1b0cd82fd1b66f6e",
+      "bce62261c304ea0d1ef3fecdac425777bde7cbf3d5bb262638e5ff38430b3545",
+      "888a75fa2be030d38b6da12753839fc541df9e4c315058a7fdebffe1ed070c07",
+      "7c6c8e1c87a8133530351908b55abbb36c82d5554094da5b20502d0c286de0b6"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 28,
+    "branch": "Jura",
+    "options": {
+      "ramp": "green",
+      "deck": "tan",
+      "door": "none",
+      "gear": "cowl",
+      "funnel": "original",
+      "mast": "radar",
+      "roof": "fore-only"
+    },
+    "bridge": {
+      "side": {
+        "start": 16.58685,
+        "z0": 14.936598384862249,
+        "z1": 17.24599946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 14.936598384862249,
+        "z1": 17.24599946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "315b3009fd5978355a1fbe0434bd5214087cdbe91a098605629e0cfe06d84f35",
+      "60fa20becf4e39ef664a0266d86c8670de733b90f155869627aa21f1d97c575c",
+      "68c4c701938cfa1dddc2e2f580f2893729ca82fd9c3e8b2266481e15029cd5d1",
+      "466723a8536d54e2171cdd96bc6315ea1a8a9f85ce7491a831a2085ae46bd9b2",
+      "46338bc4caa58455952e5bec5ef3a8268c320a833946feb3da3166bb3f4e360a",
+      "4245c22411d6ca01a3ebd0c3164e1d863793bdd156887f99d217d04d30c2d776",
+      "8e220e90e8664dff449396a01562a24132ae0f3f70a8beabd67db109f614e486",
+      "80d616dfd4eb028f97f2b71a359af6e1663cefccbb0e1e0146ad8af20ec61af2"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 29,
+    "branch": "Compact",
+    "options": {
+      "ramp": "green",
+      "deck": "gcv",
+      "door": "aft",
+      "gear": "cowl",
+      "funnel": "original",
+      "mast": "radar",
+      "roof": "fore-only"
+    },
+    "bridge": {
+      "side": {
+        "start": 17.96135,
+        "z0": 15.531998384862247,
+        "z1": 17.84139946162075,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 15.531998384862247,
+        "z1": 17.84139946162075,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "37c8d0af9a3a77ac1c657881a8c7f89ca22b2610072ef1bf0ce7c021f0cb3e68",
+      "1e8a672748e1d0c2cb9ec08d10a7d8b5cb02dc643b3c405137e51fc802d5ecb3",
+      "6314f203af0a6063c0a8a91a40baccf8fc191e22bd817ac6ebe72efcb26a0314",
+      "006626ad3d24282cecb9a5e9caa672dfcfa8ebb12082acbde9e1d855eafea8f3",
+      "3e9a06345b2ba2027c0840c51187a8f10deaa093cc09159c75ada0fe7d97c38e",
+      "5a18746ab438424c3bcebf31240ffc78bb6ac1586624a34477da8be731906321",
+      "859a22bc246afcf7f45a796721ea943c30fc7f635ddac8a5a468d780740568b7",
+      "d485a2da055340729b1ee41bf968d73c623632f618bd5b30307bcf0157dd5aef"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 30,
+    "branch": "Island",
+    "options": {
+      "ramp": "green",
+      "deck": "neutral",
+      "door": "alternate",
+      "gear": "cowl",
+      "funnel": "rounded",
+      "mast": "short",
+      "roof": "selected"
+    },
+    "bridge": {
+      "side": {
+        "start": 24.074150000000003,
+        "z0": 14.969198384862251,
+        "z1": 17.278599461620754,
+        "count": 1,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 14.969198384862251,
+        "z1": 17.278599461620754,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "b4239fc7a7607d84787424215ecda3f428c4f877cf2ee964b64d86ddbaa19887",
+      "4b1ae38ba37b2a9544ccb79d36a28a916693a50f55d6e2a6e00f3e898d3a3dda",
+      "16e7960bc4e1d9154bfa08bed2bb384691f527ef6b05336d447b0e58732df305",
+      "8adf049a0cd3630b6cf2a7e2bfa4ea6a2586550cc52affe7c39ba5eed115a229",
+      "8598c4354930f4e598ca82eeddabb70fcfc0c22d4829fc66d1dbd23b9c9fd08f",
+      "db6457673f3dc68589da63f6118b4fa7c6fce4fef60c7700fb6b22d6b267e4e6",
+      "9071cf1d633f1ac7f3b2ae903ef8a336920ca88ff652db425f91961f78966cdd",
+      "a89afafa0debfec96b1f694b01e43d465a8f8db678d9acc893499d4a37674148"
+    ]
+  },
+  {
+    "size": 80,
+    "ordinal": 31,
+    "branch": "Coastal",
+    "options": {
+      "ramp": "grey",
+      "deck": "neutral",
+      "door": "fore",
+      "gear": "light",
+      "funnel": "rounded",
+      "mast": "short",
+      "roof": "selected"
+    },
+    "bridge": {
+      "side": {
+        "start": 16.164749999999998,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 2,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      },
+      "front": {
+        "start": 2.7475000000000005,
+        "z0": 11.660898384862248,
+        "z1": 13.970299461620751,
+        "count": 4,
+        "width": 2,
+        "gap": 1,
+        "height": 2,
+        "defect": 0
+      }
+    },
+    "defective_repeats": [],
+    "hashes": [
+      "a83d1bb7a04002c06c7f9fb8895128cb249ce4a6b75c6934b43c04e9c267c1cc",
+      "826b6cce14b433c9fe02191d434865b0a329e59d139712b6246556d91ae11085",
+      "8413698986044c00f8e98a80c4289a45100597653aac03887790db7124e9c186",
+      "653cd59b6c924587717c61275c749ddd14d279ffddeed55dc3e64542e4b67b81",
+      "a2dabbb257f0d810bafa59d0d83ea7ee8ad923e6b1f719851f865abdcbb3a895",
+      "2e2cd9f0b3b405b4840ae5d98b4f7bbea3da30e35b987f914c5afce39d3bc19e",
+      "e155464672ff4ba9e86a937692f4783ceed498d1c61aab820fa9bcd1b1682b85",
+      "33c637e165ca3bb4ff05b1715c5c1b1930d6a2e53278c57ea83f12e8368654ba"
+    ]
+  }
+]

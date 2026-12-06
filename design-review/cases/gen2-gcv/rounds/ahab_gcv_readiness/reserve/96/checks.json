@@ -1,0 +1,38 @@
+[
+  {
+    "size": 96,
+    "seed": 0,
+    "hold_count": 2,
+    "rerolls": 8,
+    "distinct_layouts": [
+      "A",
+      "C",
+      "FA",
+      "FC"
+    ]
+  },
+  {
+    "size": 96,
+    "seed": 3,
+    "hold_count": 2,
+    "rerolls": 8,
+    "distinct_layouts": [
+      "A",
+      "C",
+      "FA",
+      "FC"
+    ]
+  },
+  {
+    "size": 96,
+    "seed": 42,
+    "hold_count": 2,
+    "rerolls": 8,
+    "distinct_layouts": [
+      "A",
+      "C",
+      "FA",
+      "FC"
+    ]
+  }
+]

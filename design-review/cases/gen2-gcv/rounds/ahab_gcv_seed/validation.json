@@ -1,0 +1,542 @@
+[
+  {
+    "size": 44,
+    "heading": "SW",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 66,
+    "mast_pixels": 13,
+    "same_base_hull": true
+  },
+  {
+    "size": 44,
+    "heading": "SW",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 66,
+    "mast_pixels": 12,
+    "same_base_hull": true
+  },
+  {
+    "size": 44,
+    "heading": "SW",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 66,
+    "mast_pixels": 12,
+    "same_base_hull": true
+  },
+  {
+    "size": 44,
+    "heading": "SW",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 66,
+    "mast_pixels": 12,
+    "same_base_hull": true
+  },
+  {
+    "size": 44,
+    "heading": "SW",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 12,
+    "same_base_hull": true
+  },
+  {
+    "size": 44,
+    "heading": "S",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 51,
+    "mast_pixels": 13,
+    "same_base_hull": true
+  },
+  {
+    "size": 44,
+    "heading": "S",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 51,
+    "mast_pixels": 13,
+    "same_base_hull": true
+  },
+  {
+    "size": 44,
+    "heading": "S",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 51,
+    "mast_pixels": 12,
+    "same_base_hull": true
+  },
+  {
+    "size": 44,
+    "heading": "S",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 45,
+    "mast_pixels": 12,
+    "same_base_hull": true
+  },
+  {
+    "size": 44,
+    "heading": "S",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 12,
+    "same_base_hull": true
+  },
+  {
+    "size": 64,
+    "heading": "SW",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 161,
+    "mast_pixels": 15,
+    "same_base_hull": true
+  },
+  {
+    "size": 64,
+    "heading": "SW",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 168,
+    "mast_pixels": 17,
+    "same_base_hull": true
+  },
+  {
+    "size": 64,
+    "heading": "SW",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 161,
+    "mast_pixels": 16,
+    "same_base_hull": true
+  },
+  {
+    "size": 64,
+    "heading": "SW",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 138,
+    "mast_pixels": 15,
+    "same_base_hull": true
+  },
+  {
+    "size": 64,
+    "heading": "SW",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 16,
+    "same_base_hull": true
+  },
+  {
+    "size": 64,
+    "heading": "S",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 101,
+    "mast_pixels": 14,
+    "same_base_hull": true
+  },
+  {
+    "size": 64,
+    "heading": "S",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 123,
+    "mast_pixels": 16,
+    "same_base_hull": true
+  },
+  {
+    "size": 64,
+    "heading": "S",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 108,
+    "mast_pixels": 16,
+    "same_base_hull": true
+  },
+  {
+    "size": 64,
+    "heading": "S",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 97,
+    "mast_pixels": 15,
+    "same_base_hull": true
+  },
+  {
+    "size": 64,
+    "heading": "S",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 16,
+    "same_base_hull": true
+  },
+  {
+    "size": 80,
+    "heading": "SW",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 224,
+    "mast_pixels": 39,
+    "same_base_hull": true
+  },
+  {
+    "size": 80,
+    "heading": "SW",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 224,
+    "mast_pixels": 35,
+    "same_base_hull": true
+  },
+  {
+    "size": 80,
+    "heading": "SW",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 196,
+    "mast_pixels": 69,
+    "same_base_hull": true
+  },
+  {
+    "size": 80,
+    "heading": "SW",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 210,
+    "mast_pixels": 67,
+    "same_base_hull": true
+  },
+  {
+    "size": 80,
+    "heading": "SW",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 69,
+    "same_base_hull": true
+  },
+  {
+    "size": 80,
+    "heading": "S",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 164,
+    "mast_pixels": 38,
+    "same_base_hull": true
+  },
+  {
+    "size": 80,
+    "heading": "S",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 164,
+    "mast_pixels": 34,
+    "same_base_hull": true
+  },
+  {
+    "size": 80,
+    "heading": "S",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 155,
+    "mast_pixels": 66,
+    "same_base_hull": true
+  },
+  {
+    "size": 80,
+    "heading": "S",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 183,
+    "mast_pixels": 66,
+    "same_base_hull": true
+  },
+  {
+    "size": 80,
+    "heading": "S",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 67,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 252,
+    "mast_pixels": 70,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 245,
+    "mast_pixels": 72,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 273,
+    "mast_pixels": 37,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 280,
+    "mast_pixels": 66,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 37,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 203,
+    "mast_pixels": 66,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 202,
+    "mast_pixels": 69,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 211,
+    "mast_pixels": 34,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 222,
+    "mast_pixels": 64,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 35,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 376,
+    "mast_pixels": 75,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 376,
+    "mast_pixels": 83,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 392,
+    "mast_pixels": 76,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 376,
+    "mast_pixels": 77,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 76,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 282,
+    "mast_pixels": 75,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 337,
+    "mast_pixels": 81,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 315,
+    "mast_pixels": 72,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 283,
+    "mast_pixels": 77,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 72,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 513,
+    "mast_pixels": 39,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 416,
+    "mast_pixels": 74,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 408,
+    "mast_pixels": 72,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 459,
+    "mast_pixels": 68,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 72,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "seed": "11",
+    "compositor_exact": true,
+    "hatch_pixels": 388,
+    "mast_pixels": 38,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "seed": "23",
+    "compositor_exact": true,
+    "hatch_pixels": 327,
+    "mast_pixels": 71,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "seed": "42",
+    "compositor_exact": true,
+    "hatch_pixels": 312,
+    "mast_pixels": 69,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "seed": "67",
+    "compositor_exact": true,
+    "hatch_pixels": 372,
+    "mast_pixels": 71,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "seed": "42-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "mast_pixels": 69,
+    "same_base_hull": true
+  }
+]

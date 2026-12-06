@@ -16,6 +16,7 @@ def runtime_files(root):
             'primitives.json', 'grammars.json', 'fishing.json', 'hovercraft.json', 'deck-cargo.json',
         )),
         *root.joinpath('src').rglob('*.py'),
+        *root.joinpath('vocabulary/gcv-g2').rglob('*.json'),
         *root.joinpath('ui').glob('*.py'),
         *root.joinpath('ui').glob('*.html'),
         *root.joinpath('equipment-previews').glob('*.png'),

@@ -31,3 +31,5 @@ For passenger and mail storey variations and ferry exports, see [the passenger g
 - [Barge and trawler massing](working-boat-grammar.md)
 - [Passenger and mail decal studies](cases/passenger-decals/README.md)
 - [Studio generation routes](generation-routes.md)
+
+- [Gen 2 GCV grammar, studies and release checks](cases/gen2-gcv/README.md)

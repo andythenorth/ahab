@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "archetype": "collier-flatiron",
+  "family": "bulker",
+  "hull_id": "coastal-g2-112-v1",
+  "nodes": [
+    {
+      "id": "bridge-island",
+      "on": "hull",
+      "role": "base",
+      "span": [
+        50.443419801409966,
+        58.53108892488207
+      ],
+      "width": 16.093904677848347,
+      "height": 2.8766766415231775,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "bridge",
+      "on": "bridge-island",
+      "role": "bridge",
+      "span": [
+        51.04226816496952,
+        57.002817065022924
+      ],
+      "width": 11.246458171088266,
+      "height": 3.808475893465654,
+      "decals": {
+        "facade": "wheelhouse",
+        "roof": "bridge-marker",
+        "lights": false
+      }
+    },
+    {
+      "id": "aft-machinery",
+      "on": "hull",
+      "role": "service",
+      "span": [
+        86.56076779061505,
+        107.78306728647004
+      ],
+      "width": 16.895997481940817,
+      "height": 3.274807286335869,
+      "fit_stern": true,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "boiler-casing",
+      "on": "aft-machinery",
+      "role": "service",
+      "span": [
+        87.31076779061505,
+        100.99193144779645
+      ],
+      "width": 10.13759848916449,
+      "height": 1.7952380952380953,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "stack",
+      "on": "boiler-casing",
+      "role": "funnel",
+      "span": [
+        91.73375621957254,
+        95.23133475067908
+      ],
+      "width": 3.4175785311065336,
+      "height": 6.869363540287399
+    }
+  ],
+  "candidate": "collier-42"
+}

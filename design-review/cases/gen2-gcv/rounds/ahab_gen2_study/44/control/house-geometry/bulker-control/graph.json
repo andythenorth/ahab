@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "archetype": "steam-coaster-aft",
+  "hull_id": "coastal-g2-44-v1",
+  "family": "bulker",
+  "nodes": [
+    {
+      "id": "main-saloon",
+      "on": "hull",
+      "role": "base",
+      "span": [
+        25,
+        35
+      ],
+      "width": 10.92,
+      "height": 4.4,
+      "fit_stern": true,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "bridge",
+      "on": "main-saloon",
+      "role": "bridge",
+      "span": [
+        25.55,
+        32.05
+      ],
+      "width": 8.450000000000001,
+      "height": 3.8,
+      "decals": {
+        "glazing": "bridge",
+        "running_light": true,
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "aft-saloon-step",
+      "on": "hull",
+      "role": "base",
+      "span": [
+        34.94,
+        41
+      ],
+      "width": 11.18,
+      "height": 2.9,
+      "fit_stern": true,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "stack",
+      "on": "aft-saloon-step",
+      "role": "funnel",
+      "span": [
+        36.45,
+        39.55
+      ],
+      "width": 3.0,
+      "height": 7.6
+    }
+  ]
+}

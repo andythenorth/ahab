@@ -4442,5 +4442,117 @@
     },
     "steam_beam_ratio": 0.9,
     "steam_geometry": "E"
+  },
+  {
+    "id": "ropax-g3-80-b3",
+    "generation": 3,
+    "length_px": 80,
+    "status": "reviewed RoPax B/B3",
+    "description": "Tunnelled stern, clipped waterline, rounded prow bulwark",
+    "deck_profile": "loading-stern",
+    "auto_eligible": true,
+    "families": [
+      "ropax"
+    ],
+    "ropax": true,
+    "sha256": {
+      "E.png": "16fbe74cdfd1ab155f3021b50ad0939c7f6fd87339883347a2fee6cc3ce0616d",
+      "decals.json": "216f6bd609fd57bb8aae005642c3fe4521b7d340d4d3181a90e76630b0410c1f",
+      "mesh.npz": "ea7fe2d8e1476008eacaefb7abb6513b81fcffb8a26e7150b9416db897224ac9",
+      "headings.json": "4e2833c741d0fc0b4b5ff61112a5ac1d279d286be9e1377999ea93125432aca1",
+      "NE.png": "e480021a346baf94b6a71c0579d661a0005419a0bd5529445385983d9ddf63ce",
+      "SE.png": "6c3e3799a9ac14af214c51fa233097a023dafc10c1ea0ac3838bd10164fc3651",
+      "SW.png": "2d30bdb9a4e1a68d04ef3b3691c173a1602054b03f973eb4f8a4666af010d256",
+      "sheer.json": "7f42b656ff9fb5b58640b3dfd95165989c378e491d3af31ff475c247e5795ec3",
+      "W.png": "e969379f642659207374be3b2a6b767e5965b0dca1762bdb6a5ae72900853db0",
+      "S.png": "cdb9419da66cf14d76d9ab0f0e3ba94d7f18fe689831c9464de9e51857a5a2ba",
+      "spec.json": "4b17cace70721519d02698cc3329f66b61a17c5c651fc947ce50f3a66ef77355",
+      "N.png": "9f37373f78819c7af9cfd753ea6d1cb231952a9a87638eeaed6313bdaa8c28d6",
+      "NW.png": "cfde6e1758ed2ca85af5b13df01804226e62904fa4b0d7d5cd2546f48436ffdd"
+    }
+  },
+  {
+    "id": "ropax-g3-96-b3",
+    "generation": 3,
+    "length_px": 96,
+    "status": "reviewed RoPax B/B3",
+    "description": "Tunnelled stern, clipped waterline, rounded prow bulwark",
+    "deck_profile": "loading-stern",
+    "auto_eligible": true,
+    "families": [
+      "ropax"
+    ],
+    "ropax": true,
+    "sha256": {
+      "E.png": "3b298264896ef150c17a7e4141ca424a15d7acd850570f42c6b7cfcdb6a409fa",
+      "decals.json": "e523df116b12a00d48d2c1a9959550325864a92d8ff8496861215ed3fa65f10e",
+      "mesh.npz": "3990c07635d4050c9a360aed13255c60082bad4f5e08f4fa03464d1fb8b8f783",
+      "headings.json": "f6370f0ec2c7336fc5000bd90798df9a5054bba93cf127122f983e1ce6a82006",
+      "NE.png": "28713161f9fd5eb7ddc538d55756cdb9d3689f1056af6f833f268bdebf13ce0d",
+      "SE.png": "c3bd166d0003bd307f8bb825e14918e1ddfeb84402a699a89e7ba0a819ef476c",
+      "SW.png": "b29006590c2c1bdbad3709dd4b7813f6980294b535e6877081a9c4f64dc825b4",
+      "sheer.json": "bdeac35785e7d03c2dc01b2a2bd68a2fea7de176f988679889f4ad72391fa86d",
+      "W.png": "fbad355916e528c086a4b52fd55249bd61b70017b3ffca2a376050703c5ba4be",
+      "S.png": "228a74764c053b3dfef9d29fdef4b7aef4c4dc37c4039caa4c6981c37192e8c9",
+      "spec.json": "fd338141d939b5d75ef54d075ad2d7069d346e83a7c26c2fefb2746ccf346d44",
+      "N.png": "6a6a11b680a410dcd1d9a5c7b7bbdee20dbb4802f9e3ec61ca081c4287d52153",
+      "NW.png": "6f1fcae334fcf07cc5d3be3c625b44bc7e89bc3f648b81e8987e0acd3b363d89"
+    }
+  },
+  {
+    "id": "ropax-g3-112-b3",
+    "generation": 3,
+    "length_px": 112,
+    "status": "reviewed RoPax B/B3",
+    "description": "Tunnelled stern, clipped waterline, rounded prow bulwark",
+    "deck_profile": "loading-stern",
+    "auto_eligible": true,
+    "families": [
+      "ropax"
+    ],
+    "ropax": true,
+    "sha256": {
+      "E.png": "bd3af8b4e4ece6a1c78d432b1eb32cf06b7d502b469c2e7cd2ebcc65f2d26e5f",
+      "decals.json": "ee70cddb16802b685027a9223ee78f075deb33e98e2eee31fc84ac40b11c901b",
+      "mesh.npz": "8fc108ce5699b5f4a419746fda968d174aabb7e0327af0bf26f93f021f0b9207",
+      "headings.json": "a018e9127c46c32c9ca7e6d106cf6fbc15509a78afbfea2f019414aaf16be3a6",
+      "NE.png": "95c2f29fe0940502a571f8e9204c427dd9f0a76b0a0c47ab1acdddaf41b18c1e",
+      "SE.png": "7458a9c705553e060365edb3af7c95d3c3d8e1d94c59cbfce8b30fd215c34196",
+      "SW.png": "43cf3c0b062e8f16a377594c2c35a7f1d08c56206bbb9b0536ef1d8a3474799e",
+      "sheer.json": "8f236e839bf40edd75b445c2b2dd056a3af77c19c8f2faf691a3d2afeef3ed4b",
+      "W.png": "af339783e513cb7895cde803ac184a8ee9fa6fa833d54b46041407a3de593027",
+      "S.png": "875fc4f968cd8f08ae99abefb424f73c8a4a2dc48eb6cd443a6b3667a2012451",
+      "spec.json": "ab35b62b4f670857cd100dcfb5a6a137ca3ec49a39bf5236e5273b5a19cd14e7",
+      "N.png": "b61fa3584d9a06ec4328db9788a962a55af9a465fd524000254edbc2e5df0bd6",
+      "NW.png": "02d177f553474778a6a2a3fea24787015beba9ac0e431fd9189980d4051d780b"
+    }
+  },
+  {
+    "id": "ropax-g3-128-b3",
+    "generation": 3,
+    "length_px": 128,
+    "status": "reviewed RoPax B/B3",
+    "description": "Tunnelled stern, clipped waterline, rounded prow bulwark",
+    "deck_profile": "loading-stern",
+    "auto_eligible": true,
+    "families": [
+      "ropax"
+    ],
+    "ropax": true,
+    "sha256": {
+      "E.png": "6ce6b7802b4204fe0cd9ca6353d65a00acd22eaf957165affd4701c30b1f0704",
+      "decals.json": "5fbb0acc6a7c9b12b225be6ebed01d4f97f28b0670e9fe33ee981aa5b2e621a4",
+      "mesh.npz": "9c1674e6f01b3208757e2fd0157d129e6534952e0ecd257f2f303c5011de84af",
+      "headings.json": "ae0a2d7b4f0c0807550f0a23122511abc4de346c2d3346019f1c2d60eea34722",
+      "NE.png": "f880ac449038d3880130db8698cf9ec94a469660c5e9ace38dfdc4c86922bca0",
+      "SE.png": "38b8fef933b44edd75dac912dfb797ff5d2e0750f4e5c61068950375988fda97",
+      "SW.png": "60f3dbb1772328580f148b51014a441178ec852b77b06ad01a544807fc4b16e3",
+      "sheer.json": "8bbce4cb624a32270d2b10719349d49bf91b6617edeb72f37613ef5cd7167184",
+      "W.png": "398da9b183cea8832d0b6bf0a6e8fcc8c9176745105b42dcb44484490613e655",
+      "S.png": "6265e8ec4aa3a59e788a2b01b94bc9368cda1e48ec7c3fbb9021ea42cf0ed4d5",
+      "spec.json": "22a58b6c2bfa2546047c1b82b3e1b85248b711fa4c77c0e8ef179a7d6409a23e",
+      "N.png": "d6483c2985b267fb4de42b1718a10053f8fd015a611f8c852f5229ea06a85513",
+      "NW.png": "af15a0ae72140653530b9288d8bc8163c03ee8f08621e713dd3663c098865476"
+    }
   }
 ]

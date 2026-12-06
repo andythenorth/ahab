@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "archetype": "motor-freight-aft",
+  "hull_id": "coastal-g3-112-v1",
+  "family": "gcv",
+  "nodes": [
+    {
+      "id": "main-saloon",
+      "on": "hull",
+      "role": "base",
+      "span": [
+        76,
+        101
+      ],
+      "width": 15.77,
+      "height": 5.0,
+      "fit_stern": true,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "upper-accommodation",
+      "on": "main-saloon",
+      "role": "accommodation",
+      "span": [
+        77.5,
+        97.5
+      ],
+      "width": 14.193,
+      "height": 4.3,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "bridge",
+      "on": "upper-accommodation",
+      "role": "bridge",
+      "span": [
+        77.9,
+        87.4
+      ],
+      "width": 13.05756,
+      "height": 4.8,
+      "decals": {
+        "facade": "wheelhouse",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "stack",
+      "on": "upper-accommodation",
+      "role": "funnel",
+      "span": [
+        90.85000000000001,
+        94.05
+      ],
+      "width": 3.1,
+      "height": 5.5
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "control",
+    "heading": "SW",
+    "foundation_pixels": 8
+  },
+  {
+    "id": "aft",
+    "heading": "SW",
+    "foundation_pixels": 8
+  },
+  {
+    "id": "fore",
+    "heading": "SW",
+    "foundation_pixels": 8
+  },
+  {
+    "id": "control",
+    "heading": "S",
+    "foundation_pixels": 17
+  },
+  {
+    "id": "aft",
+    "heading": "S",
+    "foundation_pixels": 17
+  },
+  {
+    "id": "fore",
+    "heading": "S",
+    "foundation_pixels": 17
+  }
+]

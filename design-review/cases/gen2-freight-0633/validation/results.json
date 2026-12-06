@@ -1,0 +1,38 @@
+[
+  {
+    "n": 44,
+    "geometry": 24,
+    "renders": 16,
+    "max_retries": 0
+  },
+  {
+    "n": 64,
+    "geometry": 24,
+    "renders": 16,
+    "max_retries": 0
+  },
+  {
+    "n": 80,
+    "geometry": 24,
+    "renders": 16,
+    "max_retries": 0
+  },
+  {
+    "n": 96,
+    "geometry": 24,
+    "renders": 16,
+    "max_retries": 0
+  },
+  {
+    "n": 112,
+    "geometry": 24,
+    "renders": 16,
+    "max_retries": 0
+  },
+  {
+    "n": 128,
+    "geometry": 24,
+    "renders": 16,
+    "max_retries": 0
+  }
+]

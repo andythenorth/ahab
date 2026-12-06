@@ -1,0 +1,1705 @@
+{
+  "deck_equipment": {
+    "r1-narrow-42/P-adaptive": {
+      "hatches": [
+        {
+          "name": "hold-0",
+          "box": [
+            24.41,
+            30.01832,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            8.719999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-port",
+          "box": [
+            23.56,
+            30.86832,
+            1.5300000000000002,
+            2.3800000000000003,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-starboard",
+          "box": [
+            23.56,
+            30.86832,
+            14.62,
+            15.469999999999999,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-fore",
+          "box": [
+            23.56,
+            24.41,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-aft",
+          "box": [
+            30.01832,
+            30.86832,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "hold-1",
+          "box": [
+            39.10168,
+            50.837924,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            8.719999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-port",
+          "box": [
+            38.25168,
+            51.687924,
+            1.5300000000000002,
+            2.3800000000000003,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-starboard",
+          "box": [
+            38.25168,
+            51.687924,
+            14.62,
+            15.469999999999999,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-fore",
+          "box": [
+            38.25168,
+            39.10168,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-aft",
+          "box": [
+            50.837924,
+            51.687924,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "hold-2",
+          "box": [
+            53.887924000000005,
+            68.61000000000001,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            8.719999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-port",
+          "box": [
+            53.037924000000004,
+            69.46000000000001,
+            1.5300000000000002,
+            2.3800000000000003,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-starboard",
+          "box": [
+            53.037924000000004,
+            69.46000000000001,
+            14.62,
+            15.469999999999999,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-fore",
+          "box": [
+            53.037924000000004,
+            53.887924000000005,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-aft",
+          "box": [
+            68.61000000000001,
+            69.46000000000001,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [
+        {
+          "name": "anchor-winch",
+          "box": [
+            11.440000000000001,
+            12.440000000000001,
+            7.7,
+            9.3,
+            10.615599999999999,
+            11.5156
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_lines": [],
+      "mast_lines": [
+        [
+          [
+            13.440000000000001,
+            8.5,
+            10.635599999999998
+          ],
+          [
+            13.440000000000001,
+            8.5,
+            23.955599999999997
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            94.608,
+            8.5,
+            10.507679999999999
+          ],
+          [
+            94.608,
+            8.5,
+            15.883679999999998
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "open"
+      ],
+      "coaming_ramp": [
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    "r1-medium-42/P-adaptive": {
+      "hatches": [
+        {
+          "name": "hold-0",
+          "box": [
+            24.41,
+            29.458,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            8.719999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-port",
+          "box": [
+            23.56,
+            30.308,
+            1.5300000000000002,
+            2.3800000000000003,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-starboard",
+          "box": [
+            23.56,
+            30.308,
+            14.62,
+            15.469999999999999,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-fore",
+          "box": [
+            23.56,
+            24.41,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-aft",
+          "box": [
+            29.458,
+            30.308,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "hold-1",
+          "box": [
+            39.662,
+            51.1461,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            8.719999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-port",
+          "box": [
+            38.812,
+            51.9961,
+            1.5300000000000002,
+            2.3800000000000003,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-starboard",
+          "box": [
+            38.812,
+            51.9961,
+            14.62,
+            15.469999999999999,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-fore",
+          "box": [
+            38.812,
+            39.662,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-aft",
+          "box": [
+            51.1461,
+            51.9961,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "hold-2",
+          "box": [
+            54.1961,
+            68.61000000000001,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            8.719999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-port",
+          "box": [
+            53.3461,
+            69.46000000000001,
+            1.5300000000000002,
+            2.3800000000000003,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-starboard",
+          "box": [
+            53.3461,
+            69.46000000000001,
+            14.62,
+            15.469999999999999,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-fore",
+          "box": [
+            53.3461,
+            54.1961,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-aft",
+          "box": [
+            68.61000000000001,
+            69.46000000000001,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [
+        {
+          "name": "anchor-winch",
+          "box": [
+            11.440000000000001,
+            12.440000000000001,
+            7.7,
+            9.3,
+            10.615599999999999,
+            11.5156
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_lines": [],
+      "mast_lines": [
+        [
+          [
+            13.440000000000001,
+            8.5,
+            10.635599999999998
+          ],
+          [
+            13.440000000000001,
+            8.5,
+            23.955599999999997
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            94.608,
+            8.5,
+            10.507679999999999
+          ],
+          [
+            94.608,
+            8.5,
+            15.883679999999998
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "open"
+      ],
+      "coaming_ramp": [
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    "r1-broad-42/P-adaptive": {
+      "hatches": [
+        {
+          "name": "hold-0",
+          "box": [
+            24.41,
+            28.89768,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            8.719999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-port",
+          "box": [
+            23.56,
+            29.747680000000003,
+            1.5300000000000002,
+            2.3800000000000003,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-starboard",
+          "box": [
+            23.56,
+            29.747680000000003,
+            14.62,
+            15.469999999999999,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-fore",
+          "box": [
+            23.56,
+            24.41,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-aft",
+          "box": [
+            28.89768,
+            29.747680000000003,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "hold-1",
+          "box": [
+            40.22232,
+            51.454276,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            8.719999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-port",
+          "box": [
+            39.37232,
+            52.304276,
+            1.5300000000000002,
+            2.3800000000000003,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-starboard",
+          "box": [
+            39.37232,
+            52.304276,
+            14.62,
+            15.469999999999999,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-fore",
+          "box": [
+            39.37232,
+            40.22232,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-1-aft",
+          "box": [
+            51.454276,
+            52.304276,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "hold-2",
+          "box": [
+            54.504276000000004,
+            68.61000000000001,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            8.719999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-port",
+          "box": [
+            53.654276,
+            69.46000000000001,
+            1.5300000000000002,
+            2.3800000000000003,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-starboard",
+          "box": [
+            53.654276,
+            69.46000000000001,
+            14.62,
+            15.469999999999999,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-fore",
+          "box": [
+            53.654276,
+            54.504276000000004,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-2-aft",
+          "box": [
+            68.61000000000001,
+            69.46000000000001,
+            2.3800000000000003,
+            14.62,
+            8.48,
+            10.319999999999999
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [
+        {
+          "name": "anchor-winch",
+          "box": [
+            11.440000000000001,
+            12.440000000000001,
+            7.7,
+            9.3,
+            10.615599999999999,
+            11.5156
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_lines": [],
+      "mast_lines": [
+        [
+          [
+            13.440000000000001,
+            8.5,
+            10.635599999999998
+          ],
+          [
+            13.440000000000001,
+            8.5,
+            23.955599999999997
+          ],
+          1,
+          65
+        ],
+        [
+          [
+            94.608,
+            8.5,
+            10.507679999999999
+          ],
+          [
+            94.608,
+            8.5,
+            15.883679999999998
+          ],
+          1,
+          65
+        ]
+      ],
+      "styles": [
+        "open"
+      ],
+      "coaming_ramp": [
+        42,
+        43,
+        44,
+        45
+      ]
+    }
+  },
+  "generation": 2,
+  "hull": {
+    "name": "g2-rh-96",
+    "length_px": 96,
+    "beam": 0.265625,
+    "draft": 0.0640625,
+    "deck_z": 0.134375,
+    "bow_rake_ratio": 0.018,
+    "stern_overhang_ratio": 0.0172,
+    "stations": [
+      [
+        0.0,
+        0.00368,
+        0.01002,
+        0.01942,
+        0.0318,
+        0.516,
+        0.484
+      ],
+      [
+        0.008,
+        0.0235,
+        0.0503,
+        0.1072,
+        0.1606,
+        0.516,
+        0.3938
+      ],
+      [
+        0.025,
+        0.0906,
+        0.2008,
+        0.3644,
+        0.4846,
+        0.516,
+        0.2502
+      ],
+      [
+        0.055,
+        0.2276,
+        0.4212,
+        0.6378,
+        0.7644,
+        0.516,
+        0.12
+      ],
+      [
+        0.09,
+        0.3444,
+        0.5946,
+        0.8176,
+        0.9074,
+        0.516,
+        0.04
+      ],
+      [
+        0.14,
+        0.451,
+        0.7344,
+        0.9404,
+        0.9736,
+        0.516,
+        0.0
+      ],
+      [
+        0.155,
+        0.451,
+        0.7344,
+        0.9404,
+        0.9736,
+        0.516,
+        0.0
+      ],
+      [
+        0.16,
+        0.46628000000000003,
+        0.7543200000000001,
+        0.9510000000000001,
+        1.0,
+        0.516,
+        0.0
+      ],
+      [
+        0.18,
+        0.5274,
+        0.834,
+        0.9934,
+        1.0,
+        0.516,
+        0.0
+      ],
+      [
+        0.21,
+        0.5274,
+        0.8343807692307692,
+        0.9937807692307692,
+        1.0,
+        0.516,
+        0.0
+      ],
+      [
+        0.24125,
+        0.5274,
+        0.8347774038461538,
+        0.9941774038461538,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.7,
+        0.5274,
+        0.8406,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.72875,
+        0.5202535714285714,
+        0.8485678571428572,
+        0.9958928571428571,
+        1.0,
+        0.0,
+        0.003550625000000003
+      ],
+      [
+        0.76,
+        0.5124857142857143,
+        0.8572285714285715,
+        0.9914285714285714,
+        1.0,
+        0.4848,
+        0.00741
+      ],
+      [
+        0.77,
+        0.51,
+        0.86,
+        0.99,
+        1.0,
+        0.4848,
+        0.008645
+      ],
+      [
+        0.82,
+        0.48,
+        0.84,
+        0.99,
+        1.0,
+        0.4848,
+        0.03029
+      ],
+      [
+        0.88,
+        0.43,
+        0.79,
+        0.98,
+        0.99,
+        0.4848,
+        0.08216
+      ],
+      [
+        0.93,
+        0.36,
+        0.7,
+        0.94,
+        0.97,
+        0.4848,
+        0.14495
+      ],
+      [
+        0.965,
+        0.25,
+        0.56,
+        0.83,
+        0.88,
+        0.4848,
+        0.20774
+      ],
+      [
+        0.985,
+        0.15,
+        0.38,
+        0.64,
+        0.73,
+        0.4848,
+        0.25974
+      ],
+      [
+        0.997,
+        0.055,
+        0.17,
+        0.34,
+        0.43,
+        0.4848,
+        0.28574
+      ],
+      [
+        1.0,
+        0.017999999999999995,
+        0.05499999999999999,
+        0.14,
+        0.2,
+        0.4848,
+        0.29445
+      ]
+    ],
+    "type": "Coastal steamer",
+    "era": "1900\u20131930 British coastal steam",
+    "reference": "Gen 2 rear-house working sheets; 112 px anchor; experimental; v2 fuller stern, reduced rake and keel rise",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.32,
+        0.035
+      ],
+      [
+        0.6,
+        0.18
+      ],
+      [
+        0.83,
+        0.52
+      ],
+      [
+        0.97,
+        0.86
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 2,
+    "rectangular_deck": true
+  },
+  "length": 96,
+  "geometry": {
+    "r1-narrow-42/P-adaptive": [
+      {
+        "name": "bridge-island",
+        "box": [
+          31.61832,
+          37.50168,
+          3.0599999999999996,
+          13.940000000000001,
+          8.45,
+          12.62
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          32.13605568,
+          36.72507648,
+          3.8216,
+          13.1784,
+          12.54,
+          16.236
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "facade": "wheelhouse",
+          "roof": "bridge-marker",
+          "lights": false
+        }
+      },
+      {
+        "name": "aft-machinery",
+        "box": [
+          81.95599999999999,
+          93.216,
+          1.7850000000000001,
+          15.215,
+          10.437679999999999,
+          13.305679999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            81.95599999999999,
+            1.7850000000000001
+          ],
+          [
+            83.03999999999999,
+            1.7850000000000001
+          ],
+          [
+            84.48,
+            1.7850000000000001
+          ],
+          [
+            85.68,
+            1.7850000000000001
+          ],
+          [
+            86.88,
+            1.7850000000000001
+          ],
+          [
+            88.08,
+            1.7850000000000001
+          ],
+          [
+            89.28,
+            1.7850000000000001
+          ],
+          [
+            90.12,
+            1.7850000000000001
+          ],
+          [
+            90.96000000000001,
+            1.7850000000000001
+          ],
+          [
+            91.80000000000001,
+            1.7850000000000001
+          ],
+          [
+            92.64,
+            1.7850000000000001
+          ],
+          [
+            93.12,
+            1.7850000000000001
+          ],
+          [
+            93.216,
+            1.7850000000000001
+          ],
+          [
+            93.216,
+            15.215
+          ],
+          [
+            93.12,
+            15.215
+          ],
+          [
+            92.64,
+            15.215
+          ],
+          [
+            91.80000000000001,
+            15.215
+          ],
+          [
+            90.96000000000001,
+            15.215
+          ],
+          [
+            90.12,
+            15.215
+          ],
+          [
+            89.28,
+            15.215
+          ],
+          [
+            88.08,
+            15.215
+          ],
+          [
+            86.88,
+            15.215
+          ],
+          [
+            85.68,
+            15.215
+          ],
+          [
+            84.48,
+            15.215
+          ],
+          [
+            83.03999999999999,
+            15.215
+          ],
+          [
+            81.95599999999999,
+            15.215
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          87.58599999999998,
+          8.5,
+          13.225679999999999,
+          1.5379999999999998,
+          9.44
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false,
+        "steam_funnel": true
+      }
+    ],
+    "r1-medium-42/P-adaptive": [
+      {
+        "name": "bridge-island",
+        "box": [
+          31.058,
+          38.062,
+          1.87,
+          15.129999999999999,
+          8.45,
+          11.82
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          31.674352,
+          37.137472,
+          3.3286,
+          13.6714,
+          11.74,
+          15.336
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "facade": "wheelhouse",
+          "roof": "bridge-marker",
+          "lights": false
+        }
+      },
+      {
+        "name": "aft-machinery",
+        "box": [
+          81.95599999999999,
+          93.216,
+          1.7850000000000001,
+          15.215,
+          10.437679999999999,
+          13.305679999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            81.95599999999999,
+            1.7850000000000001
+          ],
+          [
+            83.03999999999999,
+            1.7850000000000001
+          ],
+          [
+            84.48,
+            1.7850000000000001
+          ],
+          [
+            85.68,
+            1.7850000000000001
+          ],
+          [
+            86.88,
+            1.7850000000000001
+          ],
+          [
+            88.08,
+            1.7850000000000001
+          ],
+          [
+            89.28,
+            1.7850000000000001
+          ],
+          [
+            90.12,
+            1.7850000000000001
+          ],
+          [
+            90.96000000000001,
+            1.7850000000000001
+          ],
+          [
+            91.80000000000001,
+            1.7850000000000001
+          ],
+          [
+            92.64,
+            1.7850000000000001
+          ],
+          [
+            93.12,
+            1.7850000000000001
+          ],
+          [
+            93.216,
+            1.7850000000000001
+          ],
+          [
+            93.216,
+            15.215
+          ],
+          [
+            93.12,
+            15.215
+          ],
+          [
+            92.64,
+            15.215
+          ],
+          [
+            91.80000000000001,
+            15.215
+          ],
+          [
+            90.96000000000001,
+            15.215
+          ],
+          [
+            90.12,
+            15.215
+          ],
+          [
+            89.28,
+            15.215
+          ],
+          [
+            88.08,
+            15.215
+          ],
+          [
+            86.88,
+            15.215
+          ],
+          [
+            85.68,
+            15.215
+          ],
+          [
+            84.48,
+            15.215
+          ],
+          [
+            83.03999999999999,
+            15.215
+          ],
+          [
+            81.95599999999999,
+            15.215
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          87.58599999999998,
+          8.5,
+          13.225679999999999,
+          1.5379999999999998,
+          9.44
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false,
+        "steam_funnel": true
+      }
+    ],
+    "r1-broad-42/P-adaptive": [
+      {
+        "name": "bridge-island",
+        "box": [
+          30.497680000000003,
+          38.62232,
+          0.6799999999999997,
+          16.32,
+          8.45,
+          10.92
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          31.212648320000003,
+          37.54986752000001,
+          2.0876,
+          14.9124,
+          10.84,
+          13.886
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "facade": "wheelhouse",
+          "roof": "bridge-marker",
+          "lights": false
+        }
+      },
+      {
+        "name": "aft-machinery",
+        "box": [
+          81.95599999999999,
+          93.216,
+          1.7850000000000001,
+          15.215,
+          10.437679999999999,
+          13.305679999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            81.95599999999999,
+            1.7850000000000001
+          ],
+          [
+            83.03999999999999,
+            1.7850000000000001
+          ],
+          [
+            84.48,
+            1.7850000000000001
+          ],
+          [
+            85.68,
+            1.7850000000000001
+          ],
+          [
+            86.88,
+            1.7850000000000001
+          ],
+          [
+            88.08,
+            1.7850000000000001
+          ],
+          [
+            89.28,
+            1.7850000000000001
+          ],
+          [
+            90.12,
+            1.7850000000000001
+          ],
+          [
+            90.96000000000001,
+            1.7850000000000001
+          ],
+          [
+            91.80000000000001,
+            1.7850000000000001
+          ],
+          [
+            92.64,
+            1.7850000000000001
+          ],
+          [
+            93.12,
+            1.7850000000000001
+          ],
+          [
+            93.216,
+            1.7850000000000001
+          ],
+          [
+            93.216,
+            15.215
+          ],
+          [
+            93.12,
+            15.215
+          ],
+          [
+            92.64,
+            15.215
+          ],
+          [
+            91.80000000000001,
+            15.215
+          ],
+          [
+            90.96000000000001,
+            15.215
+          ],
+          [
+            90.12,
+            15.215
+          ],
+          [
+            89.28,
+            15.215
+          ],
+          [
+            88.08,
+            15.215
+          ],
+          [
+            86.88,
+            15.215
+          ],
+          [
+            85.68,
+            15.215
+          ],
+          [
+            84.48,
+            15.215
+          ],
+          [
+            83.03999999999999,
+            15.215
+          ],
+          [
+            81.95599999999999,
+            15.215
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          87.58599999999998,
+          8.5,
+          13.225679999999999,
+          1.5379999999999998,
+          9.44
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false,
+        "steam_funnel": true
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 96,
+      "cls": "r1-narrow-42",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/r1-narrow-42-96-S.png",
+      "window_pixels": 8,
+      "funnel_pixels": 27,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 191,
+      "hatch_pixels": 235,
+      "gear_pixels": 2,
+      "mast_pixels": 16,
+      "layer_dir": "layers/g2/P-adaptive/r1-narrow-42-96-S",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/r1-narrow-42-96-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/r1-narrow-42-96-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/r1-narrow-42-96-S/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/r1-narrow-42-96-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 552,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 96,
+      "cls": "r1-medium-42",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/r1-medium-42-96-S.png",
+      "window_pixels": 8,
+      "funnel_pixels": 27,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 202,
+      "hatch_pixels": 226,
+      "gear_pixels": 2,
+      "mast_pixels": 16,
+      "layer_dir": "layers/g2/P-adaptive/r1-medium-42-96-S",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/r1-medium-42-96-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/r1-medium-42-96-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/r1-medium-42-96-S/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/r1-medium-42-96-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 549,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 96,
+      "cls": "r1-broad-42",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/r1-broad-42-96-S.png",
+      "window_pixels": 10,
+      "funnel_pixels": 27,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 209,
+      "hatch_pixels": 223,
+      "gear_pixels": 2,
+      "mast_pixels": 16,
+      "layer_dir": "layers/g2/P-adaptive/r1-broad-42-96-S",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/r1-broad-42-96-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/r1-broad-42-96-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/r1-broad-42-96-S/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/r1-broad-42-96-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 544,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 96,
+      "cls": "r1-narrow-42",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/r1-narrow-42-96-SW.png",
+      "window_pixels": 6,
+      "funnel_pixels": 28,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 183,
+      "hatch_pixels": 333,
+      "gear_pixels": 2,
+      "mast_pixels": 17,
+      "layer_dir": "layers/g2/P-adaptive/r1-narrow-42-96-SW",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/r1-narrow-42-96-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/r1-narrow-42-96-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/r1-narrow-42-96-SW/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/r1-narrow-42-96-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 964,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 96,
+      "cls": "r1-medium-42",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/r1-medium-42-96-SW.png",
+      "window_pixels": 7,
+      "funnel_pixels": 28,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 195,
+      "hatch_pixels": 315,
+      "gear_pixels": 2,
+      "mast_pixels": 17,
+      "layer_dir": "layers/g2/P-adaptive/r1-medium-42-96-SW",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/r1-medium-42-96-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/r1-medium-42-96-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/r1-medium-42-96-SW/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/r1-medium-42-96-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 966,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 96,
+      "cls": "r1-broad-42",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/r1-broad-42-96-SW.png",
+      "window_pixels": 13,
+      "funnel_pixels": 28,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 210,
+      "hatch_pixels": 306,
+      "gear_pixels": 2,
+      "mast_pixels": 17,
+      "layer_dir": "layers/g2/P-adaptive/r1-broad-42-96-SW",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/r1-broad-42-96-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/r1-broad-42-96-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/r1-broad-42-96-SW/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/r1-broad-42-96-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 958,
+      "pixel_hints_included": true
+    }
+  ]
+}

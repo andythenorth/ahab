@@ -1,0 +1,146 @@
+{
+  "stations": [
+    0.0,
+    0.7,
+    1.4,
+    2.1,
+    2.8,
+    3.78,
+    4.76,
+    5.74,
+    6.72,
+    8.4,
+    10.08,
+    11.76,
+    13.44,
+    13.86,
+    14.28,
+    14.7,
+    15.12
+  ],
+  "lift": [
+    1.9208969544385226,
+    1.7789730818069311,
+    1.555922197126713,
+    1.3072988160954089,
+    1.075667118852664,
+    0.7645537726046585,
+    0.4647267580809585,
+    0.22994403833289043,
+    0.10605825839031989,
+    0.021869633066181223,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "projected_rim": [
+    1.9644143105959202,
+    2.4547811111582303,
+    2.836773750302413,
+    3.1453093448290805,
+    3.404055050942022,
+    3.712169799499807,
+    3.9814435267447,
+    4.228183091422431,
+    4.461849146047152,
+    4.846596991292159,
+    5.222153740875912,
+    5.506823277828467,
+    5.635,
+    5.6421923828125005,
+    5.6473828125,
+    5.651772460937501,
+    5.6565625
+  ],
+  "max_projected_rise_angle_deg": 35.012164926180155,
+  "max_lift_px": 1.66354556059592,
+  "altered_triangles": 225,
+  "plan_coordinates_unchanged": true,
+  "foredeck_floor_unchanged": true,
+  "n": 112,
+  "tag": "B3",
+  "description": "Rounded entry",
+  "control_sha256": "9e3f0ef7657d8eb82655119f5e71cee3b7e0b3730946bba16175617ec712d942",
+  "beam": 23.0,
+  "clearance_px": 4.69282032302755,
+  "floor_above_water": 3.8264973081037423,
+  "headings": {
+    "SW": {
+      "bbox": [
+        8,
+        63,
+        120,
+        90
+      ],
+      "hull_bbox": [
+        8,
+        70,
+        120,
+        90
+      ],
+      "changed_pixels": 14,
+      "hull_silhouette_changed": 7,
+      "control_exact": false,
+      "gear_visible_pixels": 23
+    },
+    "NE": {
+      "bbox": [
+        8,
+        63,
+        120,
+        90
+      ],
+      "hull_bbox": [
+        8,
+        70,
+        120,
+        90
+      ],
+      "changed_pixels": 13,
+      "hull_silhouette_changed": 7,
+      "control_exact": false,
+      "gear_visible_pixels": 23
+    },
+    "N": {
+      "bbox": [
+        26,
+        55,
+        97,
+        103
+      ],
+      "hull_bbox": [
+        26,
+        58,
+        97,
+        103
+      ],
+      "changed_pixels": 18,
+      "hull_silhouette_changed": 14,
+      "control_exact": false,
+      "gear_visible_pixels": 15
+    },
+    "S": {
+      "bbox": [
+        31,
+        60,
+        102,
+        99
+      ],
+      "hull_bbox": [
+        31,
+        60,
+        102,
+        99
+      ],
+      "changed_pixels": 19,
+      "hull_silhouette_changed": 1,
+      "control_exact": false,
+      "gear_visible_pixels": 20
+    }
+  },
+  "hull_sha256": "8fc108ce5699b5f4a419746fda968d174aabb7e0327af0bf26f93f021f0b9207"
+}

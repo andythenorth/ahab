@@ -1,0 +1,38 @@
+[
+  {
+    "n": 44,
+    "seed": 0,
+    "mode": "standard",
+    "style": "doors-warm",
+    "holds": 1,
+    "masts": 1,
+    "ok": true
+  },
+  {
+    "n": 44,
+    "seed": 3,
+    "mode": "standard",
+    "style": "doors-deck",
+    "holds": 1,
+    "masts": 1,
+    "ok": true
+  },
+  {
+    "n": 44,
+    "seed": 7,
+    "mode": "standard",
+    "style": "bays-deck",
+    "holds": 1,
+    "masts": 1,
+    "ok": true
+  },
+  {
+    "n": 44,
+    "seed": 19,
+    "mode": "standard",
+    "style": "doors-deck",
+    "holds": 1,
+    "masts": 1,
+    "ok": true
+  }
+]

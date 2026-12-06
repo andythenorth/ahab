@@ -1,0 +1,302 @@
+[
+  {
+    "family": "gcv",
+    "seed": 11,
+    "revised": false,
+    "dimensions": {
+      "accommodation": [
+        9.964,
+        11.112,
+        4.676
+      ],
+      "wheelhouse": [
+        4.035,
+        6.473,
+        3.56
+      ],
+      "aft-casing": [
+        3.312,
+        8.571,
+        1.82
+      ]
+    },
+    "retries": 0,
+    "trial": 11,
+    "holds": 1
+  },
+  {
+    "family": "gcv",
+    "seed": 11,
+    "revised": true,
+    "dimensions": {
+      "accommodation": [
+        9.964,
+        11.112,
+        4.676
+      ],
+      "wheelhouse": [
+        4.035,
+        6.473,
+        3.56
+      ],
+      "aft-casing": [
+        3.312,
+        8.571,
+        1.82
+      ]
+    },
+    "retries": 0,
+    "trial": 11,
+    "holds": 1
+  },
+  {
+    "family": "gcv",
+    "seed": 42,
+    "revised": false,
+    "dimensions": {
+      "accommodation": [
+        10.28,
+        10.199,
+        4.693
+      ],
+      "wheelhouse": [
+        4.027,
+        7.696,
+        3.56
+      ],
+      "aft-casing": [
+        3.341,
+        7.776,
+        2.331
+      ]
+    },
+    "retries": 0,
+    "trial": 42,
+    "holds": 1
+  },
+  {
+    "family": "gcv",
+    "seed": 42,
+    "revised": true,
+    "dimensions": {
+      "accommodation": [
+        10.28,
+        10.199,
+        4.693
+      ],
+      "wheelhouse": [
+        4.027,
+        7.696,
+        3.56
+      ],
+      "aft-casing": [
+        3.341,
+        7.776,
+        2.331
+      ]
+    },
+    "retries": 0,
+    "trial": 42,
+    "holds": 1
+  },
+  {
+    "family": "gcv",
+    "seed": 67,
+    "revised": false,
+    "dimensions": {
+      "accommodation": [
+        13.568,
+        9.81,
+        5.132
+      ],
+      "wheelhouse": [
+        3.963,
+        6.92,
+        3.56
+      ]
+    },
+    "retries": 0,
+    "trial": 67,
+    "holds": 1
+  },
+  {
+    "family": "gcv",
+    "seed": 67,
+    "revised": true,
+    "dimensions": {
+      "accommodation": [
+        13.568,
+        9.81,
+        5.132
+      ],
+      "wheelhouse": [
+        3.963,
+        6.92,
+        3.56
+      ]
+    },
+    "retries": 0,
+    "trial": 67,
+    "holds": 1
+  },
+  {
+    "family": "bulker",
+    "seed": 11,
+    "revised": false,
+    "dimensions": {
+      "bridge-island": [
+        6.479,
+        10.48,
+        3.576
+      ],
+      "wheelhouse": [
+        4.617,
+        7.96,
+        3.506
+      ],
+      "aft-machinery": [
+        9.37,
+        11.416,
+        3.239
+      ],
+      "boiler-casing": [
+        5.622,
+        6.85,
+        1.43
+      ]
+    },
+    "retries": 0,
+    "trial": "11:0",
+    "holds": 1
+  },
+  {
+    "family": "bulker",
+    "seed": 11,
+    "revised": true,
+    "dimensions": {
+      "bridge-island": [
+        6.479,
+        10.48,
+        3.576
+      ],
+      "wheelhouse": [
+        4.617,
+        7.96,
+        3.506
+      ],
+      "aft-machinery": [
+        9.37,
+        11.416,
+        3.239
+      ],
+      "boiler-casing": [
+        5.622,
+        6.85,
+        1.43
+      ]
+    },
+    "retries": 0,
+    "trial": "11:0",
+    "holds": 1
+  },
+  {
+    "family": "bulker",
+    "seed": 42,
+    "revised": false,
+    "dimensions": {
+      "bridge-island": [
+        7.051,
+        10.63,
+        3.217
+      ],
+      "wheelhouse": [
+        5.125,
+        8.267,
+        3.447
+      ],
+      "aft-machinery": [
+        8.699,
+        11.097,
+        3.134
+      ]
+    },
+    "retries": 0,
+    "trial": "42:0",
+    "holds": 1
+  },
+  {
+    "family": "bulker",
+    "seed": 42,
+    "revised": true,
+    "dimensions": {
+      "bridge-island": [
+        7.051,
+        10.63,
+        3.217
+      ],
+      "wheelhouse": [
+        5.125,
+        8.267,
+        3.447
+      ],
+      "aft-machinery": [
+        8.699,
+        11.097,
+        3.134
+      ]
+    },
+    "retries": 0,
+    "trial": "42:0",
+    "holds": 1
+  },
+  {
+    "family": "bulker",
+    "seed": 67,
+    "revised": false,
+    "dimensions": {
+      "bridge-island": [
+        6.929,
+        10.865,
+        3.728
+      ],
+      "wheelhouse": [
+        4.612,
+        8.852,
+        3.514
+      ],
+      "aft-machinery": [
+        10.391,
+        11.558,
+        3.911
+      ]
+    },
+    "retries": 0,
+    "trial": "67:0",
+    "holds": 1
+  },
+  {
+    "family": "bulker",
+    "seed": 67,
+    "revised": true,
+    "dimensions": {
+      "bridge-island": [
+        6.929,
+        10.865,
+        3.728
+      ],
+      "wheelhouse": [
+        4.612,
+        8.852,
+        3.514
+      ],
+      "aft-machinery": [
+        10.391,
+        11.558,
+        3.911
+      ]
+    },
+    "retries": 0,
+    "trial": "67:0",
+    "holds": 1
+  }
+]

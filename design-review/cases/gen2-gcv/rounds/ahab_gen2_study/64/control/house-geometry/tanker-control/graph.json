@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "archetype": "steam-coaster-aft",
+  "hull_id": "coastal-g2-64-v1",
+  "family": "tanker",
+  "nodes": [
+    {
+      "id": "main-saloon",
+      "on": "hull",
+      "role": "base",
+      "span": [
+        43.699999999999996,
+        52.44
+      ],
+      "width": 13.02,
+      "height": 3.8280000000000003,
+      "fit_stern": true,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "bridge",
+      "on": "main-saloon",
+      "role": "bridge",
+      "span": [
+        44.24999999999999,
+        50.699999999999996
+      ],
+      "width": 9.16825,
+      "height": 4.0,
+      "decals": {
+        "glazing": "bridge",
+        "running_light": true,
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "aft-saloon-step",
+      "on": "hull",
+      "role": "base",
+      "span": [
+        52.379999999999995,
+        59
+      ],
+      "width": 13.33,
+      "height": 2.9,
+      "fit_stern": true,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "stack",
+      "on": "aft-saloon-step",
+      "role": "funnel",
+      "span": [
+        54.17,
+        57.269999999999996
+      ],
+      "width": 3.0,
+      "height": 7.6
+    }
+  ]
+}

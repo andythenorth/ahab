@@ -120,7 +120,7 @@ def start_job(recipes,headings,export=False):
  threading.Thread(target=run,daemon=True).start();return jid
 
 def overlay_options(r,q,old=None):
- source=old or {};cfg=q.get('overlays',source.get('overlays',{}))
+ source=old or {};cfg=q.get('overlays',source.get('overlays',r.get('overlays',{}) if r.get('ropax') else {}))
  r['overlays']={k:bool(cfg.get(k,False)) for k in ('hatches','gear','masts')}
  if r.get('hover'):
   r['overlays']['gear']=False;r['overlays']['masts']=False

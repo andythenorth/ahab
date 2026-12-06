@@ -109,9 +109,12 @@ def mesh(parts,scale):
  return compile_faces(faces)
 def task(pair):
  s,idx,recipes,headings,out=pair;
+ if s.get("ropax_hull"):
+  from . import ropax_render
+  return ropax_render.task(pair)
  global OUT
  OUT=Path(out);n=s['length_px'];pal=load_palette();hull=SimpleNamespace(**dict(np.load(s['_mesh'],allow_pickle=False))) if '_mesh' in s else compile_faces(ship_faces(s));centre=np.array([n/(2*SCALE),s['beam']/2,0.]);cam=np.array([np.sqrt(.75)/np.sqrt(2),-np.sqrt(.75)/np.sqrt(2),.5]);right=np.array([1,1,0])/np.sqrt(2);up=np.cross(cam,right);sx,sy=np.meshgrid((np.arange(W)+.5-W/2)/SCALE,(H/2-np.arange(H)-.5)/SCALE);origins=np.array([centre[0],centre[1],.43])+sx[...,None]*right+sy[...,None]*up+cam*3
- hint_requested=any(pixel_hints.requested(r) for r in recipes)
+ hint_requested=any(pixel_hints.requested(r) or r.get("foundation_join") for r in recipes)
  hint_mesh=None
  cache_key=hull_surface_cache.frozen_key(s['_hull_dir'],'conventional',{'spec':{k:v for k,v in s.items() if not k.startswith('_')},'headings':idx}) if '_hull_dir' in s and not s.get('new_hull') else None
  def semantic_mesh():
@@ -213,10 +216,19 @@ def task(pair):
     if any(p.get('house_decals') for p in ps):
      unpainted=pixels.copy()
      landing = (orig != 0) & (hn[...,2] > .85) & ~visible
-     painted = paint_faces(pixels, np.where(visible, ids, 0), bn@rot, loc, ps, landing,
+     painter=paint_faces
+     if recipe.get("collier_g2"):
+      from .house_design.collier_g2_decals import paint_faces as painter
+     elif recipe.get("gcv_g2"):
+      from .house_design.gcv_g2_decals import paint_faces as painter
+     painted = painter(pixels, np.where(visible, ids, 0), bn@rot, loc, ps, landing,
                            grouped_family=recipe['family'] if recipe.get('decal_style')=='grouped-bays' else None, deck_colour=recipe.get('deck_colour','warm'))
      windows |= painted
      wc += int(painted.sum())
+     if recipe.get('collier_g2') and recipe.get('foundation_join') and not recipe.get('isolated_preview'):
+      from .house_design.foundation_join import join
+      source=pixel_hints.paint(hint_surface_ids,hint_normals,hint_loc,s['draft']*SCALE,s['deck_z']*SCALE,ps,grey=recipe.get('deck_colour')=='grey',blocked=visible,generation=s['generation'],heading=heading,breaks=pixel_hints.deck_breaks(s)) if pixel_hints.requested(recipe) else base_pixels
+      join(pixels,visible,ids,bd,hd,loc,bn@rot,ps,source,hint_surface_ids,hint_loc)
     assert np.array_equal(pixels[~visible],base_pixels[~visible]);assert np.all(pixels[visible]!=0)
     return pixels,visible,windows,funnel_mask,wc,fc,fw,tc,funnel_widths,unpainted
    pixels,visible,windows,funnel_mask,wc,fc,fw,tc,funnel_widths,unpainted=shade_structure(bd,bn,ids,ps)

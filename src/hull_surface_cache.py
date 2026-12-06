@@ -22,7 +22,7 @@ def renderer_revision():
     digest = hashlib.sha256(np.__version__.encode())
     for name in ('mesh.py', 'hull.py', 'sprites.py', 'render_variants.py', 'pixel_hints.py',
                  'hull_surface_cache.py', 'vessels/fishing_geometry.py',
-                 'vessels/deck_cargo_geometry.py'):
+                 'vessels/deck_cargo_geometry.py', 'house_design/ropax_surfaces.py'):
         digest.update((APP_ROOT / 'src' / name).read_bytes())
     return digest.hexdigest()
 

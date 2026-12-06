@@ -1,0 +1,5 @@
+# Gen 2 GCV — weather deck finishes
+
+Controlled native Ahab 0.6.29 render study, seed 42 at each of the six frozen hull lengths. Smaller lengths use existing frozen-hull recipes; larger lengths use the truncated aft-house branch. Doors and bays retain the previous refined face-local decal rules. Light gallery is tested only at 112 and 128. The rejected dark gallery is omitted. Warm weather-deck checkerboard uses palette indices 109/110; deck-colour checkerboard uses native decals.ROOF['deck'] indices 71/72. Only exposed lower-house roof surfaces change between finish pairs; hull deck, bridge roof, gear, holds and geometry remain fixed. Broad gallery only tested at larger lengths; some small hulls do not have room for bays and fall back to door and wall treatment. 68 complete native hinted renders in SW and S; all 68 pass reconstruction, geometry-layer equality and face-mask restriction checks. All 12 controls exactly reproduce prior sprites. No production changes. No seed sampling beyond seed 42 or full eight-heading test.
+
+Reproduce from original Ahab checkout: `PYTHONPATH=. python /path/to/study.py` then `python /path/to/validate.py`.

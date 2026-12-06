@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "archetype": "collier-dyna",
+  "family": "bulker",
+  "hull_id": "coastal-g2-128-v1",
+  "nodes": [
+    {
+      "id": "bridge-island",
+      "on": "hull",
+      "role": "base",
+      "span": [
+        43.87313037193621,
+        50.256089156271834
+      ],
+      "width": 13.215048448321287,
+      "height": 4.191487085121253,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "bridge",
+      "on": "bridge-island",
+      "role": "bridge",
+      "span": [
+        44.35992057519787,
+        49.525903851379354
+      ],
+      "width": 9.36647013063487,
+      "height": 3.739501841840897,
+      "decals": {
+        "facade": "wheelhouse",
+        "roof": "bridge-marker",
+        "lights": false
+      }
+    },
+    {
+      "id": "aft-machinery",
+      "on": "hull",
+      "role": "service",
+      "span": [
+        107.31035061581393,
+        125.51168
+      ],
+      "width": 16.93755932037154,
+      "height": 3.028482046022969,
+      "fit_stern": true,
+      "decals": {
+        "glazing": "cabin",
+        "door": "side",
+        "roof": "deck"
+      }
+    },
+    {
+      "id": "stack",
+      "on": "aft-machinery",
+      "role": "funnel",
+      "span": [
+        112.83352051991271,
+        116.3855205199127
+      ],
+      "width": 3.492,
+      "height": 11.754169544167478
+    }
+  ]
+}

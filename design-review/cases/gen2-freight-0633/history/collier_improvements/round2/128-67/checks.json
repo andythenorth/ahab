@@ -1,0 +1,62 @@
+[
+  {
+    "id": "control",
+    "heading": "SW",
+    "foundation_pixels": 39
+  },
+  {
+    "id": "balanced",
+    "heading": "SW",
+    "foundation_pixels": 39
+  },
+  {
+    "id": "pale",
+    "heading": "SW",
+    "foundation_pixels": 39
+  },
+  {
+    "id": "control",
+    "heading": "S",
+    "foundation_pixels": 51
+  },
+  {
+    "id": "balanced",
+    "heading": "S",
+    "foundation_pixels": 51
+  },
+  {
+    "id": "pale",
+    "heading": "S",
+    "foundation_pixels": 51
+  },
+  {
+    "id": "control",
+    "heading": "NE",
+    "foundation_pixels": 39
+  },
+  {
+    "id": "balanced",
+    "heading": "NE",
+    "foundation_pixels": 39
+  },
+  {
+    "id": "pale",
+    "heading": "NE",
+    "foundation_pixels": 39
+  },
+  {
+    "id": "control",
+    "heading": "N",
+    "foundation_pixels": 50
+  },
+  {
+    "id": "balanced",
+    "heading": "N",
+    "foundation_pixels": 50
+  },
+  {
+    "id": "pale",
+    "heading": "N",
+    "foundation_pixels": 50
+  }
+]

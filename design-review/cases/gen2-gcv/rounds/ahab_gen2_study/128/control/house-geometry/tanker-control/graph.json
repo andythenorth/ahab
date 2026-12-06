@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "kind": "resolved-house",
+  "hull_id": "coastal-g2-128-v1",
+  "family": "tanker",
+  "candidate": "g2-tanker-128-0000",
+  "layout": {
+    "support": [
+      [
+        "bridge-island",
+        "wheelhouse"
+      ],
+      [
+        "aft-saloon-step",
+        "funnel-stack"
+      ],
+      [
+        "bridge-island",
+        "bridge-service-room"
+      ]
+    ]
+  },
+  "nodes": [
+    {
+      "id": "aft-saloon-step",
+      "on": "hull",
+      "part": {
+        "name": "aft-saloon-step",
+        "box": [
+          107.92,
+          117.0,
+          1.4000000000000004,
+          18.6,
+          13.034,
+          16.084
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            107.92,
+            1.4000000000000004
+          ],
+          [
+            108.8,
+            1.4000000000000004
+          ],
+          [
+            110.72,
+            1.4000000000000004
+          ],
+          [
+            112.64,
+            1.4000000000000004
+          ],
+          [
+            114.24000000000001,
+            1.4000000000000004
+          ],
+          [
+            115.84,
+            1.4000000000000004
+          ],
+          [
+            117.0,
+            1.4000000000000004
+          ],
+          [
+            117.0,
+            18.6
+          ],
+          [
+            115.84,
+            18.6
+          ],
+          [
+            114.24000000000001,
+            18.6
+          ],
+          [
+            112.64,
+            18.6
+          ],
+          [
+            110.72,
+            18.6
+          ],
+          [
+            108.8,
+            18.6
+          ],
+          [
+            107.92,
+            18.6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "funnel-stack",
+      "on": "aft-saloon-step",
+      "part": {
+        "name": "funnel-stack",
+        "cylinder": [
+          112.49000000000001,
+          10.0,
+          16.004,
+          1.8,
+          8.85
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      }
+    },
+    {
+      "id": "bridge-island",
+      "on": "hull",
+      "part": {
+        "name": "bridge-island",
+        "box": [
+          47.04,
+          63.04,
+          0.019999999999999574,
+          19.98,
+          10.15,
+          14.05
+        ],
+        "poly": [
+          [
+            47.04,
+            0.019999999999999574
+          ],
+          [
+            59.739999999999995,
+            0.019999999999999574
+          ],
+          [
+            63.04,
+            0.019999999999999574
+          ],
+          [
+            63.04,
+            19.98
+          ],
+          [
+            59.739999999999995,
+            19.98
+          ],
+          [
+            47.04,
+            19.98
+          ]
+        ],
+        "ch": 0,
+        "window": false,
+        "hull_side_run": [
+          47.04,
+          63.04
+        ]
+      }
+    },
+    {
+      "id": "wheelhouse",
+      "on": "bridge-island",
+      "part": {
+        "name": "wheelhouse",
+        "box": [
+          50.589999999999996,
+          59.49,
+          5.3094,
+          14.6906,
+          13.97,
+          17.7
+        ],
+        "ch": 0.43,
+        "window": false,
+        "house_decals": {
+          "glazing": "bridge",
+          "running_light": true,
+          "roof": "deck"
+        }
+      }
+    },
+    {
+      "id": "bridge-service-room",
+      "on": "bridge-island",
+      "part": {
+        "name": "bridge-service-room",
+        "box": [
+          59.61,
+          62.69,
+          5.872272,
+          14.127728000000001,
+          13.97,
+          15.3
+        ],
+        "ch": 0.18,
+        "window": false,
+        "house_decals": {
+          "roof": "warm"
+        }
+      }
+    }
+  ]
+}

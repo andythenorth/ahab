@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.06342414021492,
+      "bounds": [
+        53,
+        55,
+        75,
+        106
+      ],
+      "width": 22,
+      "height": 51,
+      "file": "ropax-g3-96-b3/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        31,
+        62,
+        93,
+        100
+      ],
+      "width": 62,
+      "height": 38,
+      "file": "ropax-g3-96-b3/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        16,
+        71,
+        112,
+        90
+      ],
+      "width": 96,
+      "height": 19,
+      "file": "ropax-g3-96-b3/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        31,
+        64,
+        93,
+        97
+      ],
+      "width": 62,
+      "height": 33,
+      "file": "ropax-g3-96-b3/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0464473068714142,
+      "bounds": [
+        53,
+        50,
+        75,
+        110
+      ],
+      "width": 22,
+      "height": 60,
+      "file": "ropax-g3-96-b3/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        35,
+        64,
+        97,
+        97
+      ],
+      "width": 62,
+      "height": 33,
+      "file": "ropax-g3-96-b3/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        16,
+        71,
+        112,
+        90
+      ],
+      "width": 96,
+      "height": 19,
+      "file": "ropax-g3-96-b3/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        35,
+        62,
+        97,
+        100
+      ],
+      "width": 62,
+      "height": 38,
+      "file": "ropax-g3-96-b3/W.png"
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+[
+  {
+    "id": "r1-narrow-42",
+    "hull_id": "coastal-g2-64-v1",
+    "family": "bulker",
+    "generation": 2,
+    "length_px": 64,
+    "seed": 42,
+    "ordinal": 0,
+    "grammar_version": 2,
+    "preview_parts": [
+      {
+        "name": "bridge-island",
+        "box": [
+          28.0412,
+          34.0388,
+          2.79,
+          12.71,
+          6.85,
+          10.7
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          28.5689888,
+          33.2471168,
+          3.4844,
+          12.0156,
+          10.62,
+          14.059999999999999
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "facade": "wheelhouse",
+          "roof": "bridge-marker",
+          "lights": false
+        }
+      },
+      {
+        "name": "aft-machinery",
+        "box": [
+          52.0,
+          61.5,
+          1.6274999999999995,
+          13.8725,
+          8.031839999999999,
+          10.611839999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            52.0,
+            1.6274999999999995
+          ],
+          [
+            52.48,
+            1.6274999999999995
+          ],
+          [
+            53.44,
+            1.6274999999999995
+          ],
+          [
+            54.4,
+            1.6274999999999995
+          ],
+          [
+            55.36,
+            1.6274999999999995
+          ],
+          [
+            56.32,
+            1.6274999999999995
+          ],
+          [
+            57.120000000000005,
+            1.6274999999999995
+          ],
+          [
+            57.92,
+            1.6274999999999995
+          ],
+          [
+            58.72,
+            1.6274999999999995
+          ],
+          [
+            59.52,
+            1.6274999999999995
+          ],
+          [
+            60.08,
+            1.6274999999999995
+          ],
+          [
+            60.64,
+            1.6274999999999995
+          ],
+          [
+            61.2,
+            1.6274999999999995
+          ],
+          [
+            61.5,
+            1.6274999999999995
+          ],
+          [
+            61.5,
+            13.8725
+          ],
+          [
+            61.2,
+            13.8725
+          ],
+          [
+            60.64,
+            13.8725
+          ],
+          [
+            60.08,
+            13.8725
+          ],
+          [
+            59.52,
+            13.8725
+          ],
+          [
+            58.72,
+            13.8725
+          ],
+          [
+            57.92,
+            13.8725
+          ],
+          [
+            57.120000000000005,
+            13.8725
+          ],
+          [
+            56.32,
+            13.8725
+          ],
+          [
+            55.36,
+            13.8725
+          ],
+          [
+            54.4,
+            13.8725
+          ],
+          [
+            53.44,
+            13.8725
+          ],
+          [
+            52.48,
+            13.8725
+          ],
+          [
+            52.0,
+            13.8725
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          56.75,
+          7.75,
+          10.531839999999999,
+          1.4896000000000003,
+          6.0
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false,
+        "steam_funnel": true
+      }
+    ],
+    "overlays": {
+      "hatches": true,
+      "gear": true,
+      "masts": true
+    },
+    "collier_holds": [
+      [
+        16.839999999999996,
+        27.2912,
+        13.174999999999999
+      ],
+      [
+        34.7888,
+        45.14,
+        13.174999999999999
+      ]
+    ],
+    "deck_colour": "warm",
+    "pixel_hints": "semantic",
+    "house_graph": {
+      "version": 1,
+      "archetype": "collier-flatiron",
+      "family": "bulker",
+      "hull_id": "coastal-g2-64-v1",
+      "nodes": [
+        {
+          "id": "bridge-island",
+          "on": "hull",
+          "role": "base",
+          "span": [
+            28.0412,
+            34.0388
+          ],
+          "width": 9.92,
+          "height": 3.7,
+          "decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "bridge",
+          "on": "bridge-island",
+          "role": "bridge",
+          "span": [
+            28.5689888,
+            33.2471168
+          ],
+          "width": 8.5312,
+          "height": 3.3600000000000003,
+          "decals": {
+            "facade": "wheelhouse",
+            "roof": "bridge-marker",
+            "lights": false
+          }
+        },
+        {
+          "id": "aft-machinery",
+          "on": "hull",
+          "role": "service",
+          "span": [
+            52.0,
+            61.5
+          ],
+          "width": 12.245000000000001,
+          "height": 2.43,
+          "fit_stern": true,
+          "decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "stack",
+          "on": "aft-machinery",
+          "role": "funnel",
+          "span": [
+            55.230399999999996,
+            58.269600000000004
+          ],
+          "width": 2.9792000000000005,
+          "height": 6.0
+        }
+      ]
+    },
+    "study": {
+      "branch": "flatiron",
+      "mode": "narrow",
+      "bridge_fraction": 0.485,
+      "mast_height": 7.2540000000000004
+    }
+  },
+  {
+    "id": "r1-medium-42",
+    "hull_id": "coastal-g2-64-v1",
+    "family": "bulker",
+    "generation": 2,
+    "length_px": 64,
+    "seed": 42,
+    "ordinal": 0,
+    "grammar_version": 2,
+    "preview_parts": [
+      {
+        "name": "bridge-island",
+        "box": [
+          27.47,
+          34.61,
+          1.705,
+          13.795,
+          6.85,
+          9.9
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          28.098319999999998,
+          33.667519999999996,
+          3.0348999999999995,
+          12.4651,
+          9.82,
+          13.16
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "facade": "wheelhouse",
+          "roof": "bridge-marker",
+          "lights": false
+        }
+      },
+      {
+        "name": "aft-machinery",
+        "box": [
+          52.0,
+          61.5,
+          1.6274999999999995,
+          13.8725,
+          8.031839999999999,
+          10.611839999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            52.0,
+            1.6274999999999995
+          ],
+          [
+            52.48,
+            1.6274999999999995
+          ],
+          [
+            53.44,
+            1.6274999999999995
+          ],
+          [
+            54.4,
+            1.6274999999999995
+          ],
+          [
+            55.36,
+            1.6274999999999995
+          ],
+          [
+            56.32,
+            1.6274999999999995
+          ],
+          [
+            57.120000000000005,
+            1.6274999999999995
+          ],
+          [
+            57.92,
+            1.6274999999999995
+          ],
+          [
+            58.72,
+            1.6274999999999995
+          ],
+          [
+            59.52,
+            1.6274999999999995
+          ],
+          [
+            60.08,
+            1.6274999999999995
+          ],
+          [
+            60.64,
+            1.6274999999999995
+          ],
+          [
+            61.2,
+            1.6274999999999995
+          ],
+          [
+            61.5,
+            1.6274999999999995
+          ],
+          [
+            61.5,
+            13.8725
+          ],
+          [
+            61.2,
+            13.8725
+          ],
+          [
+            60.64,
+            13.8725
+          ],
+          [
+            60.08,
+            13.8725
+          ],
+          [
+            59.52,
+            13.8725
+          ],
+          [
+            58.72,
+            13.8725
+          ],
+          [
+            57.92,
+            13.8725
+          ],
+          [
+            57.120000000000005,
+            13.8725
+          ],
+          [
+            56.32,
+            13.8725
+          ],
+          [
+            55.36,
+            13.8725
+          ],
+          [
+            54.4,
+            13.8725
+          ],
+          [
+            53.44,
+            13.8725
+          ],
+          [
+            52.48,
+            13.8725
+          ],
+          [
+            52.0,
+            13.8725
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          56.75,
+          7.75,
+          10.531839999999999,
+          1.4896000000000003,
+          6.0
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false,
+        "steam_funnel": true
+      }
+    ],
+    "overlays": {
+      "hatches": true,
+      "gear": true,
+      "masts": true
+    },
+    "collier_holds": [
+      [
+        16.839999999999996,
+        26.72,
+        13.174999999999999
+      ],
+      [
+        35.36,
+        45.14,
+        13.174999999999999
+      ]
+    ],
+    "deck_colour": "warm",
+    "pixel_hints": "semantic",
+    "house_graph": {
+      "version": 1,
+      "archetype": "collier-flatiron",
+      "family": "bulker",
+      "hull_id": "coastal-g2-64-v1",
+      "nodes": [
+        {
+          "id": "bridge-island",
+          "on": "hull",
+          "role": "base",
+          "span": [
+            27.47,
+            34.61
+          ],
+          "width": 12.09,
+          "height": 2.9000000000000004,
+          "decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "bridge",
+          "on": "bridge-island",
+          "role": "bridge",
+          "span": [
+            28.098319999999998,
+            33.667519999999996
+          ],
+          "width": 9.430200000000001,
+          "height": 3.2600000000000002,
+          "decals": {
+            "facade": "wheelhouse",
+            "roof": "bridge-marker",
+            "lights": false
+          }
+        },
+        {
+          "id": "aft-machinery",
+          "on": "hull",
+          "role": "service",
+          "span": [
+            52.0,
+            61.5
+          ],
+          "width": 12.245000000000001,
+          "height": 2.43,
+          "fit_stern": true,
+          "decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "stack",
+          "on": "aft-machinery",
+          "role": "funnel",
+          "span": [
+            55.230399999999996,
+            58.269600000000004
+          ],
+          "width": 2.9792000000000005,
+          "height": 6.0
+        }
+      ]
+    },
+    "study": {
+      "branch": "flatiron",
+      "mode": "medium",
+      "bridge_fraction": 0.485,
+      "mast_height": 7.2540000000000004
+    }
+  },
+  {
+    "id": "r1-broad-42",
+    "hull_id": "coastal-g2-64-v1",
+    "family": "bulker",
+    "generation": 2,
+    "length_px": 64,
+    "seed": 42,
+    "ordinal": 0,
+    "grammar_version": 2,
+    "preview_parts": [
+      {
+        "name": "bridge-island",
+        "box": [
+          26.898799999999998,
+          35.1812,
+          0.6200000000000001,
+          14.879999999999999,
+          6.85,
+          9.0
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          27.6276512,
+          34.0879232,
+          1.9034000000000004,
+          13.596599999999999,
+          8.92,
+          11.71
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "facade": "wheelhouse",
+          "roof": "bridge-marker",
+          "lights": false
+        }
+      },
+      {
+        "name": "aft-machinery",
+        "box": [
+          52.0,
+          61.5,
+          1.6274999999999995,
+          13.8725,
+          8.031839999999999,
+          10.611839999999999
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            52.0,
+            1.6274999999999995
+          ],
+          [
+            52.48,
+            1.6274999999999995
+          ],
+          [
+            53.44,
+            1.6274999999999995
+          ],
+          [
+            54.4,
+            1.6274999999999995
+          ],
+          [
+            55.36,
+            1.6274999999999995
+          ],
+          [
+            56.32,
+            1.6274999999999995
+          ],
+          [
+            57.120000000000005,
+            1.6274999999999995
+          ],
+          [
+            57.92,
+            1.6274999999999995
+          ],
+          [
+            58.72,
+            1.6274999999999995
+          ],
+          [
+            59.52,
+            1.6274999999999995
+          ],
+          [
+            60.08,
+            1.6274999999999995
+          ],
+          [
+            60.64,
+            1.6274999999999995
+          ],
+          [
+            61.2,
+            1.6274999999999995
+          ],
+          [
+            61.5,
+            1.6274999999999995
+          ],
+          [
+            61.5,
+            13.8725
+          ],
+          [
+            61.2,
+            13.8725
+          ],
+          [
+            60.64,
+            13.8725
+          ],
+          [
+            60.08,
+            13.8725
+          ],
+          [
+            59.52,
+            13.8725
+          ],
+          [
+            58.72,
+            13.8725
+          ],
+          [
+            57.92,
+            13.8725
+          ],
+          [
+            57.120000000000005,
+            13.8725
+          ],
+          [
+            56.32,
+            13.8725
+          ],
+          [
+            55.36,
+            13.8725
+          ],
+          [
+            54.4,
+            13.8725
+          ],
+          [
+            53.44,
+            13.8725
+          ],
+          [
+            52.48,
+            13.8725
+          ],
+          [
+            52.0,
+            13.8725
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          56.75,
+          7.75,
+          10.531839999999999,
+          1.4896000000000003,
+          6.0
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false,
+        "steam_funnel": true
+      }
+    ],
+    "overlays": {
+      "hatches": true,
+      "gear": true,
+      "masts": true
+    },
+    "collier_holds": [
+      [
+        16.839999999999996,
+        26.148799999999998,
+        13.174999999999999
+      ],
+      [
+        35.9312,
+        45.14,
+        13.174999999999999
+      ]
+    ],
+    "deck_colour": "warm",
+    "pixel_hints": "semantic",
+    "house_graph": {
+      "version": 1,
+      "archetype": "collier-flatiron",
+      "family": "bulker",
+      "hull_id": "coastal-g2-64-v1",
+      "nodes": [
+        {
+          "id": "bridge-island",
+          "on": "hull",
+          "role": "base",
+          "span": [
+            26.898799999999998,
+            35.1812
+          ],
+          "width": 14.26,
+          "height": 2.0,
+          "decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "bridge",
+          "on": "bridge-island",
+          "role": "bridge",
+          "span": [
+            27.6276512,
+            34.0879232
+          ],
+          "width": 11.6932,
+          "height": 2.71,
+          "decals": {
+            "facade": "wheelhouse",
+            "roof": "bridge-marker",
+            "lights": false
+          }
+        },
+        {
+          "id": "aft-machinery",
+          "on": "hull",
+          "role": "service",
+          "span": [
+            52.0,
+            61.5
+          ],
+          "width": 12.245000000000001,
+          "height": 2.43,
+          "fit_stern": true,
+          "decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "stack",
+          "on": "aft-machinery",
+          "role": "funnel",
+          "span": [
+            55.230399999999996,
+            58.269600000000004
+          ],
+          "width": 2.9792000000000005,
+          "height": 6.0
+        }
+      ]
+    },
+    "study": {
+      "branch": "flatiron",
+      "mode": "broad",
+      "bridge_fraction": 0.485,
+      "mast_height": 7.2540000000000004
+    }
+  }
+]

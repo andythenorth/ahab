@@ -1,0 +1,290 @@
+[
+  {
+    "seed": 0,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 6.133123433577403,
+    "holds": 3
+  },
+  {
+    "seed": 0,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 5.586242300818668,
+    "holds": 3
+  },
+  {
+    "seed": 1,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 5.596671216498301,
+    "holds": 3
+  },
+  {
+    "seed": 1,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 5.86945797402683,
+    "holds": 2
+  },
+  {
+    "seed": 2,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "compact",
+    "retries": 0,
+    "bridge_depth": 6.085543917381848,
+    "holds": 3
+  },
+  {
+    "seed": 2,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "compact",
+    "retries": 0,
+    "bridge_depth": 6.034739878411969,
+    "holds": 3
+  },
+  {
+    "seed": 3,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 5.71921958688467,
+    "holds": 2
+  },
+  {
+    "seed": 3,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 6.355428419433224,
+    "holds": 3
+  },
+  {
+    "seed": 4,
+    "ordinal": 0,
+    "branch": "flatiron",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 6.304664037590591,
+    "holds": 3
+  },
+  {
+    "seed": 4,
+    "ordinal": 1,
+    "branch": "forward",
+    "plant": "compact",
+    "retries": 0,
+    "bridge_depth": 5.817468666312401,
+    "holds": 2
+  },
+  {
+    "seed": 5,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 6.337172994723396,
+    "holds": 3
+  },
+  {
+    "seed": 5,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 5.728997050181121,
+    "holds": 3
+  },
+  {
+    "seed": 6,
+    "ordinal": 0,
+    "branch": "forward",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 5.737503065722002,
+    "holds": 2
+  },
+  {
+    "seed": 6,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 6.243503163680437,
+    "holds": 3
+  },
+  {
+    "seed": 7,
+    "ordinal": 0,
+    "branch": "forward",
+    "plant": "compact",
+    "retries": 0,
+    "bridge_depth": 6.293495239835778,
+    "holds": 2
+  },
+  {
+    "seed": 7,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 6.250435429396202,
+    "holds": 3
+  },
+  {
+    "seed": 8,
+    "ordinal": 0,
+    "branch": "forward",
+    "plant": "compact",
+    "retries": 0,
+    "bridge_depth": 5.8806970911069065,
+    "holds": 2
+  },
+  {
+    "seed": 8,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 6.204383811472674,
+    "holds": 3
+  },
+  {
+    "seed": 9,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 6.279604710477734,
+    "holds": 3
+  },
+  {
+    "seed": 9,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "compact",
+    "retries": 0,
+    "bridge_depth": 5.86292682758382,
+    "holds": 3
+  },
+  {
+    "seed": 10,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 5.570421354974702,
+    "holds": 3
+  },
+  {
+    "seed": 10,
+    "ordinal": 1,
+    "branch": "flatiron",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 5.545427767330992,
+    "holds": 3
+  },
+  {
+    "seed": 11,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 6.164682194503342,
+    "holds": 3
+  },
+  {
+    "seed": 11,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 6.329454132933712,
+    "holds": 3
+  },
+  {
+    "seed": 12,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 6.013485290834424,
+    "holds": 2
+  },
+  {
+    "seed": 12,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 5.807814085040569,
+    "holds": 3
+  },
+  {
+    "seed": 13,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 5.476641747853982,
+    "holds": 3
+  },
+  {
+    "seed": 13,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 5.546763048579031,
+    "holds": 3
+  },
+  {
+    "seed": 14,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "compact",
+    "retries": 0,
+    "bridge_depth": 6.25357320815904,
+    "holds": 3
+  },
+  {
+    "seed": 14,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "long",
+    "retries": 0,
+    "bridge_depth": 6.048590202550418,
+    "holds": 3
+  },
+  {
+    "seed": 15,
+    "ordinal": 0,
+    "branch": "dyna",
+    "plant": "stepped",
+    "retries": 0,
+    "bridge_depth": 5.487636770854721,
+    "holds": 3
+  },
+  {
+    "seed": 15,
+    "ordinal": 1,
+    "branch": "dyna",
+    "plant": "compact",
+    "retries": 0,
+    "bridge_depth": 6.097505294185332,
+    "holds": 3
+  }
+]

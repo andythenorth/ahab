@@ -7,6 +7,7 @@ SIZES=(44,64,80,96,112,128)
 FAMILIES={'gcv':'Freighter (GCV)','bulker':'Mini bulker','packet':'Packet cargo','mail':'Mail','pax':'Passenger','roro':'Vehicle ferry — single-direction','bidi':'Vehicle ferry — bi-di','barge':'Inland motor barge','trawler':'Fishing vessel','tanker':'General tanker'}
 FAMILIES.update(hovercraft.FAMILIES)
 FAMILIES["deck-cargo"]="Deck cargo vessel"
+FAMILIES["ropax"]="RoPax ferry"
 HULLS=json.loads((ROOT/'vocabulary/hulls/catalog.json').read_text())
 def compatible(g,f,n):return [h for h in HULLS if h['generation']==g and h['length_px']==n and f in h['families']]
 def hull_input(h):
@@ -159,6 +160,9 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
  if g==3 and f=='hover-pax' and hull_choice=='auto':
   options=[h for h in options if '80b-vehicle' not in h['id']] or options
  rng=random.Random(f'{seed}:{g}:{f}:{n}:{index}');h=rng.choice(options)
+ if g==3 and f=="ropax":
+  from .house_design import ropax
+  return ropax.compose(h,seed,index,strength,hull_choice)
  if g==3 and f in ('pax','roro','bidi'):
   from .house_design import ferry
   return ferry.compose(h,f,seed,index,strength,hull_choice)
@@ -176,6 +180,12 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
  if g in (2,3) and f=='tanker':
   from .house_design import tanker
   return tanker.compose(h,seed,index,strength,hull_choice)
+ if g==2 and f=='gcv' and h['id']==f'coastal-g2-{n}-v1':
+  from .house_design import gcv_g2
+  return gcv_g2.compose(h,seed,index,strength,hull_choice)
+ if g==2 and f=='bulker' and h['id']==f'coastal-g2-{n}-v1':
+  from .house_design import collier_g2
+  return collier_g2.compose(h,seed,index,strength,hull_choice)
  if g in (2,3) and f in ('gcv','bulker','packet'):
   from .house_design import freight
   return freight.compose(h,f,seed,index,strength,hull_choice)

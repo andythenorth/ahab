@@ -1,0 +1,170 @@
+[
+  {
+    "family": "bulker",
+    "seed": 0,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "bulker",
+    "seed": 0,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "bulker",
+    "seed": 1,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "bulker",
+    "seed": 1,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "bulker",
+    "seed": 7,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "bulker",
+    "seed": 7,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "bulker",
+    "seed": 11,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "bulker",
+    "seed": 11,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "bulker",
+    "seed": 42,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "bulker",
+    "seed": 42,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "bulker",
+    "seed": 67,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "bulker",
+    "seed": 67,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": true
+  },
+  {
+    "family": "gcv",
+    "seed": 0,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": false
+  },
+  {
+    "family": "gcv",
+    "seed": 0,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": false
+  },
+  {
+    "family": "gcv",
+    "seed": 1,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": false
+  },
+  {
+    "family": "gcv",
+    "seed": 1,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": false
+  },
+  {
+    "family": "gcv",
+    "seed": 7,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": false
+  },
+  {
+    "family": "gcv",
+    "seed": 7,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": false
+  },
+  {
+    "family": "gcv",
+    "seed": 11,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": false
+  },
+  {
+    "family": "gcv",
+    "seed": 11,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": false
+  },
+  {
+    "family": "gcv",
+    "seed": 42,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": false
+  },
+  {
+    "family": "gcv",
+    "seed": 42,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": false
+  },
+  {
+    "family": "gcv",
+    "seed": 67,
+    "ordinal": 0,
+    "retries": 0,
+    "foundation": false
+  },
+  {
+    "family": "gcv",
+    "seed": 67,
+    "ordinal": 1,
+    "retries": 0,
+    "foundation": false
+  }
+]

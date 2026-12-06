@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "gcv-control",
+    "generation": 2,
+    "family": "gcv",
+    "length_px": 128,
+    "hull_id": "coastal-g2-128-v1",
+    "hull_selection": "explicit",
+    "seed": 42,
+    "ordinal": 0,
+    "strength": 0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "architecture": "aft steam house / standard / standard",
+    "label": "aft steam house / standard / standard",
+    "architecture_family": "gcv",
+    "house_graph": {
+      "version": 1,
+      "archetype": "steam-coaster-aft",
+      "hull_id": "coastal-g2-128-v1",
+      "family": "gcv",
+      "nodes": [
+        {
+          "id": "main-saloon",
+          "on": "hull",
+          "role": "base",
+          "span": [
+            89,
+            106
+          ],
+          "width": 16.8,
+          "height": 4.4,
+          "fit_stern": true,
+          "decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "bridge",
+          "on": "main-saloon",
+          "role": "bridge",
+          "span": [
+            89.55,
+            98.55
+          ],
+          "width": 13.0,
+          "height": 4.7,
+          "decals": {
+            "glazing": "bridge",
+            "running_light": true,
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "aft-saloon-step",
+          "on": "hull",
+          "role": "base",
+          "span": [
+            105.94,
+            117
+          ],
+          "width": 17.2,
+          "height": 2.9,
+          "fit_stern": true,
+          "decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "stack",
+          "on": "aft-saloon-step",
+          "role": "funnel",
+          "span": [
+            109.65,
+            113.35
+          ],
+          "width": 3.6,
+          "height": 8.85
+        }
+      ]
+    },
+    "preview_parts": [
+      {
+        "name": "main-saloon",
+        "box": [
+          89.0,
+          106.0,
+          1.5999999999999996,
+          18.4,
+          10.25,
+          17.584000000000003
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            89.0,
+            1.5999999999999996
+          ],
+          [
+            89.6,
+            1.5999999999999996
+          ],
+          [
+            90.77,
+            1.5999999999999996
+          ],
+          [
+            91.94,
+            1.5999999999999996
+          ],
+          [
+            93.11,
+            1.5999999999999996
+          ],
+          [
+            94.28,
+            1.5999999999999996
+          ],
+          [
+            95.03,
+            1.5999999999999996
+          ],
+          [
+            95.78,
+            1.5999999999999996
+          ],
+          [
+            96.53,
+            1.5999999999999996
+          ],
+          [
+            97.28,
+            1.5999999999999996
+          ],
+          [
+            97.6,
+            1.5999999999999996
+          ],
+          [
+            97.92,
+            1.5999999999999996
+          ],
+          [
+            98.24000000000001,
+            1.5999999999999996
+          ],
+          [
+            98.56,
+            1.5999999999999996
+          ],
+          [
+            100.16,
+            1.5999999999999996
+          ],
+          [
+            101.75999999999999,
+            1.5999999999999996
+          ],
+          [
+            103.36,
+            1.5999999999999996
+          ],
+          [
+            104.96,
+            1.5999999999999996
+          ],
+          [
+            106.0,
+            1.5999999999999996
+          ],
+          [
+            106.0,
+            18.4
+          ],
+          [
+            104.96,
+            18.4
+          ],
+          [
+            103.36,
+            18.4
+          ],
+          [
+            101.75999999999999,
+            18.4
+          ],
+          [
+            100.16,
+            18.4
+          ],
+          [
+            98.56,
+            18.4
+          ],
+          [
+            98.24000000000001,
+            18.4
+          ],
+          [
+            97.92,
+            18.4
+          ],
+          [
+            97.6,
+            18.4
+          ],
+          [
+            97.28,
+            18.4
+          ],
+          [
+            96.53,
+            18.4
+          ],
+          [
+            95.78,
+            18.4
+          ],
+          [
+            95.03,
+            18.4
+          ],
+          [
+            94.28,
+            18.4
+          ],
+          [
+            93.11,
+            18.4
+          ],
+          [
+            91.94,
+            18.4
+          ],
+          [
+            90.77,
+            18.4
+          ],
+          [
+            89.6,
+            18.4
+          ],
+          [
+            89.0,
+            18.4
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          89.55,
+          98.55,
+          3.5,
+          16.5,
+          17.504000000000005,
+          22.284000000000002
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "glazing": "bridge",
+          "running_light": true,
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "aft-saloon-step",
+        "box": [
+          105.94,
+          117.0,
+          1.4000000000000004,
+          18.6,
+          13.034,
+          16.084
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            105.94,
+            1.4000000000000004
+          ],
+          [
+            106.88,
+            1.4000000000000004
+          ],
+          [
+            108.8,
+            1.4000000000000004
+          ],
+          [
+            110.72,
+            1.4000000000000004
+          ],
+          [
+            112.64,
+            1.4000000000000004
+          ],
+          [
+            114.24000000000001,
+            1.4000000000000004
+          ],
+          [
+            115.84,
+            1.4000000000000004
+          ],
+          [
+            117.0,
+            1.4000000000000004
+          ],
+          [
+            117.0,
+            18.6
+          ],
+          [
+            115.84,
+            18.6
+          ],
+          [
+            114.24000000000001,
+            18.6
+          ],
+          [
+            112.64,
+            18.6
+          ],
+          [
+            110.72,
+            18.6
+          ],
+          [
+            108.8,
+            18.6
+          ],
+          [
+            106.88,
+            18.6
+          ],
+          [
+            105.94,
+            18.6
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          111.5,
+          10.0,
+          16.004,
+          1.8,
+          8.85
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      }
+    ],
+    "freight_house": true,
+    "primitive_ids": {
+      "envelope": "standard",
+      "plan": "aft",
+      "bridge": "standard",
+      "stack": "standard"
+    },
+    "overlays": {
+      "hatches": true,
+      "gear": true,
+      "masts": false
+    },
+    "deck_colour": "warm",
+    "pixel_hints": "semantic"
+  },
+  {
+    "id": "bulker-control",
+    "generation": 2,
+    "family": "bulker",
+    "length_px": 128,
+    "hull_id": "coastal-g2-128-v1",
+    "hull_selection": "explicit",
+    "seed": 42,
+    "ordinal": 0,
+    "strength": 0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "architecture": "aft steam house / standard / standard",
+    "label": "aft steam house / standard / standard",
+    "architecture_family": "bulker",
+    "house_graph": {
+      "version": 1,
+      "archetype": "steam-coaster-aft",
+      "hull_id": "coastal-g2-128-v1",
+      "family": "bulker",
+      "nodes": [
+        {
+          "id": "main-saloon",
+          "on": "hull",
+          "role": "base",
+          "span": [
+            89,
+            106
+          ],
+          "width": 16.8,
+          "height": 4.4,
+          "fit_stern": true,
+          "decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "bridge",
+          "on": "main-saloon",
+          "role": "bridge",
+          "span": [
+            89.55,
+            98.55
+          ],
+          "width": 13.0,
+          "height": 4.7,
+          "decals": {
+            "glazing": "bridge",
+            "running_light": true,
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "aft-saloon-step",
+          "on": "hull",
+          "role": "base",
+          "span": [
+            105.94,
+            117
+          ],
+          "width": 17.2,
+          "height": 2.9,
+          "fit_stern": true,
+          "decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          }
+        },
+        {
+          "id": "stack",
+          "on": "aft-saloon-step",
+          "role": "funnel",
+          "span": [
+            109.65,
+            113.35
+          ],
+          "width": 3.6,
+          "height": 8.85
+        }
+      ]
+    },
+    "preview_parts": [
+      {
+        "name": "main-saloon",
+        "box": [
+          89.0,
+          106.0,
+          1.5999999999999996,
+          18.4,
+          10.25,
+          17.584000000000003
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            89.0,
+            1.5999999999999996
+          ],
+          [
+            89.6,
+            1.5999999999999996
+          ],
+          [
+            90.77,
+            1.5999999999999996
+          ],
+          [
+            91.94,
+            1.5999999999999996
+          ],
+          [
+            93.11,
+            1.5999999999999996
+          ],
+          [
+            94.28,
+            1.5999999999999996
+          ],
+          [
+            95.03,
+            1.5999999999999996
+          ],
+          [
+            95.78,
+            1.5999999999999996
+          ],
+          [
+            96.53,
+            1.5999999999999996
+          ],
+          [
+            97.28,
+            1.5999999999999996
+          ],
+          [
+            97.6,
+            1.5999999999999996
+          ],
+          [
+            97.92,
+            1.5999999999999996
+          ],
+          [
+            98.24000000000001,
+            1.5999999999999996
+          ],
+          [
+            98.56,
+            1.5999999999999996
+          ],
+          [
+            100.16,
+            1.5999999999999996
+          ],
+          [
+            101.75999999999999,
+            1.5999999999999996
+          ],
+          [
+            103.36,
+            1.5999999999999996
+          ],
+          [
+            104.96,
+            1.5999999999999996
+          ],
+          [
+            106.0,
+            1.5999999999999996
+          ],
+          [
+            106.0,
+            18.4
+          ],
+          [
+            104.96,
+            18.4
+          ],
+          [
+            103.36,
+            18.4
+          ],
+          [
+            101.75999999999999,
+            18.4
+          ],
+          [
+            100.16,
+            18.4
+          ],
+          [
+            98.56,
+            18.4
+          ],
+          [
+            98.24000000000001,
+            18.4
+          ],
+          [
+            97.92,
+            18.4
+          ],
+          [
+            97.6,
+            18.4
+          ],
+          [
+            97.28,
+            18.4
+          ],
+          [
+            96.53,
+            18.4
+          ],
+          [
+            95.78,
+            18.4
+          ],
+          [
+            95.03,
+            18.4
+          ],
+          [
+            94.28,
+            18.4
+          ],
+          [
+            93.11,
+            18.4
+          ],
+          [
+            91.94,
+            18.4
+          ],
+          [
+            90.77,
+            18.4
+          ],
+          [
+            89.6,
+            18.4
+          ],
+          [
+            89.0,
+            18.4
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          89.55,
+          98.55,
+          3.5,
+          16.5,
+          17.504000000000005,
+          22.284000000000002
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "glazing": "bridge",
+          "running_light": true,
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "aft-saloon-step",
+        "box": [
+          105.94,
+          117.0,
+          1.4000000000000004,
+          18.6,
+          13.034,
+          16.084
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            105.94,
+            1.4000000000000004
+          ],
+          [
+            106.88,
+            1.4000000000000004
+          ],
+          [
+            108.8,
+            1.4000000000000004
+          ],
+          [
+            110.72,
+            1.4000000000000004
+          ],
+          [
+            112.64,
+            1.4000000000000004
+          ],
+          [
+            114.24000000000001,
+            1.4000000000000004
+          ],
+          [
+            115.84,
+            1.4000000000000004
+          ],
+          [
+            117.0,
+            1.4000000000000004
+          ],
+          [
+            117.0,
+            18.6
+          ],
+          [
+            115.84,
+            18.6
+          ],
+          [
+            114.24000000000001,
+            18.6
+          ],
+          [
+            112.64,
+            18.6
+          ],
+          [
+            110.72,
+            18.6
+          ],
+          [
+            108.8,
+            18.6
+          ],
+          [
+            106.88,
+            18.6
+          ],
+          [
+            105.94,
+            18.6
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          111.5,
+          10.0,
+          16.004,
+          1.8,
+          8.85
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      }
+    ],
+    "freight_house": true,
+    "primitive_ids": {
+      "envelope": "standard",
+      "plan": "aft",
+      "bridge": "standard",
+      "stack": "standard"
+    },
+    "overlays": {
+      "hatches": true,
+      "gear": false,
+      "masts": false
+    },
+    "deck_colour": "warm",
+    "pixel_hints": "semantic"
+  },
+  {
+    "id": "tanker-control",
+    "generation": 2,
+    "family": "tanker",
+    "length_px": 128,
+    "hull_id": "coastal-g2-128-v1",
+    "hull_selection": "explicit",
+    "seed": 42,
+    "ordinal": 0,
+    "strength": 0,
+    "variant": "generated",
+    "grammar_version": 2,
+    "architecture": "midships bridge island",
+    "label": "midships bridge island / standard tank deck",
+    "architecture_family": "tanker",
+    "house_graph": {
+      "version": 1,
+      "kind": "resolved-house",
+      "hull_id": "coastal-g2-128-v1",
+      "family": "tanker",
+      "candidate": "g2-tanker-128-0000",
+      "layout": {
+        "support": [
+          [
+            "bridge-island",
+            "wheelhouse"
+          ],
+          [
+            "aft-saloon-step",
+            "funnel-stack"
+          ],
+          [
+            "bridge-island",
+            "bridge-service-room"
+          ]
+        ]
+      },
+      "nodes": [
+        {
+          "id": "aft-saloon-step",
+          "on": "hull",
+          "part": {
+            "name": "aft-saloon-step",
+            "box": [
+              107.92,
+              117.0,
+              1.4000000000000004,
+              18.6,
+              13.034,
+              16.084
+            ],
+            "ch": 0,
+            "window": false,
+            "house_decals": {
+              "glazing": "cabin",
+              "door": "side",
+              "roof": "deck"
+            },
+            "poly": [
+              [
+                107.92,
+                1.4000000000000004
+              ],
+              [
+                108.8,
+                1.4000000000000004
+              ],
+              [
+                110.72,
+                1.4000000000000004
+              ],
+              [
+                112.64,
+                1.4000000000000004
+              ],
+              [
+                114.24000000000001,
+                1.4000000000000004
+              ],
+              [
+                115.84,
+                1.4000000000000004
+              ],
+              [
+                117.0,
+                1.4000000000000004
+              ],
+              [
+                117.0,
+                18.6
+              ],
+              [
+                115.84,
+                18.6
+              ],
+              [
+                114.24000000000001,
+                18.6
+              ],
+              [
+                112.64,
+                18.6
+              ],
+              [
+                110.72,
+                18.6
+              ],
+              [
+                108.8,
+                18.6
+              ],
+              [
+                107.92,
+                18.6
+              ]
+            ]
+          }
+        },
+        {
+          "id": "funnel-stack",
+          "on": "aft-saloon-step",
+          "part": {
+            "name": "funnel-stack",
+            "cylinder": [
+              112.49000000000001,
+              10.0,
+              16.004,
+              1.8,
+              8.85
+            ],
+            "segments": 24,
+            "fixed": false,
+            "smooth": true,
+            "window": false
+          }
+        },
+        {
+          "id": "bridge-island",
+          "on": "hull",
+          "part": {
+            "name": "bridge-island",
+            "box": [
+              47.04,
+              63.04,
+              0.019999999999999574,
+              19.98,
+              10.15,
+              14.05
+            ],
+            "poly": [
+              [
+                47.04,
+                0.019999999999999574
+              ],
+              [
+                59.739999999999995,
+                0.019999999999999574
+              ],
+              [
+                63.04,
+                0.019999999999999574
+              ],
+              [
+                63.04,
+                19.98
+              ],
+              [
+                59.739999999999995,
+                19.98
+              ],
+              [
+                47.04,
+                19.98
+              ]
+            ],
+            "ch": 0,
+            "window": false,
+            "hull_side_run": [
+              47.04,
+              63.04
+            ]
+          }
+        },
+        {
+          "id": "wheelhouse",
+          "on": "bridge-island",
+          "part": {
+            "name": "wheelhouse",
+            "box": [
+              50.589999999999996,
+              59.49,
+              5.3094,
+              14.6906,
+              13.97,
+              17.7
+            ],
+            "ch": 0.43,
+            "window": false,
+            "house_decals": {
+              "glazing": "bridge",
+              "running_light": true,
+              "roof": "deck"
+            }
+          }
+        },
+        {
+          "id": "bridge-service-room",
+          "on": "bridge-island",
+          "part": {
+            "name": "bridge-service-room",
+            "box": [
+              59.61,
+              62.69,
+              5.872272,
+              14.127728000000001,
+              13.97,
+              15.3
+            ],
+            "ch": 0.18,
+            "window": false,
+            "house_decals": {
+              "roof": "warm"
+            }
+          }
+        }
+      ]
+    },
+    "preview_parts": [
+      {
+        "name": "aft-saloon-step",
+        "box": [
+          107.92,
+          117.0,
+          1.4000000000000004,
+          18.6,
+          13.034,
+          16.084
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            107.92,
+            1.4000000000000004
+          ],
+          [
+            108.8,
+            1.4000000000000004
+          ],
+          [
+            110.72,
+            1.4000000000000004
+          ],
+          [
+            112.64,
+            1.4000000000000004
+          ],
+          [
+            114.24000000000001,
+            1.4000000000000004
+          ],
+          [
+            115.84,
+            1.4000000000000004
+          ],
+          [
+            117.0,
+            1.4000000000000004
+          ],
+          [
+            117.0,
+            18.6
+          ],
+          [
+            115.84,
+            18.6
+          ],
+          [
+            114.24000000000001,
+            18.6
+          ],
+          [
+            112.64,
+            18.6
+          ],
+          [
+            110.72,
+            18.6
+          ],
+          [
+            108.8,
+            18.6
+          ],
+          [
+            107.92,
+            18.6
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          112.49000000000001,
+          10.0,
+          16.004,
+          1.8,
+          8.85
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      },
+      {
+        "name": "bridge-island",
+        "box": [
+          47.04,
+          63.04,
+          0.019999999999999574,
+          19.98,
+          10.15,
+          14.05
+        ],
+        "poly": [
+          [
+            47.04,
+            0.019999999999999574
+          ],
+          [
+            59.739999999999995,
+            0.019999999999999574
+          ],
+          [
+            63.04,
+            0.019999999999999574
+          ],
+          [
+            63.04,
+            19.98
+          ],
+          [
+            59.739999999999995,
+            19.98
+          ],
+          [
+            47.04,
+            19.98
+          ]
+        ],
+        "ch": 0,
+        "window": false,
+        "hull_side_run": [
+          47.04,
+          63.04
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          50.589999999999996,
+          59.49,
+          5.3094,
+          14.6906,
+          13.97,
+          17.7
+        ],
+        "ch": 0.43,
+        "window": false,
+        "house_decals": {
+          "glazing": "bridge",
+          "running_light": true,
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "bridge-service-room",
+        "box": [
+          59.61,
+          62.69,
+          5.872272,
+          14.127728000000001,
+          13.97,
+          15.3
+        ],
+        "ch": 0.18,
+        "window": false,
+        "house_decals": {
+          "roof": "warm"
+        }
+      }
+    ],
+    "freight_house": true,
+    "primitive_ids": {
+      "envelope": "standard",
+      "plan": "aft",
+      "bridge": "standard",
+      "stack": "standard"
+    },
+    "tank_deck": "standard",
+    "overlays": {
+      "hatches": true,
+      "gear": true,
+      "masts": false
+    },
+    "deck_colour": "warm",
+    "pixel_hints": "semantic"
+  }
+]

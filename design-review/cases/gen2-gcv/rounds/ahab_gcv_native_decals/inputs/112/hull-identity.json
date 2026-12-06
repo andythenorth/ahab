@@ -1,0 +1,17 @@
+{
+  "hull_id": "coastal-g2-112-v1",
+  "triangles": 5436,
+  "sha256": {
+    "E.png": "64438202bd2f950d35c177ed4005e83287351aa6330b5f27b0cf6d17389f4595",
+    "N.png": "2fd6bb7897d78b776062a14700938f571dc6d1fd4cb43de74d53e14c0f0519cf",
+    "NE.png": "b76139eb004b8bdcf6de4e72589bdc108d08c7b9d9830434e495f6dbcc3dce67",
+    "NW.png": "3549ce4b94ee1f5c7b638ade09b268b4a2b1d34829cbcec01818ecba254660e5",
+    "S.png": "e17bd34a45f28cbe6fe1b6a0d7a6bd85293f5514583a71a0c7a59eab5fa38a71",
+    "SE.png": "3f02f5d7ffd7b51edbf3ffe4b642b3bfd8dc4e733f847048797cf9f71affe7da",
+    "SW.png": "a05ac91c8cdcccbd73ce30cba47891ad0cc37d31ee3ad4744fae2655fd3ae12f",
+    "W.png": "404e5a6fef60053fef266b77504d832f9e2dc5a8d060bdd4925a3572c7f68ecf",
+    "headings.json": "c95ba2695ac685760825f0eea3aebdf240f1b56a1795110d894b521e076964a3",
+    "mesh.npz": "8c2f35f0cf8996709e55f67d111e5578a97be58f00d7820ce5f2c215b3fb224b",
+    "spec.json": "99ceec7edf1e363c4ed4368dc46babbe2e9ad1b017d972c3eb6679eefb31d769"
+  }
+}

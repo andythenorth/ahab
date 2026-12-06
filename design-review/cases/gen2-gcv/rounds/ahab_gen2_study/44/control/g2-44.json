@@ -1,0 +1,1557 @@
+{
+  "deck_equipment": {
+    "gcv-control/P-adaptive": {
+      "hatches": [
+        {
+          "name": "cover-0-0",
+          "box": [
+            8.0,
+            22.7,
+            2.08,
+            10.92,
+            5.92,
+            8.799999999999999
+          ],
+          "ch": 0.35,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-seam",
+          "box": [
+            14.85,
+            15.85,
+            2.08,
+            10.92,
+            8.749999999999998,
+            9.249999999999998
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            5.4,
+            6.5,
+            7.449999999999999
+          ],
+          [
+            5.4,
+            6.5,
+            16.45
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            5.4,
+            6.5,
+            9.45
+          ],
+          [
+            18.465000000000003,
+            6.5,
+            14.469999999999999
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [],
+      "styles": [
+        "covered",
+        "derrick"
+      ]
+    },
+    "bulker-control/P-adaptive": {
+      "hatches": [
+        {
+          "name": "hold-0-0",
+          "box": [
+            9.0,
+            21.7,
+            3.08,
+            9.92,
+            5.92,
+            7.529999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-port",
+          "box": [
+            8.0,
+            22.7,
+            2.08,
+            3.08,
+            5.92,
+            8.799999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-starboard",
+          "box": [
+            8.0,
+            22.7,
+            9.92,
+            10.92,
+            5.92,
+            8.799999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-fore",
+          "box": [
+            8.0,
+            9.0,
+            3.08,
+            9.92,
+            5.92,
+            8.799999999999999
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-aft",
+          "box": [
+            21.7,
+            22.7,
+            3.08,
+            9.92,
+            5.92,
+            8.799999999999999
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [],
+      "gear_lines": [],
+      "mast_lines": [],
+      "styles": [
+        "open"
+      ]
+    },
+    "tanker-control/P-adaptive": {
+      "hatches": [
+        {
+          "name": "tank-access",
+          "box": [
+            9.245,
+            11.045,
+            5.5,
+            7.5,
+            7.0231562499999995,
+            7.80315625
+          ],
+          "ch": 0.18,
+          "window": false
+        },
+        {
+          "name": "tank-access",
+          "box": [
+            19.935,
+            21.734999999999996,
+            5.5,
+            7.5,
+            5.9799999999999995,
+            6.76
+          ],
+          "ch": 0.18,
+          "window": false
+        }
+      ],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            4.8,
+            3.405984234592445,
+            8.1
+          ],
+          [
+            26.179999999999996,
+            3.405984234592445,
+            6.75
+          ],
+          1,
+          17
+        ],
+        [
+          [
+            4.8,
+            9.594015765407555,
+            8.1
+          ],
+          [
+            26.179999999999996,
+            9.594015765407555,
+            6.75
+          ],
+          1,
+          17
+        ]
+      ],
+      "mast_lines": [],
+      "styles": []
+    }
+  },
+  "generation": 2,
+  "hull": {
+    "name": "g2-rh-44",
+    "length_px": 44,
+    "beam": 0.203125,
+    "draft": 0.046875,
+    "deck_z": 0.0953125,
+    "bow_rake_ratio": 0.018,
+    "stern_overhang_ratio": 0.019880000000000005,
+    "stations": [
+      [
+        0.0,
+        0.005,
+        0.012,
+        0.028,
+        0.045,
+        0.45,
+        0.55
+      ],
+      [
+        0.008,
+        0.04,
+        0.08,
+        0.16,
+        0.22,
+        0.45,
+        0.44
+      ],
+      [
+        0.025,
+        0.15,
+        0.28,
+        0.47,
+        0.61,
+        0.45,
+        0.27
+      ],
+      [
+        0.055,
+        0.32,
+        0.54,
+        0.75,
+        0.87,
+        0.45,
+        0.12
+      ],
+      [
+        0.09,
+        0.45,
+        0.72,
+        0.91,
+        0.98,
+        0.45,
+        0.04
+      ],
+      [
+        0.14,
+        0.55,
+        0.84,
+        0.98,
+        1.0,
+        0.45,
+        0.0
+      ],
+      [
+        0.16,
+        0.55,
+        0.84,
+        0.98,
+        1.0,
+        0.45,
+        0.0
+      ],
+      [
+        0.2,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        0.45,
+        0.0
+      ],
+      [
+        0.21,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        0.45,
+        0.0
+      ],
+      [
+        0.2781818181818182,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.6918181818181819,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        2.4424906541753446e-16,
+        0.0
+      ],
+      [
+        0.7,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        0.03599999999999974,
+        0.0
+      ],
+      [
+        0.76,
+        0.5657142857142857,
+        0.8828571428571429,
+        0.9914285714285714,
+        1.0,
+        0.3,
+        0.0064114285714285705
+      ],
+      [
+        0.77,
+        0.56,
+        0.88,
+        0.99,
+        1.0,
+        0.3,
+        0.00748
+      ],
+      [
+        0.82,
+        0.51,
+        0.8372,
+        0.9844,
+        1.0,
+        0.3,
+        0.02992
+      ],
+      [
+        0.88,
+        0.43,
+        0.776,
+        0.966,
+        0.9844,
+        0.3,
+        0.0748
+      ],
+      [
+        0.93,
+        0.3432,
+        0.6692,
+        0.9064,
+        0.9448,
+        0.3,
+        0.14212
+      ],
+      [
+        0.965,
+        0.2332,
+        0.518,
+        0.7796,
+        0.838,
+        0.3,
+        0.20944
+      ],
+      [
+        0.985,
+        0.1304,
+        0.3352,
+        0.5812,
+        0.6768,
+        0.3,
+        0.26928
+      ],
+      [
+        0.997,
+        0.0452,
+        0.1392,
+        0.2868,
+        0.3768,
+        0.3,
+        0.2992
+      ],
+      [
+        1.0,
+        0.014080000000000002,
+        0.04239999999999999,
+        0.1064,
+        0.1552,
+        0.3,
+        0.31416
+      ]
+    ],
+    "type": "Shorehead puffer",
+    "era": "1900\u20131930 British coastal steam",
+    "reference": "Gen 2 rear-house working sheets; 112 px anchor; experimental; v2 fuller stern, reduced rake and keel rise",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.32,
+        0.035
+      ],
+      [
+        0.6,
+        0.18
+      ],
+      [
+        0.83,
+        0.52
+      ],
+      [
+        0.97,
+        0.86
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 2,
+    "rectangular_deck": true
+  },
+  "length": 44,
+  "geometry": {
+    "gcv-control/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          25.0,
+          35.0,
+          1.04,
+          11.96,
+          5.949999999999999,
+          11.4
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            25.0,
+            1.04
+          ],
+          [
+            25.890000000000004,
+            1.04
+          ],
+          [
+            30.440000000000005,
+            1.04
+          ],
+          [
+            30.53,
+            1.04
+          ],
+          [
+            30.62,
+            1.04
+          ],
+          [
+            30.71,
+            1.04
+          ],
+          [
+            30.799999999999997,
+            1.04
+          ],
+          [
+            31.459999999999997,
+            1.04
+          ],
+          [
+            32.12,
+            1.04
+          ],
+          [
+            32.78,
+            1.04
+          ],
+          [
+            33.44,
+            1.04
+          ],
+          [
+            33.55,
+            1.04
+          ],
+          [
+            33.660000000000004,
+            1.04
+          ],
+          [
+            33.77,
+            1.04
+          ],
+          [
+            33.88,
+            1.04
+          ],
+          [
+            34.43,
+            1.04
+          ],
+          [
+            34.98,
+            1.04
+          ],
+          [
+            35.0,
+            1.04
+          ],
+          [
+            35.0,
+            11.96
+          ],
+          [
+            34.98,
+            11.96
+          ],
+          [
+            34.43,
+            11.96
+          ],
+          [
+            33.88,
+            11.96
+          ],
+          [
+            33.77,
+            11.96
+          ],
+          [
+            33.660000000000004,
+            11.96
+          ],
+          [
+            33.55,
+            11.96
+          ],
+          [
+            33.44,
+            11.96
+          ],
+          [
+            32.78,
+            11.96
+          ],
+          [
+            32.12,
+            11.96
+          ],
+          [
+            31.459999999999997,
+            11.96
+          ],
+          [
+            30.799999999999997,
+            11.96
+          ],
+          [
+            30.71,
+            11.96
+          ],
+          [
+            30.62,
+            11.96
+          ],
+          [
+            30.53,
+            11.96
+          ],
+          [
+            30.440000000000005,
+            11.96
+          ],
+          [
+            25.890000000000004,
+            11.96
+          ],
+          [
+            25.0,
+            11.96
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          25.55,
+          32.05,
+          2.2749999999999995,
+          10.725000000000001,
+          11.32,
+          15.2
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "glazing": "bridge",
+          "running_light": true,
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "aft-saloon-step",
+        "box": [
+          34.94,
+          41.0,
+          0.9100000000000001,
+          12.09,
+          6.85,
+          9.9
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            34.94,
+            0.9100000000000001
+          ],
+          [
+            34.98,
+            0.9100000000000001
+          ],
+          [
+            35.53,
+            0.9100000000000001
+          ],
+          [
+            36.08,
+            0.9100000000000001
+          ],
+          [
+            36.739999999999995,
+            0.9100000000000001
+          ],
+          [
+            37.4,
+            0.9100000000000001
+          ],
+          [
+            38.06,
+            0.9100000000000001
+          ],
+          [
+            38.72,
+            0.9100000000000001
+          ],
+          [
+            39.27,
+            0.9100000000000001
+          ],
+          [
+            39.82,
+            0.9100000000000001
+          ],
+          [
+            40.37,
+            0.9100000000000001
+          ],
+          [
+            40.92,
+            0.9100000000000001
+          ],
+          [
+            41.0,
+            0.9100000000000001
+          ],
+          [
+            41.0,
+            12.09
+          ],
+          [
+            40.92,
+            12.09
+          ],
+          [
+            40.37,
+            12.09
+          ],
+          [
+            39.82,
+            12.09
+          ],
+          [
+            39.27,
+            12.09
+          ],
+          [
+            38.72,
+            12.09
+          ],
+          [
+            38.06,
+            12.09
+          ],
+          [
+            37.4,
+            12.09
+          ],
+          [
+            36.739999999999995,
+            12.09
+          ],
+          [
+            36.08,
+            12.09
+          ],
+          [
+            35.53,
+            12.09
+          ],
+          [
+            34.98,
+            12.09
+          ],
+          [
+            34.94,
+            12.09
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          38.0,
+          6.5,
+          9.82,
+          1.5,
+          7.6
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      }
+    ],
+    "bulker-control/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          25.0,
+          35.0,
+          1.04,
+          11.96,
+          5.949999999999999,
+          11.4
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            25.0,
+            1.04
+          ],
+          [
+            25.890000000000004,
+            1.04
+          ],
+          [
+            30.440000000000005,
+            1.04
+          ],
+          [
+            30.53,
+            1.04
+          ],
+          [
+            30.62,
+            1.04
+          ],
+          [
+            30.71,
+            1.04
+          ],
+          [
+            30.799999999999997,
+            1.04
+          ],
+          [
+            31.459999999999997,
+            1.04
+          ],
+          [
+            32.12,
+            1.04
+          ],
+          [
+            32.78,
+            1.04
+          ],
+          [
+            33.44,
+            1.04
+          ],
+          [
+            33.55,
+            1.04
+          ],
+          [
+            33.660000000000004,
+            1.04
+          ],
+          [
+            33.77,
+            1.04
+          ],
+          [
+            33.88,
+            1.04
+          ],
+          [
+            34.43,
+            1.04
+          ],
+          [
+            34.98,
+            1.04
+          ],
+          [
+            35.0,
+            1.04
+          ],
+          [
+            35.0,
+            11.96
+          ],
+          [
+            34.98,
+            11.96
+          ],
+          [
+            34.43,
+            11.96
+          ],
+          [
+            33.88,
+            11.96
+          ],
+          [
+            33.77,
+            11.96
+          ],
+          [
+            33.660000000000004,
+            11.96
+          ],
+          [
+            33.55,
+            11.96
+          ],
+          [
+            33.44,
+            11.96
+          ],
+          [
+            32.78,
+            11.96
+          ],
+          [
+            32.12,
+            11.96
+          ],
+          [
+            31.459999999999997,
+            11.96
+          ],
+          [
+            30.799999999999997,
+            11.96
+          ],
+          [
+            30.71,
+            11.96
+          ],
+          [
+            30.62,
+            11.96
+          ],
+          [
+            30.53,
+            11.96
+          ],
+          [
+            30.440000000000005,
+            11.96
+          ],
+          [
+            25.890000000000004,
+            11.96
+          ],
+          [
+            25.0,
+            11.96
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          25.55,
+          32.05,
+          2.2749999999999995,
+          10.725000000000001,
+          11.32,
+          15.2
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "glazing": "bridge",
+          "running_light": true,
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "aft-saloon-step",
+        "box": [
+          34.94,
+          41.0,
+          0.9100000000000001,
+          12.09,
+          6.85,
+          9.9
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            34.94,
+            0.9100000000000001
+          ],
+          [
+            34.98,
+            0.9100000000000001
+          ],
+          [
+            35.53,
+            0.9100000000000001
+          ],
+          [
+            36.08,
+            0.9100000000000001
+          ],
+          [
+            36.739999999999995,
+            0.9100000000000001
+          ],
+          [
+            37.4,
+            0.9100000000000001
+          ],
+          [
+            38.06,
+            0.9100000000000001
+          ],
+          [
+            38.72,
+            0.9100000000000001
+          ],
+          [
+            39.27,
+            0.9100000000000001
+          ],
+          [
+            39.82,
+            0.9100000000000001
+          ],
+          [
+            40.37,
+            0.9100000000000001
+          ],
+          [
+            40.92,
+            0.9100000000000001
+          ],
+          [
+            41.0,
+            0.9100000000000001
+          ],
+          [
+            41.0,
+            12.09
+          ],
+          [
+            40.92,
+            12.09
+          ],
+          [
+            40.37,
+            12.09
+          ],
+          [
+            39.82,
+            12.09
+          ],
+          [
+            39.27,
+            12.09
+          ],
+          [
+            38.72,
+            12.09
+          ],
+          [
+            38.06,
+            12.09
+          ],
+          [
+            37.4,
+            12.09
+          ],
+          [
+            36.739999999999995,
+            12.09
+          ],
+          [
+            36.08,
+            12.09
+          ],
+          [
+            35.53,
+            12.09
+          ],
+          [
+            34.98,
+            12.09
+          ],
+          [
+            34.94,
+            12.09
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          38.0,
+          6.5,
+          9.82,
+          1.5,
+          7.6
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      }
+    ],
+    "tanker-control/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          28.479999999999997,
+          36.08,
+          1.04,
+          11.96,
+          5.95,
+          10.828
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            28.479999999999997,
+            1.04
+          ],
+          [
+            30.440000000000005,
+            1.04
+          ],
+          [
+            30.53,
+            1.04
+          ],
+          [
+            30.62,
+            1.04
+          ],
+          [
+            30.71,
+            1.04
+          ],
+          [
+            30.799999999999997,
+            1.04
+          ],
+          [
+            31.459999999999997,
+            1.04
+          ],
+          [
+            32.12,
+            1.04
+          ],
+          [
+            32.78,
+            1.04
+          ],
+          [
+            33.44,
+            1.04
+          ],
+          [
+            33.55,
+            1.04
+          ],
+          [
+            33.660000000000004,
+            1.04
+          ],
+          [
+            33.77,
+            1.04
+          ],
+          [
+            33.88,
+            1.04
+          ],
+          [
+            34.43,
+            1.04
+          ],
+          [
+            34.98,
+            1.04
+          ],
+          [
+            35.53,
+            1.04
+          ],
+          [
+            36.08,
+            1.04
+          ],
+          [
+            36.08,
+            11.96
+          ],
+          [
+            35.53,
+            11.96
+          ],
+          [
+            34.98,
+            11.96
+          ],
+          [
+            34.43,
+            11.96
+          ],
+          [
+            33.88,
+            11.96
+          ],
+          [
+            33.77,
+            11.96
+          ],
+          [
+            33.660000000000004,
+            11.96
+          ],
+          [
+            33.55,
+            11.96
+          ],
+          [
+            33.44,
+            11.96
+          ],
+          [
+            32.78,
+            11.96
+          ],
+          [
+            32.12,
+            11.96
+          ],
+          [
+            31.459999999999997,
+            11.96
+          ],
+          [
+            30.799999999999997,
+            11.96
+          ],
+          [
+            30.71,
+            11.96
+          ],
+          [
+            30.62,
+            11.96
+          ],
+          [
+            30.53,
+            11.96
+          ],
+          [
+            30.440000000000005,
+            11.96
+          ],
+          [
+            28.479999999999997,
+            11.96
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          29.029999999999998,
+          34.62,
+          2.655249999999999,
+          10.344750000000001,
+          10.748,
+          14.628
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "glazing": "bridge",
+          "running_light": true,
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "aft-saloon-step",
+        "box": [
+          36.019999999999996,
+          41.0,
+          0.9100000000000001,
+          12.09,
+          6.85,
+          9.9
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            36.019999999999996,
+            0.9100000000000001
+          ],
+          [
+            36.08,
+            0.9100000000000001
+          ],
+          [
+            36.739999999999995,
+            0.9100000000000001
+          ],
+          [
+            37.4,
+            0.9100000000000001
+          ],
+          [
+            38.06,
+            0.9100000000000001
+          ],
+          [
+            38.72,
+            0.9100000000000001
+          ],
+          [
+            39.27,
+            0.9100000000000001
+          ],
+          [
+            39.82,
+            0.9100000000000001
+          ],
+          [
+            40.37,
+            0.9100000000000001
+          ],
+          [
+            40.92,
+            0.9100000000000001
+          ],
+          [
+            41.0,
+            0.9100000000000001
+          ],
+          [
+            41.0,
+            12.09
+          ],
+          [
+            40.92,
+            12.09
+          ],
+          [
+            40.37,
+            12.09
+          ],
+          [
+            39.82,
+            12.09
+          ],
+          [
+            39.27,
+            12.09
+          ],
+          [
+            38.72,
+            12.09
+          ],
+          [
+            38.06,
+            12.09
+          ],
+          [
+            37.4,
+            12.09
+          ],
+          [
+            36.739999999999995,
+            12.09
+          ],
+          [
+            36.08,
+            12.09
+          ],
+          [
+            36.019999999999996,
+            12.09
+          ]
+        ]
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          38.54,
+          6.5,
+          9.82,
+          1.5,
+          7.6
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 44,
+      "cls": "gcv-control",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/gcv-control-44-S.png",
+      "window_pixels": 4,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 138,
+      "hatch_pixels": 62,
+      "gear_pixels": 17,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/gcv-control-44-S",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/gcv-control-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/gcv-control-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/gcv-control-44-S/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/gcv-control-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 168,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "bulker-control",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/bulker-control-44-S.png",
+      "window_pixels": 4,
+      "funnel_pixels": 20,
+      "funnel_top_pixels": 4,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 138,
+      "hatch_pixels": 63,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/bulker-control-44-S",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/bulker-control-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/bulker-control-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/bulker-control-44-S/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/bulker-control-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 168,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "tanker-control",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g2/P-adaptive/tanker-control-44-S.png",
+      "window_pixels": 2,
+      "funnel_pixels": 17,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 117,
+      "hatch_pixels": 6,
+      "gear_pixels": 28,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/tanker-control-44-S",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/tanker-control-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/tanker-control-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/tanker-control-44-S/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/tanker-control-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 198,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "gcv-control",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/gcv-control-44-SW.png",
+      "window_pixels": 5,
+      "funnel_pixels": 24,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 178,
+      "hatch_pixels": 102,
+      "gear_pixels": 26,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/gcv-control-44-SW",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/gcv-control-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/gcv-control-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/gcv-control-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/gcv-control-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 283,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "bulker-control",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/bulker-control-44-SW.png",
+      "window_pixels": 5,
+      "funnel_pixels": 24,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 178,
+      "hatch_pixels": 102,
+      "gear_pixels": 0,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/bulker-control-44-SW",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/bulker-control-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/bulker-control-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/bulker-control-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/bulker-control-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 290,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "tanker-control",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g2/P-adaptive/tanker-control-44-SW.png",
+      "window_pixels": 5,
+      "funnel_pixels": 24,
+      "funnel_top_pixels": 3,
+      "funnel_screen_width": 3,
+      "funnel_widths": [
+        3
+      ],
+      "structure_pixels": 147,
+      "hatch_pixels": 6,
+      "gear_pixels": 47,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g2/P-adaptive/tanker-control-44-SW",
+      "pixel_hint_overlay": "layers/g2/P-adaptive/tanker-control-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g2/P-adaptive/pixel-hints/tanker-control-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g2/P-adaptive/tanker-control-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g2/P-adaptive/tanker-control-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 344,
+      "pixel_hints_included": true
+    }
+  ]
+}

@@ -10,6 +10,12 @@ HATCH=[97,99,101,103]; COAMING=[96,97,98,100]; HOLD=[40,41,42,43]; GEAR=[61,63,6
 
 def rect(name,a,b,c,d,e,f,ch=0):return dict(name=name,box=[float(x) for x in (a,b,c,d,e,f)],ch=ch,window=False)
 def make(s,r,parts):
+ if r.get("collier_g2"):
+  from .house_design.collier_g2 import equipment
+  return equipment(s,r,parts)
+ if r.get("gcv_g2"):
+  from .house_design.gcv_g2 import equipment
+  return equipment(s,r,parts)
  if r.get('steam_study'):
   return steam_study_equipment(s,r,parts)
  if r.get("gen4_cargo"):
@@ -129,7 +135,7 @@ def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
      if 0<=xx<base.shape[1] and 0<=y<base.shape[0] and z<depth[y,xx]+.0005:
       out[y,xx]=col if dx==0 else 64;depth[y,xx]=z
   return out
- ha=solids(spec['hatches'],lambda p:HOLD if p['name'].startswith('hold') else spec.get('coaming_ramp',COAMING) if p['name'].startswith('coaming') else spec.get('hatch_ramp',HATCH))
+ ha=solids(spec['hatches'],lambda p:spec.get('hold_ramp',HOLD) if p['name'].startswith('hold') else spec.get('coaming_ramp',COAMING) if p['name'].startswith('coaming') else spec.get('hatch_ramp',HATCH))
  ge=strokes(spec['gear_lines'],solids(spec['gear_solids'],lambda p:GEAR));ma=strokes(spec['mast_lines'],np.zeros_like(base))
  # If a nearer later layer occludes prior layers, painting in order is exact.
  return ha,ge,ma

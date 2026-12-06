@@ -1,0 +1,89 @@
+{
+  "44": {
+    "identical_prior_hull_spec": true,
+    "round1": 3,
+    "bridge_floor": {
+      "gcv-AM": 4.28,
+      "gcv-BM": 4.58,
+      "gcv-CM": 4.58
+    },
+    "round1_renders": 12
+  },
+  "64": {
+    "identical_prior_hull_spec": true,
+    "round1": 6,
+    "bridge_floor": {
+      "gcv-AM": 4.88,
+      "gcv-BM": 5.13,
+      "gcv-CM": 4.98,
+      "gcv-AW": 4.88,
+      "gcv-BW": 5.13,
+      "gcv-CW": 4.98
+    },
+    "round1_renders": 24,
+    "round2_bridge_floor": {
+      "gcv-B0": 5.13,
+      "gcv-D": 6.08,
+      "gcv-E": 7.28
+    },
+    "round2_renders": 6
+  },
+  "80": {
+    "identical_prior_hull_spec": true,
+    "round1": 3,
+    "bridge_floor": {
+      "gcv-AM": 5.98,
+      "gcv-BM": 6.43,
+      "gcv-CM": 6.38
+    },
+    "round1_renders": 12
+  },
+  "96": {
+    "identical_prior_hull_spec": true,
+    "round1": 6,
+    "bridge_floor": {
+      "gcv-AM": 5.98,
+      "gcv-BM": 6.43,
+      "gcv-CM": 6.38,
+      "gcv-AW": 5.98,
+      "gcv-BW": 6.43,
+      "gcv-CW": 6.38
+    },
+    "round1_renders": 24,
+    "round2_bridge_floor": {
+      "gcv-B0": 6.43,
+      "gcv-D": 7.93,
+      "gcv-E": 9.98
+    },
+    "round2_renders": 6
+  },
+  "112": {
+    "identical_prior_hull_spec": true,
+    "round1": 3,
+    "bridge_floor": {
+      "gcv-AM": 6.43,
+      "gcv-BM": 6.93,
+      "gcv-CM": 6.78
+    },
+    "round1_renders": 12
+  },
+  "128": {
+    "identical_prior_hull_spec": true,
+    "round1": 6,
+    "bridge_floor": {
+      "gcv-AM": 6.43,
+      "gcv-BM": 6.93,
+      "gcv-CM": 6.78,
+      "gcv-AW": 6.43,
+      "gcv-BW": 6.93,
+      "gcv-CW": 6.78
+    },
+    "round1_renders": 24,
+    "round2_bridge_floor": {
+      "gcv-B0": 6.93,
+      "gcv-D": 7.93,
+      "gcv-E": 9.98
+    },
+    "round2_renders": 6
+  }
+}

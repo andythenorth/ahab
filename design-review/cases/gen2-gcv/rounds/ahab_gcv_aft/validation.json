@@ -1,0 +1,506 @@
+[
+  {
+    "size": 96,
+    "heading": "SW",
+    "id": "gcv-aft-42-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 280,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "id": "gcv-aft-42-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 294,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "id": "gcv-aft-42-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 287,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "id": "gcv-aft-67-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 280,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "id": "gcv-aft-67-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 304,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "id": "gcv-aft-67-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 296,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "id": "gcv-aft-42-truncate-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "id": "gcv-aft-42-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 221,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "id": "gcv-aft-42-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 236,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "id": "gcv-aft-42-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 226,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "id": "gcv-aft-67-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 222,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "id": "gcv-aft-67-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 239,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "id": "gcv-aft-67-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 229,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "id": "gcv-aft-42-truncate-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "NE",
+    "id": "gcv-aft-42-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 280,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "NE",
+    "id": "gcv-aft-42-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 294,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "NE",
+    "id": "gcv-aft-42-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 287,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "NE",
+    "id": "gcv-aft-67-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 280,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "NE",
+    "id": "gcv-aft-67-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 304,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "NE",
+    "id": "gcv-aft-67-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 296,
+    "same_base_hull": true
+  },
+  {
+    "size": 96,
+    "heading": "NE",
+    "id": "gcv-aft-42-truncate-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "id": "gcv-aft-42-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 352,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "id": "gcv-aft-42-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 376,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "id": "gcv-aft-42-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 384,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "id": "gcv-aft-67-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 336,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "id": "gcv-aft-67-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 360,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "id": "gcv-aft-67-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 376,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "id": "gcv-aft-42-truncate-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "id": "gcv-aft-42-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 300,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "id": "gcv-aft-42-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 318,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "id": "gcv-aft-42-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 325,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "id": "gcv-aft-67-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 255,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "id": "gcv-aft-67-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 268,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "id": "gcv-aft-67-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 278,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "id": "gcv-aft-42-truncate-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "NE",
+    "id": "gcv-aft-42-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 352,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "NE",
+    "id": "gcv-aft-42-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 376,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "NE",
+    "id": "gcv-aft-42-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 384,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "NE",
+    "id": "gcv-aft-67-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 336,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "NE",
+    "id": "gcv-aft-67-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 360,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "NE",
+    "id": "gcv-aft-67-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 376,
+    "same_base_hull": true
+  },
+  {
+    "size": 112,
+    "heading": "NE",
+    "id": "gcv-aft-42-truncate-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "id": "gcv-aft-42-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 392,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "id": "gcv-aft-42-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 424,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "id": "gcv-aft-42-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 424,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "id": "gcv-aft-67-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 450,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "id": "gcv-aft-67-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 477,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "id": "gcv-aft-67-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 486,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "id": "gcv-aft-42-truncate-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "id": "gcv-aft-42-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 323,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "id": "gcv-aft-42-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 335,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "id": "gcv-aft-42-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 335,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "id": "gcv-aft-67-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 377,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "id": "gcv-aft-67-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 407,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "id": "gcv-aft-67-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 412,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "id": "gcv-aft-42-truncate-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "NE",
+    "id": "gcv-aft-42-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 392,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "NE",
+    "id": "gcv-aft-42-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 424,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "NE",
+    "id": "gcv-aft-42-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 424,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "NE",
+    "id": "gcv-aft-67-shift",
+    "compositor_exact": true,
+    "hatch_pixels": 450,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "NE",
+    "id": "gcv-aft-67-truncate",
+    "compositor_exact": true,
+    "hatch_pixels": 477,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "NE",
+    "id": "gcv-aft-67-short-terrace",
+    "compositor_exact": true,
+    "hatch_pixels": 486,
+    "same_base_hull": true
+  },
+  {
+    "size": 128,
+    "heading": "NE",
+    "id": "gcv-aft-42-truncate-no-hatch",
+    "compositor_exact": true,
+    "hatch_pixels": 0,
+    "same_base_hull": true
+  }
+]

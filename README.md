@@ -115,3 +115,32 @@ The decal study uses four treatments on six saved geometry-E recipes, in SW and 
 - `src/house_design/steam_mail.py` contains the study-derived reusable hull-fitting, support and clearance rules, component seed streams, and face decal treatments. Cargo reservations and derricks are separate from house geometry. Covered companionways use actual inset walls and supported deck plates.
 - C1/C2 independent face glazing rerolls; timber wheelhouse preserved. Cargo and mast overlays retain the study gear conventions; mail uses one or two holds depending on topology.
 - Existing Pax and other family rendering paths are unchanged. Historic recipes can still be rendered using their frozen hulls, but new mail generation uses the shared hulls.
+
+## 0.6.30 — Gen 2 GCV steam coaster
+
+- Normal Studio generation now uses the reviewed compact aft-house grammar on the six unchanged coastal Gen 2 hulls. Seeded lower-house masses, bridge breadth, service room, house placement, hold rhythm and cargo gear; independent face-local door/bay and deck finish selection.
+- Preferred deck-colour weather decks with pale edging; warm alternative. Hatch, gear and mast layers remain independently exportable and rerollable.
+- Runtime modules: `src/house_design/gcv_g2.py`, `src/house_design/gcv_g2_decals.py`; runtime template data: `vocabulary/gcv-g2/`.
+- [Complete native studies and validation](design-review/cases/gen2-gcv/README.md). 132 seed/ordinal cases and 96 integrated all-heading native renders checked. Earlier Gen 3 ferry fixture mismatches remain; no loaded-cargo-state validation.
+
+## 0.6.31 — Gen 2 collier
+
+Native seeded split-house bulk coaster grammar on the unchanged six Gen 2 hulls. Forward bridge island and aft machinery casing, independent holds, navigation masts and deck gear; no cargo derricks. See `design-review/cases/gen2-collier/README.md` for the full study and validation.
+
+## 0.6.32 — Gen 2 collier weather-deck finish
+
+Prefer deck-colour inset roofs and pale crowns/rails on collier machinery and support structures.
+
+## 0.6.33 — Gen 2 freight house calibration and collier hull continuity
+
+- Size-dependent house proportion corrections for GCV and collier: modest on smaller hulls, increased depth and height on larger hulls; same shared Gen 2 hull vocabulary.
+- Collier lower island extends aft within the cargo reservation, with a raised hull-following foundation at 80–128px, authored as part of the house mesh. Native semantic contact treatment transfers the old lip contact pixels to the house layer and matches nearby hull-side palette indices. The frozen hull layer is not edited.
+- Inset, divided wheelhouse glazing and optional seeded external stair decals, with projected stair paths in oblique headings. GCV receives the inset glazing treatment without collier foundation geometry.
+- Native generation and renderer code, not study-time monkey patches. Independent hatch and mast definitions retained.
+- [Release validation, rules and study history](design-review/cases/gen2-freight-0633/README.md).
+
+## 0.6.34 — Gen 3 RoPax ferries
+
+Choose **Generation 3 → RoPax ferry**, then All or 80, 96, 112 or 128 px. The new family is separate from the existing RoRo and double-ended ferry families, preserving their recipes. Mixed arrangements vary the bridge-led architecture, roof and ramp finishes, glazing and doors, funnels, deck equipment and short/radar masts. Keep hull during house rerolls; individual overlays can be enabled independently. Production hints remain the default. The four B/B3 hulls are compiled render-clipped reference assets, not station-sweep regeneration targets.
+
+See [the integration notes](design-review/cases/gen3-ropax/README.md) in the development distribution for verification, rendering contracts and limitations. Run `python -m unittest tests.test_0634_ropax` for the targeted regressions and `python -m tools.validate_ropax <output-directory>` for the seeded sweep.

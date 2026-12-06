@@ -1,0 +1,14 @@
+[
+  {
+    "size": 96,
+    "heading": "SW",
+    "contact_pixels": 9,
+    "changed_house_pixels": 36
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "contact_pixels": 5,
+    "changed_house_pixels": 42
+  }
+]

@@ -1,0 +1,298 @@
+{
+  "renders": {
+    "1": 24,
+    "2": 72,
+    "3": 72,
+    "4": 24
+  },
+  "final": [
+    {
+      "size": 96,
+      "heading": "NE",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 96,
+      "heading": "N",
+      "adaptive_changed_house_pixels": 7,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 96,
+      "heading": "SE",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 96,
+      "heading": "E",
+      "adaptive_changed_house_pixels": 5,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 96,
+      "heading": "SW",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 96,
+      "heading": "S",
+      "adaptive_changed_house_pixels": 5,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 96,
+      "heading": "NW",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 96,
+      "heading": "W",
+      "adaptive_changed_house_pixels": 6,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 112,
+      "heading": "NE",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 112,
+      "heading": "N",
+      "adaptive_changed_house_pixels": 9,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 112,
+      "heading": "SE",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 112,
+      "heading": "E",
+      "adaptive_changed_house_pixels": 6,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": false,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 112,
+      "heading": "SW",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 112,
+      "heading": "S",
+      "adaptive_changed_house_pixels": 6,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": false,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 112,
+      "heading": "NW",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 112,
+      "heading": "W",
+      "adaptive_changed_house_pixels": 10,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 128,
+      "heading": "NE",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 128,
+      "heading": "N",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 128,
+      "heading": "SE",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 128,
+      "heading": "E",
+      "adaptive_changed_house_pixels": 9,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 128,
+      "heading": "SW",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 128,
+      "heading": "S",
+      "adaptive_changed_house_pixels": 9,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 128,
+      "heading": "NW",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    },
+    {
+      "size": 128,
+      "heading": "W",
+      "adaptive_changed_house_pixels": 0,
+      "unchanged_layers": {
+        "hull": true,
+        "hatches": true,
+        "masts": true,
+        "gear": true,
+        "funnel": true
+      }
+    }
+  ]
+}

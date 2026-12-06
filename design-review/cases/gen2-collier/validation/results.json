@@ -1,0 +1,38 @@
+[
+  {
+    "size": 44,
+    "recipes": 32,
+    "renders": 30,
+    "max_retries": 0
+  },
+  {
+    "size": 64,
+    "recipes": 32,
+    "renders": 30,
+    "max_retries": 0
+  },
+  {
+    "size": 80,
+    "recipes": 32,
+    "renders": 30,
+    "max_retries": 0
+  },
+  {
+    "size": 96,
+    "recipes": 32,
+    "renders": 30,
+    "max_retries": 0
+  },
+  {
+    "size": 112,
+    "recipes": 32,
+    "renders": 30,
+    "max_retries": 0
+  },
+  {
+    "size": 128,
+    "recipes": 32,
+    "renders": 30,
+    "max_retries": 0
+  }
+]

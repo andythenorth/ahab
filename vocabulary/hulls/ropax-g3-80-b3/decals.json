@@ -1,0 +1,384 @@
+{
+  "config": {
+    "N": 80,
+    "TOP": 10.445299461620747,
+    "DROP": 3.464101615137755,
+    "START": 0.8125,
+    "END": 0.85,
+    "FORE": 0.135,
+    "FLOOR": 5.681197846482993,
+    "WALL": 1.3,
+    "TUNNEL": 0.78125,
+    "LIP": 0.8,
+    "RECESS": 1.4,
+    "TRIM": 0,
+    "STEM": 45
+  },
+  "minor": {
+    "start": 30.0,
+    "width": 1,
+    "gap": 2,
+    "count": 3,
+    "z0": 7.917949192431119,
+    "z1": 9.07264973081037,
+    "raster": {
+      "SW": [
+        [
+          1,
+          1,
+          1,
+          83,
+          54
+        ],
+        [
+          1,
+          1,
+          1,
+          83,
+          57
+        ],
+        [
+          1,
+          1,
+          1,
+          83,
+          60
+        ]
+      ],
+      "NE": [
+        [
+          1,
+          1,
+          1,
+          83,
+          73
+        ],
+        [
+          1,
+          1,
+          1,
+          83,
+          70
+        ],
+        [
+          1,
+          1,
+          1,
+          83,
+          67
+        ]
+      ]
+    },
+    "defect": 0
+  },
+  "major": {
+    "start": 43.0,
+    "width": 3,
+    "gap": 2,
+    "count": 4,
+    "z0": 7.340598923241493,
+    "z1": 9.649999999999997,
+    "raster": {
+      "SW": [
+        [
+          6,
+          3,
+          2,
+          83,
+          67
+        ],
+        [
+          6,
+          3,
+          2,
+          83,
+          72
+        ],
+        [
+          6,
+          3,
+          2,
+          83,
+          77
+        ],
+        [
+          6,
+          3,
+          2,
+          83,
+          82
+        ]
+      ],
+      "NE": [
+        [
+          6,
+          3,
+          2,
+          83,
+          58
+        ],
+        [
+          6,
+          3,
+          2,
+          83,
+          53
+        ],
+        [
+          6,
+          3,
+          2,
+          83,
+          48
+        ],
+        [
+          6,
+          3,
+          2,
+          83,
+          43
+        ]
+      ]
+    },
+    "defect": 0
+  },
+  "metrics": {
+    "n": 80,
+    "beam": 16.5,
+    "main_top": 11.6,
+    "raster_height": 17,
+    "exposed_pct": 18.75,
+    "flat_pct": 15.000000000000002,
+    "clearance": 3.9641016151377544,
+    "clearance_px": 3.4330127018922187,
+    "clear_width": 13.899999999999999,
+    "floor_above_water": 3.1358983848622444,
+    "roof_z": 10.799999999999999,
+    "floor_z": 6.8358983848622445,
+    "gate": true,
+    "min_clearance_px": 3,
+    "min_width": 5,
+    "score": 98.4,
+    "uncapped_score": 98.4,
+    "subscores": {
+      "height": 25,
+      "beam": 20.0,
+      "stern": 19.02,
+      "clearance": 24.4,
+      "rhythm": 10.0
+    },
+    "minor_defect": 0,
+    "major_defect": 0,
+    "slope": 1.0000000000000007,
+    "triangles": 7778,
+    "ramp_visible_N": 74,
+    "lip_visible_N": 5,
+    "tag": "A",
+    "label": "Balanced"
+  },
+  "bow_repair": {
+    "changed_triangles": 1242,
+    "max_aft_shift": 1.2124355652982146,
+    "exterior_above_waterline_unchanged": true,
+    "forefoot_levelled": true,
+    "roof_datum_unchanged": true,
+    "stern_unchanged": true,
+    "original_sha256": "a0a59eca8cc630385cbf68f1bed9974fc53dd450427d4fbd0508cf9ed2b960a7",
+    "corrected_sha256": "f3caa99f2bbb0c7aac008cb472cdaa8ac2212d2709715be41e162bf0401b03f7",
+    "clearance_gate_unchanged": true,
+    "heads": {
+      "SW": {
+        "changed_pixels": 27,
+        "changed_outside_bow": 8,
+        "rhythm": [
+          [
+            [
+              1,
+              1,
+              1,
+              83,
+              54
+            ],
+            [
+              1,
+              1,
+              1,
+              83,
+              57
+            ],
+            [
+              1,
+              1,
+              1,
+              83,
+              60
+            ]
+          ],
+          [
+            [
+              6,
+              3,
+              2,
+              83,
+              67
+            ],
+            [
+              6,
+              3,
+              2,
+              83,
+              72
+            ],
+            [
+              6,
+              3,
+              2,
+              83,
+              77
+            ],
+            [
+              6,
+              3,
+              2,
+              83,
+              82
+            ]
+          ]
+        ]
+      },
+      "NE": {
+        "changed_pixels": 26,
+        "changed_outside_bow": 8,
+        "rhythm": [
+          [
+            [
+              1,
+              1,
+              1,
+              83,
+              73
+            ],
+            [
+              1,
+              1,
+              1,
+              83,
+              70
+            ],
+            [
+              1,
+              1,
+              1,
+              83,
+              67
+            ]
+          ],
+          [
+            [
+              6,
+              3,
+              2,
+              83,
+              58
+            ],
+            [
+              6,
+              3,
+              2,
+              83,
+              53
+            ],
+            [
+              6,
+              3,
+              2,
+              83,
+              48
+            ],
+            [
+              6,
+              3,
+              2,
+              83,
+              43
+            ]
+          ]
+        ]
+      }
+    },
+    "raster": {
+      "SW": {
+        "step_sequence": [
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          89,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "internal_plateau_steps": 0,
+        "max_step": 2,
+        "backsteps": 0
+      },
+      "NE": {
+        "step_sequence": [
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          89,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "internal_plateau_steps": 0,
+        "max_step": 2,
+        "backsteps": 0
+      }
+    },
+    "max_original_x_changed": 26.80625
+  },
+  "selected_forefoot": "R4"
+}

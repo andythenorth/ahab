@@ -1,0 +1,684 @@
+{
+  "deck_equipment": {
+    "gcv-gen3/P-adaptive": {
+      "hatches": [
+        {
+          "name": "cover-0-0",
+          "box": [
+            8.0,
+            25.7,
+            2.08,
+            10.92,
+            5.92,
+            8.4625
+          ],
+          "ch": 0.35,
+          "window": false
+        },
+        {
+          "name": "coaming-0-0-seam",
+          "box": [
+            16.35,
+            17.35,
+            2.08,
+            10.92,
+            8.4125,
+            8.9125
+          ],
+          "ch": 0,
+          "window": false
+        }
+      ],
+      "gear_solids": [],
+      "gear_lines": [
+        [
+          [
+            5.4,
+            6.5,
+            7.1125
+          ],
+          [
+            5.4,
+            6.5,
+            16.1125
+          ],
+          1,
+          66
+        ],
+        [
+          [
+            5.4,
+            6.5,
+            9.1125
+          ],
+          [
+            19.4,
+            6.5,
+            14.1325
+          ],
+          1,
+          65
+        ]
+      ],
+      "mast_lines": [],
+      "styles": [
+        "covered",
+        "derrick"
+      ]
+    }
+  },
+  "generation": 3,
+  "hull": {
+    "name": "g3-rounded-freight-44",
+    "length_px": 44,
+    "beam": 0.203125,
+    "draft": 0.046875,
+    "deck_z": 0.0953125,
+    "bow_rake_ratio": 0.018,
+    "stern_overhang_ratio": 0.019880000000000005,
+    "stations": [
+      [
+        0.0,
+        0.005,
+        0.012,
+        0.028,
+        0.045,
+        0.3375,
+        0.55
+      ],
+      [
+        0.008,
+        0.04,
+        0.08,
+        0.16,
+        0.22,
+        0.3375,
+        0.44
+      ],
+      [
+        0.025,
+        0.15,
+        0.28,
+        0.47,
+        0.61,
+        0.3375,
+        0.27
+      ],
+      [
+        0.055,
+        0.32,
+        0.54,
+        0.75,
+        0.87,
+        0.3375,
+        0.12
+      ],
+      [
+        0.09,
+        0.45,
+        0.72,
+        0.91,
+        0.98,
+        0.3375,
+        0.04
+      ],
+      [
+        0.14,
+        0.55,
+        0.84,
+        0.98,
+        1.0,
+        0.3375,
+        0.0
+      ],
+      [
+        0.16,
+        0.55,
+        0.84,
+        0.98,
+        1.0,
+        0.3375,
+        0.0
+      ],
+      [
+        0.2,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        0.3375,
+        0.0
+      ],
+      [
+        0.21,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        0.3375,
+        0.0
+      ],
+      [
+        0.2781818181818182,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.6918181818181819,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        2.9309887850104134e-17,
+        0.0
+      ],
+      [
+        0.7,
+        0.6,
+        0.9,
+        1.0,
+        1.0,
+        0.004319999999999969,
+        0.0
+      ],
+      [
+        0.76,
+        0.5657142857142857,
+        0.8828571428571429,
+        0.9914285714285714,
+        1.0,
+        0.036,
+        0.0064114285714285705
+      ],
+      [
+        0.77,
+        0.56,
+        0.88,
+        0.99,
+        1.0,
+        0.036,
+        0.00748
+      ],
+      [
+        0.82,
+        0.51,
+        0.8372,
+        0.9844,
+        1.0,
+        0.036,
+        0.02992
+      ],
+      [
+        0.88,
+        0.43,
+        0.776,
+        0.966,
+        0.9844,
+        0.036,
+        0.0748
+      ],
+      [
+        0.93,
+        0.3432,
+        0.6692,
+        0.9064,
+        0.9448,
+        0.036,
+        0.14212
+      ],
+      [
+        0.965,
+        0.2332,
+        0.518,
+        0.7796,
+        0.838,
+        0.036,
+        0.20944
+      ],
+      [
+        0.985,
+        0.1304,
+        0.3352,
+        0.5812,
+        0.6768,
+        0.036,
+        0.26928
+      ],
+      [
+        0.997,
+        0.0452,
+        0.1392,
+        0.2868,
+        0.3768,
+        0.036,
+        0.2992
+      ],
+      [
+        1.0,
+        0.014080000000000002,
+        0.04239999999999999,
+        0.1064,
+        0.1552,
+        0.036,
+        0.31416
+      ]
+    ],
+    "type": "Shorehead puffer",
+    "era": "1900\u20131930 British coastal steam",
+    "reference": "Gen 2 rear-house working sheets; 112 px anchor; experimental; v2 fuller stern, reduced rake and keel rise",
+    "section_profile": [
+      [
+        0,
+        0
+      ],
+      [
+        0.32,
+        0.035
+      ],
+      [
+        0.6,
+        0.18
+      ],
+      [
+        0.83,
+        0.52
+      ],
+      [
+        0.97,
+        0.86
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "generation": 3,
+    "rectangular_deck": true
+  },
+  "length": 44,
+  "geometry": {
+    "gcv-gen3/P-adaptive": [
+      {
+        "name": "main-saloon",
+        "box": [
+          28.0,
+          41.0,
+          1.1050000000000004,
+          11.895,
+          5.949999999999999,
+          9.508
+        ],
+        "ch": 0,
+        "window": false,
+        "house_decals": {
+          "glazing": "cabin",
+          "door": "side",
+          "roof": "deck"
+        },
+        "poly": [
+          [
+            28.0,
+            1.1050000000000004
+          ],
+          [
+            30.440000000000005,
+            1.1050000000000004
+          ],
+          [
+            30.53,
+            1.1050000000000004
+          ],
+          [
+            30.62,
+            1.1050000000000004
+          ],
+          [
+            30.71,
+            1.1050000000000004
+          ],
+          [
+            30.799999999999997,
+            1.1050000000000004
+          ],
+          [
+            31.459999999999997,
+            1.1050000000000004
+          ],
+          [
+            32.12,
+            1.1050000000000004
+          ],
+          [
+            32.78,
+            1.1050000000000004
+          ],
+          [
+            33.44,
+            1.1050000000000004
+          ],
+          [
+            33.55,
+            1.1050000000000004
+          ],
+          [
+            33.660000000000004,
+            1.1050000000000004
+          ],
+          [
+            33.77,
+            1.1050000000000004
+          ],
+          [
+            33.88,
+            1.1050000000000004
+          ],
+          [
+            34.43,
+            1.1050000000000004
+          ],
+          [
+            34.98,
+            1.1050000000000004
+          ],
+          [
+            35.53,
+            1.1050000000000004
+          ],
+          [
+            36.08,
+            1.1050000000000004
+          ],
+          [
+            36.739999999999995,
+            1.1050000000000004
+          ],
+          [
+            37.4,
+            1.1050000000000004
+          ],
+          [
+            38.06,
+            1.1050000000000004
+          ],
+          [
+            38.72,
+            1.1050000000000004
+          ],
+          [
+            39.27,
+            1.1050000000000004
+          ],
+          [
+            39.82,
+            1.1050000000000004
+          ],
+          [
+            40.37,
+            1.1050000000000004
+          ],
+          [
+            40.92,
+            1.1050000000000004
+          ],
+          [
+            41.0,
+            1.1050000000000004
+          ],
+          [
+            41.0,
+            11.895
+          ],
+          [
+            40.92,
+            11.895
+          ],
+          [
+            40.37,
+            11.895
+          ],
+          [
+            39.82,
+            11.895
+          ],
+          [
+            39.27,
+            11.895
+          ],
+          [
+            38.72,
+            11.895
+          ],
+          [
+            38.06,
+            11.895
+          ],
+          [
+            37.4,
+            11.895
+          ],
+          [
+            36.739999999999995,
+            11.895
+          ],
+          [
+            36.08,
+            11.895
+          ],
+          [
+            35.53,
+            11.895
+          ],
+          [
+            34.98,
+            11.895
+          ],
+          [
+            34.43,
+            11.895
+          ],
+          [
+            33.88,
+            11.895
+          ],
+          [
+            33.77,
+            11.895
+          ],
+          [
+            33.660000000000004,
+            11.895
+          ],
+          [
+            33.55,
+            11.895
+          ],
+          [
+            33.44,
+            11.895
+          ],
+          [
+            32.78,
+            11.895
+          ],
+          [
+            32.12,
+            11.895
+          ],
+          [
+            31.459999999999997,
+            11.895
+          ],
+          [
+            30.799999999999997,
+            11.895
+          ],
+          [
+            30.71,
+            11.895
+          ],
+          [
+            30.62,
+            11.895
+          ],
+          [
+            30.53,
+            11.895
+          ],
+          [
+            30.440000000000005,
+            11.895
+          ],
+          [
+            28.0,
+            11.895
+          ]
+        ]
+      },
+      {
+        "name": "wheelhouse",
+        "box": [
+          28.4,
+          34.4,
+          1.5366,
+          11.4634,
+          9.427999999999999,
+          13.308
+        ],
+        "ch": 0.45,
+        "window": false,
+        "house_decals": {
+          "facade": "wheelhouse",
+          "roof": "deck"
+        }
+      },
+      {
+        "name": "funnel-stack",
+        "cylinder": [
+          37.7,
+          6.5,
+          9.427999999999999,
+          0.9,
+          4.0
+        ],
+        "segments": 24,
+        "fixed": false,
+        "smooth": true,
+        "window": false
+      }
+    ]
+  },
+  "records": [
+    {
+      "size": 44,
+      "cls": "gcv-gen3",
+      "variant": "P-adaptive",
+      "heading": "N",
+      "file": "sprites/g3/P-adaptive/gcv-gen3-44-N.png",
+      "window_pixels": 5,
+      "funnel_pixels": 8,
+      "funnel_top_pixels": 1,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 114,
+      "hatch_pixels": 58,
+      "gear_pixels": 15,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/gcv-gen3-44-N",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/gcv-gen3-44-N/pixel-hints/N.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/gcv-gen3-44-N.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/gcv-gen3-44-N/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/gcv-gen3-44-N/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 154,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "gcv-gen3",
+      "variant": "P-adaptive",
+      "heading": "NE",
+      "file": "sprites/g3/P-adaptive/gcv-gen3-44-NE.png",
+      "window_pixels": 11,
+      "funnel_pixels": 8,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 124,
+      "hatch_pixels": 123,
+      "gear_pixels": 26,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/gcv-gen3-44-NE",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/gcv-gen3-44-NE/pixel-hints/NE.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/gcv-gen3-44-NE.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/gcv-gen3-44-NE/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/gcv-gen3-44-NE/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 276,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "gcv-gen3",
+      "variant": "P-adaptive",
+      "heading": "S",
+      "file": "sprites/g3/P-adaptive/gcv-gen3-44-S.png",
+      "window_pixels": 9,
+      "funnel_pixels": 4,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 105,
+      "hatch_pixels": 69,
+      "gear_pixels": 19,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/gcv-gen3-44-S",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/gcv-gen3-44-S/pixel-hints/S.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/gcv-gen3-44-S.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/gcv-gen3-44-S/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/gcv-gen3-44-S/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 163,
+      "pixel_hints_included": true
+    },
+    {
+      "size": 44,
+      "cls": "gcv-gen3",
+      "variant": "P-adaptive",
+      "heading": "SW",
+      "file": "sprites/g3/P-adaptive/gcv-gen3-44-SW.png",
+      "window_pixels": 11,
+      "funnel_pixels": 8,
+      "funnel_top_pixels": 2,
+      "funnel_screen_width": 2,
+      "funnel_widths": [
+        2
+      ],
+      "structure_pixels": 124,
+      "hatch_pixels": 123,
+      "gear_pixels": 26,
+      "mast_pixels": 0,
+      "layer_dir": "layers/g3/P-adaptive/gcv-gen3-44-SW",
+      "pixel_hint_overlay": "layers/g3/P-adaptive/gcv-gen3-44-SW/pixel-hints/SW.png",
+      "pixel_hint_applied": "sprites/g3/P-adaptive/pixel-hints/gcv-gen3-44-SW.png",
+      "pixel_hint_details": {
+        "roof-marker": "layers/g3/P-adaptive/gcv-gen3-44-SW/hint-roof-marker.png",
+        "fittings": "layers/g3/P-adaptive/gcv-gen3-44-SW/hint-fittings.png"
+      },
+      "pixel_hint_pixels": 276,
+      "pixel_hints_included": true
+    }
+  ]
+}
