@@ -232,6 +232,9 @@ class Handler(BaseHTTPRequestHandler):
     r=read_recipe(q['run'],q['id']);layer=q['layer']
     if r.get('deck_cargo'):
      deck_cargo.reroll(r,layer,int(q['seed']));return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
+    if layer=='windows' and r.get('steam_mail'):
+     from src.house_design.steam_mail import reroll
+     reroll(r,int(q['seed']));return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
     if layer=='windows' and r.get('steam_pax'):
      from src.house_design.steam_glazing import reroll
      reroll(r,int(q['seed']));return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})

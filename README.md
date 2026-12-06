@@ -107,3 +107,11 @@ The twelve G/H passenger-only frozen hulls now have 2 native pixels less beam an
 `steam_glazing` adds separate first-storey and second-storey face patterns, based on the small lower lights and denser tall upper panes of the supplied steamer references. Regular and grouped patterns are selected independently of architecture; Studio's Reroll windows action switches between them without changing mesh vertices. The more open pattern remains available for studies only. Bridge glazing and roof treatments are unchanged. No new dependency.
 
 The decal study uses four treatments on six saved geometry-E recipes, in SW and S views. All 48 views rendered. The new geometry and glazing tests passed; the wider regression run timed out. No full Studio HTTP/export or all-heading assembled-vessel regression is claimed.
+
+## 0.6.29 — Gen 2 mail sectional accommodation
+
+- Shared the twelve existing Gen 2 Pax geometry E hulls, unchanged, including headings and palette assets. New Gen 2 mail generation uses only these foundations.
+- Reviewed forms F (continuous flush and covered aft), G (divided on larger vessels), I (stepped flush and covered stern), J (divided flush and covered stern). F/G at 44–64 px; F/G/I/J at 80–128 px. H and K–M not integrated.
+- `src/house_design/steam_mail.py` contains the study-derived reusable hull-fitting, support and clearance rules, component seed streams, and face decal treatments. Cargo reservations and derricks are separate from house geometry. Covered companionways use actual inset walls and supported deck plates.
+- C1/C2 independent face glazing rerolls; timber wheelhouse preserved. Cargo and mast overlays retain the study gear conventions; mail uses one or two holds depending on topology.
+- Existing Pax and other family rendering paths are unchanged. Historic recipes can still be rendered using their frozen hulls, but new mail generation uses the shared hulls.

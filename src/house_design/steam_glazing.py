@@ -19,7 +19,11 @@ def row(x,a,b,pitch,width,margin):
  return (x>=start-width/2)&(x<=start+(count-1)*pitch+width/2)&(abs((x-start+pitch/2)%pitch-pitch/2)<width/2)
 
 def paint(pixels,visible,normals,world,part):
- d=part['house_decals'];style=STYLES[d['steam_glazing']];role=d['facade']
+ d=part['house_decals']
+ if d['steam_glazing'] in ('C1','C2','D1','D2','D3','D4'):
+  from .steam_mail import paint as mail_paint
+  return mail_paint(pixels,visible,normals,world,part)
+ style=STYLES[d['steam_glazing']];role=d['facade']
  x,y,z=world.transpose(2,0,1);a,b,l,r,base,top=part['box']
  side=visible&(abs(normals[...,1])>(.82 if role=='full-storey-bulwark' else .88))&(abs(normals[...,2])<.2)
  if role!='saloon':
