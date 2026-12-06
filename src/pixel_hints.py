@@ -188,7 +188,9 @@ def fitting_paint(recipe, paint, ids, loc, local_normals, eligible, centre_y, de
     # Require a patch of deck clear of the house, fittings and hull edge.
     deck_centre = deck & ~_near4(~deck)
     beam = recipe.get('B', 20)
-    if family == 'deck-cargo':
+    if recipe.get('tanker_g2'):
+        stations = recipe.get('tanker_stations', []) if recipe.get('overlays', {}).get('gear') else []
+    elif family == 'deck-cargo':
         stations = [(length*.88, beam*.34)]
     elif family == 'bidi':
         stations = [(length*.15, -2.5), (length*.85, 2.5)]

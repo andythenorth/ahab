@@ -217,7 +217,9 @@ def task(pair):
      unpainted=pixels.copy()
      landing = (orig != 0) & (hn[...,2] > .85) & ~visible
      painter=paint_faces
-     if recipe.get("collier_g2"):
+     if recipe.get("tanker_g2"):
+      from .house_design.tanker_g2_decals import paint_faces as painter
+     elif recipe.get("collier_g2"):
       from .house_design.collier_g2_decals import paint_faces as painter
      elif recipe.get("gcv_g2"):
       from .house_design.gcv_g2_decals import paint_faces as painter
@@ -225,7 +227,7 @@ def task(pair):
                            grouped_family=recipe['family'] if recipe.get('decal_style')=='grouped-bays' else None, deck_colour=recipe.get('deck_colour','warm'))
      windows |= painted
      wc += int(painted.sum())
-     if recipe.get('collier_g2') and recipe.get('foundation_join') and not recipe.get('isolated_preview'):
+     if (recipe.get('collier_g2') or recipe.get('tanker_g2')) and recipe.get('foundation_join') and not recipe.get('isolated_preview'):
       from .house_design.foundation_join import join
       source=pixel_hints.paint(hint_surface_ids,hint_normals,hint_loc,s['draft']*SCALE,s['deck_z']*SCALE,ps,grey=recipe.get('deck_colour')=='grey',blocked=visible,generation=s['generation'],heading=heading,breaks=pixel_hints.deck_breaks(s)) if pixel_hints.requested(recipe) else base_pixels
       join(pixels,visible,ids,bd,hd,loc,bn@rot,ps,source,hint_surface_ids,hint_loc)

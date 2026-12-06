@@ -10,6 +10,9 @@ from ..render_variants import rect
 
 def compose(hull, seed, index, strength, selection):
     generation, length = hull['generation'], hull['length_px']
+    if generation == 2 and hull['id'] == f'coastal-g2-{length}-v1':
+        from . import tanker_g2
+        return tanker_g2.compose(hull, seed, index, strength, selection)
     if generation == 3:
         # Share the complete aft-house grammar and role seeds with Gen 3 mini bulkers.
         # Keep tanker identity and its independent cargo-deck equipment.

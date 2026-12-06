@@ -1,0 +1,94 @@
+[
+  {
+    "size": 44,
+    "seed_cases": 64,
+    "branches": {
+      "N/D": 6,
+      "Q/C": 16,
+      "N/B": 6,
+      "N/C": 12,
+      "Q/B": 9,
+      "N/A": 8,
+      "Q/A": 5,
+      "Q/D": 2
+    },
+    "renders": 24
+  },
+  {
+    "size": 64,
+    "seed_cases": 64,
+    "branches": {
+      "Q/C": 8,
+      "N/D": 5,
+      "N/B": 6,
+      "J/A": 4,
+      "Q/B": 4,
+      "N/C": 5,
+      "N/A": 5,
+      "J/B": 6,
+      "Q/A": 11,
+      "Q/D": 4,
+      "J/C": 4,
+      "J/D": 2
+    },
+    "renders": 24
+  },
+  {
+    "size": 80,
+    "seed_cases": 64,
+    "branches": {
+      "J/C": 6,
+      "Q/B": 7,
+      "J/A": 7,
+      "J/B": 7,
+      "N/C": 8,
+      "N/A": 10,
+      "Q/C": 6,
+      "N/B": 7,
+      "Q/A": 6
+    },
+    "renders": 24
+  },
+  {
+    "size": 96,
+    "seed_cases": 64,
+    "branches": {
+      "J/A": 10,
+      "N/C": 11,
+      "J/B": 4,
+      "Q/B": 7,
+      "Q/A": 6,
+      "J/C": 5,
+      "Q/C": 7,
+      "N/B": 7,
+      "N/A": 7
+    },
+    "renders": 24
+  },
+  {
+    "size": 112,
+    "seed_cases": 64,
+    "branches": {
+      "J/A": 9,
+      "J/C": 12,
+      "N/A": 16,
+      "N/C": 5,
+      "J/B": 7,
+      "N/B": 15
+    },
+    "renders": 24
+  },
+  {
+    "size": 128,
+    "seed_cases": 64,
+    "branches": {
+      "J/C": 9,
+      "J/B": 15,
+      "N/A": 9,
+      "N/B": 15,
+      "J/A": 7,
+      "N/C": 9
+    },
+    "renders": 24
+  }
+]

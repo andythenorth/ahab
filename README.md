@@ -139,6 +139,17 @@ Prefer deck-colour inset roofs and pale crowns/rails on collier machinery and su
 - Native generation and renderer code, not study-time monkey patches. Independent hatch and mast definitions retained.
 - [Release validation, rules and study history](design-review/cases/gen2-freight-0633/README.md).
 
+## 0.6.35 — Gen 2 tanker house integration
+
+- 44 px uses the existing Gen 2 GCV aft-house geometry and painter, without freight hatches or cranes.
+- 64–128 px use collier-derived split houses, with independent forward and rear donors, hull-grounded shoulder placement, and proportional bridge and machinery envelopes.
+- Optional unrigged masts; standard and parcel tankers only. Tanktop and pipework remain manual.
+- Rounds 30–32 (219 native heading renders), metrics and profile charts are retained in the development archive. Four targeted tanker regression tests cover the new grammar. Shared hulls and other vessel composers are unchanged by this release bump. Full regression and browser testing remain outstanding; see [tanker study notes](design-review/cases/gen2-tanker/README.md).
+
+## 0.6.34 — tanker restart development candidate
+
+Collier-derived Gen 2 tanker house geometry and face decals, with retained tanker GA branches. See `design-review/cases/gen2-tanker/README.md`.
+
 ## 0.6.34 — Gen 3 RoPax ferries
 
 Choose **Generation 3 → RoPax ferry**, then All or 80, 96, 112 or 128 px. The new family is separate from the existing RoRo and double-ended ferry families, preserving their recipes. Mixed arrangements vary the bridge-led architecture, roof and ramp finishes, glazing and doors, funnels, deck equipment and short/radar masts. Keep hull during house rerolls; individual overlays can be enabled independently. Production hints remain the default. The four B/B3 hulls are compiled render-clipped reference assets, not station-sweep regeneration targets.
