@@ -11,7 +11,7 @@ The reviewed all-aft steam coaster grammar is integrated in `src/house_design/gc
 
 ## Evidence
 
-`rounds/` preserves the original native studies including recipe JSONs, resolved graphs, meshes, layers, images and scripts. Earlier common-hull variants are superseded by the frozen-hull round. The original side-elevation studies are included for design history. The failed independent rasteriser and screen-space decal experiments are excluded from the accepted evidence; historical wrappers retain their original temporary-path assumptions and are not supported production entry points. `references/` holds the supplied visual references. `release-validation/` contains the integrated 0.6.30 recipes, native meshes, all-heading sprites, layer checks and seed-sweep results. The production route does not import any historical wrapper.
+Curated native comparisons in `release-validation/` and `rounds/`, selected integrated recipes, original side-elevation SVGs, and supplied visual references in `references/`. The full historical studies (including experimental scripts and per-candidate layers) remain in the original 0.6.35 archive. Production does not import historical study wrappers. Run `PYTHONPATH=. python tools/validate_gcv_g2.py` to generate a fresh sweep under `runs/gen2-gcv/release-validation/`.
 
 ## Limits
 

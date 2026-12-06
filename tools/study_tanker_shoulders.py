@@ -8,7 +8,7 @@ from src.house_design import tanker_g2 as T
 from src.house_design.passenger import graph_from_parts
 from src.house_design.operations import top,bottom
 from src.render_variants import task
-OUT=Path(__file__).resolve().parents[1]/'design-review/cases/gen2-tanker/shoulders';SIZES=(64,80,96,112,128);HEADINGS=['SW','S','NE'];MODES=('fore','straddle','aft')
+OUT=Path(__file__).resolve().parents[1]/'runs/gen2-tanker/shoulders';SIZES=(64,80,96,112,128);HEADINGS=['SW','S','NE'];MODES=('fore','straddle','aft')
 def run(n):
  h=next(h for h in HULLS if h['id']==f'coastal-g2-{n}-v1');s,idx=hull_input(h);base=generate(2,'tanker',n,'auto',4,0)
  for seed in range(4,100):

@@ -33,3 +33,12 @@ For passenger and mail storey variations and ferry exports, see [the passenger g
 - [Studio generation routes](generation-routes.md)
 
 - [Gen 2 GCV grammar, studies and release checks](cases/gen2-gcv/README.md)
+
+## Family case notes
+
+- [Gen 2 collier](cases/gen2-collier/README.md)
+- [Gen 2 freight calibration](cases/gen2-freight-0633/README.md)
+- [Gen 2 tanker](cases/gen2-tanker/README.md)
+- [Gen 3 RoPax](cases/gen3-ropax/README.md)
+
+This directory is curated for mesh, procedural and decal design. Full historical runs are available in the original development archives. The retained-files manifest controls development packaging; new generated results belong in `runs/`.

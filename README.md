@@ -10,148 +10,33 @@ python3 -m venv .venv
 ./.venv/bin/python -m ui
 ```
 
-Open the [Studio](http://127.0.0.1:8765/).
+Open <http://127.0.0.1:8765/>.
 
 ## Test
 
-In the development checkout, run `make test` after installing the requirements.
+In a development checkout, after installing requirements:
 
-Generate a 128 px coastal freighter with **Pixel hints (production)** checked (the default). Check that the gallery shows the hinted sprites and Inspect shows eight headings for both base and hinted versions. Select **Export** on the candidate and export; **Keep** independently protects the candidate. Check `production/<candidate>/` in the ZIP for the eight indexed production sprites and `sheet.png`, alongside the original base and editable indexed overlays.
+```sh
+make test
+```
 
-## Further information
+Optional browser tests require Playwright and Chromium:
 
-- Hull, equipment and primitive browsers are linked from the [Studio](http://127.0.0.1:8765/).
-- Recipe generation and supported hulls are defined in [composer.py](src/composer.py) and the [hull catalogue](vocabulary/hulls/catalog.json).
-- Preview and export routes are defined in [ui/__main__.py](ui/__main__.py).
+```sh
+./.venv/bin/python -m pip install playwright
+./.venv/bin/python -m playwright install chromium
+./.venv/bin/python tools/test_studio_ui.py
+```
 
-Mesh studies and agent prompts: [design review](design-review/README.md) (development checkout).
+## Build distribution
 
-## Gen 4 conventional cargo
+```sh
+./.venv/bin/python tools/build_dist.py ../ahab-runtime.zip
+./.venv/bin/python tools/build_dist.py ../ahab-development.zip --development
+```
 
-Choose **Generation 4 → Freighter (GCV) or Mini bulker → Default compatible hulls**. All six sizes are supported. **One arrangement**, grey deck, hatches on, cargo equipment off and navigation masts on reproduce the reviewed designs. Mixed arrangements vary the house within bounded dimensions. Hatches/holds are independent optional layers: switching them off does not change the hull or accommodation. Cargo equipment is available at 80 px and above.
+## Documentation
 
-## Shared house grammar (0.6.14)
-
-Studio generation now uses house graphs for Gen 2/3 GCVs, mini bulkers and packet vessels; Gen 2 passenger vessels; Gen 2/3 mail vessels; and Gen 3 passenger, stern-loading and double-ended ferries. Gen 4 conventional cargo keeps its established support-graph implementation. Select the family normally: no study CLI is required. Install updated requirements (Shapely 2.x is now required for polygon validation and subdivision).
-
-For the reviewed Gen 3 ferry anchors choose **One arrangement**, grey deck, hatches/gear/masts off. In mixed mode, seed 4100 and the first candidate reproduce the corresponding round-4 arrangement on the reviewed default hull. Use **Reroll windows** to change glazing alone. Inspect includes unpainted mesh and face-decal rows; exported graph-based vessels include a canonical house NPZ mesh and the editable graph in `house-geometry/`. Holds and handling equipment remain independent layers.
-
-The older freighter grammar is an extrapolation from the retained steam-coaster studies, not a pixel-identical reproduction of every historical recipe. See `design-review/house-integration.md` in the development distribution for the scope and constraints.
-
-## 0.6.15 maintenance
-
-Freighter support-graph sampling no longer emits duplicate longitudinal stations when a computed footprint endpoint coincides numerically with a hull station. The mesh kernel still rejects invalid contours. The Studio version header is corrected.
-
-## 0.6.16 production pixel hints
-
-Pixel hints are applied by default when generating supported vessels, including fishing and deck cargo. Hovercraft use their existing unhinted renderer. Under **Generation options**, uncheck **Pixel hints (production)** before generating a diagnostic batch without hints. Rerolls and eight-heading inspection inherit the candidate recipe's mode; exports use that mode automatically. Existing runs retain their original recipe settings. The base and editable overlay files remain available, and the export includes a `production/` directory containing the final sprites and sheet for each vessel. The `/api/generate` parameter `pixel_hints` accepts a boolean or `semantic`/`off`; the legacy `/api/pixel-hints` diagnostic route remains available.
-
-Frozen hull ray-hit maps are cached lazily per hull, heading and renderer revision in `.ahab-cache/hull-surfaces/`. This cache is reusable across runs and server restarts, never included in the distribution or exports, and can be deleted while the server is stopped. Geometry and renderer changes invalidate the maps. Fishing and deck-cargo renderers additionally reuse the final mesh's existing surface hits. Hint painting still runs for each candidate, and diagnostic layers are retained.
-
-## 0.6.17 Studio workflow
-
-The Studio starts with the catalogue's supported family/generation matrix and the full-range view (four variants per size). The single-size view defaults to 16 variants. Generation remains explicit. The routine controls sit above the gallery; hull overrides, composition, seed, overlays, hint diagnostics, eight-heading generation and reroll hull policy are under **Generation options**. Native-resolution previews are unchanged, with production hints on by default. The full-range table retains one column per size; single-size candidates use a wrapping grid. **More** exposes individual layer rerolls and recipe labels. Vocabulary pages and eight-heading Inspect are retained.
-
-Each family/generation/size view has its own browser-persisted gallery and generation settings. Returning to a family/generation restores its most recently used size. **Keep** protects a slot from both Generate and Reroll; **Export** selects it for export independently. Regeneration retains kept candidates, even if the requested count decreases. Replacing a candidate clears its export selection. Rerolls inherit the source recipe's composition and heading count; the keep-hull control is an explicit reroll policy. Generate uses the displayed seed; use **New seed** or Reroll for new random samples.
-
-The new browser state stores run/recipe references instead of full geometry. It migrates the 0.6.16 saved gallery, setting both Keep and Export for previously selected candidates. Keep the existing `runs/` directory when updating the local checkout. If saved run files are unavailable, the Studio reports the missing candidate count and restores those still present. The old storage key is left intact. Galleries and exports remain scoped to the active size view. The generator and renderer APIs are unchanged.
-
-Optional UI regression (requires Playwright and Chromium, separate from runtime requirements): `python tools/test_studio_ui.py`. This exercises the real HTML in Chromium against fixture API responses; it does not replace the renderer regression suite.
-
-## 0.6.21 reviewed hoverzellepins
-
-Passenger and freight studies are integrated into ordinary Gen 3 Studio generation at all six lengths. Passenger architectures are selected by the frozen hull's length and beam: compact single-duct, coastal twin-duct or broad channel open-propeller. The original 80B vehicle hull remains explicitly selectable with the legacy generator. Utility craft and saved historical recipes retain their existing renderer.
-
-Automatic freight generation selects the platform hull for the requested length. Smaller craft have compact centred rear houses and a substantial forward loading deck; wider craft at 96–128 px have mirrored continuous or stepped side machinery and raised forward bridges. Alternative compatible hulls remain selectable. The composer uses deterministic component seeds and validates deck support, cargo reservation, propulsion clearance (including compressed headings), collisions and symmetry.
-
-Production hints include the reviewed roof and propulsion treatment and distinct cargo/service deck surfaces. Enable **Hatches / holds / deck cargo** for the optional proxy payload. Exports include `permanent-mesh.npz`, the combined `mesh.npz`, `cargo-mesh.npz` when loaded, face decals, separate hint layers and unloaded/loaded cargo overlay sprites. The payload is an illustrative freight proxy, not calibrated ISO cargo. No new dependencies or frozen hull changes.
-
-## 0.6.22 reviewed utility hoverzellepins
-
-Ordinary Gen 3 Studio utility generation now uses six bounded, independently seeded massing topologies: patrol, survey, compact response, split-bridge forward well, bow-loading and side-loading. Eligibility is determined from the frozen deck footprint, length and beam. Larger rear-house response variants are excluded from automatic generation to avoid duplicating freight. Split-bridge and lateral access geometries remain symmetric.
-
-Reviewed round-2 face decals and roof/propeller shading are used, with grouped glazing, closed cargo-door panels, stowed ramp geometry and distinct working/service/loading deck textures. Glazing rerolls do not change geometry. An optional low cargo proxy is restricted to a clear work or service zone, independent of the permanent mesh; it is not a reviewed mission-equipment or ISO-container model. Cargo doors are face decals, not apertures. Saved historical recipes retain their existing renderer. Passenger and freight generators and frozen hulls are unchanged.
-
-## 0.6.23
-
-- Gen 3 tankers share the complete seeded aft-house grammar of Gen 3 mini bulkers and the conventional GCV hull catalogue. Tank access and pipework remain tanker-specific.
-- Removed the Gen 3 80 px Low deck lighter from the active catalogue, geometry vocabulary and review sheets. The North Sea supply vessel remains available.
-
-## 0.6.24
-
-- Gen 3 GCV, mini bulker and tanker share an aft-only, size-dependent motor-freighter house grammar. Two storeys at 44–64 px, two or three at 80 px, three at 96–128 px. Lower and intermediate accommodation scale in native dimensions; independently seeded envelope, tier setbacks, breadth, bridge and funnel geometry. No extended/inset low-house layouts. Tanker deck equipment remains separate.
-- Retired the Gen 3 96 px deck carrier and Gen 4 112 px module carrier. Gen 3 deck cargo has no 96 px hull until a replacement is approved.
-
-## 0.6.25
-
-- Restores Gen 3 96 px deck cargo with a newly authored offshore hull between the retained 80 and 112 px references. 27 px beam, deck elevation 7.7, raised forecastle 3.9, working-deck bulwarks 2.5. Both retired lighter silhouettes stay deleted. Uses existing deck cargo house and overlay machinery.
-
-## 0.6.26 — Gen 2 passenger recovery grammar
-
-Gen 2 passenger automatic and continuous-hull selection use the G/H recovery-study foundations at 44–128 px. Twelve new passenger-only frozen hulls preserve the reviewed lower saloon and swept white full-storey side walls; all previous hulls remain available by explicit selection. The original taller 44 px design is deliberately provisional, retained by request. The later narrow/single-storey experiments are excluded.
-
-`src/house_design/steam_pax.py` generates I/J upperworks on G and K/L on H, with independent component seeds and bounded support fitting. One funnel at 44–64 px; one or two at 80–128 px. Funnel positions are fitted to available roof footprints. The underlying study generator is retained as executable production code, not a collection of final recipes. Cargo and crane overlays are disabled for these passenger vessels; the navigation mast is optional. Period funnel colours, swept side-wall geometry and face-native decals are opt-in by part/recipe. Mail and other families retain their previous grammar. Some original dark hull/bulwark junction marks remain. The full eight-heading regression run did not complete within the available time.
-
-## 0.6.27 — passenger weather decks and family grammar defaults
-
-The Family grammar study checkbox is retired. Its mail cargo/gear rules, grouped passenger/mail glazing defaults, Gen 3 packet service structure and deck-cargo massing/service marks are now part of ordinary composition; the separate House decals selector remains available. Old recipe flags remain readable for cargo equipment compatibility.
-
-The Gen 2 G/H passenger foundations are unchanged on disk. `steam_weather.revise_foundation` lowers the first white storey by 1–2 native geometry pixels before the I–L upperworks and funnels are resolved. Side-wall windows are vertically centred against the local deck height. Solid fore and aft weather-deck plates close the open ends, with an inset working surface and a shallow white perimeter instead of fine rails. The inset is clamped vertically at shallow ends to keep the plate above the original deck. The warm/grey deck selector applies to these surfaces. Optional navigation masts are seated on the new weather deck. The 44 px hull remains the previously retained taller foundation.
-
-Run `PYTHONPATH=. python tools/study_0627_pax.py OUTPUT` to compare the four 1/2 px reduction/inset combinations with the unchanged control and production defaults. The comparison uses one G/J arrangement per size, seed 42, SW and S headings, no masts. Production settings use size-dependent reductions and inset values. No frozen hull meshes have changed.
-
-## 0.6.28 — Gen 2 passenger geometry E and period glazing
-
-The twelve G/H passenger-only frozen hulls now have 2 native pixels less beam and a near-vertical stem (0.5 px longitudinal rake displacement). Their IDs and heading scales are retained; their hull checksums and preview sheets have been regenerated. Other frozen hulls are unchanged. The original foundation JSON remains in authoring coordinates: `steam_beam.fit_recipe` fits the resolved geometry, including polygons, swept side walls, weather-deck outlines and funnel centres, to the revised hull. Funnel diameters, storey heights and longitudinal architecture are unchanged. Do not reuse recipes or cached runs from 0.6.27 with these revised hull IDs.
-
-`steam_glazing` adds separate first-storey and second-storey face patterns, based on the small lower lights and denser tall upper panes of the supplied steamer references. Regular and grouped patterns are selected independently of architecture; Studio's Reroll windows action switches between them without changing mesh vertices. The more open pattern remains available for studies only. Bridge glazing and roof treatments are unchanged. No new dependency.
-
-The decal study uses four treatments on six saved geometry-E recipes, in SW and S views. All 48 views rendered. The new geometry and glazing tests passed; the wider regression run timed out. No full Studio HTTP/export or all-heading assembled-vessel regression is claimed.
-
-## 0.6.29 — Gen 2 mail sectional accommodation
-
-- Shared the twelve existing Gen 2 Pax geometry E hulls, unchanged, including headings and palette assets. New Gen 2 mail generation uses only these foundations.
-- Reviewed forms F (continuous flush and covered aft), G (divided on larger vessels), I (stepped flush and covered stern), J (divided flush and covered stern). F/G at 44–64 px; F/G/I/J at 80–128 px. H and K–M not integrated.
-- `src/house_design/steam_mail.py` contains the study-derived reusable hull-fitting, support and clearance rules, component seed streams, and face decal treatments. Cargo reservations and derricks are separate from house geometry. Covered companionways use actual inset walls and supported deck plates.
-- C1/C2 independent face glazing rerolls; timber wheelhouse preserved. Cargo and mast overlays retain the study gear conventions; mail uses one or two holds depending on topology.
-- Existing Pax and other family rendering paths are unchanged. Historic recipes can still be rendered using their frozen hulls, but new mail generation uses the shared hulls.
-
-## 0.6.30 — Gen 2 GCV steam coaster
-
-- Normal Studio generation now uses the reviewed compact aft-house grammar on the six unchanged coastal Gen 2 hulls. Seeded lower-house masses, bridge breadth, service room, house placement, hold rhythm and cargo gear; independent face-local door/bay and deck finish selection.
-- Preferred deck-colour weather decks with pale edging; warm alternative. Hatch, gear and mast layers remain independently exportable and rerollable.
-- Runtime modules: `src/house_design/gcv_g2.py`, `src/house_design/gcv_g2_decals.py`; runtime template data: `vocabulary/gcv-g2/`.
-- [Complete native studies and validation](design-review/cases/gen2-gcv/README.md). 132 seed/ordinal cases and 96 integrated all-heading native renders checked. Earlier Gen 3 ferry fixture mismatches remain; no loaded-cargo-state validation.
-
-## 0.6.31 — Gen 2 collier
-
-Native seeded split-house bulk coaster grammar on the unchanged six Gen 2 hulls. Forward bridge island and aft machinery casing, independent holds, navigation masts and deck gear; no cargo derricks. See `design-review/cases/gen2-collier/README.md` for the full study and validation.
-
-## 0.6.32 — Gen 2 collier weather-deck finish
-
-Prefer deck-colour inset roofs and pale crowns/rails on collier machinery and support structures.
-
-## 0.6.33 — Gen 2 freight house calibration and collier hull continuity
-
-- Size-dependent house proportion corrections for GCV and collier: modest on smaller hulls, increased depth and height on larger hulls; same shared Gen 2 hull vocabulary.
-- Collier lower island extends aft within the cargo reservation, with a raised hull-following foundation at 80–128px, authored as part of the house mesh. Native semantic contact treatment transfers the old lip contact pixels to the house layer and matches nearby hull-side palette indices. The frozen hull layer is not edited.
-- Inset, divided wheelhouse glazing and optional seeded external stair decals, with projected stair paths in oblique headings. GCV receives the inset glazing treatment without collier foundation geometry.
-- Native generation and renderer code, not study-time monkey patches. Independent hatch and mast definitions retained.
-- [Release validation, rules and study history](design-review/cases/gen2-freight-0633/README.md).
-
-## 0.6.35 — Gen 2 tanker house integration
-
-- 44 px uses the existing Gen 2 GCV aft-house geometry and painter, without freight hatches or cranes.
-- 64–128 px use collier-derived split houses, with independent forward and rear donors, hull-grounded shoulder placement, and proportional bridge and machinery envelopes.
-- Optional unrigged masts; standard and parcel tankers only. Tanktop and pipework remain manual.
-- Rounds 30–32 (219 native heading renders), metrics and profile charts are retained in the development archive. Four targeted tanker regression tests cover the new grammar. Shared hulls and other vessel composers are unchanged by this release bump. Full regression and browser testing remain outstanding; see [tanker study notes](design-review/cases/gen2-tanker/README.md).
-
-## 0.6.34 — tanker restart development candidate
-
-Collier-derived Gen 2 tanker house geometry and face decals, with retained tanker GA branches. See `design-review/cases/gen2-tanker/README.md`.
-
-## 0.6.34 — Gen 3 RoPax ferries
-
-Choose **Generation 3 → RoPax ferry**, then All or 80, 96, 112 or 128 px. The new family is separate from the existing RoRo and double-ended ferry families, preserving their recipes. Mixed arrangements vary the bridge-led architecture, roof and ramp finishes, glazing and doors, funnels, deck equipment and short/radar masts. Keep hull during house rerolls; individual overlays can be enabled independently. Production hints remain the default. The four B/B3 hulls are compiled render-clipped reference assets, not station-sweep regeneration targets.
-
-See [the integration notes](design-review/cases/gen3-ropax/README.md) in the development distribution for verification, rendering contracts and limitations. Run `python -m unittest tests.test_0634_ropax` for the targeted regressions and `python -m tools.validate_ropax <output-directory>` for the seeded sweep.
+- [Release history](CHANGELOG.md)
+- [Design review](design-review/README.md) (development)
+- [Repository conventions](AGENTS.md) (development)

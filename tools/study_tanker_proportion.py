@@ -9,7 +9,7 @@ from src.house_design import tanker_g2 as T
 from src.house_design.passenger import graph_from_parts
 from src.house_design.operations import top,bottom
 from src.render_variants import task
-SIZES=(44,64,80,96,112,128);HEADINGS=['SW','S','NE'];OUT=Path(__file__).resolve().parents[1]/'design-review/cases/gen2-tanker/proportion'
+SIZES=(44,64,80,96,112,128);HEADINGS=['SW','S','NE'];OUT=Path(__file__).resolve().parents[1]/'runs/gen2-tanker/proportion'
 def adopt(s,h,seed,branch,stern,mode,id):
  base=generate(2,'tanker',s['length_px'],'auto',seed,0);r=T.candidate(s,h,f'{seed}:0',branch,stern,mode,'round30');edges=r.pop('_edges');r.update({k:base[k] for k in ('seed','ordinal','strength','hull_selection','variant','grammar_version','tanker_g2','freight_house','architecture_family')});r['id']=id;r['house_graph']=graph_from_parts(r,r['preview_parts'],dict(support=edges,**r['tanker_layout']));T.check(s,r);return r
 

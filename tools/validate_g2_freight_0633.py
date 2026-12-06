@@ -8,7 +8,7 @@ from src.composer import HULLS,hull_input,generate
 from src.house_design import collier_g2 as C,gcv_g2 as G
 from src import deck_gear
 from src.render_variants import task,DIRS
-OUT=Path(__file__).resolve().parents[1]/'design-review/cases/gen2-freight-0633/validation'
+OUT=Path(__file__).resolve().parents[1]/'runs/gen2-freight-0633/validation'
 SIZES=(44,64,80,96,112,128)
 def run(n):
  h=next(h for h in HULLS if h['id']==f'coastal-g2-{n}-v1');s,idx=hull_input(h);rows=[];rs=[]

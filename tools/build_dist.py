@@ -1,4 +1,4 @@
-"""Build a Studio-only ZIP from a development checkout."""
+"""Build runtime or curated development ZIPs."""
 
 import argparse
 import json
@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def runtime_files(root):
     files = {
-        root/'README.md', root/'requirements.txt', root/'data/ttd-dos.act',
+        root/'README.md', root/'CHANGELOG.md', root/'requirements.txt', root/'data/ttd-dos.act',
         root/'vocabulary/hulls/catalog.json',
         *(root/'vocabulary'/name for name in (
             'primitives.json', 'grammars.json', 'fishing.json', 'hovercraft.json', 'deck-cargo.json',
@@ -40,16 +40,25 @@ def runtime_files(root):
 def build(destination, *, development=False):
     files = runtime_files(ROOT)
     if development:
-        files.append(ROOT/'Makefile')
-        files.extend(path for path in (ROOT/'design-review').rglob('*') if path.is_file())
+        files.extend(ROOT / name for name in ('Makefile', 'AGENTS.md', '.gitignore'))
+        manifest = ROOT / 'design-review/retained-files.txt'
+        files.append(manifest)
+        for line in manifest.read_text().splitlines():
+            name = line.strip()
+            if not name or name.startswith('#'):
+                continue
+            path = (ROOT / name).resolve()
+            if not path.is_relative_to((ROOT / 'design-review').resolve()) or not path.is_file():
+                raise ValueError(f'Invalid curated design-review path: {name}')
+            files.append(path)
         files.extend((ROOT/'tools').glob('*.py'))
         files.extend((ROOT/'tests').glob('*.py'))
         files.extend(path for path in (ROOT/'tests/fixtures').iterdir() if path.is_file())
     with ZipFile(destination, 'w', ZIP_DEFLATED, compresslevel=6) as archive:
         archive.write(ROOT, 'ahab-ui')
-        for path in sorted(files):
+        for path in sorted(set(files)):
             archive.write(path, Path('ahab-ui')/path.relative_to(ROOT))
-    return len(files)
+    return len(set(files))
 
 
 if __name__ == '__main__':

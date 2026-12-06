@@ -12,8 +12,8 @@ This development release integrates the house proportion and collier bridge acce
 
 ## Evidence and checks
 
-`validation/` includes integrated recipes, canonical house meshes, sprites, all compositor layers, and comparison sheets. Run `PYTHONPATH=. python tools/validate_g2_freight_0633.py` from the application root.
+`validation/` retains integrated recipes and comparison sheets. `history/` retains selected proportion, foundation contact and stair comparisons. Generate current validation using `PYTHONPATH=. python tools/validate_g2_freight_0633.py` (output: `runs/gen2-freight-0633/validation/`).
 
 144 geometry cases (two families, six sizes, six seeds, two ordinals), zero fallback retries. Determinism, geometric fit and independent hatch/mast definition toggles checked. 96 native renders (seed 42, both families, six sizes, eight headings); exact composite and hint-overlay reconstruction and identical common hull layers checked. All-heading rendering was not repeated for every sampled seed. Loaded cargo states, full unrelated-family regression suite and exhaustive visual pane/rail/stair verification are outstanding. Minor oblique contact shade discontinuities can remain. The optional unhinted contact path has not been separately exercised by this release sweep.
 
-`history/` retains the original studies, recipes, meshes, comparison PNGs and their scripts. Historical scripts refer to the original baseline and study paths; they are retained for provenance, not as the production entry point. Older collier and GCV validation directories are historical snapshots from their respective releases. The new integrated validation is here.
+Full historical raw outputs and wrappers remain in the original 0.6.35 archive.

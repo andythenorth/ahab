@@ -4,7 +4,7 @@ from src import deck_gear
 from src.render_variants import task,DIRS
 from pathlib import Path
 import json,copy,concurrent.futures
-OUT=Path(__file__).resolve().parents[1]/'design-review/cases/gen2-gcv/release-validation';OUT.mkdir(parents=True,exist_ok=True)
+OUT=Path(__file__).resolve().parents[1]/'runs/gen2-gcv/release-validation';OUT.mkdir(parents=True,exist_ok=True)
 def run(n):
  h=next(h for h in HULLS if h['id']==f'coastal-g2-{n}-v1');s,idx=hull_input(h);rows=[];rs=[]
  for seed in (0,1,2,3,7,11,19,23,42,67,1024):

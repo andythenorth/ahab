@@ -9,7 +9,7 @@ from src.house_design import tanker_g2 as T
 from src.house_design.resolved import build_resolved_parts
 from src import deck_gear
 from src.render_variants import task
-SIZES=(44,64,80,96,112,128);HEADINGS=['SW','S','NE','N'];OUT=Path(__file__).resolve().parents[1]/'design-review/cases/gen2-tanker/restart'
+SIZES=(44,64,80,96,112,128);HEADINGS=['SW','S','NE','N'];OUT=Path(__file__).resolve().parents[1]/'runs/gen2-tanker/restart'
 def run(n):
  h=next(h for h in HULLS if h['id']==f'coastal-g2-{n}-v1');s,idx=hull_input(h);counts=Counter();rs=[];by={}
  for seed in range(32):
