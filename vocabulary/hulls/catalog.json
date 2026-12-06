@@ -9,7 +9,6 @@
       "gcv",
       "bulker",
       "packet",
-      "mail",
       "pax",
       "tanker"
     ],
@@ -37,7 +36,6 @@
       "gcv",
       "bulker",
       "packet",
-      "mail",
       "pax",
       "tanker"
     ],
@@ -65,7 +63,6 @@
       "gcv",
       "bulker",
       "packet",
-      "mail",
       "pax",
       "tanker"
     ],
@@ -93,7 +90,6 @@
       "gcv",
       "bulker",
       "packet",
-      "mail",
       "pax",
       "tanker"
     ],
@@ -121,7 +117,6 @@
       "gcv",
       "bulker",
       "packet",
-      "mail",
       "pax",
       "tanker"
     ],
@@ -149,7 +144,6 @@
       "gcv",
       "bulker",
       "packet",
-      "mail",
       "pax",
       "tanker"
     ],
@@ -345,7 +339,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-44-v1",
     "families": [
-      "mail",
       "pax"
     ],
     "sha256": {
@@ -372,7 +365,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-64-v1",
     "families": [
-      "mail",
       "pax"
     ],
     "sha256": {
@@ -399,7 +391,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-80-v1",
     "families": [
-      "mail",
       "pax"
     ],
     "sha256": {
@@ -426,7 +417,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-96-v1",
     "families": [
-      "mail",
       "pax"
     ],
     "sha256": {
@@ -453,7 +443,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-112-v1",
     "families": [
-      "mail",
       "pax"
     ],
     "sha256": {
@@ -480,7 +469,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-128-v1",
     "families": [
-      "mail",
       "pax"
     ],
     "sha256": {
@@ -670,7 +658,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-44-v1",
     "families": [
-      "mail",
       "pax",
       "packet"
     ],
@@ -699,7 +686,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-64-v1",
     "families": [
-      "mail",
       "pax",
       "packet"
     ],
@@ -728,7 +714,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-80-v1",
     "families": [
-      "mail",
       "pax",
       "packet"
     ],
@@ -757,7 +742,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-96-v1",
     "families": [
-      "mail",
       "pax",
       "packet"
     ],
@@ -786,7 +770,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-112-v1",
     "families": [
-      "mail",
       "pax",
       "packet"
     ],
@@ -815,7 +798,6 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-128-v1",
     "families": [
-      "mail",
       "pax",
       "packet"
     ],
@@ -4076,7 +4058,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-44-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "G",
@@ -4108,7 +4091,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-44-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "H",
@@ -4140,7 +4124,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-64-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "G",
@@ -4172,7 +4157,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-64-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "H",
@@ -4204,7 +4190,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-80-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "G",
@@ -4236,7 +4223,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-80-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "H",
@@ -4268,7 +4256,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-96-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "G",
@@ -4300,7 +4289,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-96-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "H",
@@ -4332,7 +4322,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-112-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "G",
@@ -4364,7 +4355,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-112-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "H",
@@ -4396,7 +4388,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-128-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "G",
@@ -4428,7 +4421,8 @@
     "auto_eligible": true,
     "derived_from": "coastal-g2-128-continuous-v2",
     "families": [
-      "pax"
+      "pax",
+      "mail"
     ],
     "steam_pax": true,
     "foundation": "H",

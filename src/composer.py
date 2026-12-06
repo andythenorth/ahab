@@ -149,7 +149,7 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
  elif hull_choice=='continuous':options=[h for h in options if h.get('deck_profile')=='continuous' and h.get('profile_version')==2]
  else:options=[h for h in options if h['id']==hull_choice]
  if not options:raise ValueError('No compatible frozen hull for selection')
- if g==2 and f=='pax' and hull_choice in ('auto','continuous'):
+ if g==2 and f in ('pax','mail') and hull_choice in ('auto','continuous'):
   options=[h for h in options if h.get('steam_pax')] or options
  # The reviewed passenger hull is the default for the new Gen 3 grammar.
  if g==3 and f=='pax' and hull_choice=='auto':
@@ -164,6 +164,9 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
   return ferry.compose(h,f,seed,index,strength,hull_choice)
  if f in hovercraft.FAMILIES:
   return hovercraft.compose(h,f,seed,index,strength,hull_choice)
+ if g==2 and f=='mail' and h.get('steam_pax'):
+  from .house_design import steam_mail
+  return steam_mail.compose(h,seed,index,strength,hull_choice)
  if g==2 and f=='pax' and h.get('steam_pax'):
   from .house_design import steam_pax
   return steam_pax.compose(h,seed,index,strength,hull_choice)
