@@ -158,7 +158,9 @@ def fore_bulwark_faces(spec):
     for a,b in zip(inward,inward[1:]):
         m=(a+b)/max(1e-9,1+a@b); miters.append(m)
     miters.append(inward[-1]); miters=np.asarray(miters)
-    outer=path+miters*.12; inner=path+miters*(cfg['thickness']+.12)
+    inset = cfg.get('outer_inset', .12)
+    outer = path + miters * inset
+    inner = path + miters * (cfg['thickness'] + inset)
     z0=spec['horizontal_contours'][-1]['z']-.04; z1=z0+cfg['height']+.04
     faces=[]
     def quad(a,b,c,d,part,normal):

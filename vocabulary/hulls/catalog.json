@@ -4554,5 +4554,173 @@
       "N.png": "d6483c2985b267fb4de42b1718a10053f8fd015a611f8c852f5229ea06a85513",
       "NW.png": "af15a0ae72140653530b9288d8bc8163c03ee8f08621e713dd3663c098865476"
     }
+  },
+  {
+    "id": "barge-reviewed-g3-44-v1",
+    "generation": 3,
+    "length_px": 44,
+    "status": "reviewed",
+    "description": "Sam-derived motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "reviewed",
+    "barge_reviewed": true,
+    "sha256": {
+      "E.png": "d62dc6a4c1fc3a9a449eca002cc76c070a9dc22be078fe5d444ac6828d6cc088",
+      "N.png": "e7dcbd8a90c5f3dc9fd3b1e32659317d5b0a5949d13e83acd2b4e0f29dd18c41",
+      "NE.png": "bdae1db5289c95954b3c3ca278685e7d3fc66408a59988717cebfdcf97b2b67f",
+      "NW.png": "94118e89ac2f94eff952b3215065921b5624c7424a7368948b351a384c88736a",
+      "S.png": "b185b34b12a29d7f33b7472bf994dec833557a2e5225932be78d011c4bb9e6ac",
+      "SE.png": "c0522b09ca2b64db8d64ddbd26e4e9e91f004a5ec385a98bb0266d9368f5ef48",
+      "SW.png": "0cea5f6e4071c07bdc2e8b41b74a55018d250a2d31c7a91f9bced2128f3c8c1f",
+      "W.png": "c7e2618082fcf93023c7b82af2dd417cc96c50c80dc012f33f7cbca863839b1b",
+      "accommodation.json": "adf4bc8978699c524f25d2002d8f8a2bd130c413b683f61ecc380f0c3deb3b46",
+      "headings.json": "5bb3218512b457e7f2b0571ece62f7bbee1174c269effb1bd619ab0f6ba0b090",
+      "mesh.npz": "8123a9fba88e29de8de76277625f46697139f4e6120d830ead209801c7bc0910",
+      "spec.json": "05239cbbd2bf0d33218d0f2c924758436a5a13fd6c5a9b9cd21ac9f244083be4"
+    }
+  },
+  {
+    "id": "barge-reviewed-g3-64-v1",
+    "generation": 3,
+    "length_px": 64,
+    "status": "reviewed",
+    "description": "Sam-derived motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "reviewed",
+    "barge_reviewed": true,
+    "sha256": {
+      "E.png": "e41c2d4594f4c8331ac9adf3af7aa562deb4e05a98cfbf00c13e982074e5bdb9",
+      "N.png": "6175b60b0727db48a1e91a4f385f5e1d98bfea9c4327e3721b7341e559b0c805",
+      "NE.png": "82eb2b5d0736eca63fabb09a4c16ad6b54fe98ab9cdc26f0e1bfef2f0d06f02a",
+      "NW.png": "8131dbacf6e416c0bb8211ac01f66fb149ee023a31b9a6f31dbe3da3bd1cd36e",
+      "S.png": "8189d35a10fcf8f36e6aeb459bfdb9fa017c2d53d45aa9b3a979759ebea91447",
+      "SE.png": "857a9c02a716921a0ffc013126a9ab2931f5373b2d172c2ddcf3297cebdee326",
+      "SW.png": "159622157c2b52aea8fff2071329bda8813b3e40422b85f5d2c76c29352af910",
+      "W.png": "f90c17ac23a80c2a495edd61ddd3370ab8a92dd8e4672ac7ead1ac26de73a36a",
+      "accommodation.json": "29740df2fb59c616a24779e1dfcdd0a37409ca2d320d6a92f1ef6ae073ba465d",
+      "headings.json": "5807c7e9f67454b1edf9cd7a444493fbb8f99f1a385ab534222d16002d3156e8",
+      "mesh.npz": "b1fe99e609c174e5623929ec8c8de34eb0df8cb3cf27810a90e802d0058e6905",
+      "spec.json": "6c597f8f1da2f3960e9f92ad8e6e6069388b79716d409877a88fb809980e00e8"
+    }
+  },
+  {
+    "id": "barge-reviewed-g3-80-v1",
+    "generation": 3,
+    "length_px": 80,
+    "status": "reviewed",
+    "description": "Sam-derived motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "reviewed",
+    "barge_reviewed": true,
+    "sha256": {
+      "E.png": "739b834c032b1aafdcf5719dbb6f66463f241a9e76801fd96b3023f1fe5e36ed",
+      "N.png": "c927f52c1ed11761b3a755f7033b981e6d57663394e491e05324d01f1e8e3341",
+      "NE.png": "52d9adfaa472bb23f86ffc0037f5380b20c3eb54ece291b84cd72e7506f1dc81",
+      "NW.png": "f7049b4d9e1fddc98096bbe2daefb7484bad270078531ef9a865122976a8e1a9",
+      "S.png": "3857ed0395ba3077cc38a7ae6010a9954902296a6dcea41c49bda1e5e0aa7ccc",
+      "SE.png": "d757f8d0f6e83e270d38e85f1465f030ccc7f0cf5b1817fb6079aa64b1bb7372",
+      "SW.png": "844a308072ce3a75224fa336faa61317a7ecc4015bb5ad9f2698d7d7ed070566",
+      "W.png": "0c6ea54c74a54dafdc6cf6abd4fcd9404ebe1a97edb2f1763c98d518916ae5eb",
+      "accommodation.json": "4be9ae1e22496d9f72368dbae2474df0a08bb5422de80083612646b351b5a6b5",
+      "headings.json": "d8e17ac50cc9c9a8bab437604fb090aeb475af2c2ab4e1930064e8738590bdd6",
+      "mesh.npz": "1a4b63ed811c93c9deff8b1340b802da49a5bafd832a762c8bd55aa4dbd5010e",
+      "spec.json": "dc180e30bba3d3571e3aa57f2620f0d38a1d99cc61c3f3d98b0cd23df91196d2"
+    }
+  },
+  {
+    "id": "barge-reviewed-g3-96-v1",
+    "generation": 3,
+    "length_px": 96,
+    "status": "reviewed",
+    "description": "Sam-derived motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "reviewed",
+    "barge_reviewed": true,
+    "sha256": {
+      "E.png": "993a8fb5330aca618c2aa4377b862ac33445a78d33e602e05727788b69321667",
+      "N.png": "9315cd55ecb67e6f84488db85f7d332a2d8cf4e4d2da880675d2a65bf1748dd9",
+      "NE.png": "80b8cedfe7e81609b7ff00c36dc29155de73441e12416256498bce7c4cb26327",
+      "NW.png": "847f4d9bc78e3e000357e1bfa06c76db5dcfe7abf57da3d268daf883ebef0483",
+      "S.png": "f7a43913be5ceb3921e123d3a9cb280cd269e2757cd98136750ae9fb1fcf5aec",
+      "SE.png": "37902423d79746882b932a8f13b89b96e1c6a3f404a9d76c2ab07effcac439fa",
+      "SW.png": "c71db3be6e9cfb6d2b64ffb257937480e56e119cab9a44785b6c9f043e3b4638",
+      "W.png": "5168c53a892ccee3fa737fe6c73e4215bd69ccc3accc4f115f69f494c2052861",
+      "accommodation.json": "138ae3d4be2ef4f2aba865f1eadfc0bc26a3dc1ad394568637304507624e8f8a",
+      "headings.json": "6435100b75f628c9201f77c2d4c0bd65d5274174c034aab246f27299299d1e44",
+      "mesh.npz": "2e1631ca201d174f862e1bca4ad2506cabfac78c0551533ccabfffc09225c9d6",
+      "spec.json": "82b5492c79bbd9f8bae7504582b2ae09c42a65ba7d3a70691a9002472ec07479"
+    }
+  },
+  {
+    "id": "barge-reviewed-g3-112-v1",
+    "generation": 3,
+    "length_px": 112,
+    "status": "reviewed",
+    "description": "Sam-derived motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "reviewed",
+    "barge_reviewed": true,
+    "sha256": {
+      "E.png": "d943726ad1f8251112c4acea81318cae5148e8c68b0a62ba8123e5cf6bb29c7e",
+      "N.png": "c34341e8d94f7cf3c875641b99dd9cc075553153fbe88b3e6da5462faa4ab9d6",
+      "NE.png": "dd47d6a86a1adfe0ac3d7d0479667f50c56550928cb5b8021e5706722552eb24",
+      "NW.png": "6f95e48928df38669f6f0af0be9d1a960077a76ed143c0febd12ab5442e3e23b",
+      "S.png": "29b89b7370d08c1b35e4ff1545db961fdebcf7aeed2fa3bdec1be79d0dfb5077",
+      "SE.png": "32f922716a58de1d0d9e9fb32418d241e3808be3b11b6414b66f5fc03923e278",
+      "SW.png": "bad7818c8100dea0671b27dd931da0338eee80acc4b57f9542ae8594e9b81274",
+      "W.png": "77a1b26878e94ed11becaecce5a5518d32e7a2fc520630aaca93a4f02d234085",
+      "accommodation.json": "07e22b33ab90a9ee09cfb29d405d65a91710e4d0ee71f3f77defc99ce363a31d",
+      "headings.json": "1760f9979ba6f8a4bb317ee19d6eef8fa6cfb51b1653863f1244b3948283bfdd",
+      "mesh.npz": "e683803505123ad13e7de200562ed495d8351afb72d86c653e19af7732aec5f1",
+      "spec.json": "8c343f7bead3ab2aeb23ab5af7686de487c5464306a33ccd75fc7b13971ed670"
+    }
+  },
+  {
+    "id": "barge-reviewed-g3-128-v1",
+    "generation": 3,
+    "length_px": 128,
+    "status": "reviewed",
+    "description": "Sam-derived motor barge",
+    "deck_profile": "inland",
+    "auto_eligible": true,
+    "families": [
+      "barge"
+    ],
+    "archetype": "reviewed",
+    "barge_reviewed": true,
+    "sha256": {
+      "E.png": "c72bbb29dbaa0a9110f7453dcf4e48db1cdc498082f02f56a5f3e0554744b70f",
+      "N.png": "9f13c01fe368bb7c85cfd846ae0aa570b6add603adf089430b8be968d7aeabeb",
+      "NE.png": "9f8624c249b36b96a2e8a837579be37f35e32d2eec676e5fa8956a778bdf1006",
+      "NW.png": "66df15d6daecb0b5c21e105487cd52317dd207b5fcd6abb1612c4addf29829d3",
+      "S.png": "071a3c6ba559f82022ce9f9465e9f58a730495bf4f4b29ee8e08cc207a77ae0a",
+      "SE.png": "f4a7d6ff27b40de302bb8067b8aeffde9c47a5e86dd5286b8f8c03b82b92fd8c",
+      "SW.png": "003befb579c0f941483eefb7381c5a8f7b4c1cde7cdc987581a32abbdc5d9441",
+      "W.png": "a954b9cbef5ebfe1621e24eb41c285274cb266da045c4004a3303a89adbc1050",
+      "accommodation.json": "beb9c0526a80b4eee159b91ca1c7ea53d18c04276a4f3221b99730a041f0da17",
+      "headings.json": "87456d52aee44298e74530afc1bdaaf4a91b4d291db35b3b94c7eaf39f310fab",
+      "mesh.npz": "69288a8f63b367fd8a8717ee801f7cb52016a7e41907b2f2c696037d61beba70",
+      "spec.json": "ecd244cfba77d86545186cd9703eb0f2c24988bf8486398d1c1f0d949975827d"
+    }
   }
 ]

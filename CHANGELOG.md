@@ -2,6 +2,10 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.6.36 — Reviewed Gen 3 motor barges
+
+Automatic Gen 3 inland barges use the reviewed 44, 64, 80, 96, 112 and 128 px hulls and structures. Use a warm deck with semantic hints and enable holds, gear and masts to reproduce the reviewed sheets. Holds and fittings can be switched off independently. Explicit legacy hull selections and Gen 2 retain their existing recipes.
+
 ## Gen 4 conventional cargo
 
 Choose **Generation 4 → Freighter (GCV) or Mini bulker → Default compatible hulls**. All six sizes are supported. **One arrangement**, grey deck, hatches on, cargo equipment off and navigation masts on reproduce the reviewed designs. Mixed arrangements vary the house within bounded dimensions. Hatches/holds are independent optional layers: switching them off does not change the hull or accommodation. Cargo equipment is available at 80 px and above.

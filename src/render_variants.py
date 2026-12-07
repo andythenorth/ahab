@@ -12,7 +12,8 @@ from .mesh import compile_faces,sweep_rings,trace,mesh_save
 from .palette import load_palette
 from .experiment import render_candidates
 from . import deck_gear, inland_windows, pixel_hints, hull_surface_cache
-from .house_design import paint_faces
+from .house_design import barge_reviewed, paint_faces
+from . import barge_hull_paint
 from .paths import APP_ROOT as ROOT
 
 BASE=ROOT/'baseline'; OUT=ROOT/'renders'
@@ -34,6 +35,7 @@ def coaming_parts(a,b,yc,width,z,h,wall=1.5):
  if width<=2*wall+1:raise ValueError('Cargo coaming too narrow')
  return [rect('cargo-coaming-port',a,b,y0,y0+wall,z,z+h),rect('cargo-coaming-starboard',a,b,y1-wall,y1,z,z+h),rect('cargo-coaming-fore',a,a+wall,y0+wall,y1-wall,z,z+h),rect('cargo-coaming-aft',b-wall,b,y0+wall,y1-wall,z,z+h)]
 def design(s,r):
+ if r.get('barge_reviewed'):return barge_reviewed.parts(r)
  if 'preview_parts' in r:return r['preview_parts']
  n=s['length_px']; B=s['beam']*SCALE; yc=B/2; rs=np.asarray(hull_rings(s))*SCALE;xs=rs[:,0,0];zs=rs[:,0,2]; widths=abs(rs[:,-1,1]-rs[:,0,1]);parts=[];ch=r['chamfer_px']
  def box(name,a,b,w,z,h,window=False,facet=None,tapered=False):
@@ -125,7 +127,7 @@ def task(pair):
    # Preserve authored face order; frozen mesh order may differ.
    hint_mesh=SimpleNamespace(vertices=hint_compiled.vertices,normals=hint_compiled.normals,materials=hint_compiled.materials,component_ids=surface_ids)
   return hint_mesh
- jobs=[(r['id'],'P-adaptive') for r in recipes];defs={(r['id'],'P-adaptive'):design(s,r) for r in recipes};records=[]; recipe_map={r['id']:r for r in recipes};gear_defs={(c,v):deck_gear.make(s,recipe_map[c],defs[c,v]) for c,v in jobs if 'overlays' in recipe_map[c]}
+ jobs=[(r['id'],'P-adaptive') for r in recipes];defs={(r['id'],'P-adaptive'):design(s,r) for r in recipes};records=[]; recipe_map={r['id']:r for r in recipes};gear_defs={(c,v):deck_gear.make(s,recipe_map[c],defs[c,v]) for c,v in jobs if 'overlays' in recipe_map[c] and not recipe_map[c].get('barge_reviewed')}
  # Export canonical, unpainted house mesh and the graph alongside each recipe.
  for c,v in jobs:
   if recipe_map[c].get('house_graph'):
@@ -223,8 +225,19 @@ def task(pair):
       from .house_design.collier_g2_decals import paint_faces as painter
      elif recipe.get("gcv_g2"):
       from .house_design.gcv_g2_decals import paint_faces as painter
-     painted = painter(pixels, np.where(visible, ids, 0), bn@rot, loc, ps, landing,
-                           grouped_family=recipe['family'] if recipe.get('decal_style')=='grouped-bays' else None, deck_colour=recipe.get('deck_colour','warm'))
+     visible_ids = np.where(visible, ids, 0)
+     if recipe.get('barge_reviewed'):
+      fore_roof = None
+      fore = next((part for part in ps if part['name']=='fore-crew-cabin'), None)
+      if fore is not None and any(part['name'].startswith('hold-') for part in ps):
+       # Keep the roof perimeter tied to its mesh when the hold intersects it.
+       roof_depth, roof_normal, _, _ = trace(trans(mesh([fore],scale)),origins,-cam,affine_grid=True)
+       fore_roof = (roof_depth<hd-1e-8) & (roof_normal[...,2]>.9)
+      painted = barge_reviewed.paint(pixels,visible_ids,bn@rot,loc,ps,fore_roof=fore_roof)
+     else:
+      painted = painter(pixels, visible_ids, bn@rot, loc, ps, landing,
+                        grouped_family=recipe['family'] if recipe.get('decal_style')=='grouped-bays' else None,
+                        deck_colour=recipe.get('deck_colour','warm'))
      windows |= painted
      wc += int(painted.sum())
      if (recipe.get('collier_g2') or recipe.get('tanker_g2')) and recipe.get('foundation_join') and not recipe.get('isolated_preview'):
@@ -271,14 +284,18 @@ def task(pair):
     blockers=visible.copy()
     if (c,v) in gear_defs:blockers|=(ha!=0)|(ge!=0)|(ma!=0)
     deck_z=s['deck_z']*SCALE
-    paint=pixel_hints.paint(hint_surface_ids,hint_normals,hint_loc,s['draft']*SCALE,deck_z,ps,
-                           grey=recipe.get('deck_colour')=='grey',blocked=blockers,
-                           generation=s['generation'],heading=heading, breaks=pixel_hints.deck_breaks(s))
+    grey=recipe.get('deck_colour')=='grey'
+    if recipe.get('barge_reviewed'):
+     paint=barge_hull_paint.paint(s,hint_surface_ids,hint_normals,hint_loc,s['draft']*SCALE,deck_z,heading,grey)
+    else:
+     paint=pixel_hints.paint(hint_surface_ids,hint_normals,hint_loc,s['draft']*SCALE,deck_z,ps,
+                            grey=grey,blocked=blockers,generation=s['generation'],heading=heading,
+                            breaks=pixel_hints.deck_breaks(s))
     equipment=(ha!=0)|(ge!=0)|(ma!=0) if (c,v) in gear_defs else np.zeros_like(visible)
     roof_ids=[i for i,p in enumerate(ps,1) if p['name'].startswith(('wheelhouse','helm')) and not p.get('house_decals', {}).get('roof')]
     roof=visible&np.isin(ids,roof_ids)&(bn[...,2]>.85)&~windows&~equipment
     cap=funnel_mask&np.isin(pixels,CAP)&~equipment
-    fittings=pixel_hints.fitting_paint(recipe,paint,hint_surface_ids,hint_loc,hint_normals@rot,
+    fittings=np.zeros_like(paint) if recipe.get('barge_reviewed') else pixel_hints.fitting_paint(recipe,paint,hint_surface_ids,hint_loc,hint_normals@rot,
                                       ~blockers,s['beam']*SCALE/2,deck_z)
     terrace=None
     if recipe['family']=='mail' or (recipe['family']=='pax' and s['generation']==2):

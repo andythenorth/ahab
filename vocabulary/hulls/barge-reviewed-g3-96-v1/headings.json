@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.06342414021492,
+      "bounds": [
+        55,
+        57,
+        73,
+        113
+      ],
+      "width": 18,
+      "height": 56,
+      "file": "SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        34,
+        67,
+        94,
+        103
+      ],
+      "width": 60,
+      "height": 36,
+      "file": "N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        16,
+        77,
+        112,
+        92
+      ],
+      "width": 96,
+      "height": 15,
+      "file": "NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        34,
+        67,
+        94,
+        102
+      ],
+      "width": 60,
+      "height": 35,
+      "file": "E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0464473068714142,
+      "bounds": [
+        55,
+        56,
+        73,
+        113
+      ],
+      "width": 18,
+      "height": 57,
+      "file": "NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        34,
+        67,
+        94,
+        102
+      ],
+      "width": 60,
+      "height": 35,
+      "file": "S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        16,
+        77,
+        112,
+        92
+      ],
+      "width": 96,
+      "height": 15,
+      "file": "SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7675097286701202,
+      "bounds": [
+        34,
+        67,
+        94,
+        103
+      ],
+      "width": 60,
+      "height": 36,
+      "file": "W.png"
+    }
+  ]
+}

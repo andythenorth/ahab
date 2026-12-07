@@ -78,7 +78,7 @@ def start_job(recipes,headings,export=False):
       dims=write_sheet({d:RUNS/p[6:] for d,p in paths.items()},sheet)
       public_recipe={k:v for k,v in r.items() if not k.startswith('_render_')}
       item=dict(recipe=public_recipe,images=paths,sheet='/runs/'+sheet.relative_to(RUNS).as_posix(),sheet_size=dims,geometry=result['geometry'][r['id']+'/P-adaptive'])
-      if 'overlays' in r:
+      if 'overlays' in r and not r.get('barge_reviewed'):
        rows=write_layer_sheets([x for x in result['records'] if x['cls']==r['id']],dest,dest/'overlay-rows'/r['id']);item['layer_sheets']={k:'/runs/'+v.relative_to(RUNS).as_posix() for k,v in rows.items()};item['equipment_geometry']=result['deck_equipment'][r['id']+'/P-adaptive'];item['sheet']=item['layer_sheets']['composite']
       hint_records=[x for x in candidate_records if 'pixel_hint_overlay' in x]
       if hint_records:
@@ -120,7 +120,7 @@ def start_job(recipes,headings,export=False):
  threading.Thread(target=run,daemon=True).start();return jid
 
 def overlay_options(r,q,old=None):
- source=old or {};cfg=q.get('overlays',source.get('overlays',r.get('overlays',{}) if r.get('ropax') else {}))
+ source=old or {};cfg=q.get('overlays',source.get('overlays',r.get('overlays',{}) if r.get('ropax') or r.get('barge_reviewed') else {}))
  r['overlays']={k:bool(cfg.get(k,False)) for k in ('hatches','gear','masts')}
  if r.get('hover'):
   r['overlays']['gear']=False;r['overlays']['masts']=False
@@ -259,6 +259,8 @@ class Handler(BaseHTTPRequestHandler):
      return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
     if r.get('hover'):
      raise ValueError('Hovercraft: only windows can be rerolled independently; cargo proxy follows working deck')
+    if r.get('barge_reviewed'):
+     raise ValueError('Reviewed barge fittings use fixed placements')
     if layer=='windows':
      h=next(x for x in HULLS if x['id']==r['hull_id'])
      if r['family']!='barge' or not h.get('house_library'):raise ValueError('Window reroll requires a revised inland barge')

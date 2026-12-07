@@ -153,6 +153,8 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
  if g==2 and f in ('pax','mail') and hull_choice in ('auto','continuous'):
   options=[h for h in options if h.get('steam_pax')] or options
  # The reviewed passenger hull is the default for the new Gen 3 grammar.
+ if g==3 and f=='barge' and hull_choice=='auto':
+  options=[h for h in options if h.get('barge_reviewed')] or options
  if g==3 and f=='pax' and hull_choice=='auto':
   options=[h for h in compatible(g,f,n) if h['id']==f'coastal-g3-{n}-continuous-v2'] or options
  if g==3 and f=='hover-freight' and hull_choice=='auto':
@@ -195,6 +197,9 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
   return deck_cargo.compose(h,seed,index,strength,hull_choice)
  if h.get("fishing"):
   return fishing.compose(h,seed,index,strength,hull_choice)
+ if f=='barge' and h.get('barge_reviewed'):
+  from .house_design import barge_reviewed
+  return barge_reviewed.compose(h,seed,index,strength,hull_choice)
  if f=='barge' and h.get('house_library'):
   # Curated inland assemblies, fitted offline and stored with the frozen hull.
   houses=json.loads((ROOT/'vocabulary/hulls'/h['id']/h['house_library']).read_text())
