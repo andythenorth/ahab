@@ -2,6 +2,10 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.6.37 — Reviewed Gen 2 motor barges
+
+Added the six Gen 2 inland barges using the reviewed hull family, charcoal finish, timber wheelhouses and ribbed holds. The four larger sizes use split accommodation. The 96 and 128 px versions include the rounded stern cabin and access fittings. Legacy barge hulls remain available by explicit selection.
+
 ## 0.6.36 — Reviewed Gen 3 motor barges
 
 Automatic Gen 3 inland barges use the reviewed 44, 64, 80, 96, 112 and 128 px hulls and structures. Use a warm deck with semantic hints and enable holds, gear and masts to reproduce the reviewed sheets. Holds and fittings can be switched off independently. Explicit legacy hull selections and Gen 2 retain their existing recipes.

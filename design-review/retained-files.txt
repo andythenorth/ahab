@@ -163,3 +163,5 @@ design-review/passenger-grammar.md
 design-review/review-prompt.md
 design-review/working-boat-grammar.md
 design-review/cases/gen3-barge/README.md
+
+design-review/cases/gen2-barge/README.md

@@ -8,12 +8,13 @@ from .barge_reviewed_decals import paint
 
 def compose(hull, seed, index, strength, selection):
     size = hull['length_px']
+    generation = hull['generation']
     path = APP_ROOT / 'vocabulary/hulls' / hull['id'] / 'accommodation.json'
     return {
-        'id': f'g3-barge-{size}-{index:04d}',
+        'id': f'g{generation}-barge-{size}-{index:04d}',
         'hull_id': hull['id'],
         'hull_selection': selection,
-        'generation': 3,
+        'generation': generation,
         'family': 'barge',
         'length_px': size,
         'seed': seed,

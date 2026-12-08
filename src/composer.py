@@ -153,7 +153,7 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
  if g==2 and f in ('pax','mail') and hull_choice in ('auto','continuous'):
   options=[h for h in options if h.get('steam_pax')] or options
  # The reviewed passenger hull is the default for the new Gen 3 grammar.
- if g==3 and f=='barge' and hull_choice=='auto':
+ if f=='barge' and hull_choice=='auto':
   options=[h for h in options if h.get('barge_reviewed')] or options
  if g==3 and f=='pax' and hull_choice=='auto':
   options=[h for h in compatible(g,f,n) if h['id']==f'coastal-g3-{n}-continuous-v2'] or options

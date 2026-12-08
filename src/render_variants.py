@@ -233,7 +233,11 @@ def task(pair):
        # Keep the roof perimeter tied to its mesh when the hold intersects it.
        roof_depth, roof_normal, _, _ = trace(trans(mesh([fore],scale)),origins,-cam,affine_grid=True)
        fore_roof = (roof_depth<hd-1e-8) & (roof_normal[...,2]>.9)
-      painted = barge_reviewed.paint(pixels,visible_ids,bn@rot,loc,ps,fore_roof=fore_roof)
+      if recipe['generation']==2:
+       from .house_design.barge_gen2_decals import paint as barge_painter
+      else:
+       barge_painter=barge_reviewed.paint
+      painted = barge_painter(pixels,visible_ids,bn@rot,loc,ps,fore_roof=fore_roof)
      else:
       painted = painter(pixels, visible_ids, bn@rot, loc, ps, landing,
                         grouped_family=recipe['family'] if recipe.get('decal_style')=='grouped-bays' else None,
@@ -287,6 +291,8 @@ def task(pair):
     grey=recipe.get('deck_colour')=='grey'
     if recipe.get('barge_reviewed'):
      paint=barge_hull_paint.paint(s,hint_surface_ids,hint_normals,hint_loc,s['draft']*SCALE,deck_z,heading,grey)
+     if recipe['generation']==2:
+      paint=barge_hull_paint.gen2_colours(paint)
     else:
      paint=pixel_hints.paint(hint_surface_ids,hint_normals,hint_loc,s['draft']*SCALE,deck_z,ps,
                             grey=grey,blocked=blockers,generation=s['generation'],heading=heading,

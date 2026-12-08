@@ -89,3 +89,12 @@ def finish_hull(s, p, ids, norm, loc, draft, heading, structural):
     p[lower] = 136
     assert np.array_equal(p != 0, visible)
     return p
+
+
+GEN2_HULL_RAMP = np.arange(256, dtype=np.uint8)
+GEN2_HULL_RAMP[136:143] = [2, 3, 4, 5, 6, 7, 8]
+
+
+def gen2_colours(pixels):
+    """Charcoal finish over the same semantic faces and strake."""
+    return GEN2_HULL_RAMP[pixels]
