@@ -64,6 +64,20 @@ def paint_faces(pixels, hits, normals, world, parts, landing, *, grouped_family=
             pixels[rr,cc]=np.asarray((109,110) if deck_colour=='warm' else (8,9))[(rr+cc)%2]
             continue
         facade = spec.get('facade')
+        if facade == 'mail-end-ports':
+            a,b,l,r,z0,z1=part['box']; x,y,z=world.transpose(2,0,1)
+            side=visible & (abs(normals[...,1])>.55) & (abs(normals[...,2])<.2)
+            # Each port is at most one pixel, with physical edge margins.
+            for sign in (-1,1):
+                chosen=[]
+                for t in np.arange(a+1.55,b-1.0,spec.get('port_pitch',3.4)):
+                    target=z1-min(1.25,spec.get('port_height',2.6)*.48)
+                    avail=side & (normals[...,1]*sign>.55) & (abs(x-t)<1.0) & (abs(z-target)<.65) & (x>a+.6) & (x<b-.6)
+                    if not avail.any():continue
+                    cost=(x-t)**2+2*(z-target)**2; rr,cc=np.unravel_index(np.where(avail,cost,np.inf).argmin(),cost.shape)
+                    if any(max(abs(rr-u),abs(cc-v))<2 for u,v in chosen):continue
+                    pixels[rr,cc]=6;windows[rr,cc]=True;chosen.append((rr,cc))
+            continue
         if spec.get('steam_glazing'):
             from .steam_glazing import paint as steam_paint
             windows |= steam_paint(pixels, visible, normals, world, part)

@@ -4966,5 +4966,189 @@
       "headings.json": "b3730ab02cb632b0cd5f5bd2aa90c976559254a0d14339b49e813635a25348f1",
       "mesh.npz": "2323338b49fe6032f642fe290037de659b4493386286a8cc3da8b56a5000f21e"
     }
+  },
+  {
+    "id": "mail-g2-44-packet",
+    "generation": 2,
+    "length_px": 44,
+    "status": "reviewed \u2014 M11\u2013M22",
+    "description": "Geared mail packet / native G hull",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "pax-g2-44-white-g",
+    "families": [
+      "mail"
+    ],
+    "mail_packet": true,
+    "archetype": "Geared mail packet",
+    "sha256": {
+      "E.png": "1885230dd0ce1758ab9f35cd0b072917ea629c726c7af5dd6f815db977381df0",
+      "N.png": "31d27d8b29b839f2d91e573d59c130eca8057acb5bfa8d8c1a5d8af30e865b44",
+      "NE.png": "b5ddad4b5862df2991e1682987436574820f21a1f244424c54d1a51c5bb6bd1d",
+      "NW.png": "774761eea7ca6f679c0f09e63e767791f085046cc3f01b6aba60df263f6524d5",
+      "S.png": "261d6f830492463a06cc41f15b7deb9a066bd1c1b71246678ebc01d2c45bbb74",
+      "SE.png": "f2815dbb103a579b28af81d358bc87e148bf609e8fc9891be30fbf528c03825c",
+      "SW.png": "eb3297856d01b0445a12b9ec7794411153e853e1a9763cab07db024144279b25",
+      "W.png": "72615d1e5360bcb766f0ff1962336a68fecc6208836ce8bb81afaf96ea754e74",
+      "arrangements.json": "d43348f5f09cce57733e68389816a58f8fd5164097e8389625b80820daa7d8b0",
+      "headings.json": "6dbaef510e576c3af10123780600ccf62fde4c916a6feb669945f3a048edc065",
+      "mesh.npz": "86509e4784b959b576e66519eab6e51728078792f0c8a274241a0bc3e3d485f4",
+      "spec.json": "6f6486e300e48b7aa03bad977c5899d33e188b06b3d56b4ad889877ad0fcef38"
+    }
+  },
+  {
+    "id": "mail-g2-64-packet",
+    "generation": 2,
+    "length_px": 64,
+    "status": "reviewed \u2014 M11\u2013M22",
+    "description": "Geared mail packet / native G hull",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "pax-g2-64-white-g",
+    "families": [
+      "mail"
+    ],
+    "mail_packet": true,
+    "archetype": "Geared mail packet",
+    "sha256": {
+      "E.png": "7a547cc60c84c1fff871c2447dd1217ab827735ae1148b2895e5558c5d5a00e7",
+      "N.png": "abc1f76b762279c13ab30da0cdf1722c9dcba52ba49c37538b544c5f899081e2",
+      "NE.png": "9f20cc36794ce5ffea2d27e760567740d610823128ba1f3c9260a126c9e977fc",
+      "NW.png": "d47a5f79d558efd790aa095db2c76c0c0a518b02e799431b7a8566e6b3c7b12a",
+      "S.png": "acf0fdd85cfd325958b3b310efe2f8fd074a64756679ff4daaf99c144102e680",
+      "SE.png": "5e970fecd53c48cb362bacfbe716c563f721187e6d45927376412a180d956430",
+      "SW.png": "d9af408899e43eb4ce2afbe06a3e23fdb20657cd77abbce4976dca837cb8ad53",
+      "W.png": "8849fcb17609b4c0411c3a60c44181df6dc80e554bb41a88a0cdac2a38eb3e1e",
+      "arrangements.json": "bd0268d0fccc24279143c5e85152e580b8e99f0caf5991636a93bcc5be0e690a",
+      "headings.json": "b6a1f4249c36e50a8584fd4fb082d9cebd6d680884a6171a16c0b767e62b530c",
+      "mesh.npz": "915a2c019fe7d0b14fd39cc550df56a63df7f11ecbe2ff5d5ede33f0d5b363e0",
+      "spec.json": "271dc9990e6718742c9c389b63636fd00004a0ef956d30a6cc7dfb2b5fb6b7d3"
+    }
+  },
+  {
+    "id": "mail-g2-80-packet",
+    "generation": 2,
+    "length_px": 80,
+    "status": "reviewed \u2014 M11\u2013M22",
+    "description": "Geared mail packet / tangent raised forecastle",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "freight-g2-80-r99",
+    "families": [
+      "mail"
+    ],
+    "mail_packet": true,
+    "archetype": "Geared mail packet",
+    "sha256": {
+      "E.png": "7c9cffb5b41b94b4725e98cc1e35cb2ce2105bc7ce35a415a2da2793613b77ed",
+      "N.png": "f9f5c8f2b10d5bbf4a1b937d1274f3373ade037bf2f23dc5eb1336c3892dcf08",
+      "NE.png": "7befd45120a6a187c8a5e3a059a97b9099f5d9ea59457667973940248210304c",
+      "NW.png": "eb9e2536bbc5b643cb7c999f47e9f5f417c69c3fcd285eba8a13070b82e45707",
+      "S.png": "30d3181344565fd98fae89e6d07c71fe831b4cce412989ade422d963a42ff8ed",
+      "SE.png": "9257a579bcf7e4287aa409ff1208e09b688dba7529fab7fc84849b3365ebb06e",
+      "SW.png": "5dc7bacd2ff7f35289b0735a7f4fa9cd68cc0f87f09f85d6e4fbddd3aa895d6c",
+      "W.png": "38bb24f9b0e3da133bf61049c29822aec3555171e275f2d01530c312cb023d0e",
+      "arrangements.json": "26e0f1b92caa1c17687b9a132086a48ef79471d5d2abd70499321c91e4a35308",
+      "headings.json": "7dd78f92400dd8540beb15fb431be62cef4dd29e1ec90a463bf25a8da9a800f8",
+      "mesh.npz": "5acddd9b7eabc4c46d84e8bf8d7c239f93811b9e320517699fcdd6245d43dbce",
+      "spec.json": "f80eacd897cf88dcb941398022d1b7663d6bad71bc6a96c86a4f48118188a2d3",
+      "wall-audit.json": "a8897207944cb3ca0264ff6b3760e8393b2f329e371412212d25949f79aacc58"
+    }
+  },
+  {
+    "id": "mail-g2-96-packet",
+    "generation": 2,
+    "length_px": 96,
+    "status": "reviewed \u2014 M11\u2013M22",
+    "description": "Geared mail packet / tangent raised forecastle",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "freight-g2-96-r99",
+    "families": [
+      "mail"
+    ],
+    "mail_packet": true,
+    "archetype": "Geared mail packet",
+    "sha256": {
+      "E.png": "1a705236b03fb84088c3bb25963266d875c68d1395061fda1fa4c89e89ffa8ed",
+      "N.png": "750a046ebcb9b4be9e10d5e90f8b11bbf2cdcbcdd2d8e19b360ec7f36c3f5c4b",
+      "NE.png": "100a322f151179da33e1b9fe49f3cc75db2cdc75d4778c3ffa05ddd4f54949d0",
+      "NW.png": "42ea5b3aed78a45a5d7bf231a53db16f5f42ab1dfd79336c987067795d3acf0a",
+      "S.png": "3529284005a583df4052daecbd14d134fe13f9cd867c038060dd95352d6d1004",
+      "SE.png": "44734e3aed9c1d7b962765d8d2bb80ce8e32896c99d7673c072df543a9b6a06e",
+      "SW.png": "e3e9ed463d13bb1f9fdd9a8e4152e8a0b540442a6e02ef15040ce797eaf71824",
+      "W.png": "98b6b197f2445da43bcacf2bc00c9f593ee5290e7ae12295051d7c9659014d20",
+      "arrangements.json": "c027994071dcbcab878498e9146fa5242dfafd712016d23124f6096084840005",
+      "headings.json": "3f373754704da20b1fdeb1989e8b8f77b268714ecd9436b47712e2642393c6e8",
+      "mesh.npz": "f0eb8fbd954bdccb08c3a1685bc0dfccec7eae8cdf226b007d2169855a2b6dab",
+      "spec.json": "0a0a396e697af21b825d9032f3a95560d95548ac3a821ab5fd269f2d5dee7052",
+      "wall-audit.json": "6f8fea41cbc8bf344b2d267904b6636bb0cc03b9a71e9fa9e9551cbe66474a47"
+    }
+  },
+  {
+    "id": "mail-g2-112-packet",
+    "generation": 2,
+    "length_px": 112,
+    "status": "reviewed \u2014 M11\u2013M22",
+    "description": "Geared mail packet / tangent raised forecastle",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "freight-g2-112-r99",
+    "families": [
+      "mail"
+    ],
+    "mail_packet": true,
+    "archetype": "Geared mail packet",
+    "sha256": {
+      "E.png": "8039d0357393a75befdf85160700db3075bacd5e2a46a3dbc639eae591d69a4a",
+      "N.png": "628cb12d820b353a1e433434c16e179c7ad6e6acaee4f973bd508ebf861eb8f3",
+      "NE.png": "635c08058265dfebbd39ff72e8c7e0dfdc9df109e07fde3106fe401ec7994086",
+      "NW.png": "6585334b44d1e1bb549b4cc1c687d1a6515385e6bb4d59284ac6aa68fbcc1e38",
+      "S.png": "5645b44baf2834be21bbf8b503b7de51996b9b12c01c22332171eac0ebc44c34",
+      "SE.png": "0353e8a6aee223a0460aff29187d20425e016f2af91befdb9ee0e3823a9c8988",
+      "SW.png": "c86d338f8dd694dee6117303085ee78e315f8b14522ba50ec3dd8f44b56eb870",
+      "W.png": "e0122e28f3fafaf4e1ea2cd8bd686f992f26ef79e2dabb51c9cdd1805859e8d9",
+      "arrangements.json": "3f89eb6806762dbab009df0d4764efe13bb7309d21489f50e19a7a664fc9329f",
+      "headings.json": "20b27e9acdbec1b9a175819c3b9028848be89e32bc4b980c3a42e56e09b99909",
+      "mesh.npz": "2ac31a9ec8d18c1746ea90f5cb178fb1ac36b0370744ff19d016cc4125e76fc3",
+      "spec.json": "a492bfa829efe62b9766835dc936f6f80055894c13e70522f7e976f19ec2c567",
+      "wall-audit.json": "c12404888cde82c5e022e236f852df63bdd1d21b69982ba49041280c0ee5e1cc"
+    }
+  },
+  {
+    "id": "mail-g2-128-packet",
+    "generation": 2,
+    "length_px": 128,
+    "status": "reviewed \u2014 M11\u2013M22",
+    "description": "Geared mail packet / tangent raised forecastle",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "derived_from": "freight-g2-128-r99",
+    "families": [
+      "mail"
+    ],
+    "mail_packet": true,
+    "archetype": "Geared mail packet",
+    "sha256": {
+      "E.png": "550033888e05b45367064412466e9233d771528e03002a2b934efccab3c2076b",
+      "N.png": "8f7fd276e076cba2bc6f480752f2dafc8969ea1f6594df0f97833135a5199d72",
+      "NE.png": "bb0e8d0018e954ce95e7e84fbaff6b43be77ca6374522d3c33b7cc574ce8f1c1",
+      "NW.png": "4bf9c719f4d29a6e4aaa90244e787d58537fc7934aaba45cf1112ed4201380dc",
+      "S.png": "f8af51800fde6154ec792485732da45c2643890b21f1f8a1e71be54a483ba011",
+      "SE.png": "0770e10ecceb1650291732f70ab46989898e5111f468acb117b904df96d26954",
+      "SW.png": "490f401b4593d729bbf4adff86d082f1347909d64ad3bc3517b13bde8a4f3ea3",
+      "W.png": "5f7276cd1534774622597c12e3a4535e3ad2867429ced9ca89ed038f5fa87a87",
+      "arrangements.json": "00128d5c7d72926f8645aa6f1b1fec2ddf302dd8ac43013b20382fb0e83eba51",
+      "headings.json": "149db321625fa4436acf8b5adb1a66a69b4774eaf8d7f2153fa9e5c3c774e37e",
+      "mesh.npz": "95bb74b57bc15cc59e1727d079f0f49ded9370e2a2762657128f3ed26cb32f23",
+      "spec.json": "b385b8339483ed0eb6df2215147ff6b97977d49bfc2d02d38393578d002eae08",
+      "wall-audit.json": "39f3dd92db045f7ffe2b52cc569ea8cec46c3c042f00249764f3ee0943524a40"
+    }
   }
 ]

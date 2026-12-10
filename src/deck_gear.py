@@ -10,6 +10,9 @@ HATCH=[97,99,101,103]; COAMING=[96,97,98,100]; HOLD=[40,41,42,43]; GEAR=[61,63,6
 
 def rect(name,a,b,c,d,e,f,ch=0):return dict(name=name,box=[float(x) for x in (a,b,c,d,e,f)],ch=ch,window=False)
 def make(s,r,parts):
+ if r.get("mail_packet"):
+  from .house_design.mail_packet import equipment
+  return equipment(r)
  if r.get("frozen_freight"):
   from .frozen_freight import equipment
   return equipment(r)

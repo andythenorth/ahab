@@ -320,6 +320,6 @@ def compose(h,seed,index,strength,selection):
   else:continue
   break
  else:raise ValueError(f'No supported Gen 2 mail arrangement for {h["id"]}')
- r.update(id=f'g2-mail-{n}-{index:04d}',seed=seed,ordinal=index,strength=strength,hull_selection=selection,variant='generated',steam_mail=True,component_seed=component_seed,grammar_version=3,mail_form=mode,window_style=style,primitive_ids=dict(form=mode,foundation=h['foundation']),label=f'{mode} / '+r['architecture'])
+ r.update(id=f'g2-mail-{n}-{index:04d}',seed=seed,ordinal=index,strength=strength,hull_selection=selection,variant='generated',steam_mail=True,mail_lineage='passenger-mail',component_seed=component_seed,grammar_version=3,mail_form=mode,window_style=style,primitive_ids=dict(form=mode,foundation=h['foundation']),label=f'{mode} / '+r['architecture'])
  r['house_graph']['candidate']=r['id']
  return r

@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 0.9928103983402252,
+      "bounds": [
+        58,
+        70,
+        70,
+        97
+      ],
+      "width": 12,
+      "height": 27,
+      "file": "pax-g2-44-white-g/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.6551527082920074,
+      "bounds": [
+        52,
+        75,
+        76,
+        92
+      ],
+      "width": 24,
+      "height": 17,
+      "file": "pax-g2-44-white-g/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        42,
+        78,
+        86,
+        90
+      ],
+      "width": 44,
+      "height": 12,
+      "file": "pax-g2-44-white-g/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.6551527082920074,
+      "bounds": [
+        52,
+        75,
+        76,
+        93
+      ],
+      "width": 24,
+      "height": 18,
+      "file": "pax-g2-44-white-g/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 0.9629768431186676,
+      "bounds": [
+        58,
+        70,
+        70,
+        97
+      ],
+      "width": 12,
+      "height": 27,
+      "file": "pax-g2-44-white-g/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.6551527082920074,
+      "bounds": [
+        52,
+        75,
+        76,
+        93
+      ],
+      "width": 24,
+      "height": 18,
+      "file": "pax-g2-44-white-g/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        42,
+        78,
+        86,
+        90
+      ],
+      "width": 44,
+      "height": 12,
+      "file": "pax-g2-44-white-g/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.6551527082920074,
+      "bounds": [
+        52,
+        75,
+        76,
+        92
+      ],
+      "width": 24,
+      "height": 17,
+      "file": "pax-g2-44-white-g/W.png"
+    }
+  ]
+}

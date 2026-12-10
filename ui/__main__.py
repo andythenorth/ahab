@@ -120,7 +120,7 @@ def start_job(recipes,headings,export=False):
  threading.Thread(target=run,daemon=True).start();return jid
 
 def overlay_options(r,q,old=None):
- source=old or {};cfg=q.get('overlays',source.get('overlays',r.get('overlays',{}) if r.get('ropax') or r.get('barge_reviewed') or r.get('frozen_freight') else {}))
+ source=old or {};cfg=q.get('overlays',source.get('overlays',r.get('overlays',{}) if r.get('ropax') or r.get('barge_reviewed') or r.get('frozen_freight') or r.get('mail_packet') else {}))
  r['overlays']={k:bool(cfg.get(k,False)) for k in ('hatches','gear','masts')}
  if r.get('hover'):
   r['overlays']['gear']=False;r['overlays']['masts']=False
@@ -233,7 +233,7 @@ class Handler(BaseHTTPRequestHandler):
     r=read_recipe(q['run'],q['id']);layer=q['layer']
     if r.get('deck_cargo'):
      deck_cargo.reroll(r,layer,int(q['seed']));return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
-    if layer=='windows' and r.get('steam_mail'):
+    if layer=='windows' and (r.get('steam_mail') or r.get('mail_packet')):
      from src.house_design.steam_mail import reroll
      reroll(r,int(q['seed']));return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
     if layer=='windows' and r.get('steam_pax'):
@@ -262,6 +262,8 @@ class Handler(BaseHTTPRequestHandler):
      raise ValueError('Hovercraft: only windows can be rerolled independently; cargo proxy follows working deck')
     if r.get('barge_reviewed'):
      raise ValueError('Reviewed barge fittings use fixed placements')
+    if r.get('mail_packet'):
+     raise ValueError('Mail packet equipment is fixed to the arrangement; reroll the vessel')
     if r.get('frozen_freight'):
      raise ValueError('Frozen freight equipment uses fixed placements; reroll the whole vessel')
     if layer=='windows':

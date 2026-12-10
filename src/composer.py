@@ -17,6 +17,7 @@ def hull_input(h):
   if hashlib.sha256((p/name).read_bytes()).hexdigest()!=digest:raise ValueError('Frozen hull checksum mismatch: '+h['id']+'/'+name)
  s=json.loads((p/'spec.json').read_text());s.update(_mesh=str(p/'mesh.npz'),_hull_dir=str(p))
  if h.get('frozen_freight'):s.update(_frozen_freight_hull=True,new_hull=True)
+ if h.get('mail_packet'):s['_mail_packet_hull']=True
  return s,json.loads((p/'headings.json').read_text())
 PRIMITIVES=json.loads((ROOT/'vocabulary/primitives.json').read_text())
 GRAMMARS=json.loads((ROOT/'vocabulary/grammars.json').read_text())
@@ -150,11 +151,16 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
  options=compatible(g,f,n)
  if hull_choice=='auto':options=[h for h in options if h.get('auto_eligible',True)]
  elif hull_choice.startswith('archetype:'):options=[h for h in options if h.get('archetype')==hull_choice.split(':',1)[1] and not h.get('superseded_by')]
+ elif hull_choice=='passenger-mail':options=[h for h in options if g==2 and f=='mail' and h.get('steam_pax')]
  elif hull_choice=='continuous':options=[h for h in options if h.get('deck_profile')=='continuous' and h.get('profile_version')==2]
  else:options=[h for h in options if h['id']==hull_choice]
  if not options:raise ValueError('No compatible frozen hull for selection')
  if g==2 and f in ('pax','mail') and hull_choice in ('auto','continuous'):
-  options=[h for h in options if h.get('steam_pax')] or options
+  if f=='mail' and any(h.get('mail_packet') for h in options):
+   # Three packet forms per four mixed candidates; one-arrangement uses the packet reference.
+   packet=not strength or index%4!=3
+   options=[h for h in options if h.get('mail_packet' if packet else 'steam_pax')]
+  else:options=[h for h in options if h.get('steam_pax')] or options
  # The reviewed passenger hull is the default for the new Gen 3 grammar.
  if f=='barge' and hull_choice=='auto':
   options=[h for h in options if h.get('barge_reviewed')] or options
@@ -179,6 +185,9 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
   return ferry.compose(h,f,seed,index,strength,hull_choice)
  if f in hovercraft.FAMILIES:
   return hovercraft.compose(h,f,seed,index,strength,hull_choice)
+ if g==2 and f=='mail' and h.get('mail_packet'):
+  from .house_design import mail_packet
+  return mail_packet.compose(h,seed,index,strength,hull_choice)
  if g==2 and f=='mail' and h.get('steam_pax'):
   from .house_design import steam_mail
   return steam_mail.compose(h,seed,index,strength,hull_choice)

@@ -141,7 +141,7 @@ def task(pair):
 
 def _task(pair):
  s,idx,recipes,headings,out=pair;
- if s.get("raised_ends") and not s.get("_frozen_freight_hull"):
+ if s.get("raised_ends") and not (s.get("_frozen_freight_hull") or s.get("_mail_packet_hull")):
   from .raised_ends import with_raised_ends
   s=with_raised_ends(s,s["raised_ends"])
  if s.get("ropax_hull"):
@@ -339,6 +339,9 @@ def _task(pair):
      paint=pixel_hints.paint(hint_surface_ids,hint_normals,hint_loc,s['draft']*SCALE,deck_z,ps,
                             grey=grey,blocked=blockers,generation=s['generation'],heading=heading,
                             breaks=pixel_hints.deck_breaks(s))
+    if recipe.get('mail_bulwark_paint'):
+     from .mail_study_paint import bulwarks
+     paint=bulwarks(paint,hint_surface_ids,hint_normals,recipe['mail_bulwark_paint'])
     equipment=(ha!=0)|(ge!=0)|(ma!=0) if (c,v) in gear_defs else np.zeros_like(visible)
     roof_ids=[i for i,p in enumerate(ps,1) if p['name'].startswith(('wheelhouse','helm')) and not p.get('house_decals', {}).get('roof')]
     roof=visible&np.isin(ids,roof_ids)&(bn[...,2]>.85)&~windows&~equipment

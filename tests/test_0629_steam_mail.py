@@ -10,12 +10,13 @@ class SteamMail029(unittest.TestCase):
  def test_shared_hulls(self):
   for n in SIZES:
    pax={h['id'] for h in compatible(2,'pax',n) if h.get('steam_pax')}
-   self.assertEqual({h['id'] for h in compatible(2,'mail',n)},pax)
+   self.assertEqual({h['id'] for h in compatible(2,'mail',n) if h.get('steam_pax')},pax)
    self.assertEqual(len(pax),2)
    for h in compatible(2,'mail',n):hull_input(h)
  def test_production_grammar(self):
   for n in SIZES:
    for h in compatible(2,'mail',n):
+    if not h.get('steam_pax'):continue
     modes=set()
     for i in range(len(eligible_modes(n))):
      r=generate(2,'mail',n,h['id'],1024,i)

@@ -80,6 +80,9 @@ def walls(s, original, ends):
             h[plateau]=rise
             h[ramp]=zhi-np.abs(x[ramp]-hi)/math.sqrt(.75)-p[ramp,2]
             fillet_stats[end]={'high_x':hi,'toe_x':toe,'projected_rise':(zhi-float(np.interp(toe,xs,zs)))*math.sqrt(.75),'nominal_projected_run':abs(hi-toe)}
+    # Mail packet: extend the native tangent source edges around the perimeter.
+    if s.get("mail_study_rail_height"):
+        h=np.maximum(h,float(s["mail_study_rail_height"]))
     q=p.copy();q[:,2]+=h
     for i,(a,b) in enumerate(zip(np.roll(normals,1,axis=0),normals)):
         q[i,:2]+=displacement(a,b,h[i])

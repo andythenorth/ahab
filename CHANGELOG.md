@@ -2,6 +2,10 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.6.42-development — Gen 2 mail packet integration
+
+Normal Gen 2 Mail adds the 68 reviewed M11–M22 packet arrangements, with six mail-only hull entries, tangent raised forecastles at 80–128px, independent white/hull-coloured bulwark paint and C1/C2 glazing. Existing passenger-mail forms remain selectable. Forecastle houses, inset steering houses, enclosed poops, covered promenades and ungeared signal masts are admitted as validated discrete combinations. The composer and Studio use the same routes; equipment geometry is attached to the arrangement. See the Gen 2 mail design-review case. All 544 packet native renders and export rows validated.
+
 ## 0.6.41-development — Gen 2 freight architectural and industrial finish variation
 
 R124 expands the normal 80–128px Packet cargo and Reefer pool to 24 choices per LOA/family: four stations, two stern treatments and three architecture profiles. 112px and 128px house stations now have disjoint ranges. Reefer gear is supported by dedicated taller refrigeration houses with face-local intake decals; cargo liners retain lower machinery plinths. Broad-low and stepped-high profiles vary wheelhouse dimensions, service-house height and funnel height, with a single command deck on the broad-low 128px profile. R118 ledges, R107 glazing/lights and R114 rail consolidation remain. Gear shading, hatch segmentation and face-contained stairs are extended. All 192 geometry recipes pass focused tests; 32 representative recipes rendered in SW/E/NW. Frozen R99 hulls and 44/64px generation unchanged. See R124 design-review case for scope and reproduction.
