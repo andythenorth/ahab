@@ -62,7 +62,6 @@
     "families": [
       "gcv",
       "bulker",
-      "packet",
       "pax",
       "tanker"
     ],
@@ -89,7 +88,6 @@
     "families": [
       "gcv",
       "bulker",
-      "packet",
       "pax",
       "tanker"
     ],
@@ -116,7 +114,6 @@
     "families": [
       "gcv",
       "bulker",
-      "packet",
       "pax",
       "tanker"
     ],
@@ -143,7 +140,6 @@
     "families": [
       "gcv",
       "bulker",
-      "packet",
       "pax",
       "tanker"
     ],
@@ -714,8 +710,7 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-80-v1",
     "families": [
-      "pax",
-      "packet"
+      "pax"
     ],
     "sha256": {
       "SE.png": "c4f82e59adb04e31655433510fcb27c77d4dd9ae03c74be0928487f690a7e435",
@@ -742,8 +737,7 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-96-v1",
     "families": [
-      "pax",
-      "packet"
+      "pax"
     ],
     "sha256": {
       "SE.png": "076c0275b75a88065b434ecd5ca3e2db227af6c4adfa1e1dc8d6f435a3ac42d6",
@@ -770,8 +764,7 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-112-v1",
     "families": [
-      "pax",
-      "packet"
+      "pax"
     ],
     "sha256": {
       "SE.png": "de712d9a7b6acca51dda781e43fbd360aa8af48b551d7e837d29d64383204f20",
@@ -798,8 +791,7 @@
     "auto_eligible": false,
     "derived_from": "coastal-g2-128-v1",
     "families": [
-      "pax",
-      "packet"
+      "pax"
     ],
     "sha256": {
       "SE.png": "43dacbffab03b9f54eb5e74c0159f93a4123395732ecc3c46d3c7b0c84e1b1e6",
@@ -4889,6 +4881,90 @@
       "headings.json": "87456d52aee44298e74530afc1bdaaf4a91b4d291db35b3b94c7eaf39f310fab",
       "mesh.npz": "69288a8f63b367fd8a8717ee801f7cb52016a7e41907b2f2c696037d61beba70",
       "spec.json": "f47bf308abb1b35fad11ac618f3b16d0aba1a6bf7ca4734f1fe3c86593bc922c"
+    }
+  },
+  {
+    "id": "freight-g2-80-r99",
+    "generation": 2,
+    "length_px": 80,
+    "status": "frozen \u2014 R99",
+    "description": "Gen 2 cargo liner / reefer native raised-forecastle hull",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "archetype": "cargo liner / reefer",
+    "families": [
+      "packet",
+      "reefer"
+    ],
+    "frozen_freight": true,
+    "sha256": {
+      "spec.json": "0f96f7909ee6aaa9aa485adac9025d27855b1737a1f42a52809064649a8ce9b1",
+      "headings.json": "a64f2456bea67d1e5f4eb8a71d78bde5f28d429eb325487ad5fc6efd9d1a5d97",
+      "mesh.npz": "ee84658f48f17805bf97e95006a96356e9972fec140c6bf07eb4e7324ac29ee7"
+    }
+  },
+  {
+    "id": "freight-g2-96-r99",
+    "generation": 2,
+    "length_px": 96,
+    "status": "frozen \u2014 R99",
+    "description": "Gen 2 cargo liner / reefer native raised-forecastle hull",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "archetype": "cargo liner / reefer",
+    "families": [
+      "packet",
+      "reefer"
+    ],
+    "frozen_freight": true,
+    "sha256": {
+      "spec.json": "3650a9e381ed08f0832ea93d3713fadef0558bbb104a5e6fa50091608b411962",
+      "headings.json": "e7eb97ff407159190849375f4efcced6b88c305d430ce50e7fa1b95a5722575c",
+      "mesh.npz": "75e47047fbca21c130fc5a9fd81569694870aa4fa1128bc8449b397901e991ca"
+    }
+  },
+  {
+    "id": "freight-g2-112-r99",
+    "generation": 2,
+    "length_px": 112,
+    "status": "frozen \u2014 R99",
+    "description": "Gen 2 cargo liner / reefer native raised-forecastle hull",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "archetype": "cargo liner / reefer",
+    "families": [
+      "packet",
+      "reefer"
+    ],
+    "frozen_freight": true,
+    "sha256": {
+      "spec.json": "ad275952105fdbb4a0bd70832326ca30ce7f66cac9b0d33d59c5ddb04c464e6b",
+      "headings.json": "4283f41f9249dd711c7d04938a0596d7cdbe8af412d3adcd7494b2e77660f83d",
+      "mesh.npz": "244d8d381ccd787fe6d382392f12454d20f04f1ff4f62b8bc13277829e6fcf1a"
+    }
+  },
+  {
+    "id": "freight-g2-128-r99",
+    "generation": 2,
+    "length_px": 128,
+    "status": "frozen \u2014 R99",
+    "description": "Gen 2 cargo liner / reefer native raised-forecastle hull",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "archetype": "cargo liner / reefer",
+    "families": [
+      "packet",
+      "reefer"
+    ],
+    "frozen_freight": true,
+    "sha256": {
+      "spec.json": "285e1a433f9bfce58e01f5df53a2111331984e65cc147fce0cffc59859594552",
+      "headings.json": "b3730ab02cb632b0cd5f5bd2aa90c976559254a0d14339b49e813635a25348f1",
+      "mesh.npz": "2323338b49fe6032f642fe290037de659b4493386286a8cc3da8b56a5000f21e"
     }
   }
 ]

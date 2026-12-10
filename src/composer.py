@@ -8,13 +8,16 @@ FAMILIES={'gcv':'Freighter (GCV)','bulker':'Mini bulker','packet':'Packet cargo'
 FAMILIES.update(hovercraft.FAMILIES)
 FAMILIES["deck-cargo"]="Deck cargo vessel"
 FAMILIES["ropax"]="RoPax ferry"
+FAMILIES["reefer"]="Refrigerated ship"
 HULLS=json.loads((ROOT/'vocabulary/hulls/catalog.json').read_text())
 def compatible(g,f,n):return [h for h in HULLS if h['generation']==g and h['length_px']==n and f in h['families']]
 def hull_input(h):
  p=ROOT/'vocabulary/hulls'/h['id'];
  for name,digest in h['sha256'].items():
   if hashlib.sha256((p/name).read_bytes()).hexdigest()!=digest:raise ValueError('Frozen hull checksum mismatch: '+h['id']+'/'+name)
- s=json.loads((p/'spec.json').read_text());s.update(_mesh=str(p/'mesh.npz'),_hull_dir=str(p));return s,json.loads((p/'headings.json').read_text())
+ s=json.loads((p/'spec.json').read_text());s.update(_mesh=str(p/'mesh.npz'),_hull_dir=str(p))
+ if h.get('frozen_freight'):s.update(_frozen_freight_hull=True,new_hull=True)
+ return s,json.loads((p/'headings.json').read_text())
 PRIMITIVES=json.loads((ROOT/'vocabulary/primitives.json').read_text())
 GRAMMARS=json.loads((ROOT/'vocabulary/grammars.json').read_text())
 
@@ -162,6 +165,12 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
  if g==3 and f=='hover-pax' and hull_choice=='auto':
   options=[h for h in options if '80b-vehicle' not in h['id']] or options
  rng=random.Random(f'{seed}:{g}:{f}:{n}:{index}');h=rng.choice(options)
+ if h.get('frozen_freight'):
+  from .freight_layout.arrangements import select
+  _,_,r=select(n,'reefer' if f=='reefer' else 'liner',seed,index if strength else 0,mixed=bool(strength))
+  r.update(id=f'g{g}-{f}-{n}-{index:04d}',family=f,hull_id=h['id'],hull_selection=hull_choice,seed=seed,ordinal=index,strength=strength,variant='generated',architecture_family=f,label='R124 / '+str(r['freight_layout']['slot'])+' / '+r['freight_layout']['stern']+' / '+r['freight_layout']['profile'])
+  r['house_graph'].update(candidate=r['id'],hull_id=h['id'],family=f)
+  return r
  if g==3 and f=="ropax":
   from .house_design import ropax
   return ropax.compose(h,seed,index,strength,hull_choice)

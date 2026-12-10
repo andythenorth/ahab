@@ -142,7 +142,13 @@ def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
       out[y,xx]=col if dx==0 else 64;depth[y,xx]=z
   return out
  ha=solids(spec['hatches'],lambda p:spec.get('hold_ramp',HOLD) if p['name'].startswith('hold') else spec.get('coaming_ramp',COAMING) if p['name'].startswith('coaming') else spec.get('hatch_ramp',HATCH))
- ge=strokes(spec['gear_lines'],solids(spec['gear_solids'],lambda p:GEAR));ma=strokes(spec['mast_lines'],np.zeros_like(base))
+ def gear_ramp(p):
+  if not spec.get('role_ramps'):return GEAR
+  name=p['name']
+  if name.startswith(('winch','paired-foot','mast-step')):return [3,5,7,8]
+  if name.startswith(('paired-post','crosshead')):return [61,63,64,65]
+  return GEAR
+ ge=strokes(spec['gear_lines'],solids(spec['gear_solids'],gear_ramp));ma=strokes(spec['mast_lines'],np.zeros_like(base))
  # If a nearer later layer occludes prior layers, painting in order is exact.
  return ha,ge,ma
 

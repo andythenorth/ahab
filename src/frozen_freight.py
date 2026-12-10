@@ -23,7 +23,7 @@ def verify():
 
 def load(size, variant, kind):
     """Return exact frozen hull input, heading scales and resolved recipe.
-    The ordinary renderer is a geometry preview, not the R99 study finish.
+    The ordinary renderer applies the integrated R99 finish when pixel hints are enabled.
     """
     if kind not in ('liner','reefer'):
         raise ValueError('Expected liner or reefer')

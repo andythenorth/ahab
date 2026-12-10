@@ -175,3 +175,13 @@ design-review/cases/gen2-cargo-liner/README.md
 design-review/component-scale.md
 design-review/cases/gen2-cargo-liner/r99-SW-2x.png
 design-review/cases/gen2-cargo-liner/r99-E-2x.png
+design-review/cases/gen2-cargo-liner/r123/README.md
+design-review/cases/gen2-cargo-liner/r123/liner-E-2x.png
+design-review/cases/gen2-cargo-liner/r123/liner-SW-2x.png
+design-review/cases/gen2-cargo-liner/r123/reefer-E-2x.png
+design-review/cases/gen2-cargo-liner/r123/reefer-SW-2x.png
+design-review/cases/gen2-cargo-liner/r124/README.md
+design-review/cases/gen2-cargo-liner/r124/liner-SW-2x.png
+design-review/cases/gen2-cargo-liner/r124/liner-E-2x.png
+design-review/cases/gen2-cargo-liner/r124/reefer-SW-2x.png
+design-review/cases/gen2-cargo-liner/r124/reefer-E-2x.png

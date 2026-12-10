@@ -2,6 +2,18 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.6.41-development — Gen 2 freight architectural and industrial finish variation
+
+R124 expands the normal 80–128px Packet cargo and Reefer pool to 24 choices per LOA/family: four stations, two stern treatments and three architecture profiles. 112px and 128px house stations now have disjoint ranges. Reefer gear is supported by dedicated taller refrigeration houses with face-local intake decals; cargo liners retain lower machinery plinths. Broad-low and stepped-high profiles vary wheelhouse dimensions, service-house height and funnel height, with a single command deck on the broad-low 128px profile. R118 ledges, R107 glazing/lights and R114 rail consolidation remain. Gear shading, hatch segmentation and face-contained stairs are extended. All 192 geometry recipes pass focused tests; 32 representative recipes rendered in SW/E/NW. Frozen R99 hulls and 44/64px generation unchanged. See R124 design-review case for scope and reproduction.
+
+## 0.6.40-development — Gen 2 freight arrangement grammar
+
+Normal Packet cargo and Reefer generation at 80–128px now uses the R123 arrangement grammar: four size-specific command-deck stations, two stern treatments, R118 bridge ledges, R107 glazing and lights, and R114 joined roof rails. Cargo banks are allocated before hatches and gear, with native minimum openings and fixed crane footprints. One arrangement selects the size-specific reference with flat afterdeck; mixed mode cycles eight choices. The original R99 hull and arrangement library remains unchanged and available through its existing Python loader. R123 uses A-derived accommodation massing; former B/C arrangements are not in the normal R123 pool. See the Gen 2 cargo liner design-review case. Smaller sizes are unchanged.
+
+## 0.6.39-development — Gen 2 freight integration
+
+Normal Packet cargo and Reefer generation now use the R99 frozen native hulls and arrangements at 80, 96, 112 and 128px, with the R99 semantic finish integrated into the renderer. The default pool excludes the two experimental arrangements. Reefers have grey working decks, white hulls and dark hatches. Smaller packet sizes retain legacy recipes; smaller reefers are not enabled. The geometry remains frozen while finishing and clearance review continue.
+
 ## 0.6.38-development — R99 freight mesh freeze
 
 Frozen 12 Gen 2 cargo liner/reefer arrangements (80–128px) in a checksummed native geometry library, including resolved paired equipment. Explicit geometry preview command and discrete candidate selection; experimental finish and smaller sizes remain separate. Normal family generation and existing hull vocabulary are not replaced. See the Gen 2 cargo liner design-review case.

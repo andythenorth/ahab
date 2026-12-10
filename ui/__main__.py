@@ -120,7 +120,7 @@ def start_job(recipes,headings,export=False):
  threading.Thread(target=run,daemon=True).start();return jid
 
 def overlay_options(r,q,old=None):
- source=old or {};cfg=q.get('overlays',source.get('overlays',r.get('overlays',{}) if r.get('ropax') or r.get('barge_reviewed') else {}))
+ source=old or {};cfg=q.get('overlays',source.get('overlays',r.get('overlays',{}) if r.get('ropax') or r.get('barge_reviewed') or r.get('frozen_freight') else {}))
  r['overlays']={k:bool(cfg.get(k,False)) for k in ('hatches','gear','masts')}
  if r.get('hover'):
   r['overlays']['gear']=False;r['overlays']['masts']=False
@@ -130,7 +130,8 @@ def overlay_options(r,q,old=None):
  hint=q.get('pixel_hints',source.get('pixel_hints','semantic'))
  if hint not in (True,False,'semantic','off'):raise ValueError('Invalid pixel hint mode')
  r['pixel_hints']='semantic' if hint in (True,'semantic') and (not r.get('hover') or r.get('reviewed_hover')) else 'off'
- r['deck_colour']=q.get('deck_colour',source.get('deck_colour','warm'))
+ r['deck_colour']=q.get('deck_colour',source.get('deck_colour',r.get('deck_colour','warm')))
+ if r.get('frozen_freight') and r['family']=='reefer':r['deck_colour']='grey'
  if r['deck_colour'] not in ('warm','grey'):raise ValueError('Invalid deck colour')
  style=q.get('decal_style',source.get('decal_style',r.get('decal_style','standard')))
  if r.get('steam_pax'):
@@ -261,6 +262,8 @@ class Handler(BaseHTTPRequestHandler):
      raise ValueError('Hovercraft: only windows can be rerolled independently; cargo proxy follows working deck')
     if r.get('barge_reviewed'):
      raise ValueError('Reviewed barge fittings use fixed placements')
+    if r.get('frozen_freight'):
+     raise ValueError('Frozen freight equipment uses fixed placements; reroll the whole vessel')
     if layer=='windows':
      h=next(x for x in HULLS if x['id']==r['hull_id'])
      if r['family']!='barge' or not h.get('house_library'):raise ValueError('Window reroll requires a revised inland barge')

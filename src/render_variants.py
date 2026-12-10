@@ -151,12 +151,14 @@ def _task(pair):
  OUT=Path(out);n=s['length_px'];pal=load_palette();hull=SimpleNamespace(**dict(np.load(s['_mesh'],allow_pickle=False))) if '_mesh' in s else compile_faces(ship_faces(s));centre=np.array([n/(2*SCALE),s['beam']/2,0.]);cam=np.array([np.sqrt(.75)/np.sqrt(2),-np.sqrt(.75)/np.sqrt(2),.5]);right=np.array([1,1,0])/np.sqrt(2);up=np.cross(cam,right);sx,sy=np.meshgrid((np.arange(W)+.5-W/2)/SCALE,(H/2-np.arange(H)-.5)/SCALE);origins=np.array([centre[0],centre[1],.43])+sx[...,None]*right+sy[...,None]*up+cam*3
  hint_requested=any(pixel_hints.requested(r) or r.get("foundation_join") for r in recipes)
  hint_mesh=None
+ freight_hull=bool(s.get('_frozen_freight_hull'))
  cache_key=hull_surface_cache.frozen_key(s['_hull_dir'],'conventional',{'spec':{k:v for k,v in s.items() if not k.startswith('_')},'headings':idx}) if '_hull_dir' in s and not s.get('new_hull') else None
  def semantic_mesh():
   nonlocal hint_mesh
   if hint_mesh is None:
    hint_faces=ship_faces(s);hint_compiled=compile_faces(hint_faces)
    surface_ids=pixel_hints.classify_hull_faces(s,hint_faces,hull_rings)
+   if freight_hull:surface_ids[np.asarray([f.part=='loft-deck' for f in hint_faces])]=6
    # Preserve authored face order; frozen mesh order may differ.
    hint_mesh=SimpleNamespace(vertices=hint_compiled.vertices,normals=hint_compiled.normals,materials=hint_compiled.materials,component_ids=surface_ids)
   return hint_mesh
@@ -196,6 +198,8 @@ def _task(pair):
     hint_loc=(hint_loc+centre)*SCALE
     return hint_surface_ids,hint_normals,hint_loc
    hint_surface_ids,hint_normals,hint_loc=hull_surface_cache.maps(cache_key,heading+'-semantic',semantic_maps)
+   raw_hull_surface_ids=hint_surface_ids
+   if freight_hull:hint_surface_ids=np.where(raw_hull_surface_ids==6,2,raw_hull_surface_ids)
    if not np.array_equal(hint_surface_ids!=0,orig!=0):raise ValueError(f'{heading}: semantic surface map differs from hull silhouette')
   for c,v in jobs:
    k=VARIANTS.index(v);recipe=recipe_map[c];ps=defs[c,v];bd,bn,_,ids=trace(trans(mesh(ps,scale),ps,k),origins,-cam,affine_grid=True);base_pixels=np.zeros_like(orig) if recipe.get('isolated_preview') else orig.copy();
@@ -252,7 +256,9 @@ def _task(pair):
      unpainted=pixels.copy()
      landing = (orig != 0) & (hn[...,2] > .85) & ~visible
      painter=paint_faces
-     if recipe.get("tanker_g2"):
+     if recipe.get("frozen_freight"):
+      from .freight_finish import paint_faces as painter
+     elif recipe.get("tanker_g2"):
       from .house_design.tanker_g2_decals import paint_faces as painter
      elif recipe.get("collier_g2"):
       from .house_design.collier_g2_decals import paint_faces as painter
@@ -300,7 +306,10 @@ def _task(pair):
    final_pixels=pixels
    if (c,v) in gear_defs:
     def tr(m):return trace(m,origins,-cam,affine_grid=True)
-    ha,ge,ma=deck_gear.draw(gear_defs[c,v],pixels,np.minimum(hd,bd),trans,tr,mesh,scale,origins,cam,right,up,centre,rot)
+    draw_gear=deck_gear.draw
+    if recipe.get('frozen_freight'):
+     from .freight_finish import draw as draw_gear
+    ha,ge,ma=draw_gear(gear_defs[c,v],pixels,np.minimum(hd,bd),trans,tr,mesh,scale,origins,cam,right,up,centre,rot)
     bare=base_pixels.copy()
     houselist=[p for p in ps if 'cylinder' not in p]
     if houselist:
@@ -336,6 +345,10 @@ def _task(pair):
     cap=funnel_mask&np.isin(pixels,CAP)&~equipment
     fittings=np.zeros_like(paint) if recipe.get('barge_reviewed') else pixel_hints.fitting_paint(recipe,paint,hint_surface_ids,hint_loc,hint_normals@rot,
                                       ~blockers,s['beam']*SCALE/2,deck_z)
+    if recipe.get('frozen_freight'):
+     from . import freight_finish as FF
+     fittings=FF.fittings(recipe,paint,hint_surface_ids,hint_loc,hint_normals@rot,~blockers,s['beam']*SCALE/2,deck_z)
+     fittings,far_mask,_,_,_=FF.EDGE.apply(fittings,paint,raw_hull_surface_ids,~blockers)
     terrace=None
     if recipe['family']=='mail' or (recipe['family']=='pax' and s['generation']==2):
      terrace_ids=[i for i,p in enumerate(ps,1)
@@ -344,6 +357,21 @@ def _task(pair):
      terrace=pixel_hints.terrace_paint(ids,visible&(bn[...,2]>.9)&~equipment&~windows,terrace_ids)
     texture,details=pixel_hints.finish(final_pixels,paint,blockers,roof,cap,fittings,terrace=terrace)
     hinted=pixel_hints.apply_overlay(final_pixels,texture)
+    if recipe.get('frozen_freight'):
+     from .freight_semantic_finish import finish as freight_finish
+     hit_world=(origins-np.where(visible,bd,0)[...,None]*cam-centre)@rot
+     hit_world[...,0]/=scale;hit_world=(hit_world+centre)*SCALE
+     prior=hinted.copy()
+     hit_ids=np.where(visible,ids,0)
+     hinted=FF.surface_rails(hinted,recipe,ps,hit_ids,hit_world,heading,hint_surface_ids,~blockers,ha,(ge!=0)|(ma!=0),far_mask)
+     m=dict(hinted=hinted,prior=prior,hits=hit_ids,world=hit_world,hids=raw_hull_surface_ids,loc=hint_loc,eligible=~blockers,fittings=fittings,equipment=equipment,pal=np.asarray(pal),normals=bn@rot,hnormals=hint_normals@rot)
+     hinted=freight_finish(m,recipe,ps,heading)
+     if recipe.get("freight_layout"):
+      from .freight_layout.finish import finish as layout_finish
+      hinted=layout_finish(m,recipe,ps,heading,hinted)
+     details['freight-finish']=np.where(hinted!=prior,hinted,0).astype(np.uint8)
+     texture=np.where(hinted!=final_pixels,hinted,0).astype(np.uint8)
+     assert np.array_equal(pixel_hints.apply_overlay(final_pixels,texture),hinted)
     hint_dir=layerdir/'pixel-hints';hint_dir.mkdir(parents=True,exist_ok=True)
     overlay_path=hint_dir/(heading+'.png');overlay_im=Image.fromarray(texture,'P');overlay_im.putpalette(pal);overlay_im.save(overlay_path,transparency=0)
     detail_paths={}

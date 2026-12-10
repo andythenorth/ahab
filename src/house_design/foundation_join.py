@@ -18,6 +18,7 @@ def join(pixels,visible,ids,bd,hd,world,normals,parts,source,hids,hloc):
         sy,sx=np.where(sample)
         if not len(sy):continue
         wall=mask&(normals[...,2]<.2)&~np.isin(pixels,[141,142])
+        if p.get("white_top_rail"):wall&=pixels!=14
         for yy,xx in zip(*np.where(wall|lip)):
             candidates=(sx==xx)&(sy>yy)
             if candidates.any():
