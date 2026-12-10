@@ -154,6 +154,30 @@ class PackagedStudio(unittest.TestCase):
                     self.assertEqual(archive.read(f'production/{name}/{d}.png'), self.studio.get(candidate['production_images'][d]))
             self.assertEqual(sum('pixel_hints' in item for item in export['items']),1)
 
+    def test_split_batch_workflow(self):
+        config = dict(generation=3, family='gcv', size=80, count=4, seed=42,
+                      hull='auto', overlays=dict(hatches=True, gear=True, masts=True))
+        state = self.studio.job('generate', config)
+        self.assertEqual(state['done'], 4)
+        self.assertEqual(len({i['recipe']['id'] for i in state['items']}), 4)
+        refs = [dict(run=state['id'], id=i['recipe']['id']) for i in state['items']]
+        for item, ref in zip(state['items'], refs):
+            for url in item['production_images'].values():
+                self.assertTrue(self.studio.get(url))
+            import json
+            sheet = json.loads(self.studio.get('/api/preview-sheet', ref))
+            self.assertTrue(self.studio.get(sheet['sheet']))
+        reroll = self.studio.job('reroll-batch', dict(items=refs, seed=43))
+        self.assertEqual(reroll['done'], 4)
+        export = self.studio.job('export', {'items': refs[:3]})
+        with ZipFile(io.BytesIO(self.studio.get(export['download']))) as archive:
+            self.assertIsNone(archive.testzip())
+            for candidate in export['items']:
+                name = candidate['recipe']['id']
+                for d in HEADINGS:
+                    self.assertEqual(archive.read(f'production/{name}/{d}.png'),
+                                     self.studio.get(candidate['production_images'][d]))
+
     def test_hint_and_mixed_export_workflow(self):
         barge = self.generate('barge', 96, 'barge-rhine-g3-96-v3')
         project = self.generate('deck-cargo', 128)

@@ -6,6 +6,13 @@ import numpy as np
 
 MATERIAL_IDS = {"metal": 1}
 
+
+def _cross3(a, b):
+    """Cross product for two known 3-vectors, without NumPy axis dispatch."""
+    ax, ay, az = a
+    bx, by, bz = b
+    return np.array([ay*bz-az*by, az*bx-ax*bz, ax*by-ay*bx], dtype=np.float64)
+
 @dataclass(frozen=True)
 class Face:
     xyz: np.ndarray           # (3,3) world-space vertices
@@ -15,7 +22,7 @@ class Face:
 
 def _face(a, b, c, material, part, outward=None, normals=None):
     v = np.array([a, b, c], dtype=np.float64)
-    n = np.cross(v[1] - v[0], v[2] - v[0])
+    n = _cross3(v[1] - v[0], v[2] - v[0])
     length = np.linalg.norm(n)
     if length < 1e-12:
         return None
@@ -73,9 +80,11 @@ def _cap_triangles(ring):
     winding=1. if signed_area>0 else -1.
     eps=1e-12*scale*scale
 
+    # Convert once, avoiding a tiny NumPy gather on every orientation test.
+    points=coordinates.tolist()
     def orient(a,b,c):
-        p,q,r=coordinates[[a,b,c]]
-        return float((q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]))
+        px,py=points[a];qx,qy=points[b];rx,ry=points[c]
+        return (qx-px)*(ry-py)-(qy-py)*(rx-px)
 
     # Reject self-intersecting contours explicitly instead of silently
     # emitting a plausible-looking but invalid surface.
@@ -149,7 +158,7 @@ def sweep_rings(rings, material='metal', part='sweep', *, closed=False):
         for j in range(len(a)):
             k=(j+1)%len(a)
             edge=((a[k]-a[j])+(b[k]-b[j]))*.5
-            outward=np.cross(edge,advance)*winding
+            outward=_cross3(edge,advance)*winding
             for v in ((a[j],a[k],b[k]),(a[j],b[k],b[j])):
                 f=_face(*v,material,part,outward=outward)
                 if f is not None:output.append(f)
@@ -223,6 +232,10 @@ def trace(mesh, origins, direction, *, affine_grid=False):
     materials=np.zeros(shape,np.uint8)
     components=np.zeros(shape,np.uint16)
     bounds = _pixel_bounds(mesh.vertices, origins, ray) if affine_grid and min(shape)>1 else None
+    # Compute invariant edge vectors and cross products for all triangles at once.
+    edges1=mesh.vertices[:,1]-mesh.vertices[:,0]
+    edges2=mesh.vertices[:,2]-mesh.vertices[:,0]
+    cross=np.cross(ray,edges2)
     for k,tri in enumerate(mesh.vertices):
         if bounds is None:
             region = np.s_[:, :]
@@ -233,8 +246,8 @@ def trace(mesh, origins, direction, *, affine_grid=False):
             region = np.s_[y0:y1, x0:x1]
         local_depth = depth[region]
         a,b,c=tri
-        e1=b-a; e2=c-a
-        p=np.cross(ray,e2)
+        e1=edges1[k]; e2=edges2[k]
+        p=cross[k]
         det=np.dot(e1,p)
         if abs(det)<1e-12:
             continue
@@ -244,7 +257,10 @@ def trace(mesh, origins, direction, *, affine_grid=False):
         possible=(u>=-1e-9)&(u<=1+1e-9)
         if not np.any(possible):
             continue
-        q=np.cross(v0,e1)
+        q=np.empty_like(v0)
+        q[...,0]=v0[...,1]*e1[2]-v0[...,2]*e1[1]
+        q[...,1]=v0[...,2]*e1[0]-v0[...,0]*e1[2]
+        q[...,2]=v0[...,0]*e1[1]-v0[...,1]*e1[0]
         v=(q@ray)*inverse
         possible &= (v>=-1e-9)&(u+v<=1+1e-9)
         if not np.any(possible):

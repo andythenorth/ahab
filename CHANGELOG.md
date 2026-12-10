@@ -2,6 +2,10 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.6.43-performance-study — Experimental generation throughput
+
+Persistent spawn process pool, configurable worker count (no previous eight-worker clamp) and configurable hull batches (`--batch-size`, default 2). Independent batch output directories prevent manifest/file collisions. Mesh cap orientation and triangle cross products avoid repeated NumPy dispatch. Hull section calculations are cached by geometry inputs with a bounded cache, returning independent list containers. No new dependencies or deliberate rendering changes. On a four-CPU-quota benchmark, warm Gen 3 GCV generation of 48 vessels (two headings and semantic hints) fell from 14.93s to 3.52s. Seeded recipes, all 2,400 PNGs and all 48 house mesh arrays matched the baseline for that page. Reproduce using `python -m tools.benchmark_ui --workers 4 --counts 4,4,8 --out /tmp/ahab-benchmark.json`. The first run uses whatever disk cache is present; repeat in a disposable checkout without `.ahab-cache` for cold measurements. This is an experimental build, not a fully validated production release.
+
 ## 0.6.42-development — Gen 2 mail packet integration
 
 Normal Gen 2 Mail adds the 68 reviewed M11–M22 packet arrangements, with six mail-only hull entries, tangent raised forecastles at 80–128px, independent white/hull-coloured bulwark paint and C1/C2 glazing. Existing passenger-mail forms remain selectable. Forecastle houses, inset steering houses, enclosed poops, covered promenades and ungeared signal masts are admitted as validated discrete combinations. The composer and Studio use the same routes; equipment geometry is attached to the arrangement. See the Gen 2 mail design-review case. All 544 packet native renders and export rows validated.

@@ -15,6 +15,16 @@ from src.vessels import deck_cargo, fishing, hovercraft
 PREVIEW_HEADINGS=['SW','S']
 RUNS=ROOT/'runs';RUNS.mkdir(exist_ok=True)
 JOBS={};LOCK=threading.Lock();WORKERS=4
+POOL=None;POOL_LOCK=threading.Lock();BATCH_SIZE=2
+
+def get_pool():
+ global POOL
+ with POOL_LOCK:
+  if POOL is None:
+   import multiprocessing as mp
+   POOL=ProcessPoolExecutor(max_workers=WORKERS,mp_context=mp.get_context('spawn'))
+  return POOL
+
 
 def write_json(p,data):p.write_text(json.dumps(data,indent=2))
 def add_hint_sheets(item, recipe, folder, hinted, overlays, details):
@@ -46,49 +56,51 @@ def start_job(recipes,headings,export=False):
    for r in recipes:groups.setdefault(r['hull_id'],[]).append(r)
    jobs=[]
    for hid,rs in groups.items():
-    h=next(x for x in HULLS if x['id']==hid);s,i=hull_input(h);dest=folder/hid;dest.mkdir();jobs.append((s,i,rs,headings,str(dest)))
-   import multiprocessing as mp
-   with ProcessPoolExecutor(max_workers=min(WORKERS,len(jobs)),mp_context=mp.get_context('spawn')) as pool:
-    fs={pool.submit(deck_cargo.task if j[2][0].get('deck_cargo') else fishing.task if j[2][0].get('fishing') else hovercraft.task,(j[2],j[3],j[4])) if j[2][0].get('hover') or j[2][0].get('fishing') or j[2][0].get('deck_cargo') else pool.submit(task,j):j for j in jobs}
-    for future in as_completed(fs):
-     j=fs[future];result=future.result();dest=Path(j[-1]);items=[]
-     if j[2][0].get('hover') or j[2][0].get('fishing') or j[2][0].get('deck_cargo'):
-      for r,rendered in result:
-       rows={k:'/runs/'+Path(v).relative_to(RUNS).as_posix() for k,v in rendered['rows'].items()};paths={d:'/runs/'+(dest/r['id']/(d+'-composite.png')).relative_to(RUNS).as_posix() for d in j[3]}
-       item=dict(recipe={k:v for k,v in r.items() if not k.startswith('_render_')},images=paths,sheet=rows['composite'],sheet_size=rendered['size'],geometry=rendered['geometry'],layer_sheets=rows)
-       candidate=dest/r['id']
-       if r.get('reviewed_hover') and (r.get('pixel_hints')=='semantic' or r.get('_render_pixel_hints')):
-        hint_files={d:'/runs/'+(candidate/f'{d}-pixel-hinted.png').relative_to(RUNS).as_posix() for d in j[3]}
-        overlay_files={d:'/runs/'+(candidate/f'{d}-pixel-hints.png').relative_to(RUNS).as_posix() for d in j[3]}
-        included=r.get('pixel_hints')=='semantic'
-        item['pixel_hints']=dict(mode='semantic',base_sheet=item['sheet'],hinted_sheet=rows['pixel-hinted'],overlay_sheet=rows['pixel-hints'],overlay_files=overlay_files,hinted_files=hint_files,sheet_size=rendered['size'],details={},included=included)
-        if included:item.update(production_sheet=rows['pixel-hinted'],production_images=hint_files)
-       elif not r.get('reviewed_hover') and all((candidate/f'{d}-pixel-hinted.png').is_file() for d in j[3]):
-        add_hint_sheets(item,r,candidate,{d:candidate/f'{d}-pixel-hinted.png' for d in j[3]},
-                        {d:candidate/f'{d}-pixel-hints.png' for d in j[3]},
-                        {role:{d:candidate/f'{d}-hint-{role}.png' for d in j[3]}
-                         for role in ('roof-marker','fittings')})
-       item.setdefault('production_sheet',item['sheet']);item.setdefault('production_images',item['images']);items.append(item)
-      with LOCK:state['items'].extend(items);state['done']+=len(items)
-      continue
-     for r in j[2]:
-      candidate_records=[x for x in result['records'] if x['cls']==r['id']]
-      paths={x['heading']:'/runs/'+(dest/x['file']).relative_to(RUNS).as_posix() for x in candidate_records}
-      sheet=dest/'sheets'/(r['id']+'.png')
-      dims=write_sheet({d:RUNS/p[6:] for d,p in paths.items()},sheet)
-      public_recipe={k:v for k,v in r.items() if not k.startswith('_render_')}
-      item=dict(recipe=public_recipe,images=paths,sheet='/runs/'+sheet.relative_to(RUNS).as_posix(),sheet_size=dims,geometry=result['geometry'][r['id']+'/P-adaptive'])
-      if 'overlays' in r and not r.get('barge_reviewed'):
-       rows=write_layer_sheets([x for x in result['records'] if x['cls']==r['id']],dest,dest/'overlay-rows'/r['id']);item['layer_sheets']={k:'/runs/'+v.relative_to(RUNS).as_posix() for k,v in rows.items()};item['equipment_geometry']=result['deck_equipment'][r['id']+'/P-adaptive'];item['sheet']=item['layer_sheets']['composite']
-      hint_records=[x for x in candidate_records if 'pixel_hint_overlay' in x]
-      if hint_records:
-       add_hint_sheets(item,r,dest/'sheets'/r['id'],
-                       {x['heading']:dest/x['pixel_hint_applied'] for x in hint_records},
-                       {x['heading']:dest/x['pixel_hint_overlay'] for x in hint_records},
-                       {role:{x['heading']:dest/x['pixel_hint_details'][role] for x in hint_records}
-                        for role in hint_records[0]['pixel_hint_details']})
+    h=next(x for x in HULLS if x['id']==hid);s,i=hull_input(h);dest=folder/hid;dest.mkdir()
+    for offset in range(0,len(rs),BATCH_SIZE):
+     part=dest if len(rs)<=BATCH_SIZE else dest/f'batch-{offset:03d}'
+     part.mkdir(exist_ok=True);jobs.append((s,i,rs[offset:offset+BATCH_SIZE],headings,str(part)))
+   pool=get_pool()
+   fs={pool.submit(deck_cargo.task if j[2][0].get('deck_cargo') else fishing.task if j[2][0].get('fishing') else hovercraft.task,(j[2],j[3],j[4])) if j[2][0].get('hover') or j[2][0].get('fishing') or j[2][0].get('deck_cargo') else pool.submit(task,j):j for j in jobs}
+   for future in as_completed(fs):
+    j=fs[future];result=future.result();dest=Path(j[-1]);items=[]
+    if j[2][0].get('hover') or j[2][0].get('fishing') or j[2][0].get('deck_cargo'):
+     for r,rendered in result:
+      rows={k:'/runs/'+Path(v).relative_to(RUNS).as_posix() for k,v in rendered['rows'].items()};paths={d:'/runs/'+(dest/r['id']/(d+'-composite.png')).relative_to(RUNS).as_posix() for d in j[3]}
+      item=dict(recipe={k:v for k,v in r.items() if not k.startswith('_render_')},images=paths,sheet=rows['composite'],sheet_size=rendered['size'],geometry=rendered['geometry'],layer_sheets=rows)
+      candidate=dest/r['id']
+      if r.get('reviewed_hover') and (r.get('pixel_hints')=='semantic' or r.get('_render_pixel_hints')):
+       hint_files={d:'/runs/'+(candidate/f'{d}-pixel-hinted.png').relative_to(RUNS).as_posix() for d in j[3]}
+       overlay_files={d:'/runs/'+(candidate/f'{d}-pixel-hints.png').relative_to(RUNS).as_posix() for d in j[3]}
+       included=r.get('pixel_hints')=='semantic'
+       item['pixel_hints']=dict(mode='semantic',base_sheet=item['sheet'],hinted_sheet=rows['pixel-hinted'],overlay_sheet=rows['pixel-hints'],overlay_files=overlay_files,hinted_files=hint_files,sheet_size=rendered['size'],details={},included=included)
+       if included:item.update(production_sheet=rows['pixel-hinted'],production_images=hint_files)
+      elif not r.get('reviewed_hover') and all((candidate/f'{d}-pixel-hinted.png').is_file() for d in j[3]):
+       add_hint_sheets(item,r,candidate,{d:candidate/f'{d}-pixel-hinted.png' for d in j[3]},
+                       {d:candidate/f'{d}-pixel-hints.png' for d in j[3]},
+                       {role:{d:candidate/f'{d}-hint-{role}.png' for d in j[3]}
+                        for role in ('roof-marker','fittings')})
       item.setdefault('production_sheet',item['sheet']);item.setdefault('production_images',item['images']);items.append(item)
      with LOCK:state['items'].extend(items);state['done']+=len(items)
+     continue
+    for r in j[2]:
+     candidate_records=[x for x in result['records'] if x['cls']==r['id']]
+     paths={x['heading']:'/runs/'+(dest/x['file']).relative_to(RUNS).as_posix() for x in candidate_records}
+     sheet=dest/'sheets'/(r['id']+'.png')
+     dims=write_sheet({d:RUNS/p[6:] for d,p in paths.items()},sheet)
+     public_recipe={k:v for k,v in r.items() if not k.startswith('_render_')}
+     item=dict(recipe=public_recipe,images=paths,sheet='/runs/'+sheet.relative_to(RUNS).as_posix(),sheet_size=dims,geometry=result['geometry'][r['id']+'/P-adaptive'])
+     if 'overlays' in r and not r.get('barge_reviewed'):
+      rows=write_layer_sheets([x for x in result['records'] if x['cls']==r['id']],dest,dest/'overlay-rows'/r['id']);item['layer_sheets']={k:'/runs/'+v.relative_to(RUNS).as_posix() for k,v in rows.items()};item['equipment_geometry']=result['deck_equipment'][r['id']+'/P-adaptive'];item['sheet']=item['layer_sheets']['composite']
+     hint_records=[x for x in candidate_records if 'pixel_hint_overlay' in x]
+     if hint_records:
+      add_hint_sheets(item,r,dest/'sheets'/r['id'],
+                      {x['heading']:dest/x['pixel_hint_applied'] for x in hint_records},
+                      {x['heading']:dest/x['pixel_hint_overlay'] for x in hint_records},
+                      {role:{x['heading']:dest/x['pixel_hint_details'][role] for x in hint_records}
+                       for role in hint_records[0]['pixel_hint_details']})
+     item.setdefault('production_sheet',item['sheet']);item.setdefault('production_images',item['images']);items.append(item)
+    with LOCK:state['items'].extend(items);state['done']+=len(items)
    if export:
     # A single unambiguous production output per candidate, alongside the
     # original base, overlays and diagnostic layers for editing.
@@ -304,10 +316,12 @@ class Handler(BaseHTTPRequestHandler):
    self.send_error(404)
   except Exception as e:self.send_json({'error':str(e)},400)
 def main():
- global WORKERS
- p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8765);p.add_argument('--workers',type=int,default=4);p.add_argument('--no-browser',action='store_true');args=p.parse_args();WORKERS=max(1,min(8,args.workers));url=f'http://127.0.0.1:{args.port}';server=ThreadingHTTPServer(('127.0.0.1',args.port),Handler);print('Ahab:',url,flush=True)
+ global WORKERS,BATCH_SIZE
+ p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8765);p.add_argument('--workers',type=int,default=4);p.add_argument('--batch-size',type=int,default=2);p.add_argument('--no-browser',action='store_true');args=p.parse_args();WORKERS=max(1,args.workers);BATCH_SIZE=max(1,args.batch_size);url=f'http://127.0.0.1:{args.port}';server=ThreadingHTTPServer(('127.0.0.1',args.port),Handler);print('Ahab:',url,flush=True)
  if not args.no_browser:webbrowser.open(url)
  try:server.serve_forever()
  except KeyboardInterrupt:pass
- finally:server.server_close()
+ finally:
+  server.server_close()
+  if POOL is not None:POOL.shutdown(cancel_futures=True)
 if __name__=='__main__':main()

@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+from functools import lru_cache
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -71,8 +72,28 @@ def sheer_px(spec, x):
     profile=spec.get("deck_sheer", [[0,0],[1,0]])
     return np.interp(np.asarray(x)/spec["length_px"], np.asarray(profile)[:,0], np.asarray(profile)[:,1])
 
+@lru_cache(maxsize=64)
+def _cached_hull_rings(key):
+    return tuple(tuple(ring) for ring in _build_hull_rings(json.loads(key)))
+
+
 def hull_rings(spec: dict):
-    """Build the hull's section rings in ship coordinates, bow at x=0."""
+    """Build hull sections; reuse immutable results for identical geometry.
+
+    The public return remains a fresh list of lists. Private path and metadata
+    fields do not affect the geometry and cannot invalidate this cache.
+    """
+    keys=('horizontal_contours','length_px','beam','draft','deck_z','stations',
+          'section_profile','bow_rake_ratio','stern_overhang_ratio','deck_sheer')
+    try:
+        key=json.dumps({k:spec[k] for k in keys if k in spec},sort_keys=True,allow_nan=False)
+    except (TypeError,ValueError):
+        return _build_hull_rings(spec)
+    return [list(ring) for ring in _cached_hull_rings(key)]
+
+
+def _build_hull_rings(spec: dict):
+    """Uncached section builder."""
     if "horizontal_contours" in spec:
         contour=spec["horizontal_contours"][-1]
         return [[(x/SCALE,(spec["beam"]*SCALE/2-w)/SCALE,(contour["z"]+sheer_px(spec,x))/SCALE),(x/SCALE,(spec["beam"]*SCALE/2+w)/SCALE,(contour["z"]+sheer_px(spec,x))/SCALE)] for x,w in contour["half_outline"]]
@@ -113,6 +134,10 @@ def hull_rings(spec: dict):
     # individual section instead of merely scaling one generic section.
     breadth_levels=np.array([0., .12, .52, 1.])
     rings = []
+    section_profile=np.asarray(spec.get("section_profile", [
+        [0.,0.], [.24,.07], [.55,.24], [.83,.56], [.97,.86], [1.,1.]
+    ]),dtype=float)
+    side=_pchip_samples(section_profile,subdivisions=3)
     for row in hull_stations:
         position = row[0]
         keel_breadth, bilge_breadth, upper_breadth, deck_breadth = row[1:5]
@@ -121,10 +146,6 @@ def hull_rings(spec: dict):
         sheer_z = deck_z + draft * sheer_fraction
         keel_z = draft * keel_fraction
         depth=sheer_z-keel_z
-        section_profile=np.asarray(spec.get("section_profile", [
-            [0.,0.], [.24,.07], [.55,.24], [.83,.56], [.97,.86], [1.,1.]
-        ]),dtype=float)
-        side=_pchip_samples(section_profile,subdivisions=3)
         breadth_profile=_pchip_samples(
             np.column_stack((breadth_levels,
                              [keel_breadth,bilge_breadth,
