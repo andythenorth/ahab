@@ -165,3 +165,13 @@ design-review/working-boat-grammar.md
 design-review/cases/gen3-barge/README.md
 
 design-review/cases/gen2-barge/README.md
+
+# General hull design invariants
+design-review/hull-geometry.md
+design-review/longitudinal-symmetry.md
+
+design-review/cases/gen2-cargo-liner/README.md
+
+design-review/component-scale.md
+design-review/cases/gen2-cargo-liner/r99-SW-2x.png
+design-review/cases/gen2-cargo-liner/r99-E-2x.png

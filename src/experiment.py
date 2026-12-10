@@ -17,8 +17,8 @@ def render_candidates(spec: dict, direction="E", length_scale=1.0):
         raise ValueError("length_scale must be from 0.5 to 1.5")
     faces = ship_faces(spec)
     mesh = compile_faces(faces)
-    deck_vertices = {tuple(ring[i]) for ring in hull_rings(spec) for i in (0, -1)}
-    components = np.array([{"bulwark-outer":3,"bulwark-inner":4,"bulwark-cap":5}.get(f.part, 2 if all(tuple(v) in deck_vertices for v in f.xyz) else 1) for f in faces], dtype=np.uint16)
+    from .pixel_hints import classify_hull_faces
+    components = classify_hull_faces(spec, faces, hull_rings)
     # OpenTTD's 2:1 dimetric camera: two horizontal world axes project with
     # opposite ±1:2 slopes. Rotate the vessel, not the camera, for each heading.
     angle = math.radians(HEADING_DEGREES[direction])

@@ -1,0 +1,5 @@
+# Native component scaling
+
+Windows of the same type and size do not become smaller as LOA decreases. Bridges can use fewer windows, different discrete aperture sizes, or different architectural forms. Begin with the required glazing module and edge margins, then choose the wheelhouse, supported accommodation, machinery and cargo arrangement. A 1×1 aperture, 1×2 narrow window and 2×2 bridge pane are different classes, not continuously scaled versions of one aperture. Validate actual projected pixels and face containment; do not impose two 2×2 windows on every bridge.
+
+Use each size's native hull. Preserve near-invariant human-scale storey heights, doors, companionways and portholes; vary counts and discrete component classes. Larger vessels gain cargo capacity and facilities; smaller vessels delete or merge components before shrinking them. Reassess house placement and gear counts by available deck, not geometric similarity. Avoid a small vessel that looks like a large vessel further away. Existing barge, RoPax and mail/freight design studies provide precedents. See `cases/gen2-cargo-liner/README.md` for the R97–R99 application.

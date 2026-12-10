@@ -2,6 +2,10 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.6.38-development — R99 freight mesh freeze
+
+Frozen 12 Gen 2 cargo liner/reefer arrangements (80–128px) in a checksummed native geometry library, including resolved paired equipment. Explicit geometry preview command and discrete candidate selection; experimental finish and smaller sizes remain separate. Normal family generation and existing hull vocabulary are not replaced. See the Gen 2 cargo liner design-review case.
+
 ## 0.6.37 — Reviewed Gen 2 motor barges
 
 Added the six Gen 2 inland barges using the reviewed hull family, charcoal finish, timber wheelhouses and ribbed holds. The four larger sizes use split accommodation. The 96 and 128 px versions include the rounded stern cabin and access fittings. Legacy barge hulls remain available by explicit selection.

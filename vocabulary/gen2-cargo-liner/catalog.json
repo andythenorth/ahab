@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "study": "R99",
+  "scope": "geometry freeze; finishing and gear interference not approved",
+  "arrangements": [
+    {
+      "size": 80,
+      "variant": "A",
+      "source_ids": [
+        "R80A-liner",
+        "R80A-reefer"
+      ],
+      "status": "reviewed-candidate",
+      "holds": [
+        [
+          15,
+          26
+        ],
+        [
+          58.3,
+          69.3
+        ]
+      ],
+      "island_length": 25.5,
+      "directory": "80/A",
+      "donor": "pax-g2-80-white-g"
+    },
+    {
+      "size": 80,
+      "variant": "B",
+      "source_ids": [
+        "R80B-liner",
+        "R80B-reefer"
+      ],
+      "status": "experimental",
+      "holds": [
+        [
+          15,
+          24
+        ],
+        [
+          57,
+          66
+        ]
+      ],
+      "island_length": 26.0,
+      "directory": "80/B",
+      "donor": "pax-g2-80-white-g"
+    },
+    {
+      "size": 80,
+      "variant": "C",
+      "source_ids": [
+        "R80C-liner",
+        "R80C-reefer"
+      ],
+      "status": "reviewed-candidate",
+      "holds": [
+        [
+          15,
+          27
+        ],
+        [
+          60.5,
+          72.5
+        ]
+      ],
+      "island_length": 26,
+      "directory": "80/C",
+      "donor": "pax-g2-80-white-g"
+    },
+    {
+      "size": 96,
+      "variant": "A",
+      "source_ids": [
+        "R96A-liner",
+        "R96A-reefer"
+      ],
+      "status": "reviewed-candidate",
+      "holds": [
+        [
+          16.5,
+          25.5
+        ],
+        [
+          67,
+          76
+        ],
+        [
+          79.5,
+          88.5
+        ]
+      ],
+      "island_length": 30,
+      "directory": "96/A",
+      "donor": "pax-g2-96-white-g"
+    },
+    {
+      "size": 96,
+      "variant": "B",
+      "source_ids": [
+        "R96B-liner",
+        "R96B-reefer"
+      ],
+      "status": "reviewed-candidate",
+      "holds": [
+        [
+          16.5,
+          25.5
+        ],
+        [
+          65.5,
+          74.5
+        ],
+        [
+          78,
+          87
+        ]
+      ],
+      "island_length": 30.0,
+      "directory": "96/B",
+      "donor": "pax-g2-96-white-g"
+    },
+    {
+      "size": 96,
+      "variant": "C",
+      "source_ids": [
+        "R96C-liner",
+        "R96C-reefer"
+      ],
+      "status": "reviewed-candidate",
+      "holds": [
+        [
+          16.5,
+          25
+        ],
+        [
+          69,
+          77.5
+        ],
+        [
+          81,
+          89.5
+        ]
+      ],
+      "island_length": 30,
+      "directory": "96/C",
+      "donor": "pax-g2-96-white-g"
+    },
+    {
+      "size": 112,
+      "variant": "A",
+      "source_ids": [
+        "R112A-liner",
+        "R112A-reefer"
+      ],
+      "status": "reviewed-candidate",
+      "holds": [
+        [
+          16.7,
+          25.7
+        ],
+        [
+          29.5,
+          38.5
+        ],
+        [
+          79.5,
+          88.5
+        ],
+        [
+          92,
+          101
+        ]
+      ],
+      "island_length": 35.5,
+      "directory": "112/A",
+      "donor": "pax-g2-112-white-g"
+    },
+    {
+      "size": 112,
+      "variant": "B",
+      "source_ids": [
+        "R112B-liner",
+        "R112B-reefer"
+      ],
+      "status": "reviewed-candidate",
+      "holds": [
+        [
+          16.7,
+          25.2
+        ],
+        [
+          29,
+          37.5
+        ],
+        [
+          78.5,
+          87
+        ],
+        [
+          90.5,
+          99
+        ]
+      ],
+      "island_length": 36.0,
+      "directory": "112/B",
+      "donor": "pax-g2-112-white-g"
+    },
+    {
+      "size": 112,
+      "variant": "C",
+      "source_ids": [
+        "R112C-liner",
+        "R112C-reefer"
+      ],
+      "status": "experimental",
+      "holds": [
+        [
+          17,
+          30
+        ],
+        [
+          82,
+          95
+        ]
+      ],
+      "island_length": 42,
+      "directory": "112/C",
+      "donor": "pax-g2-112-white-g"
+    },
+    {
+      "size": 128,
+      "variant": "A",
+      "source_ids": [
+        "T03-liner",
+        "T03-reefer"
+      ],
+      "status": "reviewed-candidate",
+      "holds": [
+        [
+          18.349999999999998,
+          27.849999999999998
+        ],
+        [
+          32.3,
+          41.8
+        ],
+        [
+          94.89999999999999,
+          104.39999999999999
+        ],
+        [
+          108.85,
+          118.35
+        ]
+      ],
+      "island_length": 44.2,
+      "directory": "128/A",
+      "donor": "pax-g2-128-white-g"
+    },
+    {
+      "size": 128,
+      "variant": "B",
+      "source_ids": [
+        "T04-liner",
+        "T04-reefer"
+      ],
+      "status": "reviewed-candidate",
+      "holds": [
+        [
+          20.5,
+          32
+        ],
+        [
+          91.1,
+          102.6
+        ],
+        [
+          108.05,
+          119.55
+        ]
+      ],
+      "island_length": 44,
+      "directory": "128/B",
+      "donor": "pax-g2-128-white-g"
+    },
+    {
+      "size": 128,
+      "variant": "C",
+      "source_ids": [
+        "T05-liner",
+        "T05-reefer"
+      ],
+      "status": "reviewed-candidate",
+      "holds": [
+        [
+          20.5,
+          32
+        ],
+        [
+          89.89999999999999,
+          101.39999999999999
+        ],
+        [
+          106.85,
+          118.35
+        ]
+      ],
+      "island_length": 46,
+      "directory": "128/C",
+      "donor": "pax-g2-128-white-g"
+    }
+  ],
+  "sha256": {
+    "112/A/gear.json": "cdf5de0194262281b724701a0944460e11bee870e4696a1ee239c1c2c30e85a8",
+    "112/A/house-mesh.npz": "9b69890447a723052620262094325fc2cd2675294085158459249381489e4371",
+    "112/A/liner-gear_solids.npz": "69ea6326fc8181b9995619862a1946a6a317275995fc27b4d4ed7e64143470e2",
+    "112/A/liner-hatches.npz": "cd45e7c18175bd19c0a52a160bada248846825741b67f4f2f114586fb7b1e99a",
+    "112/A/recipes.json": "20710f3f9ddf8937dae6fdbdda2e11cf50b12f51a3fa299ac721a89b0338386f",
+    "112/A/reefer-gear_solids.npz": "9e3d07bd1a24961250e06dff699267bb2288e96c7c357368049adce333e6aea5",
+    "112/A/reefer-hatches.npz": "cd45e7c18175bd19c0a52a160bada248846825741b67f4f2f114586fb7b1e99a",
+    "112/B/gear.json": "72f81cf1fdcbc3b1492c4e632dd2731e05698a692c0cac6c4850789aea0942cd",
+    "112/B/house-mesh.npz": "00f2805268859f17fa82dec4ff1c230fdef9aff7440f8942564e57af714e9c71",
+    "112/B/liner-gear_solids.npz": "0856c2f696abec036256142d447a1542250f12f9429e6dc5a7cce2fe72044fa8",
+    "112/B/liner-hatches.npz": "b9313385046d6a6215dc72ccbd5a91e5787107b133adef89742876ac728ede4c",
+    "112/B/recipes.json": "4a9950e0f98b2af8883f79cd9fae17d3d31c161faae79827087c6b0826b77848",
+    "112/B/reefer-gear_solids.npz": "5e00174ab17efa4e7fd8ea93c786773b92864980f56cb5fabcf20c9ddba39e5d",
+    "112/B/reefer-hatches.npz": "b9313385046d6a6215dc72ccbd5a91e5787107b133adef89742876ac728ede4c",
+    "112/C/gear.json": "aaa500d970f8ff912397559e8d53fe46da6330e0210eb1376af9d9b7dc65dccb",
+    "112/C/house-mesh.npz": "e9dd785509546a3961b9c6c8f31ec09cd579db67926af34c3f1c5425a82e07ac",
+    "112/C/liner-gear_solids.npz": "c56d6c6f51ac10a9f29de1c935a5017ef45a671f19a659078772aebab1b840d3",
+    "112/C/liner-hatches.npz": "98c2c3181a448626f4f87d086b3b1360e519fb7c570624c20f255fddf3dde298",
+    "112/C/recipes.json": "bb789fe50bd7cd64529030fd7c71d7746ae525f1068169b94e6687b53c5996dd",
+    "112/C/reefer-gear_solids.npz": "e9a571b0f1e21a8385cf8a6b84aa411c780f300e800718c25314fbad62b3243b",
+    "112/C/reefer-hatches.npz": "98c2c3181a448626f4f87d086b3b1360e519fb7c570624c20f255fddf3dde298",
+    "112/headings.json": "4283f41f9249dd711c7d04938a0596d7cdbe8af412d3adcd7494b2e77660f83d",
+    "112/hull-mesh.npz": "244d8d381ccd787fe6d382392f12454d20f04f1ff4f62b8bc13277829e6fcf1a",
+    "112/spec.json": "ad275952105fdbb4a0bd70832326ca30ce7f66cac9b0d33d59c5ddb04c464e6b",
+    "128/A/gear.json": "8e187a1baddc40592f23a01d08accca82fb4623f84fe94497b5f106654b10e3a",
+    "128/A/house-mesh.npz": "14fab4f1aacab4665b348298e4b5201acc92c1f68cdd1742848765507595472f",
+    "128/A/liner-gear_solids.npz": "dcb7188fd8412dedb1a66a1cbcdfeb2985ef0ea0269f76e2ebb7b997e8fd66c7",
+    "128/A/liner-hatches.npz": "2bbdc3e467f2abac1c41ec49139217c12ca2d35eb432eceb790b525fb113a92b",
+    "128/A/recipes.json": "19b223c81244b54e4607111f425d44f7a61a59510b522384bcf785c190dce335",
+    "128/A/reefer-gear_solids.npz": "dcadbdf4d826e8f3bf06ff242ae94f8d8ab183749c9aa106d80e5916d7334bb1",
+    "128/A/reefer-hatches.npz": "2bbdc3e467f2abac1c41ec49139217c12ca2d35eb432eceb790b525fb113a92b",
+    "128/B/gear.json": "efc5261e3c6ed85c25e903ec13c892e8c3ff95f296449d7c0f734d04b84ec5cf",
+    "128/B/house-mesh.npz": "a88b5c72b23289941ea4faa382bdb4e5c8906a295f65f45898879a177727690f",
+    "128/B/liner-gear_solids.npz": "90706715c8bf7a93ddb50b37ba5af7fd1d06fff3e5496301595b75542b135e41",
+    "128/B/liner-hatches.npz": "c9758713828f2e9585f2a5259591456edb44b0f733ec168076a05296780079ea",
+    "128/B/recipes.json": "4b500b4a9645c65ed9d9b121deae7207d9874a0716093c4daac252cf741203fd",
+    "128/B/reefer-gear_solids.npz": "ee2253fb47be834afff93a5d7e4e15efbd209884bf75cf2a4d836cdfcc276cbc",
+    "128/B/reefer-hatches.npz": "c9758713828f2e9585f2a5259591456edb44b0f733ec168076a05296780079ea",
+    "128/C/gear.json": "7d2e7caaa194ec38205edf854054d22df766b5c8c218d5fb668fce4cad99ad9d",
+    "128/C/house-mesh.npz": "45eaa4c063a9dee49b458535b02e1119842abdffde3893e3501f4794db8351bb",
+    "128/C/liner-gear_solids.npz": "581fdd1d445a1ed85741ccd7653f211c7540b34c8a21e561e070811f0ce9d298",
+    "128/C/liner-hatches.npz": "fd3115004fcfbc16fb2044a118678456996463427e6384a16c542f77e0f501ae",
+    "128/C/recipes.json": "70e4a5e01973c9994be7ef9e1ef5678f91164c01762a47503d9c7e88279e9b73",
+    "128/C/reefer-gear_solids.npz": "5b46161e7598ea6c7e21ce3e3b155610cb48573972c51f1c57f6d4c47c077a8e",
+    "128/C/reefer-hatches.npz": "fd3115004fcfbc16fb2044a118678456996463427e6384a16c542f77e0f501ae",
+    "128/headings.json": "b3730ab02cb632b0cd5f5bd2aa90c976559254a0d14339b49e813635a25348f1",
+    "128/hull-mesh.npz": "2323338b49fe6032f642fe290037de659b4493386286a8cc3da8b56a5000f21e",
+    "128/spec.json": "285e1a433f9bfce58e01f5df53a2111331984e65cc147fce0cffc59859594552",
+    "80/A/gear.json": "752c7c9f39f7fc4994c3d30cd969c3e8d7e78e26587d0f80948c4220dc45fc97",
+    "80/A/house-mesh.npz": "b297572942081d209c4d969b2f927e32c09f6f6c1c8f97b6a5f94f2f9aa8ce1d",
+    "80/A/liner-gear_solids.npz": "f3b01c4e592b4400b8250cd3aef6b6feb6fe987af50408c1c5bf764719185310",
+    "80/A/liner-hatches.npz": "5934072fef81c00a66c5f1e13c2ebcc09b6fce79c928b47981effd3d93f76b09",
+    "80/A/recipes.json": "3e9055ff416b4ccd7e0b77763fbed8841d2aca63cc7fa3325ff8ab12af4b1800",
+    "80/A/reefer-gear_solids.npz": "9cdcb2a0bdd20dbaf542cea8096a52dfd34bd2cb938875cfde78f8ae0b28fd9e",
+    "80/A/reefer-hatches.npz": "5934072fef81c00a66c5f1e13c2ebcc09b6fce79c928b47981effd3d93f76b09",
+    "80/B/gear.json": "76dd2c59b3ab40d4d2f904eb050f3751419a6f24b3ea45b990aee75113350500",
+    "80/B/house-mesh.npz": "a363a64e1f050179ff44b233d3d6bd0ae68a24c7deaf70c305506be287096688",
+    "80/B/liner-gear_solids.npz": "1e2d82a4b5b6fa9512d643c8d967ff1b65b1153e69b74eb6f169c97f7278d1d2",
+    "80/B/liner-hatches.npz": "11cdc518ab8811054d82e5a30b94e183e72b04863f60060db9b75dcd3f2b81ca",
+    "80/B/recipes.json": "3aa65f75776d4eb7b2e30e19e0df498b1a3906d785033e8d5362f1aa53c8beeb",
+    "80/B/reefer-gear_solids.npz": "f9c630a511e6369e60dc19a8f041b2f9af9d8d045f1d7353d36a168d75d1cf1b",
+    "80/B/reefer-hatches.npz": "11cdc518ab8811054d82e5a30b94e183e72b04863f60060db9b75dcd3f2b81ca",
+    "80/C/gear.json": "4afb35447303c7e54af6d6bd934ed07865edde3797690e5db2c15e2b9c08932e",
+    "80/C/house-mesh.npz": "7aaf14b22162d5a92c9a879c40e97e74c8e5b0133d52b8c6f434895b9ef1ffe5",
+    "80/C/liner-gear_solids.npz": "2178bc95ff32888fd0e1a9b95572a3b67952385e5ccae687ad6713eb7b867b22",
+    "80/C/liner-hatches.npz": "07dfb4bb2c802a4367533272af5547d3a16844500d25e48eddd88f40e73dc2f5",
+    "80/C/recipes.json": "a5196675e3ad5072b9a0575a5e9fcb7e14f34a1d6ad02f6ca95a5da3630ff4be",
+    "80/C/reefer-gear_solids.npz": "4cd0195444c00bab2183781db04ea1a77071357aaf0fe87a72c80f64a02b9d29",
+    "80/C/reefer-hatches.npz": "07dfb4bb2c802a4367533272af5547d3a16844500d25e48eddd88f40e73dc2f5",
+    "80/headings.json": "a64f2456bea67d1e5f4eb8a71d78bde5f28d429eb325487ad5fc6efd9d1a5d97",
+    "80/hull-mesh.npz": "ee84658f48f17805bf97e95006a96356e9972fec140c6bf07eb4e7324ac29ee7",
+    "80/spec.json": "0f96f7909ee6aaa9aa485adac9025d27855b1737a1f42a52809064649a8ce9b1",
+    "96/A/gear.json": "2151998aa9fd63c9528fbcc3b3c25a9362de431443b8c07d84c42b52b0fc13c6",
+    "96/A/house-mesh.npz": "f7fccc92070f5b99b36dcdad5dd02a6c54fa2577aa4bf1f57959cc3fa6975277",
+    "96/A/liner-gear_solids.npz": "1b4590ec762a54e1321fe1049b7bf255a64673fc2365a862a175f3c1e235ef8d",
+    "96/A/liner-hatches.npz": "8fdea2da6a6377a0fa7e65f055c39f0aacfc3db863b376ad70a434d9ed98f17a",
+    "96/A/recipes.json": "56b25eeefb0ed774b5974b77d2bc1e18517ad99deec0a7e68d1b39e4d1713ca2",
+    "96/A/reefer-gear_solids.npz": "3a4ea318a8b8a062b9b897d38e48c4ad735130269748548e64c04d866e517269",
+    "96/A/reefer-hatches.npz": "8fdea2da6a6377a0fa7e65f055c39f0aacfc3db863b376ad70a434d9ed98f17a",
+    "96/B/gear.json": "9beba45ba9ea49494c7d2d55fca9f2c3750cfa1234915e7920a2b8bce90df823",
+    "96/B/house-mesh.npz": "d1a89a53226e9e493895ac2acf735e01db7510adc4fd82343ec3bd4ced970469",
+    "96/B/liner-gear_solids.npz": "72034cbfb98cf38e7fa99c1dc9484e80187b30b5155366df6b5a0147299fd009",
+    "96/B/liner-hatches.npz": "771ddfee38d8990216872e2f6e94bfb28ee9c257340017fbe7fbd1e83b4b70e5",
+    "96/B/recipes.json": "9572f6a9e0654f7364f3231ecab33edf9e529e51c35690b7c255d59f00a58553",
+    "96/B/reefer-gear_solids.npz": "0a2222b5b09497d8560a43e2f36fef684f07e9c2f7c6ff602be7a77e026168b4",
+    "96/B/reefer-hatches.npz": "771ddfee38d8990216872e2f6e94bfb28ee9c257340017fbe7fbd1e83b4b70e5",
+    "96/C/gear.json": "f44bfeef5e4094dd5e272e2040f5d563f29c4f5f3166612de25a4986b52bb40b",
+    "96/C/house-mesh.npz": "56fd3732a9ded33ea7c2e6b2f2cd2720a37dba12da5f74a59f5cd9629eb3d918",
+    "96/C/liner-gear_solids.npz": "5ef45c8a537bc30ffdd278bc8bcbeb2fb88ab8b724f2019a27088f14645dae1d",
+    "96/C/liner-hatches.npz": "75cab41cfac6bde0725be8845ee98defb38608113637a312e890047461de8bc0",
+    "96/C/recipes.json": "fba24e1c7409b65873f02cf485f57e8649a0163e56b62d25f949a3a61ea43a06",
+    "96/C/reefer-gear_solids.npz": "7369901b71cf16bf6d30fad22c74716652f853a2e0e8769e277dc806ed9cb99d",
+    "96/C/reefer-hatches.npz": "75cab41cfac6bde0725be8845ee98defb38608113637a312e890047461de8bc0",
+    "96/headings.json": "e7eb97ff407159190849375f4efcced6b88c305d430ce50e7fa1b95a5722575c",
+    "96/hull-mesh.npz": "75e47047fbca21c130fc5a9fd81569694870aa4fa1128bc8449b397901e991ca",
+    "96/spec.json": "3650a9e381ed08f0832ea93d3713fadef0558bbb104a5e6fa50091608b411962"
+  }
+}

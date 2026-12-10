@@ -178,7 +178,7 @@ def fore_bulwark_faces(spec):
     return faces
 
 
-def ship_faces(spec: dict):
+def base_ship_faces(spec: dict):
     """Make one flared hull shell from longitudinal station contours."""
     if "horizontal_contours" in spec:
         yc=spec["beam"]*SCALE/2
@@ -210,6 +210,16 @@ def ship_faces(spec: dict):
             result.extend(fore_bulwark_faces(spec))
         return result
     return sweep_rings(hull_rings(spec), "metal", "hull")
+
+
+def ship_faces(spec: dict):
+    """Base hull plus optional, family-independent raised-end geometry."""
+    faces=base_ship_faces(spec)
+    if spec.get('raised_ends'):
+        from .raised_ends import build
+        extra,_=build(spec,faces,spec['raised_ends'])
+        faces+=extra
+    return faces
 
 
 def render_ship(spec: dict, direction="E", length_scale=1.0):

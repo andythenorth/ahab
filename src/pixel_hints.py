@@ -8,7 +8,7 @@ SURFACE_IDS={"background":0,"hull":1,"deck":2,"bulwark_outer":3,"bulwark_inner":
 def classify_hull_faces(spec, faces, hull_rings):
     """Return stable semantic face IDs for the frozen Ahab hull topology."""
     deck_vertices={tuple(ring[i]) for ring in hull_rings(spec) for i in (0,-1)}
-    explicit={"bulwark-outer":3,"bulwark-inner":4,"bulwark-cap":5}
+    explicit={"bulwark-outer":3,"bulwark-inner":4,"bulwark-cap":5,"loft-deck":2,"loft-bulkhead":4}
     return np.asarray([
         explicit.get(face.part,2 if all(tuple(v) in deck_vertices for v in face.xyz) else 1)
         for face in faces

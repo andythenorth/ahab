@@ -110,7 +110,40 @@ def mesh(parts,scale):
   faces.extend(sweep_rings(rings,'metal',p['name']))
  return compile_faces(faces)
 def task(pair):
+ """Render recipes sharing a frozen hull, including independent raised-end choices."""
+ s,idx,recipes,headings,out=pair
+ if s.get("_frozen_freight_hull") or not any('raised_ends' in r for r in recipes):
+  return _task(pair)
+ from .raised_ends import with_raised_ends, normalize_ends
+ groups={}
+ for r in recipes:
+  ends=normalize_ends(r.get('raised_ends',s.get('raised_ends',())))
+  groups.setdefault(ends,[]).append(r)
+ if len(groups)==1:
+  ends,rs=next(iter(groups.items()))
+  return _task((with_raised_ends(s,ends),idx,rs,headings,out))
+ # Files are keyed by unique recipe IDs, so all groups may share the output root.
+ if len({r['id'] for r in recipes})!=len(recipes):
+  raise ValueError('Mixed raised-end render requires unique recipe IDs')
+ merged=None;hulls={}
+ for ends,rs in groups.items():
+  result=_task((with_raised_ends(s,ends),idx,rs,headings,out))
+  for r in rs:hulls[r['id']]=result['hull']
+  if merged is None:merged=result
+  else:
+   merged['records'].extend(result['records'])
+   merged['geometry'].update(result['geometry'])
+   merged['deck_equipment'].update(result['deck_equipment'])
+ merged['hull']={k:v for k,v in s.items() if not k.startswith('_') and k not in ('raised_ends','new_hull')}
+ merged['hulls_by_recipe']=hulls
+ (Path(out)/f'g{s["generation"]}-{s["length_px"]}.json').write_text(json.dumps(merged,indent=2))
+ return merged
+
+def _task(pair):
  s,idx,recipes,headings,out=pair;
+ if s.get("raised_ends") and not s.get("_frozen_freight_hull"):
+  from .raised_ends import with_raised_ends
+  s=with_raised_ends(s,s["raised_ends"])
  if s.get("ropax_hull"):
   from . import ropax_render
   return ropax_render.task(pair)

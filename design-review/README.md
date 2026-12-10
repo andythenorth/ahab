@@ -46,3 +46,11 @@ This directory is curated for mesh, procedural and decal design. Full historical
 - [Gen 3 motor barge structure fits](cases/gen3-barge/README.md)
 
 - [Gen 2 motor barge backdate](cases/gen2-barge/README.md)
+
+## General geometry
+
+- [Hull plan and transverse sections](hull-geometry.md)
+- [Longitudinal symmetry](longitudinal-symmetry.md)
+
+- [Native component scaling](component-scale.md)
+- [Gen 2 cargo liner and reefer mesh freeze](cases/gen2-cargo-liner/README.md)
