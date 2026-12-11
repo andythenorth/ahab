@@ -220,3 +220,8 @@ design-review/cases/gen2-mail/reproduction/study_gen2_mail_m16_m20.py
 design-review/cases/gen2-mail/reproduction/study_gen2_mail_m1_m5.py
 design-review/cases/gen2-mail/reproduction/study_gen2_mail_m21_m22.py
 design-review/cases/gen2-mail/reproduction/study_gen2_mail_m6_m10.py
+design-review/cases/gen2-trawler-t136-frozen/README.md
+design-review/cases/gen2-trawler-t136-frozen/manifest.json
+design-review/cases/gen2-trawler-t136-frozen/notches-equipped-3x.png
+design-review/cases/gen2-trawler-t136-frozen/sizes-equipped-3x.png
+design-review/cases/gen2-trawler-t136-frozen/validation.txt

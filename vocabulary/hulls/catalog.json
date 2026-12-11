@@ -3105,27 +3105,29 @@
     "id": "fishing-g2-44a-steam",
     "generation": 2,
     "length_px": 44,
-    "status": "trial \u2014 refined study anchor",
-    "description": "compact steam fishing boat / 17 px beam",
+    "status": "reviewed interim \u2014 T136 family",
+    "description": "T144 frozen steam working hull / 9.075px beam",
     "families": [
       "trawler"
     ],
     "archetype": "fishing-round",
     "fishing": true,
-    "beam_px": 17,
+    "beam_px": 9.075000000000001,
     "sha256": {
-      "mesh.npz": "89284458af76585fc2f6726fa0674cb5f2980d6ef74429032659874fd39b78bc",
-      "SE.png": "e1d1f3653d0243dfaa7d8c72340d4491dc39eebac3c980c8c347e866c0106191",
-      "SW.png": "94f7d92df6fc39712c8e94576fce183934e800d169fa682fad4e9c0836fb449b",
-      "spec.json": "a36f6bd05a6f00b77df5a0d83c5b133276241798bf8bbe8740769f0001183e7a",
-      "S.png": "762bc1ebfa5b698d73e61a174ba3b241aac935a2746230e280a3246e8ffdb678",
-      "N.png": "8ceae4b6d0a16d8d2907e23d8c100019a724cea17cec27df111cf7fd6c9cd829",
-      "E.png": "afe4738cdb613eb524ee92bcad194c0bf4929da48d1ecd355c560bd46653f321",
-      "NW.png": "870e7c516ef9dfd8229e941449efb43292147a18528f22fd5f85706f489788bd",
-      "W.png": "016ac82feab11af105dcefadcde4a53d6a1b43ecc9b6920ad528966034e86d64",
-      "NE.png": "c8453d934036538dfb137cc7ce78deda4abd7fa133393aee2d2c1b45a6a505b8",
-      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
-    }
+      "mesh.npz": "2348778e62ec5a37d86f2460666b8a6a6abbef536373590f6c2f80320a84dc9d",
+      "SE.png": "e7f20a9e069ff2c9b9dcfb3a6f54ddefafda2174eb1c471cbbb703a1d0624fa6",
+      "SW.png": "b3564980cccd7953df1d9e640fe13cc93f1a94b3ac0be073ddf84329c025eec8",
+      "spec.json": "71ad7b2cb3a649a7f4717561ddd644de3f64363760c2666618c03104579fd175",
+      "S.png": "e7a2e1305f84192ecaea702c73b5eac999a6e9dc6317578bcbb3489cf86c9d33",
+      "N.png": "1bf4fbbde16c07a0896d79343880dea2dca1dff43d4aabc7b73f5eca0159c5e7",
+      "E.png": "b230ec92680598006c35697fe4e37faf92c9a8ff80f8f3c3a7b0a219bd08cab1",
+      "NW.png": "8cff6fd512f57ae1529b84f9bf3df86dd66b2e9df72bf7f87e62f78e544a21c8",
+      "W.png": "402e21a25385bfe26ea021fcf4e8c6e59be07f9157866069275a472f8c2d5f4f",
+      "NE.png": "3c1230b52e390db1e25eaba059b286ae329efbeccd2490b496412782fb01f558",
+      "headings.json": "a64f2456bea67d1e5f4eb8a71d78bde5f28d429eb325487ad5fc6efd9d1a5d97"
+    },
+    "auto_eligible": true,
+    "study_family": "T136-frozen"
   },
   {
     "id": "fishing-g3-44b-inshore",
@@ -3157,27 +3159,29 @@
     "id": "fishing-g2-64a-sirius",
     "generation": 2,
     "length_px": 64,
-    "status": "trial \u2014 refined study anchor",
-    "description": "traditional steam trawler / 20 px beam",
+    "status": "reviewed interim \u2014 T136 family",
+    "description": "T145 frozen steam working hull / 13.2px beam",
     "families": [
       "trawler"
     ],
     "archetype": "fishing-round",
     "fishing": true,
-    "beam_px": 20,
+    "beam_px": 13.200000000000001,
     "sha256": {
-      "mesh.npz": "bebe42449ecbfe5727c5882bb7233bd795e5fd5c637e485d4a96f553461fcfb8",
-      "SE.png": "5d5795e3c8973ceee251e2a9af66d4ca498d791e76e184ce05419b0f4dcaecff",
-      "SW.png": "088013f9b62f0fb2107116976bf52ff65e9e7ec873c2f0b09639e52ce0501bd2",
-      "spec.json": "bae0f8c1ee495bf774f413594c0b90148f9db8727cfa46a148bcd4af98a704be",
-      "S.png": "95d53208d8106f1010f49136ec40d2befeeeae098818ebf7b4738846cd6c3df3",
-      "N.png": "40b8190fd7fec7000a915af180c88c08e26e5f282cf97caa12bb0f35ac54af91",
-      "E.png": "3f1c7f8ec52b735fac3bf8d40780faf26e91f368c5836486f1aa1fc362b3a595",
-      "NW.png": "d772aaf7d1a00b3c62524ac29158e0255f0992b3a759ba2858ab55e6516ebd9b",
-      "W.png": "1af22d403a957fe17b7125b86973c64aedbef02130b84a78c1da8cf697b878b8",
-      "NE.png": "3cc09691d40a4af309e88ddb8262ebaf27f7973b5630f2fe25df8f88927f212c",
-      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
-    }
+      "mesh.npz": "7134ee8343c32f44e3d5611d9816217bf39f8199016a320e239510d45ac7bc4b",
+      "SE.png": "c18394d2eaf05e6bb31f9ac6adcf4bb7fb6937d7c2e904073c792bf4afb1518e",
+      "SW.png": "9dac7ed69824c87913298064bc0b627702a50d604c1741f371039b1c18424a44",
+      "spec.json": "3afe340a1ea6d4cbaa28c4c83822d928af3d1e6bcf4214ebce08895931998384",
+      "S.png": "15f7bc31520ca1535f8deebe4cfe00e827c0da8065d93ce02f7cc114b75f5337",
+      "N.png": "deba59304929b62d47766f7bb7c4fa7d3520e60872185c61179a8de6c55cdd44",
+      "E.png": "c886b1df00294ad8df03ca17928e6f9267da9da27b5f172e10a28cc91b80e9e6",
+      "NW.png": "b54f0274e733e9a040b27614a3fc5bae866fd5b38dd609f855f955f88a7115f0",
+      "W.png": "d7781ae2432780a4c37e69f93f9f91c88bf20b9258ea256de3efafb7c6b564ca",
+      "NE.png": "002d94b0e01e890f5824cff1d3406af634f154c7234860bfc231d117bd5dccc5",
+      "headings.json": "a64f2456bea67d1e5f4eb8a71d78bde5f28d429eb325487ad5fc6efd9d1a5d97"
+    },
+    "auto_eligible": true,
+    "study_family": "T136-frozen"
   },
   {
     "id": "fishing-g3-64b-aft-crabber",
@@ -3209,26 +3213,55 @@
     "id": "fishing-g2-80a-side-fishing",
     "generation": 2,
     "length_px": 80,
-    "status": "trial \u2014 refined study anchor",
-    "description": "steam side trawler / 23 px beam",
+    "status": "reviewed interim \u2014 T136 family",
+    "description": "T136 frozen steam working hull / 16.5px beam",
     "families": [
       "trawler"
     ],
     "archetype": "fishing-round",
     "fishing": true,
-    "beam_px": 23,
+    "beam_px": 16.5,
     "sha256": {
-      "mesh.npz": "4f6dc6f8362017fa95e7e63350c7fe3f73f591db516f550e107135b117aa3456",
-      "SE.png": "18ac7f9fb0f5f2f7e7bcb81fb2d3fa15191bdff1938d41d4a84c1dda1f280d9e",
-      "SW.png": "9d9247d377355bc94f7f98d6222dd25def5dc7a0ba35ac362164976ef5e5e83d",
-      "spec.json": "0c0146c689fe9124ae8140fc061be0170427405108b20193bf924e150f76a92d",
-      "S.png": "2053ce0bd424cb32b30a8fab5ebfa12a96b9e8858a79c4a5761e98855e46f748",
-      "N.png": "6edb3cc06f820b7344ea25c5981c2ab9fb098b3ce31fe7d4dc43455afdd9c2ac",
-      "E.png": "07774fe94ceabb75ad81374c47943e4b1a69479b341384fff9a560f704fe4d95",
-      "NW.png": "1c41a970aa06333a6088a9a57223febce32f2714918c3766a7fbe35b7b623d34",
-      "W.png": "36e44e452865b80cb3af628294ffed8f769b75818cbab1db27d18a160ef789dc",
-      "NE.png": "e0c2a789bffe4814e85c13842e3b0cfdac3435720287634ecf93a9df9f80347b",
-      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
+      "mesh.npz": "15f9187c0e93c8e84d3f6341362c1ae0d3b8653d2197b854be266203a06b5852",
+      "SE.png": "b30ab0e6295dc81e3c12c0c24239254f2f3c0af180463649591ea45663ac3a02",
+      "SW.png": "e084e223d9be418e60a4b8401be14e7befc356ec3c987ee1b056367b0b297328",
+      "spec.json": "036360927ab84af9ecc97b9329aa210f0158544e30e2fd474d2fa08a0c0dedf3",
+      "S.png": "058f32f5c483fc668c9a1ed481377d8e0de037279322fa6ad5edf38aaedf12a3",
+      "N.png": "f324176e3ff4d9e5a5b4617f899c9390466d6cb5f7d1f3a9a0fdfa80be1292e9",
+      "E.png": "dc5f193509a3f3095c82e372afb66ce449298d2c11eac41e58efd2c1ddea4f74",
+      "NW.png": "f81da83e488b0d1913c3cd5f24c1607f7b8e873b3d91abb255dcedd956a3521b",
+      "W.png": "2a653783b99ffa7159c661a4769324dfb1c0f535beb3a3dccbd7e82027eb8b94",
+      "NE.png": "ffa2c37518598406a1f32dfc0bccaa7233e953019588a0f847827428490def54",
+      "headings.json": "a64f2456bea67d1e5f4eb8a71d78bde5f28d429eb325487ad5fc6efd9d1a5d97"
+    },
+    "auto_eligible": true,
+    "study_family": "T136-frozen"
+  },
+  {
+    "id": "fishing-g2-80a-side-fishing-notch",
+    "generation": 2,
+    "length_px": 80,
+    "status": "trial \u2014 optional notch",
+    "description": "T140 frozen steam working hull / 16.5px beam / optional notch",
+    "families": [
+      "trawler"
+    ],
+    "fishing": true,
+    "beam_px": 16.5,
+    "auto_eligible": false,
+    "study_family": "T136-frozen",
+    "sha256": {
+      "mesh.npz": "be8f46d3012b764a1f2761993354fbcaed803d10a5594d1ee2a4c0e28619aac5",
+      "SE.png": "b30ab0e6295dc81e3c12c0c24239254f2f3c0af180463649591ea45663ac3a02",
+      "SW.png": "cf9cd1f79e4e7160a493cc35d9d826665239a153a864d2849621ee56532577e8",
+      "spec.json": "5c91688a026976fc0e1239afc2e2f3b6ef11a2d23726f00d35c899b28195bff6",
+      "S.png": "1a5ccefc508d96401dc383624a01d90bc660c8c72b2fbfc4d72ee5bd16e90f37",
+      "N.png": "84901c739f016807f006f93079c5643b5396e0c079621e15f869452ed1956753",
+      "E.png": "6c4fd28633d2007f7b9ca8e0efe6dabb2cc226aa30869effbb770cbf339bd72f",
+      "NW.png": "f81da83e488b0d1913c3cd5f24c1607f7b8e873b3d91abb255dcedd956a3521b",
+      "W.png": "fd6fac8acbc02367c16e3576e33e4388c61e5da31b694ebcb03e41025030709c",
+      "NE.png": "8d2e6fd05cdec0c2f9ccfcb40c928fc23219e8182511a5a379f613cc706e3c91",
+      "headings.json": "a64f2456bea67d1e5f4eb8a71d78bde5f28d429eb325487ad5fc6efd9d1a5d97"
     }
   },
   {
@@ -3261,27 +3294,29 @@
     "id": "fishing-g2-96a-heavy-steam",
     "generation": 2,
     "length_px": 96,
-    "status": "trial \u2014 refined study anchor",
-    "description": "heavy steam trawler / 26 px beam",
+    "status": "reviewed interim \u2014 T136 family",
+    "description": "T146 frozen steam working hull / 19.8px beam",
     "families": [
       "trawler"
     ],
     "archetype": "fishing-round",
     "fishing": true,
-    "beam_px": 26,
+    "beam_px": 19.8,
     "sha256": {
-      "mesh.npz": "07e50df955c525d4c3d1400ecb2b3d326c15b370ddf762f2dd9ec4287ea06441",
-      "SE.png": "d3ebe85da6a907055f7c48dd7a82708fad78d530a9bf6ec95565dc593c987f31",
-      "SW.png": "a8ea5fe3341cddfdffe6e994f1999651b5ebb1387bd45d84d29f2285de9010eb",
-      "spec.json": "31754a5a3a3c92a5124e1234fbf60aa926694806c176fb61d9368c4267deed80",
-      "S.png": "c34694bf58b03d2007c9a3492a5d1bca85e38234d0aac56cf171b17185b84aae",
-      "N.png": "ce6abb3329a602618659eb5be81c32db9ef807d1eb8fe27d2432fa692419a5ec",
-      "E.png": "5fd8be23824934ccf5306c8336da285d125d15d1b4b28cdf2716e65b5cfe3f6e",
-      "NW.png": "069d4523fce8b1a2a6122c0aa8efc546bfeaba0acaed4912660d683e5f515c29",
-      "W.png": "2a59e3ede2eee6693f2da9c46b6676fc5494b68faebccf9cfd2e3150df5356b2",
-      "NE.png": "8a6e768da3596e5050c425b21b845624bfe4057acf1af0eff42d6797569ab80e",
-      "headings.json": "49241afa5615796a07a9619f13f197db9d2e05d7bbe8b89a7c7d338953dd989c"
-    }
+      "mesh.npz": "40fa906b8f7114c309c1241814b024914da6c185163c70c98b4f406858175d58",
+      "SE.png": "b9380dc64ec5502ff7c27724cee17c4b6dd95fa20c899217c6e5ac62afcab87c",
+      "SW.png": "443558cc3b90583679f082f1f055870937954b9fbbf14768010149f6ba4c33d5",
+      "spec.json": "8e139ac19e7f9c787e2fa1d3210bb1319075e1ee5fe75a54ae09c51f0e3bc6f8",
+      "S.png": "357775c3a8c0a61621c583a3a5946572defe030e5265bab8cd3c9f5a1634ff7a",
+      "N.png": "c0f648e97de4ce35614dfeb04118d2a91c43a60f72da3121b0fb314780a28ae7",
+      "E.png": "ea5d27d853a7a1d0f4fb5c0377f4160d1c033010f9a0da39f044f478d124dbcd",
+      "NW.png": "4de95147bb5832ad06cd4bec5a70767b7a83b3962f49f42d96806e85be0ccc58",
+      "W.png": "febd02c1dceeb1ecb2a4dd5b9f463f4f39ea1e89f055c561c8da9fec7e185ed1",
+      "NE.png": "df8718d4d5df0ac1f3c1e768326f554dc940402f5cca44202039f5c3afe47415",
+      "headings.json": "a64f2456bea67d1e5f4eb8a71d78bde5f28d429eb325487ad5fc6efd9d1a5d97"
+    },
+    "auto_eligible": true,
+    "study_family": "T136-frozen"
   },
   {
     "id": "fishing-g3-96b-stern-trawler",
@@ -5149,6 +5184,54 @@
       "mesh.npz": "95bb74b57bc15cc59e1727d079f0f49ded9370e2a2762657128f3ed26cb32f23",
       "spec.json": "b385b8339483ed0eb6df2215147ff6b97977d49bfc2d02d38393578d002eae08",
       "wall-audit.json": "39f3dd92db045f7ffe2b52cc569ea8cec46c3c042f00249764f3ee0943524a40"
+    }
+  },
+  {
+    "id": "steam-working-g2-112-t147",
+    "generation": 2,
+    "length_px": 112,
+    "status": "frozen \u2014 reserved, no generator route",
+    "description": "T147 steam working hull / 23.1px beam",
+    "families": [],
+    "auto_eligible": false,
+    "study_family": "T136-frozen",
+    "beam_px": 23.099999999999998,
+    "sha256": {
+      "SW.png": "ea1df704d4dfe9bcb48f7dd18a47806cc2a400e417a68023af81b03b7f7fd2ae",
+      "W.png": "b1ef4c2f8a93bd8f1286a53725e5836b805272ef5d25ffe10a411757e721a18d",
+      "NE.png": "351d60094b511d5f33ecf48cce2772485e4b59c131fe01181de5ea1124af9c4c",
+      "spec.json": "1c2469736bee678714905968deaed106a7fc9f418605bd5b974aea58e5f87c02",
+      "E.png": "a195978d40be92f83a9be6f8ca0372b32b6c958b9e8034322760e522f10925c5",
+      "N.png": "2d1f45e183a1bdf48d52aa268d6c7d9d0646140bee728cdaa05bb9ca8fc49bc9",
+      "SE.png": "1efd6b2585db6ac2c0d4baaf0be96286621feaf1af5e9f8cc8dc7faf44369ba7",
+      "S.png": "d397e6297c521bf5acdb8f06551ba321afc31ad33c0666be285b9cc1d2324fc8",
+      "headings.json": "a64f2456bea67d1e5f4eb8a71d78bde5f28d429eb325487ad5fc6efd9d1a5d97",
+      "NW.png": "878b882a83912f0ec7379c87f6be1319bef97f52878088bfdda8b83b5458a3d9",
+      "mesh.npz": "a55a13e26a43770dad8dafb4965503b777c269261f51e50b43612b8ea64b8ab1"
+    }
+  },
+  {
+    "id": "steam-working-g2-128-t148",
+    "generation": 2,
+    "length_px": 128,
+    "status": "frozen \u2014 reserved, no generator route",
+    "description": "T148 steam working hull / 26.4px beam",
+    "families": [],
+    "auto_eligible": false,
+    "study_family": "T136-frozen",
+    "beam_px": 26.400000000000002,
+    "sha256": {
+      "SW.png": "abceb5c5a12fee6b54f3410cec6d617e339d6bca2a4905e03001e57c3392f3cf",
+      "W.png": "ae54dc80155b343fd8200267d2f19f17ef0bc69b30fd37058d7e813519baa09f",
+      "NE.png": "57ea6ce75e6115593f31a2cf6f42f80c191ba9a27c5129b2f3217a0c5455287b",
+      "spec.json": "2ecce1fb4c73369f51972a517dba8a8a41b0c8ffc1887559931d9fedb9e09877",
+      "E.png": "53cf18bd41289b3c628efb86646aa3f81f9da6ea88d433899b2cd24fd4f08ea7",
+      "N.png": "6ae765468608d91d6bbbcdeb8777d910751e9ba417df4cd9b0c5edcccd160468",
+      "SE.png": "45f267c38a19a9c72a8cfee4de2d12f6496a416fb21bca797c18d4b5ab387fba",
+      "S.png": "e4101735ef8cafc7dcdc5df4115d4e00f02b009a27534ab91a21ed894601143f",
+      "headings.json": "a64f2456bea67d1e5f4eb8a71d78bde5f28d429eb325487ad5fc6efd9d1a5d97",
+      "NW.png": "c28177d6d0ea0bf83ca0d02bf871181c36e403774bf4444143cfe40166ddaeb2",
+      "mesh.npz": "7ec02fe0b32db1b2ba1796a6aee5288b68acc49422b37b6bfc4a40db566af045"
     }
   }
 ]

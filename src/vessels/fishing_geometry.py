@@ -1,5 +1,6 @@
 """Fishing hull, accommodation and working gear geometry."""
 from types import SimpleNamespace
+import math
 
 import numpy as np
 
@@ -72,13 +73,45 @@ def build(r,base_only=False,skip_base=False):
                 half=min(4.0,span*.13);box(gear,'pots',x-half,x+half,B*.28,z,(4.8 if L>=64 else 3.5)-(.8 if r.get('gear_seed',0)%2 else 0),y,front=.3,rear=.3)
         x=en-2 if st>b else st+2;top=z+10;beam(gear,(x,0,z),(x,0,top),2);beam(gear,(x,0,top),(mid,0,z+5),1.8)
     return f,body,gear
-def paint(r,m,d,*,surface_data=False,with_surface_data=False):
-    L=r['L'];sc=1 if d in ('NE','SW','NW','SE') else .7675
-    a=np.radians(HEAD[d]);rot=np.array([[np.cos(a),-np.sin(a),0],[np.sin(a),np.cos(a),0],[0,0,1.]])
-    c=np.array([L/(2*S),0,0]);v=m.vertices.copy();v[:,:,0]=c[0]+(v[:,:,0]-c[0])*sc;n=m.normals.copy();n[:,:,0]/=sc;n/=np.linalg.norm(n,axis=2,keepdims=True);n=n@rot.T;v=(v-c)@rot.T+c
-    origins=np.array([c[0],0,.43])+xx[...,None]*RIGHT+yy[...,None]*UP+CAM*3
-    depth,n,_,ids=trace(SimpleNamespace(vertices=v,normals=n,materials=m.materials,component_ids=m.component_ids),origins,-CAM,affine_grid=True)
-    vis=np.isfinite(depth);loc=(origins-np.where(vis,depth,0)[...,None]*CAM-c)@rot;loc[...,0]/=sc;loc=(loc+c)*S;ln=n@rot
+def frozen_hits(m,d,L,centre_y,scale):
+    """Trace in the frozen conventional hull's original coordinate frame."""
+    a=math.radians(HEAD[d]);co,si=math.cos(a),math.sin(a)
+    rot=np.array([[co,-si,0],[si,co,0],[0,0,1.]])
+    c=np.array([L/(2*S),centre_y,0.]);v=m.vertices.copy()
+    v[:,:,0]=c[0]+(v[:,:,0]-c[0])*scale
+    n=m.normals.copy();n[:,:,0]/=scale;n/=np.linalg.norm(n,axis=2,keepdims=True)
+    v=(v-c)@rot.T+c
+    origins=np.array([c[0],c[1],.43])+xx[...,None]*RIGHT+yy[...,None]*UP+CAM*3
+    depth,n,_,ids=trace(SimpleNamespace(vertices=v,normals=n@rot.T,materials=m.materials,component_ids=m.component_ids),origins,-CAM,affine_grid=True)
+    loc=(origins-np.where(ids!=0,depth,0)[...,None]*CAM-c)@rot
+    loc[...,0]/=scale;loc=(loc+c)*S;loc[...,1]-=centre_y*S
+    return depth,n,ids,loc
+
+
+def working_hits(r,m,d,frozen):
+    """Only trace new fittings; use immutable hull ray hits as occluders."""
+    depth,n,ids,loc=frozen['hits'];added=m.component_ids>frozen['count']
+    if added.any():
+        extra=SimpleNamespace(**{k:getattr(m,k)[added] for k in ('vertices','normals','materials','component_ids')})
+        ed,en,ei,el=frozen_hits(extra,d,r['L'],frozen['centre_y'],frozen['scale'])
+        front=ed<depth-1e-8
+        depth=np.where(front,ed,depth);ids=np.where(front,ei,ids)
+        n=np.where(front[...,None],en,n);loc=np.where(front[...,None],el,loc)
+    a=math.radians(HEAD[d]);co,si=math.cos(a),math.sin(a)
+    rot=np.array([[co,-si,0],[si,co,0],[0,0,1.]])
+    return depth,n,ids,loc,n@rot
+
+def paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None):
+    if frozen is not None:
+        sc=frozen["scale"]; depth,n,ids,loc,ln=working_hits(r,m,d,frozen)
+        vis=np.isfinite(depth)
+    else:
+        L=r['L'];sc=1 if d in ('NE','SW','NW','SE') else .7675
+        a=np.radians(HEAD[d]);rot=np.array([[np.cos(a),-np.sin(a),0],[np.sin(a),np.cos(a),0],[0,0,1.]])
+        c=np.array([L/(2*S),0,0]);v=m.vertices.copy();v[:,:,0]=c[0]+(v[:,:,0]-c[0])*sc;n=m.normals.copy();n[:,:,0]/=sc;n/=np.linalg.norm(n,axis=2,keepdims=True);n=n@rot.T;v=(v-c)@rot.T+c
+        origins=np.array([c[0],0,.43])+xx[...,None]*RIGHT+yy[...,None]*UP+CAM*3
+        depth,n,_,ids=trace(SimpleNamespace(vertices=v,normals=n,materials=m.materials,component_ids=m.component_ids),origins,-CAM,affine_grid=True)
+        vis=np.isfinite(depth);loc=(origins-np.where(vis,depth,0)[...,None]*CAM-c)@rot;loc[...,0]/=sc;loc=(loc+c)*S;ln=n@rot
     if surface_data:
         return ids,n,loc,m.component_names
     light=np.clip((n[...,0]*.56+n[...,1]*.35+n[...,2]*.8+1)/1.9,0,.999);pix=np.zeros(ids.shape,np.uint8);win=pix.copy()
@@ -87,6 +120,9 @@ def paint(r,m,d,*,surface_data=False,with_surface_data=False):
     z=2.2+r['free']
     for i,name in enumerate(m.component_names,1):
         mask=ids==i
+        if frozen is not None and i<=frozen["count"]:
+            pix[mask]=frozen["pixels"][mask]
+            continue
         if name in ('hull','bulwark'):
             fill(mask,'hull',np.clip(light*.83+np.clip((loc[...,2]-2.2)/r['free'],0,1)*.17,0,.999));fill(mask&(loc[...,2]<2.15),'bottom');fill(mask&(ln[...,2]>.8)&(loc[...,2]>z-.1),'deck')
         else:fill(mask,name)

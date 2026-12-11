@@ -1,5 +1,6 @@
 """Fishing vessel composition on frozen squat hulls; native indexed rendering."""
 import copy,json,random
+from dataclasses import replace
 from pathlib import Path
 import numpy as np
 from PIL import Image
@@ -46,27 +47,55 @@ def build_parts(r):
         beam(masts,(x,0,z),(x,0,z+mh),1.0);beam(masts,(x,-2,z+mh-1),(x,2,z+mh-1),.9)
     return body,hold,gear,masts
 
+def fit_frozen(r,spec):
+    """Interim support fit, not a new accommodation or fishing grammar."""
+    r=copy.deepcopy(r);beam_px=spec['beam']*fg.S
+    ratio=min(1.,max(.1,(beam_px-2.0)/r['B']))
+    for key in ('house','helm'):
+        r[key][2]*=ratio
+    r['B']=beam_px;r['free']=spec['deck_z']*fg.S-2.2
+    return r
+
+
 def render(r,headings,dest):
-    dest=Path(dest);dest.mkdir(parents=True,exist_ok=True);root=ROOT/'vocabulary/hulls'/r['hull_id'];base=mesh_load(root/'mesh.npz');body,hold,gear,masts=build_parts(r)
+    source_recipe=r
+    dest=Path(dest);dest.mkdir(parents=True,exist_ok=True);root=ROOT/'vocabulary/hulls'/r['hull_id'];base=mesh_load(root/'mesh.npz')
+    spec=json.loads((root/'spec.json').read_text());working=bool(spec.get('hull_serial'))
+    if working:r=fit_frozen(r,spec)
+    body,hold,gear,masts=build_parts(r)
+    if working:
+        centre_y=spec['beam']/2
+        scales={rec['heading']:rec['scale'] for rec in json.loads((root/'headings.json').read_text())['sprites']}
+        # Fishing parts are centred at y=0; frozen hulls are centred at beam/2.
+        shift=np.array([0.,centre_y,0.])
+        body,hold,gear,masts=([replace(f,xyz=f.xyz+shift) for f in fs] for fs in (body,hold,gear,masts))
     meshes=[base]
     for faces in (body,hold,gear,masts):meshes.append(combine(meshes[-1],faces))
     names=('base','house','hatches','gear','masts','windows','no-windows','composite');layers={k:{} for k in names};records=[]
     lut=np.arange(256,dtype=np.uint8)
-    if r.get('deck_colour')=='grey':lut[[105,107,109,110]]=[5,7,9,11]
+    if r.get('deck_colour')=='grey':
+        lut[[105,107,109,110]]=[5,7,9,11]
+        if working:lut[[33,34,35,36]]=[5,6,7,8]
     hints=pixel_hints.requested(r)
-    cache_key=hull_surface_cache.frozen_key(root,'fishing',r['L']) if hints else None
+    cache_key=hull_surface_cache.frozen_key(root,'fishing-frozen' if working else 'fishing',r['L']) if hints or working else None
     for d in headings:
         a=lut[np.asarray(Image.open(root/(d+'.png')))];prior=a;parts=[]
+        frozen=None
+        if working:
+            hits=hull_surface_cache.maps(cache_key,d,lambda: fg.frozen_hits(base,d,r['L'],centre_y,scales[d]))
+            if not np.array_equal(np.isfinite(hits[0]),a!=0):
+                raise ValueError(f'{r["hull_id"]}/{d}: frozen hull raster and ray hits disagree')
+            frozen=dict(hits=hits,scale=scales[d],centre_y=centre_y,count=len(base.component_names),pixels=a)
         for m in meshes[1:]:
-            rendered=fg.paint(r,m,d,with_surface_data=hints and m is meshes[-1]);p,w=rendered[:2];p=lut[p];parts.append(np.where(p!=prior,p,0).astype(np.uint8));prior=p
+            rendered=fg.paint(r,m,d,with_surface_data=hints and m is meshes[-1],frozen=frozen);p,w=rendered[:2];p=p if working else lut[p];parts.append(np.where(p!=prior,p,0).astype(np.uint8));prior=p
         v=np.where(w!=0,w,p).astype(np.uint8);re=a.copy()
         for q in (*parts,w):re=np.where(q!=0,q,re)
         assert np.array_equal(re,v)
         for k,q in zip(names,(a,*parts,w,p,v)):layers[k][d]=q;sprites.save(q,dest/f'{d}-{k}.png')
         if hints:
-            hull_data=(*hull_surface_cache.maps(cache_key,d,lambda: fg.paint(r,base,d,surface_data=True)[:3]),base.component_names)
+            hull_data=(hits[2],hits[1],hits[3],base.component_names) if working else (*hull_surface_cache.maps(cache_key,d,lambda: fg.paint(r,base,d,surface_data=True)[:3]),base.component_names)
             full_data=rendered[2]
-            overlay,details=pixel_hints.special_layers(r,hull_data,full_data,v,w,2.2+r['free'],2.2,d)
+            overlay,details=pixel_hints.special_layers(r,hull_data,full_data,v,w,2.2+r['free'],spec['draft']*fg.S if working else 2.2,d,preserve_hull=working)
             sprites.save(overlay,dest/f'{d}-pixel-hints.png')
             sprites.save(pixel_hints.apply_overlay(v,overlay),dest/f'{d}-pixel-hinted.png')
             for role,layer in details.items():
@@ -83,7 +112,7 @@ def render(r,headings,dest):
     assert np.array_equal(re,np.asarray(rows['composite']))
     out={}
     for k,im in rows.items():p=dest/(k+'-row.png');im.save(p,**({'transparency':0} if k not in ('base','no-windows','composite') else {}));out[k]=str(p)
-    mesh_save(meshes[-1],dest/'mesh.npz');(dest/'recipe.json').write_text(json.dumps(r,indent=2));(dest/'verification.json').write_text(json.dumps(records,indent=2))
+    mesh_save(meshes[-1],dest/'mesh.npz');(dest/'recipe.json').write_text(json.dumps(source_recipe,indent=2));(dest/'verification.json').write_text(json.dumps(records,indent=2))
     return dict(rows=out,size=size,records=records,geometry={k:r[k] for k in ('house','helm','stack','gear','work','window_style')})
 
 def task(job):

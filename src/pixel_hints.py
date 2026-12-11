@@ -244,14 +244,14 @@ def finish(base, painted, blocked, roof, cap, fittings, *, terrace=None):
     return overlay, details
 
 
-def special_layers(recipe, hull_data, full_data, composite, windows, deck_height, draft, heading):
+def special_layers(recipe, hull_data, full_data, composite, windows, deck_height, draft, heading, *, preserve_hull=False):
     """Map the dedicated vessel renderer's hull hits to study surface IDs."""
     ids, normals, loc, names = hull_data
     full_ids, full_normals, _, full_names = full_data
     surface = np.zeros(ids.shape, np.uint8)
     for index, name in enumerate(names, 1):
         mask = ids == index
-        surface[mask] = {'inner': 4, 'lip': 5, 'bulwark': 3}.get(name, 1)
+        surface[mask] = {'inner': 4, 'lip': 5, 'bulwark': 3, 'bulwark-inner': 4, 'bulwark-cap': 5, 'bulwark-outer': 3, 'loft-deck': 2, 'loft-bulkhead': 4}.get(name, 1)
         if name == 'hull':
             surface[mask & (normals[..., 2] > .8) & (loc[..., 2] >= deck_height - .1)] = 2
     blocked = full_ids != ids
@@ -269,4 +269,4 @@ def special_layers(recipe, hull_data, full_data, composite, windows, deck_height
                     [np.sin(angle), np.cos(angle), 0], [0, 0, 1]])
     fittings = fitting_paint(recipe, painted, surface, loc, normals @ rot,
                              ~blocked, 0, deck_height)
-    return finish(composite, painted, blocked, roof & (windows == 0), cap, fittings)
+    return finish(composite, composite if preserve_hull else painted, blocked, roof & (windows == 0), cap, fittings)

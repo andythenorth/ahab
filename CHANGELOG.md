@@ -2,6 +2,14 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.6.45-development — Gen 2 frozen trawler renderer repair
+
+Fix the 0.6.44 fishing renderer crash on the new T136 mesh roles and projection. Frozen hull ray hits use the original centre and heading scales, and the accepted indexed hull rasters supply exposed hull/deck pixels. Existing house/gear grammar is retained with interim beam/deck-height fitting. T140 is explicit-only at 80px; T147/T148 are retained as reserved hulls with no active family. Gen 3 fishing continues through its original renderer. No final accommodation/gear study.
+
+## 0.6.44-development — Interim Gen 2 steam working hull freeze
+
+T144/T145/T136/T146 selected as default 44/64/80/96px trawler hulls; T140 optional notch. This release had an incompatible fishing render path, corrected in 0.6.45.
+
 ## 0.6.43-performance-study — Experimental generation throughput
 
 Persistent spawn process pool, configurable worker count (no previous eight-worker clamp) and configurable hull batches (`--batch-size`, default 2). Independent batch output directories prevent manifest/file collisions. Mesh cap orientation and triangle cross products avoid repeated NumPy dispatch. Hull section calculations are cached by geometry inputs with a bounded cache, returning independent list containers. No new dependencies or deliberate rendering changes. On a four-CPU-quota benchmark, warm Gen 3 GCV generation of 48 vessels (two headings and semantic hints) fell from 14.93s to 3.52s. Seeded recipes, all 2,400 PNGs and all 48 house mesh arrays matched the baseline for that page. Reproduce using `python -m tools.benchmark_ui --workers 4 --counts 4,4,8 --out /tmp/ahab-benchmark.json`. The first run uses whatever disk cache is present; repeat in a disposable checkout without `.ahab-cache` for cold measurements. This is an experimental build, not a fully validated production release.

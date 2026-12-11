@@ -1,0 +1,100 @@
+{
+  "family": "gen2 steam working hull",
+  "reference": "T136",
+  "default_notch": false,
+  "trawler_trial_sizes_px": [
+    44,
+    64,
+    80,
+    96
+  ],
+  "reserved_sizes_px": [
+    112,
+    128
+  ],
+  "notch_option": {
+    "default": false,
+    "allowed_tested_sizes_px": [
+      80
+    ],
+    "serial": "T140",
+    "depth_projected_px": 0.7,
+    "start_from_bow_px": 20,
+    "end_from_bow_px": 38,
+    "transition_px_each_end": 3,
+    "symmetrical": true
+  },
+  "unnotched_by_size_px": {
+    "44": "T144",
+    "64": "T145",
+    "80": "T136",
+    "96": "T146",
+    "112": "T147",
+    "128": "T148"
+  },
+  "meshes": [
+    {
+      "serial": "T144",
+      "length_px": 44,
+      "status": "retained-needs-small-scale-refinement",
+      "notch": false,
+      "mesh": "frozen/T144/hull-mesh.npz",
+      "sha256": "2348778e62ec5a37d86f2460666b8a6a6abbef536373590f6c2f80320a84dc9d",
+      "triangles": 10564
+    },
+    {
+      "serial": "T145",
+      "length_px": 64,
+      "status": "retained",
+      "notch": false,
+      "mesh": "frozen/T145/hull-mesh.npz",
+      "sha256": "7134ee8343c32f44e3d5611d9816217bf39f8199016a320e239510d45ac7bc4b",
+      "triangles": 10564
+    },
+    {
+      "serial": "T136",
+      "length_px": 80,
+      "status": "reference",
+      "notch": false,
+      "mesh": "frozen/T136/hull-mesh.npz",
+      "sha256": "15f9187c0e93c8e84d3f6341362c1ae0d3b8653d2197b854be266203a06b5852",
+      "triangles": 10564
+    },
+    {
+      "serial": "T146",
+      "length_px": 96,
+      "status": "retained",
+      "notch": false,
+      "mesh": "frozen/T146/hull-mesh.npz",
+      "sha256": "40fa906b8f7114c309c1241814b024914da6c185163c70c98b4f406858175d58",
+      "triangles": 10564
+    },
+    {
+      "serial": "T147",
+      "length_px": 112,
+      "status": "reserved-non-trawler",
+      "notch": false,
+      "mesh": "frozen/T147/hull-mesh.npz",
+      "sha256": "a55a13e26a43770dad8dafb4965503b777c269261f51e50b43612b8ea64b8ab1",
+      "triangles": 10564
+    },
+    {
+      "serial": "T148",
+      "length_px": 128,
+      "status": "reserved-non-trawler",
+      "notch": false,
+      "mesh": "frozen/T148/hull-mesh.npz",
+      "sha256": "7ec02fe0b32db1b2ba1796a6aee5288b68acc49422b37b6bfc4a40db566af045",
+      "triangles": 10564
+    },
+    {
+      "serial": "T140",
+      "length_px": 80,
+      "status": "optional-notch",
+      "notch": true,
+      "mesh": "frozen/T140/hull-mesh.npz",
+      "sha256": "be8f46d3012b764a1f2761993354fbcaed803d10a5594d1ee2a4c0e28619aac5",
+      "triangles": 10564
+    }
+  ]
+}
