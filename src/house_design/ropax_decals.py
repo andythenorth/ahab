@@ -1,16 +1,18 @@
 """Surface-native RoPax glazing, rail ownership, roof and funnel hint shaders."""
 import math
 import numpy as np
+from .structure_shader import legacy_or_view_tones
+from .structure_shader import legacy_house_tones
 from shapely.geometry import Polygon, box
 from ..render_variants import rect, mesh
 from . import decals as dec, ropax_surfaces as r
-from .steam_glazing import row
+from .aperture_layout import row
 from .ropax import basic_paint
 from .navigation_lights import face_mask, running_lights
 Q=math.sqrt(.75)
 ROOFS={'tan':(109,110),'gcv':(71,72),'neutral':(8,9)}
 RAMP={'grey':[(4,5),(5,6),(7,8),(8,9)],'green':[(96,97),(97,98),(98,99),(99,100)]}
-MODES={'independent':None,'coplanar':(.001,.001),'subpixel':(.80,.12)}
+from .rail_ownership import MODES, shift, contacts, shared_rails
 
 def base_hullpaint(ds,val,mode,rails):
  cfg=val['config'];p=r.apply(ds,val['minor'],val['major']);ids=ds['ids'];x,y,z=ds['loc'].transpose(2,0,1);par=np.indices(ids.shape).sum(0)%2;rr=ids==6
@@ -34,7 +36,7 @@ def door_bay(p,door,sign,ordinal):
  forward=door=='fore' or (door=='alternate' and (ordinal+(sign>0))%2==0)
  return (a+1.15 if forward else b-1.15,forward)
 
-def module_plan(p,i,faces,door):
+def module_plan(p,i,faces,door, reserve_fore=0.):
  role=p['house_decals']['role'];z0,zt=p['box'][4:];lo,hi=available(p);choices={'shoulder':[(2,2,1),(1,2,1)],'service':[(1,3,1)],'saloon':[(3,2,2),(2,2,2),(2,2,1),(1,2,1)]}[role];result={}
  for sign in [-1,1]:
   regions=[]
@@ -47,6 +49,7 @@ def module_plan(p,i,faces,door):
    dx,fwd=bay
    if fwd:l=dx+1.65
    else:u=dx-1.65
+  l=max(l,p['box'][0]+reserve_fore) if reserve_fore else l
   best=None
   for pref,(w,gap,hh) in enumerate(choices):
    maxcount=max(0,int((u-l+gap)//(w+gap)))
@@ -66,15 +69,31 @@ def module_plan(p,i,faces,door):
   result[sign]={'windows':best[1] if best else None,'door':bay}
  return result
 
-def plan_all(rec,m,faces,door):
- by={p['name']:p for p in rec['preview_parts']};return {name:module_plan(by[name],i,faces,door) for i,name in enumerate(m.component_names,1) if by[name]['house_decals']['role'] in ('saloon','service','shoulder')}
+def plan_all(rec,m,faces,door, reserve=None):
+ by={p['name']:p for p in rec['preview_parts']};return {name:module_plan(by[name],i,faces,door,(reserve or {}).get(name,0.)) for i,name in enumerate(m.component_names,1) if by[name]['house_decals']['role'] in ('saloon','service','shoulder')}
 
-def paint(rec,m,face,plan,deck,outline,glazing,roof_mode='selected'):
- ids,norm,loc,vis=face;x,y,z=loc.transpose(2,0,1);par=np.indices(ids.shape).sum(0)%2;pix,_=basic_paint(rec,m,ids,norm,loc,vis,'navigation');sh=np.clip(np.floor((norm[...,0]*.65+norm[...,1]*.35+1)*1.5),0,2).astype(int);white=np.array([11,13,14],np.uint8)[sh];by={p['name']:p for p in rec['preview_parts']};stats={}
+def module_apertures(face,x,z,q,z0,zt):
+ """Exact window and door masks shared by layout search and production paint."""
+ w=q['windows'];mask=np.zeros_like(face)
+ if w:
+  for j in range(w['count']):
+   start=w['start']+j*(w['width']+w['gap']);mask|=face&(x>=start)&(x<start+w['width'])&(z>=w['z0'])&(z<w['z1'])
+ frame=opening=None
+ if q['door']:
+  dx,_=q['door'];frame=face&(abs(x-dx)<1.25)&(z>z0+.1)&(z<min(zt-.35,z0+3.05));opening=frame&(abs(x-dx)<.85)&(z<min(zt-.55,z0+2.7));assert not (frame&mask).any()
+ return mask,frame,opening
+
+
+def lateral_module_face(ids,norm,vis,i):
+ return vis&(ids==i)&(abs(norm[...,1])>.85)&(abs(norm[...,2])<.22)
+
+
+def paint(rec,m,face,plan,deck,outline,glazing,roof_mode='selected',apertures=None):
+ ids,norm,loc,vis=face;x,y,z=loc.transpose(2,0,1);par=np.indices(ids.shape).sum(0)%2;pix,_=basic_paint(rec,m,ids,norm,loc,vis,'navigation',apertures);sh=legacy_house_tones(norm);white=np.array([11,13,14],np.uint8)[sh];by={p['name']:p for p in rec['preview_parts']};stats={}
  eligible=[p for p in rec['preview_parts'] if p['house_decals']['role']=='saloon' and p['box'][1]-p['box'][0]>=8 and p['box'][3]-p['box'][2]>=5];weather={'forward-shoulder'};eligible.sort(key=lambda p:(p['box'][1]-p['box'][0])*(p['box'][3]-p['box'][2]),reverse=True);weather.update(p['name'] for p in eligible[:(2 if roof_mode=='extended' else 1)])
  if roof_mode=='fore-only':weather=set()
  for i,name in enumerate(m.component_names,1):
-  p=by[name];a,b,l,rr,z0,zt=p['box'];role=p['house_decals']['role'];v=vis&(ids==i);roof=v&(norm[...,2]>.88);side=v&(abs(norm[...,1])>.85)&(abs(norm[...,2])<.22);front=v&(norm[...,0]<-.64)&(abs(norm[...,2])<.22)
+  p=by[name];a,b,l,rr,z0,zt=p['box'];role=p['house_decals']['role'];v=vis&(ids==i);roof=v&(norm[...,2]>.88);side=lateral_module_face(ids,norm,vis,i);front=v&(norm[...,0]<-.64)&(abs(norm[...,2])<.22)
   if role=='stack':
    pix[v]=np.array([42,44,46],np.uint8)[sh[v]];pix[v&((z>zt-max(1.15,min(1.9,(zt-z0)*.20)))|roof)]=4;continue
   palette=ROOFS[deck] if name in weather else (8,9)
@@ -83,26 +102,28 @@ def paint(rec,m,face,plan,deck,outline,glazing,roof_mode='selected'):
   else:pix[roof]=np.array(palette,np.uint8)[par[roof]]
   if role=='bridge':
    pix[v&~roof]=white[v&~roof]
+   if apertures is not None:apertures[v&~roof]=False
    if glazing=='period':
     pp=dict(p,house_decals={'facade':'wheelhouse','lights':False});mask=dec.paint_faces(pix,np.where(v,1,0),norm,loc,[pp],np.zeros_like(vis))
    else:
     pitch,width=(2.75,2.05) if glazing=='wide' else (3.,2.4);mask=((front&row(y,l,rr,pitch,width,.50))|(side&row(x,a,b,pitch,width,.55)))&(z>zt-(3.2 if glazing=='wide' else 3.45))&(z<zt-.4);pix[mask]=np.where(z[mask]>zt-1.7,18 if glazing=='wide' else 17,16)
+   if apertures is not None:apertures|=mask
    stats[name]=int(mask.sum());continue
   pix[side]=white[side]
+  if apertures is not None:apertures[side]=False
   if name not in plan:continue
   for sign in [-1,1]:
-   face=side&(norm[...,1]*sign>.85);q=plan[name][sign];w=q['windows'];mask=np.zeros_like(face)
-   if w:
-    for j in range(w['count']):
-     start=w['start']+j*(w['width']+w['gap']);mask|=face&(x>=start)&(x<start+w['width'])&(z>=w['z0'])&(z<w['z1'])
-    pix[mask]=3 if role=='saloon' else 5
+   face=side&(norm[...,1]*sign>.85);q=plan[name][sign];mask,frame,opening=module_apertures(face,x,z,q,z0,zt)
+   pix[mask]=3 if role=='saloon' else 5
+   if apertures is not None:apertures|=mask
    stats[f'{name}:{sign}:window']=int(mask.sum())
-   if q['door']:
-    dx,_=q['door'];frame=face&(abs(x-dx)<1.25)&(z>z0+.1)&(z<min(zt-.35,z0+3.05));opening=frame&(abs(x-dx)<.85)&(z<min(zt-.55,z0+2.7));assert not (frame&mask).any();pix[frame]=12;pix[opening]=np.where(z[opening]<z0+.8,70,40);stats[f'{name}:{sign}:door']=int(opening.sum())
+   if frame is not None:
+    pix[frame]=12;pix[opening]=np.where(z[opening]<z0+.8,70,40);stats[f'{name}:{sign}:door']=int(opening.sum())
+    if apertures is not None:apertures|=frame
  return pix,stats
 
 def gearpaint(bg,gt,ds,dep,parts,gm):
- dd,gi,gn,gl=gt;gv=(gi!=0)&(dd<np.minimum(ds['depth'],dep));assert not (gv&(ds['ids']==6)).any();by={p['name']:p for p in parts};sh=np.where(gn[...,2]>.85,3,np.clip(np.floor((gn[...,0]*.65+gn[...,1]*.35+1)*1.45),0,2)).astype(int);stats={}
+ dd,gi,gn,gl=gt;gv=(gi!=0)&(dd<np.minimum(ds['depth'],dep));assert not (gv&(ds['ids']==6)).any();by={p['name']:p for p in parts};sh=np.where(gn[...,2]>.85,3,legacy_or_view_tones(gn)).astype(int);stats={}
  for i,name in enumerate(gm.component_names,1):
   v=gv&(gi==i);role=by[name]['detail_role'];pal={'hatch':[8,10,11,12],'capstan':[61,63,65,66],'vent':[8,10,12,14],'raft':[9,11,13,15],'cowl':[6,8,10,13],'canister':[9,11,13,15]}[role];bg[v]=np.array(pal,np.uint8)[sh[v]];a,b,l,rr,z0,zt=by[name]['box'];x,y,z=gl.transpose(2,0,1)
   if role in ('raft','canister'):bg[v&(gn[...,2]>.85)&(x>b-.75)]=65
@@ -111,50 +132,8 @@ def gearpaint(bg,gt,ds,dep,parts,gm):
  return stats
 
 def paint_sheer(ds,val,meta,ramp="green",deck="gcv"):
- cfg=val['config'];x,y,z=ds['loc'].transpose(2,0,1);normal=ds['normlocal'];lift=np.interp(x,meta['stations'],meta['lift'],left=0,right=0);local=(ds['ids']==1)&(lift>1e-8);top=cfg['TOP'];bh=1.9+(cfg['N']-64)*.4/64;floor=top-cfg['RECESS'];zref=np.where(z>floor, floor+(z-floor)/(1+lift/cfg['RECESS']),z);white=local&(zref>=top-bh)&(zref<=top+.01)&(abs(normal[...,2])<.75);sh=np.clip(np.floor((normal[...,0]*.65+normal[...,1]*.35+1)*1.5),0,2).astype(int);ds['band'][local]=ds['base'][local];ds['band'][white]=np.array([11,13,14],np.uint8)[sh[white]]
+ cfg=val['config'];x,y,z=ds['loc'].transpose(2,0,1);normal=ds['normlocal'];lift=np.interp(x,meta['stations'],meta['lift'],left=0,right=0);local=(ds['ids']==1)&(lift>1e-8);top=cfg['TOP'];bh=1.9+(cfg['N']-64)*.4/64;floor=top-cfg['RECESS'];zref=np.where(z>floor, floor+(z-floor)/(1+lift/cfg['RECESS']),z);white=local&(zref>=top-bh)&(zref<=top+.01)&(abs(normal[...,2])<.75);sh=legacy_house_tones(normal);ds['band'][local]=ds['base'][local];ds['band'][white]=np.array([11,13,14],np.uint8)[sh[white]]
  return hullpaint(ds,val,ramp,deck)
-
-def shift(a,dy,dx):
- out=np.zeros_like(a);H,W=a.shape;out[max(0,-dy):min(H,H-dy),max(0,-dx):min(W,W-dx)]=a[max(0,dy):min(H,H+dy),max(0,dx):min(W,W+dx)];return out
-
-def contacts(rec,m,max_step,max_gap):
- by={p['name']:p for p in rec['preview_parts']};roofs={}
- for i,name in enumerate(m.component_names,1):
-  p=by[name]
-  if p['house_decals']['role']=='stack':continue
-  top=np.asarray(p['sweep'])[-1];assert np.ptp(top[:,2])<1e-6;roofs[i]=(name,float(top[0,2]),Polygon(top[:,:2]))
- pairs={};records=[]
- for i,(name,z,p) in roofs.items():
-  for j,(name2,z2,q) in roofs.items():
-   if i>=j:continue
-   step=abs(z-z2)*Q;gap=p.distance(q)
-   if step>max_step+1e-8 or gap>max_gap+1e-8 or p.intersection(q).area>1e-6:continue
-   common=p.boundary.intersection(q.boundary.buffer(max_gap+1e-7)).length
-   if common<1.2:continue
-   owner=i if (z>z2+1e-6 or (abs(z-z2)<=1e-6 and (p.centroid.x,name)<(q.centroid.x,name2))) else j
-   pairs[(i,j)]=owner;records.append(dict(a=name,b=name2,owner=roofs[owner][0],step_px=step,gap=gap,contact_length=common))
- return pairs,records
-
-def shared_rails(pix,flat,ids,norm,vis,m,rec,mode):
- if mode=='independent':return pix.copy(),{},np.zeros_like(vis),[]
- pairs,records=contacts(rec,m,*MODES[mode]);by={p['name']:p for p in rec['preview_parts']};eligible=np.array([0]+[i if by[n]['house_decals']['role']!='stack' else 0 for i,n in enumerate(m.component_names,1)])
- roof=vis&(norm[...,2]>.88)&(eligible[ids]!=0);rid=np.where(roof,ids,0);rail=roof&np.isin(pix,[10,13]);allowed=np.ones_like(roof);adjacent=np.zeros_like(roof);owner_neighbor=np.zeros_like(roof);ns=[]
- # Only remove pixels surrounded by their own roof or the owning adjoining roof.
- # Exterior boundaries, corners, visible vertical risers and real gaps are protected.
- for dy,dx in [(0,-1),(0,1),(-1,0),(1,0)]:
-  other=shift(rid,dy,dx);orail=shift(rail,dy,dx);same=(other==rid)&roof;owns=np.zeros_like(roof)
-  for (i,j),owner in pairs.items():
-   loser=j if owner==i else i;owns|=(rid==loser)&(other==owner)&orail
-  allowed&=same|owns;adjacent|=owns;ns.append((owns,dy,dx))
- remove=rail&allowed&adjacent
- for owns,dy,dx in ns:owner_neighbor|=shift(remove&owns,-dy,-dx)
- remove&=~owner_neighbor
- for i in np.unique(rid[remove]):
-  if (rail&(rid==i)&~remove).sum()<2:remove&=rid!=i
- out=pix.copy();out[remove]=flat[remove];assert np.array_equal(out[~remove],pix[~remove]);assert np.all(roof[remove]);assert np.all(np.isin(out[remove],[8,9,71,72,109,110]));assert not np.any(remove&~allowed)
- counts={m.component_names[int(i)-1]:int((remove&(rid==i)).sum()) for i in np.unique(rid[remove])}
- return out,counts,remove,records
-
 
 def window_masks(face,i,axis,sign,q):
  mask=face_mask(face,i,axis,sign);loc=face[2];u=loc[...,1-axis];z=loc[...,2]
@@ -212,7 +191,7 @@ def make_mast(p,n,mode):
  return parts,mesh(parts,1)
 
 def mastpaint(im,trace,parts,m,ds,house_dep,gear_dep):
- dep,ids,norm,loc=trace;vis=(ids!=0)&(dep<np.minimum(np.minimum(ds['depth'],house_dep),gear_dep));sh=np.where(norm[...,2]>.85,3,np.clip(np.floor((norm[...,0]*.65+norm[...,1]*.35+1)*1.45),0,2)).astype(int);by={p['name']:p['mast_role'] for p in parts}
+ dep,ids,norm,loc=trace;vis=(ids!=0)&(dep<np.minimum(np.minimum(ds['depth'],house_dep),gear_dep));sh=np.where(norm[...,2]>.85,3,legacy_or_view_tones(norm)).astype(int);by={p['name']:p['mast_role'] for p in parts}
  for i,name in enumerate(m.component_names,1):
   pal={'foot':[8,10,11,12],'shaft':[64,65,66,67],'crossbar':[3,4,5,7],'head':[2,3,4,5]}[by[name]];mask=vis&(ids==i);im[mask]=np.array(pal,np.uint8)[sh[mask]]
  return int(vis.sum())

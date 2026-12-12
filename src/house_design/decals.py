@@ -1,5 +1,6 @@
 """Paint role-specific details on visible projected faces."""
 import numpy as np
+from .aperture_layout import interior4 as _interior
 
 ROOF = {'steam-deck': (8, 9), 'steam-roof': (10, 11), 'deck': (71, 72), 'warm': (71, 73), 'cargo-grey': (8, 9)}
 
@@ -11,9 +12,6 @@ def _span(mask):
     return max(np.split(xs, np.flatnonzero(np.diff(xs) != 1)+1), key=len)
 
 
-def _interior(mask):
-    p = np.pad(mask, 1)
-    return mask & p[:-2,1:-1] & p[2:,1:-1] & p[1:-1,:-2] & p[1:-1,2:]
 
 
 def _windows(row, span, width, gap, reserved):

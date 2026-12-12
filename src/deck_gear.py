@@ -3,6 +3,7 @@ Solids use the existing ray tracer; thin members are depth-tested projected stro
 """
 import random
 import numpy as np
+from .house_design.structure_shader import legacy_or_view_tones
 from .hull import SCALE,hull_rings
 # Reserved, non-overlapping indexed ramps, avoiding special/animated colours.
 DECK={1:105,2:106,3:107,4:108,5:109,6:109,7:110,8:111,9:111}
@@ -132,7 +133,7 @@ def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
   out=np.zeros_like(base)
   if not parts:return out
   dd,nn,_,ids=tr(trans(mesh(parts,scale)));vis=dd<depth-1e-8
-  shade=np.where(nn[...,2]>.9,3,np.clip(np.floor((nn[...,0]*.65+nn[...,1]*.35+1)*1.45),0,2)).astype(int)
+  shade=np.where(nn[...,2]>.9,3,legacy_or_view_tones(nn)).astype(int)
   floor_boxes={tuple(p["hold_span"]):p["box"] for p in parts if p.get("hold_style")=="floor"}
   hold_tops={tuple(p["hold_span"]):p["box"][5] for p in parts if p.get("hold_style")=="port"}
   for j,p in enumerate(parts):

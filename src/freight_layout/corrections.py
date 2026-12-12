@@ -1,11 +1,13 @@
+from src.house_design.structure_shader import wall_tones
+from src.house_design.aperture_layout import native_group
 import numpy as np
+from src.house_design.aperture_layout import clearance8
 from src import pixel_hints as ph
-from src.hull import HEADING_DEGREES
-from src.house_design.barge_reviewed_decals import distpoly
+from src.house_design.surface_geometry import distpoly
 from .materials import SERVICE
 
 def corrections(m,r,parts,heading,base,rounds,audit):
- b=rounds['R104'];out=b.copy();hits=m['hits'];n=m['normals'];x,y,z=m['world'].transpose(2,0,1);safe=~m['equipment'];actual=np.linalg.norm(n,axis=-1)>.5;yy,xx=np.indices(b.shape);par=(xx+yy)%2;reefer=r['r89_kind']=='reefer';a=np.deg2rad(HEADING_DEGREES[heading]);co,si=np.cos(a),np.sin(a);shade=np.digitize((n[...,0]*co-n[...,1]*si)*.65+(n[...,0]*si+n[...,1]*co)*.35,[-.25,.35]);names={p['name']:(i,p) for i,p in enumerate(parts,1)}
+ b=rounds['R104'];out=b.copy();hits=m['hits'];n=m['normals'];x,y,z=m['world'].transpose(2,0,1);safe=~m['equipment'];actual=np.linalg.norm(n,axis=-1)>.5;yy,xx=np.indices(b.shape);par=(xx+yy)%2;reefer=r['r89_kind']=='reefer';shade=wall_tones(n,heading);names={p['name']:(i,p) for i,p in enumerate(parts,1)}
  def mask(i):return (hits==i)&actual&safe
  def body(i,p):
   wall=mask(i)&(abs(n[...,2])<.25);out[wall]=np.array([9,11,13])[shade[wall]];foot=wall&(z<p['box'][4]+.65);out[foot]=np.maximum(7,out[foot].astype(int)-1);return wall
@@ -32,17 +34,11 @@ def corrections(m,r,parts,heading,base,rounds,audit):
     if not isbridge and ax==0:stations=stations[::2]
     best=(-1e9,[])
     for w,hh in dims:
-     free=usable.copy();placed=[];costsum=0
-     for t in stations:
-      valid=free.copy()
-      for dy in range(hh):
-       for dx in range(w):valid &= ph._shift(free,dy,dx)
-      targetz=z1-min(1.35,h*.44)+.25*(hh-1) if isbridge else z0+h*.48
-      cost=(u-t)**2+1.8*(z-targetz)**2;valid &= abs(u-t)<1.4
-      if not valid.any():continue
-      row,col=np.unravel_index(np.where(valid,cost,np.inf).argmin(),cost.shape)
-      if not free[row:row+hh,col:col+w].all():continue
-      placed.append((row,col,w,hh));costsum+=float(cost[row,col]);free[max(0,row-1):row+hh+1,max(0,col-1):col+w+1]=False
+     targetz=z1-min(1.35,h*.44)+.25*(hh-1) if isbridge else z0+h*.48
+     fitted=native_group(usable,u,stations,w,hh,tolerance=1.4,
+                         cost=lambda t:(u-t)**2+1.8*(z-targetz)**2)
+     placed=[q[:4] for q in fitted];costsum=0
+     for q in fitted:costsum+=float(q[4])
      score=3*len(placed)+sum(w*hh for _,_,w,hh in placed)-.3*costsum
      if score>best[0]:best=(score,placed)
     for row,col,w,hh in best[1]:
@@ -56,9 +52,7 @@ def corrections(m,r,parts,heading,base,rounds,audit):
  rounds['R106']=out.copy();audit['R106']={'active_bridge':active,'apertures':ap}
  # R107: use physical wing edge or directly underlying accommodation upper wall.
  # Never use glazing wall. Reserve full 8-neighbour clearance to all existing windows.
- lights=[];window=glazing|((hits>0)&np.isin(out,[16,17,18,19]));blocked=window.copy()
- for dy in (-1,0,1):
-  for dx in (-1,0,1):blocked|=ph._shift(window,dy,dx)
+ lights=[];window=glazing|((hits>0)&np.isin(out,[16,17,18,19]));blocked=clearance8(window)
  if 'bridge-wing' in names:
   wi,wp=names['bridge-wing'];a0,b0,l0,r0,z0,z1=wp['box']
   for sign in (-1,1):

@@ -1,4 +1,4 @@
-"""Reviewed 19:09 RoPax fixture and ordinary composer/renderer integration."""
+"""Historical RoPax silhouettes and approved 0.6.60 navigation fixtures."""
 import hashlib
 import json
 import unittest
@@ -14,6 +14,7 @@ from src.house_design.resolved import build_resolved_parts
 from src.render_variants import task, DIRS
 from src.sheets import write_layer_sheets, write_sheet
 from src.pixel_hints import apply_overlay
+from src.design_quality import navigation_detail_findings
 
 FIXTURES = Path(__file__).with_name('fixtures')
 
@@ -32,12 +33,14 @@ class RoPax0634(unittest.TestCase):
                 self.assertEqual(r['house_graph']['layout']['decision_order'][1], 'bridge anchor')
 
     def test_reference_sprites_and_layer_contracts(self):
+        hashes = json.loads((FIXTURES/'ropax-0660-navigation-hashes.json').read_text())
         for n in OPTIONS:
             with self.subTest(length=n), TemporaryDirectory() as d:
                 folder = Path(d)
                 h = compatible(3, 'ropax', n)[0]
                 spec, headings = hull_input(h)
                 recipe = compose(h, 1, 0, reference=True)
+                recipe['_audit_design'] = True
                 result = task((spec, headings, [recipe], DIRS, d))
                 records = result['records']
                 self.assertEqual(len(records), 8)
@@ -45,7 +48,16 @@ class RoPax0634(unittest.TestCase):
                     hd = record['heading']
                     load = lambda p: np.asarray(Image.open(p))
                     actual = load(folder/record['pixel_hint_applied'])
-                    np.testing.assert_array_equal(actual, load(FIXTURES/f'ropax-0634-{n}-{hd}.png'))
+                    name = f'ropax-0634-{n}-{hd}.png'
+                    # Keep original fixtures as historical geometry evidence.
+                    np.testing.assert_array_equal(actual != 0, load(FIXTURES/name) != 0)
+                    self.assertEqual(hashlib.sha256(actual.tobytes()).hexdigest(), hashes[name])
+                    findings = navigation_detail_findings(record['design_navigation'], hd)
+                    self.assertFalse(any(f.status == 'fail' for f in findings))
+                    if hd in ('NE','N','E','SW','S','W'):
+                        visible = [q for q in record['design_navigation'] if q['visible']]
+                        self.assertEqual(len(visible), 1)
+                        self.assertGreaterEqual(len(visible[0]['backing']), 1)
                     np.testing.assert_array_equal(actual, apply_overlay(load(folder/record['file']), load(folder/record['pixel_hint_overlay'])))
                 write_sheet({r['heading']:folder/r['pixel_hint_applied'] for r in records}, folder/'production.png')
                 write_layer_sheets(records, folder, folder/'rows')

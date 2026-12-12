@@ -4,8 +4,8 @@ Study replay, no mesh or sprite-coordinate edits.
 """
 import numpy as np
 from .raised_bulwark_finish import apply as r83
-from .house_design.decals import _interior
-from .house_design.barge_reviewed_decals import distpoly
+from .house_design.aperture_layout import interior4 as _interior
+from .house_design.surface_geometry import distpoly
 from .hull import HEADING_DEGREES
 
 WEATHER={'accommodation','aft-casing','bridge-wing','wheelhouse','after-store','after-store-low'}

@@ -1,7 +1,7 @@
 """Native face-local industrial finishes for the R124 layout grammar."""
 import numpy as np
-from ..hull import HEADING_DEGREES
-from ..house_design.decals import _interior
+from ..house_design.structure_shader import wall_tones, funnel
+from ..house_design.aperture_layout import interior4 as _interior
 from ..freight_finish import staircase
 from .. import pixel_hints as ph
 
@@ -10,8 +10,7 @@ def finish(m,r,parts,heading,out):
     hits=m['hits']; n=m['normals']; x,y,z=m['world'].transpose(2,0,1)
     safe=~m['equipment']; actual=np.linalg.norm(n,axis=-1)>.5
     par=np.indices(out.shape).sum(0)%2
-    a=np.deg2rad(HEADING_DEGREES[heading]);co,si=np.cos(a),np.sin(a)
-    shade=np.digitize((n[...,0]*co-n[...,1]*si)*.65+(n[...,0]*si+n[...,1]*co)*.35,[-.25,.35])
+    shade=wall_tones(n,heading)
     before=out.copy()
     for i,p in enumerate(parts,1):
         name=p['name'];role=p.get('freight_role');v=(hits==i)&actual&safe
@@ -53,10 +52,7 @@ def finish(m,r,parts,heading,out):
                         for u,w in toes:out[u,w]=5
                         for u,w in path:out[u,w]=14
         elif name.startswith('funnel') and 'cylinder' in p:
-            cx,cy,z0,rad,h=p['cylinder'];side=v&(abs(n[...,2])<.6);top=v&(n[...,2]>.7)
-            t=(n[...,0]*(co+si)+n[...,1]*(co-si))/np.sqrt(2)
-            q=np.digitize(t,[-.65,-.15,.55]);cap=side&(z>z0+h-min(2.6,h*.26));body=side&~cap
-            out[body]=np.array([60,63,65,62])[q[body]];out[cap]=np.array([2,3,5,3])[q[cap]];out[top]=2
+            funnel(out,v,n,z,p['cylinder'],heading)
     assert np.array_equal(out!=0,before!=0)
     assert np.array_equal(out[m['equipment']],before[m['equipment']])
     return out

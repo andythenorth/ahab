@@ -3,11 +3,13 @@ All decals use ray-hit ownership. No study workspace dependencies.
 """
 import itertools
 import numpy as np
+from .aperture_layout import clearance8
 from .. import pixel_hints as PH
 from .. import pixel_hints as ph
 from .structure_shader import legacy_or_view_tones
-from .collier_reviewed_base import paint_faces as legacy, projected_stair
-from .barge_reviewed_decals import panes
+from .collier_reviewed_base import paint_faces as legacy
+from .companionways import projected_stair
+from .aperture_layout import panes, native_group
 def paint_bridge(pixels,hits,normals,world,parts,landing,**kw):
     win=legacy(pixels,hits,normals,world,parts,landing,**kw)
     x,y,z=world.transpose(2,0,1); yy,xx=np.indices(hits.shape); par=(xx+yy)%2
@@ -48,18 +50,11 @@ def paint_bridge(pixels,hits,normals,world,parts,landing,**kw):
                     dims=[(2,2),(2,1),(1,2),(1,1)] if isbridge else [(1,1)]
                     best=(-1e9,[])
                     for w,h in dims:
-                        free=safe.copy();placed=[];costsum=0.
-                        for t in stations:
-                            valid=free.copy()
-                            for dy in range(h):
-                                for dx in range(w):valid &= ph._shift(free,dy,dx)
-                            target=z0+(z1-z0)*.56+.3*(h-1)
-                            cost=(u-t)**2+1.5*(z-target)**2;valid &= abs(u-t)<1.7
-                            if not valid.any():continue
-                            row,col=np.unravel_index(np.where(valid,cost,np.inf).argmin(),cost.shape)
-                            if not free[row:row+h,col:col+w].all():continue
-                            placed.append((row,col,w,h));costsum+=cost[row,col]
-                            free[max(0,row-1):row+h+1,max(0,col-1):col+w+1]=False
+                        target=z0+(z1-z0)*.56+.3*(h-1)
+                        fitted=native_group(safe,u,stations,w,h,tolerance=1.7,cost=lambda t:(u-t)**2+1.5*(z-target)**2)
+                        placed=[];costsum=0.
+                        for row,col,ww,hh,cost in fitted:
+                            placed.append((row,col,ww,hh));costsum+=cost
                         score=3*len(placed)+sum(w*h for _,_,w,h in placed)-.3*costsum
                         if score>best[0]:best=(score,placed)
                     for row,col,w,h in best[1]:
@@ -68,9 +63,7 @@ def paint_bridge(pixels,hits,normals,world,parts,landing,**kw):
                         if h==2:pixels[row+1,col:col+w]=16
                         win[row:row+h,col:col+w]=True
     # R107-style lights: actual wing or lower-house side wall, never bridge glazing.
-    blocked=win.copy()
-    for dy in (-1,0,1):
-        for dx in (-1,0,1):blocked|=ph._shift(win,dy,dx)
+    blocked=clearance8(win)
     for sign in (-1,1):
         order=(('bridge-wing-port' if sign<0 else 'bridge-wing-starboard'),)
         for name in order:

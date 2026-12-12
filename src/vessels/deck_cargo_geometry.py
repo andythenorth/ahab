@@ -2,6 +2,7 @@
 import os
 os.environ['OPENBLAS_NUM_THREADS']='1'
 import numpy as np
+from ..house_design.structure_shader import working_craft_light, paint_indexed_ramp
 from types import SimpleNamespace
 from .. import primitives
 from ..mesh import trace
@@ -180,9 +181,9 @@ def paint(r,m,d,*,surface_data=False,with_surface_data=False):
     vis=np.isfinite(depth);loc=(origins-np.where(vis,depth,0)[...,None]*CAM-c)@rot;loc[...,0]/=sc;loc=(loc+c)*S;ln=n@rot
     if surface_data:
         return ids,n,loc,m.component_names
-    light=np.clip((n[...,0]*.56+n[...,1]*.35+n[...,2]*.8+1)/1.9,0,.999);pix=np.zeros(ids.shape,np.uint8);win=pix.copy()
+    light=working_craft_light(n);pix=np.zeros(ids.shape,np.uint8);win=pix.copy()
     def fill(mask,role,tone=light):
-        ramp=np.array(RAMPS[role],np.uint8);pix[mask]=ramp[np.clip((tone[mask]*len(ramp)).astype(int),0,len(ramp)-1)]
+        paint_indexed_ramp(pix,mask,tone,RAMPS[role])
     for i,name in enumerate(m.component_names,1):
         mask=ids==i
         if name=='hull':

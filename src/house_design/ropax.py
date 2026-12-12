@@ -1,6 +1,7 @@
 """Bridge-led Gen 3 RoPax grammar. Coordinates are native sprite geometry units."""
 import math, random, copy, json
 import numpy as np
+from .structure_shader import legacy_house_tones
 from shapely.geometry import Polygon, LineString, box
 from shapely.ops import unary_union
 from ..hull import SCALE
@@ -94,15 +95,17 @@ def make(n,branch,c,hm,s,cfg):
  graph=graph_from_parts(rec,parts,layout);assert build_resolved_parts(graph)==parts
  return rec,graph,checks,mesh(parts,1)
 
-def basic_paint(rec,m,ids,normal,loc,visible,style):
- x,y,z=loc.transpose(2,0,1);sh=np.clip(np.floor((normal[...,0]*.65+normal[...,1]*.35+1)*1.5),0,2).astype(int);white=np.array([11,13,14],np.uint8)[sh];pix=np.zeros(ids.shape,np.uint8);parity=np.indices(ids.shape).sum(axis=0)%2;by={p['name']:p for p in rec['preview_parts']};stats={}
+def basic_paint(rec,m,ids,normal,loc,visible,style,apertures=None):
+ x,y,z=loc.transpose(2,0,1);sh=legacy_house_tones(normal);white=np.array([11,13,14],np.uint8)[sh];pix=np.zeros(ids.shape,np.uint8);parity=np.indices(ids.shape).sum(axis=0)%2;by={p['name']:p for p in rec['preview_parts']};stats={}
  for i,name in enumerate(m.component_names,1):
   p=by[name];role=p['house_decals']['role'];a,b,l,rr,z0,zt=p['box'];vis=(ids==i)&visible;roof=vis&(normal[...,2]>.86);side=vis&(abs(normal[...,1])>.70)&(abs(normal[...,2])<.28);front=vis&(normal[...,0]<-.63)&(abs(normal[...,2])<.28)
   pix[vis]=white[vis];pix[roof]=(8+parity[roof] if style=='navigation' else 12) if role=='bridge' else (10+parity[roof]);mask=np.zeros_like(vis)
   if role=='stack':pix[vis]=np.array([42,44,46],np.uint8)[sh[vis]];pix[vis&((z>zt-1.65)|roof)]=4;continue
   if style=='mass':continue
   if role=='bridge':
-   mask=((side&(np.mod(x-a-.50,2.6)<1.9))|(front&(np.mod(y-l-.45,2.65)<1.95)))&(z>=zt-(3.35 if style=='navigation' else 3.2))&(z<zt-(.30 if style=='navigation' else .52));pix[mask]=3;stats[name]=int(mask.sum());continue
+   mask=((side&(np.mod(x-a-.50,2.6)<1.9))|(front&(np.mod(y-l-.45,2.65)<1.95)))&(z>=zt-(3.35 if style=='navigation' else 3.2))&(z<zt-(.30 if style=='navigation' else .52));pix[mask]=3;stats[name]=int(mask.sum())
+   if apertures is not None:apertures|=mask
+   continue
   if role=='service':w,g,hh=1,4,1
   elif role=='shoulder':w,g,hh=2,2,1
   else:w,g,hh=(3,2,2) if style in ('open','navigation') else (2,2,1)
@@ -110,6 +113,7 @@ def basic_paint(rec,m,ids,normal,loc,visible,style):
   count=max(0,int((hi-lo+g)//(w+g)));span=count*w+max(0,count-1)*g;start=(lo+hi-span)/2
   if count:
    cz=zt-(zt-z0)*.48;dz=min(hh/Q,(zt-z0)-.8);mask=side&(x>=start)&(x<start+span)&(np.mod(x-start,w+g)<w)&(z>=cz-dz/2)&(z<cz+dz/2);pix[mask]=3 if role=='saloon' and style in ('open','navigation') else 5
+  if apertures is not None:apertures|=mask
   stats[name]=int(mask.sum())
  return pix,stats
 def equipment(n,s,cfg,hm,rec,density):

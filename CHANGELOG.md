@@ -2,6 +2,26 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.6.60-development — Approved RoPax navigation-light grammar
+
+Activate the 0.6.59 reviewed physical pair with dark lateral backing, native aperture clearance and minimum-disruption aperture planning. Owner approved all 14 sampled placements and leading-pane adjustments. No intentional hull, geometry, equipment or material changes; other vessel-family light painters retain existing behaviour. Reuse unchanged aperture fits and masks during the reservation search; consolidate eight-neighbour clearance in the existing collier and freight painters. See design-review/grammar for validation scope.
+
+## 0.6.59-development — Working craft lighting and navigation evidence
+
+Consolidate the reviewed continuous light profile and indexed ramp application across fishing, deck cargo and steam working renderers. Extend offline RoPax P017 evidence to actual aperture and backing positions on the composited raster, including known door frames and hull openings. Record the Gen 3 dark backing precept. Navigation-light reservation trials remain review-only; no intended production raster, recipe or hull change.
+
+## 0.6.58-development — Shared lighting, apertures and companionways
+
+Retain the historical lighting quantisation while migrating seven modules to the common shader helper. Share native rectangular fitting with barge and reviewed collier profiles; move collier and freight companionway planning and polygon distance queries out of family painters. Keep existing fit scores, thresholds, palette choices, placement order and legacy aliases. No intended raster or geometry change. Navigation-light anchor experiments are review-only and are not activated in this release. See design-review/grammar/AUDIT.md.
+
+## 0.6.57-development — Systematic visual regression and shared freight shading
+
+Detect repeated directed palette transitions across headings and generation/family cases; inspect existing final funnel-contact overlay evidence for lightening and coverage changes. All non-exact comparisons still require review. Label experimental shader comparisons distinctly. Consolidate R124 final funnel and wall tone operations into existing shared shader methods while retaining the reviewed profiles, masks and contact modes. Share native aperture placement across three freight finishing passes. Add opt-in P007 contact-surface and darkening checks. No intended raster, palette, hull or recipe change. See design-review/grammar for limits.
+
+## 0.6.56-development — Naval grammar foundations
+
+Capture P001–P035 and amendments, audit existing generation paths, recover rail/wing rules, integrate provisional visual comparator and independent design quality tool. Share reviewed roof ownership across RoPax and freight without fabricated material/role proxies; extract repeated aperture layout and local-axis house lighting without altering legacy profiles. Validation is opt-in through `tools.check_design`, defaults to warn, supports strict/off and evidenced per-check exceptions. Coverage is partial; no new hulls, livery changes or intended sprite changes. See `design-review/grammar/` for scope and verification.
+
 ## 0.6.55-development — Gen 2 steam working craft
 
 Activate F061–F085 trawler house/gear/face finish templates (44–96px), including F083 raised bridge at 96px, and a fourth provisional 44px single-storey adaptation. Enable Gen 2 Deck cargo (44–112px) with U014–U025-derived tender arrangements. All funnels plumb; T140 notch explicit-only; T148 reserved. New runtime module and seeded templates, no study monkeypatching or frozen hull changes. Production retains reviewed face finish rather than generic hint overpaint. Tested 36 normal previews, explicit notch, F083 eight-heading reference equality, glazing reroll, 37-vessel export and two Gen 3 smoke previews. See steam-working design-review case for limitations.

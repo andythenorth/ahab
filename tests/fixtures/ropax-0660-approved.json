@@ -1,0 +1,1276 @@
+[
+  {
+    "length": 112,
+    "seed": 1,
+    "ordinal": 0,
+    "architecture": "Long-house",
+    "hull": "ropax-g3-112-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 21.789999999999978,
+      "z": 16.27029946162074,
+      "locations": {
+        "E": [
+          [
+            87,
+            75,
+            94,
+            [
+              74,
+              76
+            ]
+          ]
+        ],
+        "N": [
+          [
+            68,
+            90,
+            94,
+            [
+              89,
+              91
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            79,
+            98,
+            94,
+            [
+              97,
+              99
+            ]
+          ]
+        ],
+        "S": [
+          [
+            87,
+            52,
+            183,
+            [
+              51,
+              53
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            79,
+            29,
+            183,
+            [
+              28,
+              30
+            ]
+          ]
+        ],
+        "W": [
+          [
+            68,
+            37,
+            183,
+            [
+              36,
+              38
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "65e965c05f2ae0253ae6ae6561ce2fbf81ac13ce6850398a86f9b9734bd5e457",
+      "N": "43358a807beb1c975e9f21a6ae88c328eb0cb25b95cda17e7348a4a1a35540d1",
+      "SE": "a47e77d5dcfe1454c0a6dc554a95c354ef2762fc65f741a8a0eff3ab5a682d79",
+      "E": "a41c8ec91e68ffd8d3fcb8d7efd4bc812fde571c36a651f3c583606f723abaa3",
+      "SW": "30a6a0fec062cca9c5d04ec8938b2652d750ef8098b2fc4322555ea27d63179e",
+      "S": "11067db03396a3c531ae7bfa609060b58f3ff0e5960ea4a18afc8ff9b9c90cb0",
+      "NW": "8596d1d513cc8cb9f61c88f6bf5ad7e3fffe9a23ce48dd5a5e020b679d3b23f1",
+      "W": "f0ac476663ae0a79e6530eddf227eef9070cdf3cc1d5dd27ee9bd235a6cd58ba"
+    }
+  },
+  {
+    "length": 112,
+    "seed": 1,
+    "ordinal": 1,
+    "architecture": "Island",
+    "hull": "ropax-g3-112-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 30.18999999999998,
+      "z": 17.07029946162074,
+      "locations": {
+        "E": [
+          [
+            83,
+            71,
+            94,
+            [
+              70,
+              72
+            ]
+          ]
+        ],
+        "N": [
+          [
+            69,
+            85,
+            94,
+            [
+              84,
+              86
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            77,
+            89,
+            94,
+            [
+              88,
+              90
+            ]
+          ]
+        ],
+        "S": [
+          [
+            83,
+            56,
+            183,
+            [
+              55,
+              57
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            77,
+            38,
+            183,
+            [
+              37,
+              39
+            ]
+          ]
+        ],
+        "W": [
+          [
+            69,
+            42,
+            183,
+            [
+              41,
+              43
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "b227f323d0bd07bdfea6c39f29f2a0ed04b39991d6b9d4f959b3bc00a0f748a4",
+      "N": "456b96e9ff87642c35ea77eb429463424237da0e569e6a19f43caad30d47b55e",
+      "SE": "6629f3c9248b23247021e8aff8ced66ab088d59c94cceaf34cc1eacd948ff8ba",
+      "E": "a51438657a71461603ce513c8a76d8c3058d5f40a91b20bd9c9c889973535750",
+      "SW": "369d02da142464db22f87134ea50b51907f7789dcc66aa11c6810a6ebcca8e09",
+      "S": "5062c8415fba0545b4679ca5f8b3132e33f482b7c51b384a336fff92499f8e29",
+      "NW": "0a288c7ef66ddbcfffc99ce7e1769a4a9e854fdf21db069d3dc3496fca4c78c6",
+      "W": "045bd798f1fb9b6e2bde7fb803455a4b29e8d71be43202c3043b9978d9d83674"
+    }
+  },
+  {
+    "length": 112,
+    "seed": 19,
+    "ordinal": 0,
+    "architecture": "Arran-light",
+    "hull": "ropax-g3-112-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 21.58999999999998,
+      "z": 18.270299461620734,
+      "locations": {
+        "E": [
+          [
+            85,
+            75,
+            94,
+            [
+              74,
+              76
+            ]
+          ]
+        ],
+        "N": [
+          [
+            66,
+            90,
+            94,
+            [
+              89,
+              91
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            77,
+            98,
+            94,
+            [
+              97,
+              99
+            ]
+          ]
+        ],
+        "S": [
+          [
+            85,
+            52,
+            183,
+            [
+              51,
+              53
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            77,
+            29,
+            183,
+            [
+              28,
+              30
+            ]
+          ]
+        ],
+        "W": [
+          [
+            66,
+            37,
+            183,
+            [
+              36,
+              38
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "20812e06e926ce3c8f6bc6adb327ba97ecd7459377b56143b5447b51c9d4b788",
+      "N": "50e14d3cf640e4b234ab2a28462cdc05f3afc28f22b6709558858bb65b54f753",
+      "SE": "178d2d28289c59b12f4c4d29c94ad866193098e789a124d0da6081386364d562",
+      "E": "f0bf8d61f731cf709c831753ccf3196ff821adfc53de89a6931082397b2d48e4",
+      "SW": "a5476ffdb55d9265e5ce8f45d53f5ce37482c446c5e3263a9a1a286bd6ff9e19",
+      "S": "07c79ad07514ce632ff897d17e61adf82a0299da975907a225c41b80eac8fa38",
+      "NW": "6a5591105c48af3f840b87c6ab08965c0c7e842f06922af9ce5105e8fbdda430",
+      "W": "bf56482ae9696890c8944868859815581bad208f71af573ccf4a161dd70ee4e7"
+    }
+  },
+  {
+    "length": 128,
+    "seed": 1,
+    "ordinal": 2,
+    "architecture": "Long-house",
+    "hull": "ropax-g3-128-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 20.94999999999999,
+      "z": 18.57029946162074,
+      "locations": {
+        "E": [
+          [
+            88,
+            80,
+            94,
+            [
+              79,
+              81
+            ]
+          ]
+        ],
+        "N": [
+          [
+            63,
+            96,
+            94,
+            [
+              95,
+              97
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            77,
+            107,
+            94,
+            [
+              106,
+              108
+            ]
+          ]
+        ],
+        "S": [
+          [
+            88,
+            47,
+            183,
+            [
+              46,
+              48
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            77,
+            20,
+            183,
+            [
+              19,
+              21
+            ]
+          ]
+        ],
+        "W": [
+          [
+            63,
+            31,
+            183,
+            [
+              30,
+              32
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "3c7c13b21e55ac71546fd97602391b653bb7cdc0058f4a84c76507081ffb907c",
+      "N": "c79cbb1161263fbf532e2200da9dd11f6068eba09eaea3e19052341166534b28",
+      "SE": "31db840e4f184ed0bb24f6c63c662c12bda7fd887b282f9dac632895a2335cf7",
+      "E": "a5369d07de45d22c80fc0a45a3b2d44f4cd15c870ea46b1440adfbd1b07b28d4",
+      "SW": "56a78ee81936346f303c180854fb0d1275280b59449205735650e7734bd491af",
+      "S": "d8986364a94e458543346af13ba26a3d7d09f70cecc4e978d00c161c9abd6113",
+      "NW": "1c871666ae8a62dac8cd80d7e8642d90767311e271232ce34ed326d3eb27cc98",
+      "W": "a3a023ce81d11e3278acd10e378a88bc753acff2e566fc13cc15b8c38db4d4d8"
+    }
+  },
+  {
+    "length": 128,
+    "seed": 19,
+    "ordinal": 0,
+    "architecture": "Cargo-lineage",
+    "hull": "ropax-g3-128-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 29.930799999999987,
+      "z": 17.570299461620742,
+      "locations": {
+        "E": [
+          [
+            86,
+            75,
+            94,
+            [
+              74,
+              76
+            ]
+          ]
+        ],
+        "N": [
+          [
+            66,
+            91,
+            94,
+            [
+              90,
+              92
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            78,
+            98,
+            94,
+            [
+              97,
+              99
+            ]
+          ]
+        ],
+        "S": [
+          [
+            86,
+            52,
+            183,
+            [
+              51,
+              53
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            78,
+            29,
+            183,
+            [
+              28,
+              30
+            ]
+          ]
+        ],
+        "W": [
+          [
+            66,
+            36,
+            183,
+            [
+              35,
+              37
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "a59bd77b9a07d893e4aa822e4ac55c8a651d0fd1e570dd2171a3a62db83781e9",
+      "N": "bd1af413ebab777eb2535d7c251fe364e9b1b7ca3b032f816f978ad831f0199a",
+      "SE": "59a77975821b5987132748af7ae2b7d2125b53f7fe816ad9568f4f29ddb8cb5a",
+      "E": "ae263fc55094b78239ea701a283a90c73e836ddc3dbac72295d507fde1736c0f",
+      "SW": "405555fb678ff40af0d89f97d71c0b21ffb98ee66f6cc597870f5e70e957c847",
+      "S": "53e923d8b02250864c0ae805e524f7217d12d5a168505590a5b4cca96cec0542",
+      "NW": "cfaee18dc583aa35fbb801dfea8a85cc76be600636f9f2e1b000656b23aff4b2",
+      "W": "2bac62961874640d6aca12437d65b57ff0524edfd09f86635a02f8d964263722"
+    }
+  },
+  {
+    "length": 128,
+    "seed": 23,
+    "ordinal": 1,
+    "architecture": "Arran",
+    "hull": "ropax-g3-128-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 21.549999999999986,
+      "z": 17.570299461620742,
+      "locations": {
+        "E": [
+          [
+            88,
+            79,
+            94,
+            [
+              78,
+              80
+            ]
+          ]
+        ],
+        "N": [
+          [
+            64,
+            96,
+            94,
+            [
+              95,
+              97
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            78,
+            106,
+            94,
+            [
+              105,
+              107
+            ]
+          ]
+        ],
+        "S": [
+          [
+            88,
+            48,
+            183,
+            [
+              47,
+              49
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            78,
+            21,
+            183,
+            [
+              20,
+              22
+            ]
+          ]
+        ],
+        "W": [
+          [
+            64,
+            31,
+            183,
+            [
+              30,
+              32
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "ad37f9e8a1677b95c44aae14fd1943629914edc8ff2402598ab7b94e2fea72b1",
+      "N": "c6beb0bb9ec5f4ce0e6b413f661d3e488f4c71a355a58b1a883f3dc97b66c1aa",
+      "SE": "6686360fdbe185d242e2132fc268843bb1a121f7677ee6608928938cb9e1f92a",
+      "E": "923cd16471a2dd05cae7c9ebce10333b10bb0956eaa7a320a32a5f59bcc90293",
+      "SW": "6916dfb4aa72415912357d599d57fceaf551d7c2e832ee493c19b1735ccedbcb",
+      "S": "4d746c2d914ff1352f4a2a72cd8ddb40d4f90eb10b9ebf4b91031070288ebe17",
+      "NW": "9e395b691b492967806adb613588c4662358007d94383be632551c1e3a57255f",
+      "W": "8e10e52f63b3c2d60c30e2c5ae60ea382fbff32144210d0d673ff9b2a690143b"
+    }
+  },
+  {
+    "length": 80,
+    "seed": 1,
+    "ordinal": 2,
+    "architecture": "Compact",
+    "hull": "ropax-g3-80-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 17.96599999999998,
+      "z": 12.370299461620741,
+      "locations": {
+        "E": [
+          [
+            85,
+            69,
+            94,
+            [
+              68,
+              70
+            ]
+          ]
+        ],
+        "N": [
+          [
+            73,
+            81,
+            94,
+            [
+              80,
+              82
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            81,
+            86,
+            94,
+            [
+              85,
+              87
+            ]
+          ]
+        ],
+        "S": [
+          [
+            85,
+            58,
+            183,
+            [
+              57,
+              59
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            81,
+            41,
+            183,
+            [
+              40,
+              42
+            ]
+          ]
+        ],
+        "W": [
+          [
+            73,
+            46,
+            183,
+            [
+              45,
+              47
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "c2a6b03c82582e384c8bf00aab5c1fc645a494c758bc196c27f1342d0e7a2b85",
+      "N": "0b6e97d54af6a2db4434d8bc70b6ca607a1e571ad4b8375e66fe92238db3e33f",
+      "SE": "56c07605bd71baaddfc857ec05d7aab3848fb9c6526ece3f84c4920b3e35819a",
+      "E": "3541dfb5fbdc6c19d51078c704376dfdd68f48445ef662d7dca2957663b258e8",
+      "SW": "ad8e3b49363dc1e21e1aee3a787f7b5e0bef3217f6d0d22f2ff0a37cd3d4e096",
+      "S": "48bfd091a84b44131cc4e2648f90231df4837397e13b8b0c0010e3367adc9337",
+      "NW": "85b20c450262208ae8847c5c8f28382fd75f99bcaf32be797e4ea9e14014c2b9",
+      "W": "77e48be5d984686fec28f15529c6dc11032074e08c80cad839647434271e10ed"
+    }
+  },
+  {
+    "length": 80,
+    "seed": 1,
+    "ordinal": 3,
+    "architecture": "Island",
+    "hull": "ropax-g3-80-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 21.973999999999982,
+      "z": 12.370299461620741,
+      "locations": {
+        "E": [
+          [
+            84,
+            69,
+            94,
+            [
+              68,
+              70
+            ]
+          ]
+        ],
+        "N": [
+          [
+            74,
+            78,
+            94,
+            [
+              77,
+              79
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            80,
+            82,
+            94,
+            [
+              81,
+              83
+            ]
+          ]
+        ],
+        "S": [
+          [
+            84,
+            58,
+            183,
+            [
+              57,
+              59
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            80,
+            45,
+            183,
+            [
+              44,
+              46
+            ]
+          ]
+        ],
+        "W": [
+          [
+            74,
+            49,
+            183,
+            [
+              48,
+              50
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "8e551d89ad001170edb48868055e73020292543070ae0c1489d9906f4cabad55",
+      "N": "15daa0f74fd2c7bf4f63b667df8953bcb638127ce72abc7bf5dba7df80cee818",
+      "SE": "5ef34374a5c26d2787d0623dce460ec6cd4aead3262a91f20667f56f8a6eed3e",
+      "E": "0322b07271884a67fc49d029b81e80cb50133fff4af8504c4f778557a24c7814",
+      "SW": "c5af953223e8f36b300f727894b5768c52c82e9b45e54e2702c698f559778e65",
+      "S": "70bc7309b726e93e3805acdea2256ffc6bbe05aa2e120030c1b6c5126ece3032",
+      "NW": "63ff235d015e6ece3317a1349c91142123b6d84154fda5b7792ad50b411dca83",
+      "W": "0c42b82a8bf6d808889bcf4d7fecd80baf31a4248cf048cbf7aaf46a1651f051"
+    }
+  },
+  {
+    "length": 80,
+    "seed": 19,
+    "ordinal": 0,
+    "architecture": "Coastal",
+    "hull": "ropax-g3-80-b3",
+    "plan": {
+      "component": "forward-saloon",
+      "component_id": 2,
+      "x": 25.30359999999999,
+      "z": 12.57029946162074,
+      "locations": {
+        "E": [
+          [
+            82,
+            67,
+            94,
+            [
+              66,
+              68
+            ]
+          ]
+        ],
+        "N": [
+          [
+            75,
+            75,
+            94,
+            [
+              74,
+              76
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            79,
+            78,
+            94,
+            [
+              77,
+              79
+            ]
+          ]
+        ],
+        "S": [
+          [
+            82,
+            60,
+            183,
+            [
+              59,
+              61
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            79,
+            49,
+            183,
+            [
+              48,
+              50
+            ]
+          ]
+        ],
+        "W": [
+          [
+            75,
+            52,
+            183,
+            [
+              51,
+              53
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "d26d18e580bd5aac7fd209f00eb7d54d5aba3e2dac8f3487447d49adcee4b977",
+      "N": "f16b2504c54b4c6f602bacd67eb101c5569a4d2e12327edf0566e9a487e34d9d",
+      "SE": "c429e4f8514431de408aedde7edd322fd7a18e1df6ca8af94adff52e53e41625",
+      "E": "e21cab60a7c8ca76cc7d183edf36a70d97b3a3db138e649e8b72750be50c0601",
+      "SW": "05acc0cc34aded3776584a62cf50228f595a44a0faa6688795d746c7615300db",
+      "S": "b80cadd91f86e872408ca35f8598a39fd1c743a0a37b02a6bd655ed9a30d6c80",
+      "NW": "9cea51d7d2f76f04b90dfb9693341c07dd0dd4789809a428dc791c711492017e",
+      "W": "4b7f2bffd2b84814c63f41d36603789bde91761cdb3fc0a61ddf3951cdd2b3ad"
+    }
+  },
+  {
+    "length": 80,
+    "seed": 23,
+    "ordinal": 1,
+    "architecture": "Jura",
+    "hull": "ropax-g3-80-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 16.805999999999983,
+      "z": 11.970299461620742,
+      "locations": {
+        "E": [
+          [
+            86,
+            70,
+            94,
+            [
+              69,
+              71
+            ]
+          ]
+        ],
+        "N": [
+          [
+            74,
+            81,
+            94,
+            [
+              80,
+              82
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            81,
+            87,
+            94,
+            [
+              86,
+              88
+            ]
+          ]
+        ],
+        "S": [
+          [
+            86,
+            57,
+            183,
+            [
+              56,
+              58
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            81,
+            40,
+            183,
+            [
+              39,
+              41
+            ]
+          ]
+        ],
+        "W": [
+          [
+            74,
+            46,
+            183,
+            [
+              45,
+              47
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "650a408becb70cdb2d64bd733a627fd9911048a375d6f7941463d58ecaace1f0",
+      "N": "69f0d6849cf4f60870433d43fdf08acd0a0db5b34261a83613e050c556f72dab",
+      "SE": "7cf6a51643a438bca6bda981715a663f0ac7f03d8d792f20c325af52eb97693e",
+      "E": "43e94e46e7f9d5c5ecc84b5f3b5cfae94823aeccf3f186a1b09dd23a9fd00a72",
+      "SW": "efe382adc6ee34dd2f6fd94fa54394d704d681cd0acdee5e1b782249a69dada6",
+      "S": "0fac356f75d53cd15e4c359aada42154a0be0e597755a6982d1c2b76775f3558",
+      "NW": "a27066d6f40d06dfbaf928151c4ef365c4853d3e8fe4650cf615e56d395b9725",
+      "W": "77bd6965c80c79a12b2d6eb41dbd29b0b90c4f90507568c79015bd1405da003c"
+    }
+  },
+  {
+    "length": 96,
+    "seed": 1,
+    "ordinal": 0,
+    "architecture": "Low-coastal",
+    "hull": "ropax-g3-96-b3",
+    "plan": {
+      "component": "forward-saloon",
+      "component_id": 2,
+      "x": 34.44479999999999,
+      "z": 14.470299461620744,
+      "locations": {
+        "E": [
+          [
+            81,
+            65,
+            94,
+            [
+              64,
+              66
+            ]
+          ]
+        ],
+        "N": [
+          [
+            74,
+            76,
+            94,
+            [
+              75,
+              77
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            79,
+            77,
+            94,
+            [
+              76,
+              78
+            ]
+          ]
+        ],
+        "S": [
+          [
+            81,
+            62,
+            183,
+            [
+              61,
+              63
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            79,
+            50,
+            183,
+            [
+              49,
+              51
+            ]
+          ]
+        ],
+        "W": [
+          [
+            74,
+            51,
+            183,
+            [
+              50,
+              52
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "e4684c2b61dd6a30583a73a8d430f6ad0303d784b87ab4fbe9f806e05080374f",
+      "N": "0ea8e926c4eeb968dffc1ab7b3a25c56473e9e89832e9da5bc897a2e58e31382",
+      "SE": "78ccece6e33f1508ea36b10fa23d63ca8ad5fe0f227198c2bf8ed7f76b23d0bc",
+      "E": "b30fc6a5579a77eb09804d0eaa7c4c9990ccd43ec0453d1beb47e7f7e4d9dc0c",
+      "SW": "6e2e365368122466897cf5afbc3c37e4b26886b5158e9407cfd5629ed7543c7c",
+      "S": "0e4ebefac4e1fa3b0af2823b48e3f37b298cab4974acfafec68b42fdd79617c9",
+      "NW": "c1078f516f4b7d89d53c880968ca97a3e1a53545547d061c196a3561839a16c8",
+      "W": "c192f556e27862bb904e3bb8bdb7defe0a5c021a03d29daf2a8578a8f4a4d17d"
+    }
+  },
+  {
+    "length": 96,
+    "seed": 1,
+    "ordinal": 2,
+    "architecture": "Forward",
+    "hull": "ropax-g3-96-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 20.015599999999978,
+      "z": 15.270299461620741,
+      "locations": {
+        "E": [
+          [
+            85,
+            72,
+            94,
+            [
+              71,
+              73
+            ]
+          ]
+        ],
+        "N": [
+          [
+            70,
+            86,
+            94,
+            [
+              85,
+              87
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            79,
+            91,
+            94,
+            [
+              90,
+              92
+            ]
+          ]
+        ],
+        "S": [
+          [
+            85,
+            55,
+            183,
+            [
+              54,
+              56
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            79,
+            36,
+            183,
+            [
+              35,
+              37
+            ]
+          ]
+        ],
+        "W": [
+          [
+            70,
+            41,
+            183,
+            [
+              40,
+              42
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "d71df1689b0f715653afbd8600119e819009a1555f0c8bb899ef722a2c77ec2a",
+      "N": "3b4dd0dc444921c392f42135d623574599edcfc725c5d37b11d10429aca77385",
+      "SE": "4aafcdada7edf8b2425cd7343201df28e9a87fe63161f54bd3341fb18aac6f94",
+      "E": "051242c2e228c6d440e72d3d99b01d96fe48c16ce0e8dfad98c09c4096da7088",
+      "SW": "543a4ebbe6862c92f8df911ec5fc045a358921d9d083f4e61129e06ff588af46",
+      "S": "2fbafa5ec78b34c504405641f5ada139e5860da62cee73fed7db56a88d5b6c10",
+      "NW": "d59274f4b29f17fed57eb7dd2708fdf298c76858733575aa6701d6704c18a4f0",
+      "W": "1630ae393340b3060327cf35fde0e0c7e855d3107754a8791ec8a3f33828c632"
+    }
+  },
+  {
+    "length": 96,
+    "seed": 1,
+    "ordinal": 3,
+    "architecture": "Inset",
+    "hull": "ropax-g3-96-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 17.988399999999984,
+      "z": 15.270299461620741,
+      "locations": {
+        "E": [
+          [
+            86,
+            73,
+            94,
+            [
+              72,
+              74
+            ]
+          ]
+        ],
+        "N": [
+          [
+            70,
+            87,
+            94,
+            [
+              86,
+              88
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            79,
+            94,
+            94,
+            [
+              93,
+              95
+            ]
+          ]
+        ],
+        "S": [
+          [
+            86,
+            54,
+            183,
+            [
+              53,
+              55
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            79,
+            33,
+            183,
+            [
+              32,
+              34
+            ]
+          ]
+        ],
+        "W": [
+          [
+            70,
+            40,
+            183,
+            [
+              39,
+              41
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "6e4ae2d1b0c8385486a2cd55fdec090f84ad89183b104af7bd82623483ab95cf",
+      "N": "2a32528757152e612679fa839e6d73dbf0e48e028a5413ef85f015c91daed489",
+      "SE": "cf80b7da6b42815d0f7c4cfa496292aa98be5db2dfbb597e17a2d198348ae593",
+      "E": "6256b66d1fbc5d218fa5ead6ecdef665b7505664a464bb96986568058e8b1325",
+      "SW": "1a914e22411f90133d6dbba9e1881067abdce77365b44231a217f4d5a21e201b",
+      "S": "026573044de155e799b5fffa19b71fde20f19ead4c8d26bbff56c147c63bf441",
+      "NW": "e7918ffd6639345ba0920fcdf0ccd30554091965027d84c0646870f9ce0ec587",
+      "W": "d3d40421553fe8887aaf361ecc36167820a3d4efab36b8de9ce568dca0fd02a3"
+    }
+  },
+  {
+    "length": 96,
+    "seed": 19,
+    "ordinal": 0,
+    "architecture": "Liner",
+    "hull": "ropax-g3-96-b3",
+    "plan": {
+      "component": "forward-shoulder",
+      "component_id": 1,
+      "x": 20.471599999999984,
+      "z": 14.670299461620743,
+      "locations": {
+        "E": [
+          [
+            86,
+            72,
+            94,
+            [
+              71,
+              73
+            ]
+          ]
+        ],
+        "N": [
+          [
+            70,
+            86,
+            94,
+            [
+              85,
+              87
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            80,
+            91,
+            94,
+            [
+              90,
+              92
+            ]
+          ]
+        ],
+        "S": [
+          [
+            86,
+            55,
+            183,
+            [
+              54,
+              56
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            80,
+            36,
+            183,
+            [
+              35,
+              37
+            ]
+          ]
+        ],
+        "W": [
+          [
+            70,
+            41,
+            183,
+            [
+              40,
+              42
+            ]
+          ]
+        ]
+      }
+    },
+    "hashes": {
+      "NE": "d385ed25efc3fd0fdaa8a7763a28600c3bc83c40910ea7170c7b92393489dffa",
+      "N": "38541c1707bb5fc3a6c2e83697d459042ef4ca4c17f113664bbfb8c09673364e",
+      "SE": "0700a169b0d6623440f1611ae0e3497c8cf6e723371cf4b44637db27aed833c7",
+      "E": "42e865132dc7745ef160e8ac944b0011ee630fd2f0978b0492390b8c9bcb7522",
+      "SW": "22efce2dbbd2ab8c8344b26bd8819e7e9078e4ecd01a9490cc3431f9d027e49d",
+      "S": "d66239c32b0aebaf279fb2e6344f95735632fbcc1e63f69beaacc361773ef1fd",
+      "NW": "b3aa1dc5db0c7a12bc257f89a186e7107379551ccbc1caec8e5e6923e8c66be2",
+      "W": "628743da98057635a0f08d33366d346a61ae5b247a0b54e48e2828e9df722fd9"
+    }
+  }
+]

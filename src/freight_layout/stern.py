@@ -1,6 +1,7 @@
+from src.house_design.structure_shader import wall_tones
 import numpy as np
-from src.hull import hull_rings,SCALE,HEADING_DEGREES
-from src.house_design.decals import _interior
+from src.hull import hull_rings,SCALE
+from src.house_design.aperture_layout import interior4 as _interior
 TARGETS={80:(.40,.53),96:(.36,.50),112:(.37,.51),128:(.35,.49)}
 def stern(r,s,mode):
  n=r['length_px'];cab=next(p for p in r['preview_parts'] if p['name']=='aft-promenade-house');rings=np.asarray(hull_rings(s))*SCALE;rx=rings[:,0,0];rz=rings[:,0,2];left=rings[:,0,1];right=rings[:,-1,1];cy=s['beam']*SCALE/2
@@ -28,7 +29,7 @@ def poop_finish(m,r,ps,h,pix):
  for i,p in enumerate(ps,1):
   v=(ids==i)&safe&(np.linalg.norm(norm,axis=-1)>.5)
   if p['name']=='enclosed-poop':
-   lo,hi,l,rr,z0,top=p['box'];roof=v&(norm[...,2]>.88);wall=v&(abs(norm[...,2])<.25);a=np.deg2rad(HEADING_DEGREES[h]);co,si=np.cos(a),np.sin(a);q=np.digitize((norm[...,0]*co-norm[...,1]*si)*.65+(norm[...,0]*si+norm[...,1]*co)*.35,[-.25,.35]);pix[wall]=np.array([10,12,14])[q[wall]];pix[roof]=np.array([5,6] if reefer else [41,42])[par[roof]];pix[roof&~_interior(roof)]=13;roofcount=int(roof.sum());placed=[]
+   lo,hi,l,rr,z0,top=p['box'];roof=v&(norm[...,2]>.88);wall=v&(abs(norm[...,2])<.25);q=wall_tones(norm,h);pix[wall]=np.array([10,12,14])[q[wall]];pix[roof]=np.array([5,6] if reefer else [41,42])[par[roof]];pix[roof&~_interior(roof)]=13;roofcount=int(roof.sum());placed=[]
    for sign in (-1,1):
     face=wall&(norm[...,1]*sign>.50)&(x>lo+.8)&(x<hi-1.0)&(z>top-r['study_poop']['height']-.2)&(z<top-.65)
     for t in np.arange(lo+1.65,hi-1.1,3.2):

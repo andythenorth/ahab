@@ -237,3 +237,8 @@ design-review/cases/gen2-collier/r25/R25-stern-detail-5x.png
 design-review/cases/gen2-collier/r25/README.md
 design-review/cases/gen2-collier/r26/R26-production-houses-6x.png
 design-review/cases/gen2-collier/r26/README.md
+
+design-review/grammar/PRECEPTS.md
+design-review/grammar/AUDIT.md
+design-review/grammar/REGRESSION.md
+design-review/grammar/QUALITY.md

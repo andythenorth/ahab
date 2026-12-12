@@ -11,12 +11,7 @@ def apply_style(parts,style):
   d=p.get('house_decals',{})
   if d.get('facade') in ('full-storey-bulwark','lower-pax','saloon'):d['steam_glazing']=style
 
-def row(x,a,b,pitch,width,margin):
- start=a+margin;end=b-margin
- if end-start<width:return np.zeros(x.shape,bool)
- count=max(1,int((end-start-width)/pitch)+1)
- start=(start+end)/2-(count-1)*pitch/2
- return (x>=start-width/2)&(x<=start+(count-1)*pitch+width/2)&(abs((x-start+pitch/2)%pitch-pitch/2)<width/2)
+from .aperture_layout import row
 
 def paint(pixels,visible,normals,world,part):
  d=part['house_decals']

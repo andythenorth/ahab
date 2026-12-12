@@ -1,9 +1,10 @@
 """Face-local Gen 2 GCV decal grammar; native visibility and palette indices."""
 import numpy as np
+from .structure_shader import legacy_or_view_tones
 from . import steam_glazing as sg
 from .decals import paint_faces as native_paint
 def finish_paint(pixels,hits,normals,world,parts,landing,**kw):
- windows=native_paint(pixels,hits,normals,world,parts,landing,**kw);yy,xx=np.indices(hits.shape);x,y,z=world.transpose(2,0,1);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+ windows=native_paint(pixels,hits,normals,world,parts,landing,**kw);yy,xx=np.indices(hits.shape);x,y,z=world.transpose(2,0,1);shade=legacy_or_view_tones(normals)
  for i,p in enumerate(parts,1):
   style=p.get('finish');v=hits==i;roof=v&(normals[...,2]>.9);wall=v&~roof;d=p.get('gcv_paint',{});name=p['name']
   if not style or 'box' not in p:continue
@@ -18,7 +19,7 @@ def finish_paint(pixels,hits,normals,world,parts,landing,**kw):
  return windows
 
 def hybrid_paint(pixels,hits,normals,world,parts,landing,**kw):
- windows=finish_paint(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int);yy,xx=np.indices(hits.shape)
+ windows=finish_paint(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);shade=legacy_or_view_tones(normals);yy,xx=np.indices(hits.shape)
  for i,p in enumerate(parts,1):
   v=hits==i;roof=v&(normals[...,2]>.9);wall=v&~roof
   if p.get('stack_finish'):
@@ -42,7 +43,7 @@ def _paint_faces(pixels,hits,normals,world,parts,landing,**kw):
   interior=roof&(edge>.72)&(x>a+.6)&(x<b-.6)
   pixels[interior]=np.array([71,72] if finish=='deck' else [109,110],np.uint8)[(xx[interior]+yy[interior])%2];pixels[roof&~interior]=13
   profile=np.array(p['decal_deck_profile']);floor=np.interp(x,profile[:,0],profile[:,1]);h=z1-floor;dz=z-floor
-  shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+  shade=legacy_or_view_tones(normals)
   pixels[wall]=np.array([9,11,13] if style in ('bays','gallery') else [7,9,11],np.uint8)[shade[wall]];windows[wall]=False;pixels[wall&(z>z1-.65)]=13
   avail=wall&(h>2.4)&(dz>.05)&(z<z1-.55)
   door=side&avail&(abs(x-(a+min(2.1,span*.25)))<1.15)&(dz<np.minimum(4.0,h-.55))
@@ -65,10 +66,10 @@ def _paint_faces(pixels,hits,normals,world,parts,landing,**kw):
 
 
 def paint_faces(pixels,hits,normals,world,parts,landing,**kw):
-    from .collier_g2_decals import inner
+    from .aperture_layout import interior4 as inner
     windows=_paint_faces(pixels,hits,normals,world,parts,landing,**kw)
     x,y,z=world.transpose(2,0,1)
-    shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+    shade=legacy_or_view_tones(normals)
     for i,p in enumerate(parts,1):
         v=hits==i;wall=v&(abs(normals[...,2])<.2)
         if p['name']=='wheelhouse':

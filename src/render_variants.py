@@ -6,6 +6,7 @@ from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
 from types import SimpleNamespace
 import numpy as np
+from .house_design.structure_shader import legacy_or_view_tones
 from PIL import Image
 from .hull import hull_rings, ship_faces, HEADING_DEGREES,W,H,SCALE
 from .mesh import compile_faces,sweep_rings,trace,mesh_save
@@ -214,7 +215,7 @@ def _task(pair):
     for old,new in deck_gear.DECK.items():base_pixels[(orig==old)&(hn[...,2]>.65)]=new
    def shade_structure(bd,bn,ids,ps):
     visible=np.isfinite(bd) if recipe.get('isolated_preview') else bd<hd-1e-8;safe=np.where(visible,bd,0);loc=(origins-safe[...,None]*cam-centre)@rot;loc[...,0]/=scale;loc=(loc+centre)*SCALE
-    pixels=base_pixels.copy();shade=np.where(bn[...,2]>.9,3,np.clip(np.floor((bn[...,0]*.65+bn[...,1]*.35+1)*1.45),0,2)).astype(int);pixels[visible]=(np.array([5,8,11,13],np.uint8) if k>=12 else HOUSE)[shade[visible]];wc=fc=fw=tc=0;funnel_widths=[];windows=np.zeros_like(visible);funnel_mask=np.zeros_like(visible)
+    pixels=base_pixels.copy();shade=np.where(bn[...,2]>.9,3,legacy_or_view_tones(bn)).astype(int);pixels[visible]=(np.array([5,8,11,13],np.uint8) if k>=12 else HOUSE)[shade[visible]];wc=fc=fw=tc=0;funnel_widths=[];windows=np.zeros_like(visible);funnel_mask=np.zeros_like(visible)
     for i,p in enumerate(ps):
      mask=visible&(ids==i+1)
      if not mask.any():continue
@@ -422,7 +423,13 @@ def _task(pair):
        x,y,z,r,h=p['cylinder'];pt=np.array([x/SCALE,y/SCALE,(z+h)/SCALE]);pt[0]=centre[0]+(pt[0]-centre[0])*scale;pt=(pt-centre)@rot.T+centre
        q=(pt-origins[0,0])@right*SCALE;phase=.5 if k==13 or round(2*r)%2==0 else 0.;delta=((round(q-phase)+phase-q)*right)@rot;delta[0]/=scale
        centres[ii]=(x+delta[0],y+delta[1])
-     mask=funnel_contact_finish(hinted,np.where(visible,ids,0),bn@rot,hit_world,ps,recipe,pal,windows|equipment|funnel_mask,scale=scale,centres=centres,mode=contact_mode)
+     audit_contact=recipe.get('_audit_design') and contact_mode!='plinth'
+     if audit_contact:contact_before=hinted.copy()
+     contact_hits=np.where(visible,ids,0);contact_normals=bn@rot;contact_protected=windows|equipment|funnel_mask
+     mask=funnel_contact_finish(hinted,contact_hits,contact_normals,hit_world,ps,recipe,pal,contact_protected,scale=scale,centres=centres,mode=contact_mode)
+     if audit_contact:
+      from .design_quality import contact_evidence
+      records[-1]['design_contact']=contact_evidence(contact_before,hinted,contact_hits,contact_normals,contact_protected,pal)
      details['funnel-contact']=np.where(mask,hinted,0).astype(np.uint8)
      texture=np.where(hinted!=final_pixels,hinted,0).astype(np.uint8)
      assert np.array_equal(pixel_hints.apply_overlay(final_pixels,texture),hinted)

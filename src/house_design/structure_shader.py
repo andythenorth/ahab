@@ -19,12 +19,29 @@ def wall_tones(normals, heading):
     return np.digitize((x*co-y*si)*.65+(x*si+y*co)*.35, [-.25, .35])
 
 
+def legacy_house_tones(normals):
+    """Reviewed RoPax local-axis three-tone profile; distinct from 1.45 legacy profile."""
+    return np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.5),0,2).astype(int)
+
+
 def legacy_or_view_tones(normals, heading=None):
     """Keep legacy horizontal/trim shading; optionally relight vertical faces."""
     old = np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
     if heading is None:
         return old
     return np.where(abs(normals[...,2]) < .25, wall_tones(normals, heading), old)
+
+
+def working_craft_light(normals):
+    """Reviewed fishing/deck-cargo view-space continuous light profile."""
+    n=normals
+    return np.clip((n[...,0]*.56+n[...,1]*.35+n[...,2]*.8+1)/1.9,0,.999)
+
+
+def paint_indexed_ramp(pixels, mask, tone, ramp):
+    """Apply a caller-selected indexed material ramp to owned visible hits."""
+    values=np.asarray(ramp,np.uint8)
+    pixels[mask]=values[np.clip((tone[mask]*len(values)).astype(int),0,len(values)-1)]
 
 
 @dataclass(frozen=True)
@@ -47,6 +64,14 @@ MATERIALS = {
 }
 
 
+def _round_funnel_faces(visible, normals, heading, thresholds):
+    co, si = heading_axes(heading)
+    side = visible & (abs(normals[...,2]) < .6)
+    top = visible & (normals[...,2] > .7)
+    t = (normals[...,0]*(co+si)+normals[...,1]*(co-si))/np.sqrt(2)
+    return side, top, np.digitize(t, thresholds)
+
+
 def funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FUNNEL):
     """Shade the body, geometric black cap, and optional livery stripe together.
 
@@ -54,11 +79,7 @@ def funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FU
     The default is exactly the R124 final funnel shader.
     """
     _, _, z0, _, h = cylinder
-    co, si = heading_axes(heading)
-    side = visible & (abs(normals[...,2]) < .6)
-    top = visible & (normals[...,2] > .7)
-    t = (normals[...,0]*(co+si)+normals[...,1]*(co-si))/np.sqrt(2)
-    q = np.digitize(t, [-.65,-.15,.55])
+    side, top, q = _round_funnel_faces(visible, normals, heading, [-.65,-.15,.55])
     cap = side & (height > z0+h-min(2.6,h*.26))
     body = side & ~cap
     pixels[body] = np.asarray(material.body)[q[body]]
@@ -74,11 +95,7 @@ def funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FU
 def rounded_funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FUNNEL):
     """Reviewed R21 H: face-local round barrel and deep black cap."""
     _, _, base, _, h = cylinder
-    co, si = heading_axes(heading)
-    side = visible & (abs(normals[...,2]) < .6)
-    roof = visible & (normals[...,2] > .7)
-    t = (normals[...,0]*(co+si)+normals[...,1]*(co-si))/np.sqrt(2)
-    q = np.digitize(t, [-.67,-.18,.52])
+    side, roof, q = _round_funnel_faces(visible, normals, heading, [-.67,-.18,.52])
     barrel = (2,4,7,5) if material.body==(2,4,6,4) else (40,42,44,43) if material.body==(40,42,44,42) else material.body
     capdepth = min(2.2,max(1.35,h*.24))
     cap = side & (height > base+h-capdepth)

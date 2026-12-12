@@ -1,54 +1,19 @@
 """Face-local shading for the reviewed motor barge structures."""
 import numpy as np
+from .surface_geometry import distpoly
+from .aperture_layout import interior4 as erode, panes
+from .structure_shader import legacy_or_view_tones
 from .. import pixel_hints as ph
 from .navigation_lights import running_lights
 
-def erode(m):
-    p = np.pad(m, 1)
-    return m & p[:-2, 1:-1] & p[2:, 1:-1] & p[1:-1, :-2] & p[1:-1, 2:]
 
-def distpoly(x, y, poly):
-    d = np.full(x.shape, np.inf)
-    for a, b in zip(poly, poly[1:] + poly[:1]):
-        vx, vy = (b[0] - a[0], b[1] - a[1])
-        t = np.clip(((x - a[0]) * vx + (y - a[1]) * vy) / max(vx * vx + vy * vy, 1e-09), 0, 1)
-        d = np.minimum(d, np.hypot(x - a[0] - t * vx, y - a[1] - t * vy))
-    return d
 
-def panes(face, u, z, lo, hi, z0, z1, helm, occ, refined=False):
-    safe = erode(face) & ~occ
-    best = []
-    score0 = -1
-    desired = (z0 + z1) / 2
-    for count in range(1, min(4 if helm else 5, max(1, int((hi - lo) / 2.8))) + 1):
-        for width, height in ([(2, 2), (2, 1), (1, 2), (1, 1)] if refined else [(2, 2), (2, 1), (1, 1)]) if helm else [(2, 1), (1, 1)]:
-            free = safe.copy()
-            placed = []
-            for target in np.linspace(lo + (hi - lo) / (2 * count), hi - (hi - lo) / (2 * count), count):
-                valid = free.copy()
-                for dy in range(height):
-                    for dx in range(width):
-                        valid &= ph._shift(free, dy, dx)
-                dist = (u - target) ** 2 + (z - desired - 0.35 * (height - 1)) ** 2
-                valid &= abs(u - target) < max(1.6, (hi - lo) / count * 0.48)
-                if not valid.any():
-                    continue
-                y, x = np.unravel_index(np.where(valid, dist, np.inf).argmin(), dist.shape)
-                if not free[y:y + height, x:x + width].all():
-                    continue
-                placed.append((y, x, width, height, float(dist[y, x])))
-                free[max(0, y - 1):y + height + 1, max(0, x - 1):x + width + 1] = False
-            score = sum(((0.6 + 2.4 * w * h + 0.8 * (w * h >= 2) if refined else 3 + w * h + 0.6 * (h == 2)) - 0.08 * d for y, x, w, h, d in placed))
-            if score > score0:
-                best = placed
-                score0 = score
-    return best
 
 def paint_accommodation(pix, ids, norm, loc, parts, *, large=False):
     win = np.zeros_like(ids, dtype=bool)
     x, y, z = loc.transpose(2, 0, 1)
     yy, xx = np.indices(ids.shape)
-    sh = np.clip(np.floor((norm[..., 0] * 0.65 + norm[..., 1] * 0.35 + 1) * 1.45), 0, 2).astype(int)
+    sh = legacy_or_view_tones(norm)
     for i, p in enumerate(parts, 1):
         v = ids == i
         roof = v & (norm[..., 2] > 0.9)
@@ -138,7 +103,7 @@ def paint_compact(pixels, ids, normals, local, parts):
     bridge = parts[1]
     a, b, l, r, z0, z1 = bridge['box']
     faces = (ids == 2) & (abs(normals[..., 2]) < 0.2)
-    shade = np.clip(np.floor((normals[..., 0] * 0.65 + normals[..., 1] * 0.35 + 1) * 1.45), 0, 2).astype(int)
+    shade = legacy_or_view_tones(normals)
     pixels[faces] = np.array([10, 11, 13])[shade[faces]]
     windows[faces] = False
     glazing_center = (z0 + z1) / 2
@@ -176,7 +141,7 @@ def paint_large(pix, ids, norm, loc, parts):
     a, b, l, r, z0, z1 = bridge['box']
     v = ids == 2
     wall = v & (abs(norm[..., 2]) < 0.2)
-    shades = np.clip(np.floor((norm[..., 0] * 0.65 + norm[..., 1] * 0.35 + 1) * 1.45), 0, 2).astype(int)
+    shades = legacy_or_view_tones(norm)
     pix[wall] = np.array([10, 11, 13])[shades[wall]]
     win[v] = False
     pitch, frame = (3.0, 1.0)
@@ -226,7 +191,7 @@ def paint(pixels, ids, normals, local, parts, *, fore_roof=None):
         pixels[edging] = 12
     else:
         windows = paint_compact(pixels, ids, normals, local, parts)
-    shade = np.clip(np.floor((normals[...,0]*.65 + normals[...,1]*.35+1)*1.45),0,2).astype(int)
+    shade = legacy_or_view_tones(normals)
     z = local[...,2]
     for component, p in enumerate(parts,1):
         mask = ids == component

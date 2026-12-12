@@ -3,16 +3,19 @@ Ported from the validated study chain, retaining semantic face selection and
 native indexed colours. No archived sprite input or study runtime dependencies.
 """
 import numpy as np
+from .house_design.aperture_layout import interior4
+from .house_design.companionways import staircase
+from .house_design.structure_shader import legacy_or_view_tones
 from . import pixel_hints as PH, deck_gear as DG
 from .house_design import collier_g2_decals as C, gcv_g2_decals as G
-from .house_design.barge_reviewed_decals import distpoly
+from .house_design.surface_geometry import distpoly
 from .hull import HEADING_DEGREES
 from . import hull_edge_finish as EDGE
 
 def paint_recovery(pixels,hits,normals,world,parts,landing,**kw):
  style=next((p.get('recovery_finish') for p in parts if p.get('recovery_finish')),None)
  if not style:return G.paint_faces(pixels,hits,normals,world,parts,landing,**kw)
- w=G.paint_faces(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int);par=(xx+yy)%2
+ w=G.paint_faces(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=legacy_or_view_tones(normals);par=(xx+yy)%2
  for i,p in enumerate(parts,1):
   v=hits==i;roof=v&(normals[...,2]>.88);wall=v&~roof
   if 'cylinder' in p:
@@ -30,7 +33,7 @@ def paint_recovery(pixels,hits,normals,world,parts,landing,**kw):
    if name in ('accommodation','aft-casing'):
     band=wall&(z>z1-.82);pixels[band]=np.array([11,13,14] if p.get('dense') else [9,11,13])[shade[band]]
     for sign in (-1,1):
-     face=wall&(normals[...,1]*sign>.83);safe=C.inner(face)&(x>a+.85)&(x<b-.85)&(z<z1-.95)
+     face=wall&(normals[...,1]*sign>.83);safe=interior4(face)&(x>a+.85)&(x<b-.85)&(z<z1-.95)
      pitch=4.0 if p.get('workhorse') else 3.3;dots=safe&(abs(z-(z0+z1)*.5)<.65)&(abs((x-a-1.8+pitch/2)%pitch-pitch/2)<.55);
      if industrial:dots&=((x<a+6.5)|(x>b-4.5))
      pixels[dots]=3;w|=dots
@@ -43,7 +46,7 @@ def paint_recovery(pixels,hits,normals,world,parts,landing,**kw):
 
 def paint_stance(pixels,hits,normals,world,parts,landing,**kw):
  w=paint_recovery(pixels,hits,normals,world,parts,landing,**kw)
- x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+ x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=legacy_or_view_tones(normals)
  for i,p in enumerate(parts,1):
   v=hits==i;roof=v&(normals[...,2]>.88);wall=v&~roof;role=p.get('stance_role');
   if role=='shoulder':
@@ -59,7 +62,7 @@ def paint_stance(pixels,hits,normals,world,parts,landing,**kw):
 
 
 def paint_loft(pixels,hits,normals,world,parts,landing,**kw):
- w=paint_stance(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+ w=paint_stance(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=legacy_or_view_tones(normals)
  for i,p in enumerate(parts,1):
   if not p.get('loft_role'):continue
   v=hits==i;roof=v&(normals[...,2]>.37);wall=v&~roof;pixels[wall]=np.asarray([137,138,140])[shade[wall]]
@@ -67,29 +70,10 @@ def paint_loft(pixels,hits,normals,world,parts,landing,**kw):
  return w
 
 
-def staircase(face,x,z,bounds):
- a,b,l,rr,z0,z1=bounds
- rows,cols=np.where(face)
- if len(rows)<9:return None
- # On broadside insist on exact one-column/one-row steps. On other headings
- # use the existing face-projected collier algorithm.
- coef=np.linalg.lstsq(np.c_[x[face],z[face],np.ones(len(rows))],np.c_[rows,cols],rcond=None)[0]
- if abs(coef[0,0])>=.12:return C.projected_stair(face,x,z,bounds,1,True)
- step=1 if coef[0,1]>0 else -1
- candidates=[]
- for k in (4,3,2):
-  for row,col in zip(rows,cols):
-   path=[(row+j,col+step*j) for j in range(k)];toes=[(u,v+step) for u,v in path]
-   if not all(0<=u<face.shape[0] and 0<=v<face.shape[1] and face[u,v] for u,v in path+toes):continue
-   if not all(a+.40<x[u,v]<b-.35 for u,v in path+toes):continue
-   if z[path[0]]<z1-1.55 or z[path[-1]]>z0+1.55:continue
-   cost=abs(z[path[0]]-z1)+abs(z[path[-1]]-z0)+.15*abs(x[path[-1]]-(b-1.25))-.35*k
-   candidates.append((cost,path,toes,[]))
- return min(candidates,key=lambda p:p[0])[1:] if candidates else None
 
 
 def paint_shoulder(pixels,hits,normals,world,parts,landing,**kw):
- w=paint_loft(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+ w=paint_loft(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=legacy_or_view_tones(normals)
  for i,p in enumerate(parts,1):
   if not p.get('working_shoulder'):continue
   a,b,l,rr,z0,z1=p['box'];v=hits==i;wall=v&(abs(normals[...,2])<.2);roof=v&(normals[...,2]>.9);w[v]=False
@@ -97,7 +81,7 @@ def paint_shoulder(pixels,hits,normals,world,parts,landing,**kw):
   # Pale perimeter, dark warm deck field. Retain window pixels only in safe wall interior.
   pixels[roof]=13;inside=roof&(x>a+.65)&(x<b-.65)&(y>l+.65)&(y<rr-.65);pixels[inside]=108+(xx[inside]+yy[inside])%2
   for sign in [-1,1]:
-   face=wall&(normals[...,1]*sign>.83);safe=C.inner(face);dots=safe&(x<a+5.8)&(abs(z-(z0+z1)/2)<.63)&(abs((x-a-1.8+1.6)%3.2-1.6)<.6);pixels[dots]=3;w|=dots
+   face=wall&(normals[...,1]*sign>.83);safe=interior4(face);dots=safe&(x<a+5.8)&(abs(z-(z0+z1)/2)<.63)&(abs((x-a-1.8+1.6)%3.2-1.6)<.6);pixels[dots]=3;w|=dots
    if p.get('stair_finish'):
     # Reserved rear half of the shoulder, not the wheelhouse or glazing.
     avail=face&(x>a+4.8)&(x<b-.25);plan=staircase(avail,x,z,p['box'])
@@ -110,7 +94,7 @@ def paint_shoulder(pixels,hits,normals,world,parts,landing,**kw):
 
 
 def paint_details(pixels,hits,normals,world,parts,landing,**kw):
- w=paint_shoulder(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+ w=paint_shoulder(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);shade=legacy_or_view_tones(normals)
  for i,p in enumerate(parts,1):
   v=hits==i;roof=v&(normals[...,2]>.9);wall=v&~roof
   if p.get('end_finish'):
@@ -119,7 +103,7 @@ def paint_details(pixels,hits,normals,world,parts,landing,**kw):
    pixels[wall]=np.array([9,11,13])[shade[wall]];pixels[roof]=5;w[v]=False;a,b,l,rr,z0,z1=p['box']
    for ax in (0,1):
     for sign in (-1,1):
-     face=wall&(normals[...,ax]*sign>.83);safe=C.inner(face);band=safe&(abs(z-(z0+z1)/2)<.9);cols=np.flatnonzero(band.any(axis=0));
+     face=wall&(normals[...,ax]*sign>.83);safe=interior4(face);band=safe&(abs(z-(z0+z1)/2)<.9);cols=np.flatnonzero(band.any(axis=0));
      if len(cols):
       for c in cols[::2]:
        rows=np.flatnonzero(band[:,c]);j=min(rows,key=lambda j:abs(z[j,c]-(z0+z1)/2));pixels[j,c]=17;w[j,c]=True
@@ -165,7 +149,7 @@ def paint_rose(pixels,hits,normals,world,parts,landing,**kw):
 
 
 def paint_crown(pixels,hits,normals,world,parts,landing,**kw):
- w=paint_rose(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+ w=paint_rose(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=legacy_or_view_tones(normals)
  for i,p in enumerate(parts,1):
   if 'box' not in p:continue
   a,b,l,rr,z0,z1=p['box'];v=hits==i;roof=v&(normals[...,2]>.88);wall=v&(abs(normals[...,2])<.2);side=wall&(abs(normals[...,1])>.83)
@@ -173,12 +157,12 @@ def paint_crown(pixels,hits,normals,world,parts,landing,**kw):
    pixels[roof]=42+(xx[roof]+yy[roof])%2;pixels[wall]=np.array([8,10,12])[shade[wall]];w[v]=False
    for ax in (0,1):
     for sign in (-1,1):
-     face=wall&(normals[...,ax]*sign>.83);band=C.inner(face)&(abs(z-(z0+z1)/2)<.85)
+     face=wall&(normals[...,ax]*sign>.83);band=interior4(face)&(abs(z-(z0+z1)/2)<.85)
      for c in np.flatnonzero(band.any(axis=0))[::2]:
       rows=np.flatnonzero(band[:,c]);j=min(rows,key=lambda j:abs(z[j,c]-(z0+z1)/2));pixels[j,c]=17;w[j,c]=True
   if not p.get('study_detail'):continue
   if p['name']=='island':
-   q=next(q for q in parts if q['name']=='accommodation');end=min(b-.6,q['box'][1]+2.7);edge=z1-np.clip(x-(end-3.2),0,3.2)*.8;panel=side&(x>a+.55)&(x<end)&(z<edge+.08)&(z>z0+.45)&~w;pixels[panel]=np.array([8,10,13])[shade[panel]];dots=C.inner(panel)&(abs(z-(z0+z1)/2)<.65)&(abs((x-a-2.2+1.6)%3.2-1.6)<.48);pixels[dots]=3;w|=dots
+   q=next(q for q in parts if q['name']=='accommodation');end=min(b-.6,q['box'][1]+2.7);edge=z1-np.clip(x-(end-3.2),0,3.2)*.8;panel=side&(x>a+.55)&(x<end)&(z<edge+.08)&(z>z0+.45)&~w;pixels[panel]=np.array([8,10,13])[shade[panel]];dots=interior4(panel)&(abs(z-(z0+z1)/2)<.65)&(abs((x-a-2.2+1.6)%3.2-1.6)<.48);pixels[dots]=3;w|=dots
   if p['name'] in ('aft-casing','stern-steering-locker','bow-service-locker'):
    run=min(3.,(b-a)*.65);edge=z1-np.clip(x-(b-run),0,run)*.65;band=side&(x>a+.22)&(x<b-.12)&(z<edge+.12)&(z>edge-1.25)&(z>z0+.08)&~w;pixels[band]=np.array([9,11,13])[shade[band]]
   if p['name']=='service-room':pixels[wall]=np.array([7,9,11])[shade[wall]];pixels[roof]=42+(xx[roof]+yy[roof])%2
@@ -186,7 +170,7 @@ def paint_crown(pixels,hits,normals,world,parts,landing,**kw):
 
 
 def paint_roles(pixels,hits,normals,world,parts,landing,**kw):
- w=paint_crown(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+ w=paint_crown(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=legacy_or_view_tones(normals)
  for i,p in enumerate(parts,1):
   role=p.get('new_role');v=hits==i
   if not role:continue
@@ -203,7 +187,7 @@ def paint_fillet(pixels,hits,normals,world,parts,landing,**kw):
  for p in parts:
   if 'forward_fillet' in p:p=dict(p,box=[p['forward_fillet'],*p['box'][1:]])
   original.append(p)
- w=paint_roles(pixels,hits,normals,world,original,landing,**kw);x,y,z=world.transpose(2,0,1);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+ w=paint_roles(pixels,hits,normals,world,original,landing,**kw);x,y,z=world.transpose(2,0,1);shade=legacy_or_view_tones(normals)
  for i,p in enumerate(parts,1):
   if 'forward_fillet' not in p:continue
   v=(hits==i)&(x<p['forward_fillet']);pixels[v]=np.asarray([137,138,140])[shade[v]];w[v]=False
@@ -295,7 +279,7 @@ def paint_faces(pixels,hits,normals,world,parts,landing,**kw):
  for i,p in enumerate(parts,1):
   if not p.get('r97_window_module'):continue
   x,y,z=world.transpose(2,0,1);n=normals;a,b,l,h,z0,z1=p['box'];wall=(hits==i)&(abs(n[...,2])<.2)
-  shade=np.clip(np.floor((n[...,0]*.65+n[...,1]*.35+1)*1.45),0,2).astype(int)
+  shade=legacy_or_view_tones(n)
   pixels[wall]=np.array([10,12,13])[shade[wall]];w[wall]=False
   for ax in (0,1):
    for sign in (-1,1):

@@ -1,8 +1,8 @@
-"""R107 roof finish study; adapts the production RoPax shared-rail shader."""
-from types import SimpleNamespace
+"""R107 roof finish study; uses the common reviewed shared-rail shader."""
+from shapely.geometry import Polygon
 import numpy as np
-from src.house_design import ropax_decals as rp
-from src.house_design.decals import _interior
+from src.house_design.rail_ownership import roof_contacts, removal_mask, MODES
+from src.house_design.aperture_layout import interior4 as _interior
 MASS={'accommodation','aft-casing','after-store','after-store-low','aft-promenade-house','aft-promenade-access'}
 def roof_sweep(p):
     if 'sweep' in p:return np.asarray(p['sweep'])
@@ -19,22 +19,15 @@ def rails(m,r,parts,b):
             if roof.any():tiny.append(p['name'])
             continue
         field|=roof;rim|=roof&~interior;eligible.append(i)
-    proxy=[]
-    for i,p in enumerate(parts,1):
-        q={'name':p['name'],'house_decals':{'role':'saloon' if i in eligible else 'stack'}}
-        if i in eligible:q['sweep']=roof_sweep(p).tolist()
-        proxy.append(q)
-    rec={'preview_parts':proxy};mesh=SimpleNamespace(component_names=[p['name'] for p in parts]);palette=np.array([7,8] if r['r89_kind']=='reefer' else [42,43],np.uint8);deck=np.array([5,6] if r['r89_kind']=='reefer' else [41,42],np.uint8)
-    flat=b.copy();flat[field&safe]=palette[par[field&safe]];ind=flat.copy();ind[rim&safe]=13
-    # Existing production function restricts restored checkerboard to its own palette.
-    # Use neutral proxy and apply only the semantic removal mask to freight paint.
-    stub=np.zeros_like(b);stub[field&safe]=8+par[field&safe];stub[rim&safe]=13
-    stubflat=np.zeros_like(b);stubflat[field&safe]=8+par[field&safe]
-    def shared(mode):
-        _,counts,remove,contacts=rp.shared_rails(stub,stubflat,ids,norm,vis&safe,mesh,rec,mode)
-        out=ind.copy();out[remove]=flat[remove]
-        return out,remove,contacts,counts
-    strict,removed,contacts,counts=shared('subpixel')
+    roofs={}
+    for i in eligible:
+        p=parts[i-1];top=roof_sweep(p)[-1];assert np.ptp(top[:,2])<1e-6
+        roofs[i]=(p['name'],float(top[0,2]),Polygon(top[:,:2]))
+    palette=np.array([7,8] if r['r89_kind']=='reefer' else [42,43],np.uint8);deck=np.array([5,6] if r['r89_kind']=='reefer' else [41,42],np.uint8)
+    flat=b.copy();flat[field&safe]=palette[par[field&safe]];strict=flat.copy();strict[rim&safe]=13
+    pairs,_=roof_contacts(roofs,*MODES['subpixel'])
+    removed=removal_mask(np.where(field&safe,ids,0),rim&safe,pairs)
+    strict[removed]=flat[removed]
     interior=field&safe&(~rim|removed)
     strict[interior]=deck[par[interior]]
     return strict,dict(rail_pixels=int((rim&safe).sum()),removed=int(removed.sum()))

@@ -1,14 +1,16 @@
+from src.house_design.structure_shader import wall_tones
+from src.house_design.aperture_layout import native_group
 import numpy as np
 from src import pixel_hints as ph
 from src.hull import HEADING_DEGREES
-from src.house_design.barge_reviewed_decals import distpoly
-from src.house_design.decals import _interior
+from src.house_design.surface_geometry import distpoly
+from src.house_design.aperture_layout import interior4 as _interior
 from src.house_design.navigation_lights import running_lights
 HOUSE={'accommodation','aft-casing','wheelhouse','crown-bridge','after-store','after-store-low','aft-promenade-house','aft-promenade-access','fore-cold-store-crane-house','bow-service-locker','fore-crane-plinth','aft-crane-plinth','bridge-wing'}
 SERVICE=HOUSE-{'wheelhouse','crown-bridge','fore-crane-plinth','aft-crane-plinth','bridge-wing'}
 def stages(m,r,parts,heading,base):
  hits=m['hits'];n=m['normals'];x,y,z=m['world'].transpose(2,0,1);safe=~m['equipment'];actual=np.linalg.norm(n,axis=-1)>.5;yy,xx=np.indices(base.shape);par=(xx+yy)%2
- a=np.deg2rad(HEADING_DEGREES[heading]);co,si=np.cos(a),np.sin(a);light=(n[...,0]*co-n[...,1]*si)*.65+(n[...,0]*si+n[...,1]*co)*.35;shade=np.digitize(light,[-.25,.35]);out=base.copy();masks={};audit={};reefer=r['r89_kind']=='reefer'
+ a=np.deg2rad(HEADING_DEGREES[heading]);co,si=np.cos(a),np.sin(a);shade=wall_tones(n,heading);out=base.copy();masks={};audit={};reefer=r['r89_kind']=='reefer'
  for i,p in enumerate(parts,1):
   name=p['name'];v=(hits==i)&actual&safe;wall=v&(abs(n[...,2])<.25);roof=v&(n[...,2]>.88)
   if name in HOUSE and 'box' in p:
@@ -37,16 +39,9 @@ def stages(m,r,parts,heading,base):
     if not interior.any():continue
     broad=np.ptp(xx[face])>=.85*np.ptp(u[face]);dims=[(2,2),(1,2),(1,1)] if bridge and broad else [(1,2),(1,1)] if bridge else [(1,1)];count=max(1,int((end-start-1.6)/pitch));stations=(start+end)/2+(np.arange(count)-(count-1)/2)*pitch;chosen=[]
     for w,h in dims:
-     avail=interior.copy();placed=[]
-     for target in stations:
-      valid=avail.copy()
-      for dy in range(h):
-       for dx in range(w):valid &= ph._shift(avail,dy,dx)
-      cost=(u-target)**2+(z-(z0+height*.55+.25*(h-1)))**2;valid &= abs(u-target)<1.5
-      if not valid.any():continue
-      row,col=np.unravel_index(np.where(valid,cost,np.inf).argmin(),cost.shape)
-      if not avail[row:row+h,col:col+w].all():continue
-      placed.append((row,col,w,h));avail[max(0,row-1):row+h+1,max(0,col-1):col+w+1]=False
+     fitted=native_group(interior,u,stations,w,h,tolerance=1.5,
+                         cost=lambda target:(u-target)**2+(z-(z0+height*.55+.25*(h-1)))**2)
+     placed=[q[:4] for q in fitted]
      if placed:chosen=placed;break
     for row,col,w,h in chosen:
      out[row:row+h,col:col+w]=17
@@ -75,7 +70,7 @@ def stages(m,r,parts,heading,base):
 # Alternate last round: maintain geometry margins rather than discarding all
 # shallow-storey windows on diagonals. Keep a separate output for review.
 def refined(m,r,parts,heading,base,rounds,audit):
- b=rounds['R103'];out=b.copy();hits=m['hits'];n=m['normals'];x,y,z=m['world'].transpose(2,0,1);hx,hy,hz=m['loc'].transpose(2,0,1);actual=np.linalg.norm(n,axis=-1)>.5;safe=~m['equipment'];yy,xx=np.indices(b.shape);par=(xx+yy)%2;reefer=r['r89_kind']=='reefer';a=np.deg2rad(HEADING_DEGREES[heading]);co,si=np.cos(a),np.sin(a);shade=np.digitize((n[...,0]*co-n[...,1]*si)*.65+(n[...,0]*si+n[...,1]*co)*.35,[-.25,.35]);ap=[]; lights=[]
+ b=rounds['R103'];out=b.copy();hits=m['hits'];n=m['normals'];x,y,z=m['world'].transpose(2,0,1);hx,hy,hz=m['loc'].transpose(2,0,1);actual=np.linalg.norm(n,axis=-1)>.5;safe=~m['equipment'];yy,xx=np.indices(b.shape);par=(xx+yy)%2;reefer=r['r89_kind']=='reefer';shade=wall_tones(n,heading);ap=[]; lights=[]
  for i,p in enumerate(parts,1):
   name=p['name'];v=(hits==i)&actual&safe;wall=v&(abs(n[...,2])<.25);roof=v&(n[...,2]>.88)
   if name in SERVICE and 'box' in p and name not in {'accommodation','aft-casing'}:
@@ -97,16 +92,10 @@ def refined(m,r,parts,heading,base,rounds,audit):
     if ax==0 and sign>0:stations=stations[::2]
     best=None
     for w,hh in dims:
-     free=usable.copy();placed=[];costsum=0
-     for t in stations:
-      valid=free.copy()
-      for dy in range(hh):
-       for dx in range(w):valid &= ph._shift(free,dy,dx)
-      cost=(u-t)**2+(z-(z0+h*.55+.30*(hh-1)))**2;valid &= abs(u-t)<1.4
-      if not valid.any():continue
-      row,col=np.unravel_index(np.where(valid,cost,np.inf).argmin(),cost.shape)
-      if not free[row:row+hh,col:col+w].all():continue
-      placed.append((row,col,w,hh));costsum+=float(cost[row,col]);free[max(0,row-1):row+hh+1,max(0,col-1):col+w+1]=False
+     fitted=native_group(usable,u,stations,w,hh,tolerance=1.4,
+                         cost=lambda t:(u-t)**2+(z-(z0+h*.55+.30*(hh-1)))**2)
+     placed=[q[:4] for q in fitted];costsum=0
+     for q in fitted:costsum+=float(q[4])
      # Reward visible glazing and repeated modules; do not favour a single 2x2 over a full row.
      score=3*len(placed)+sum(w*hh for _,_,w,hh in placed)-.25*costsum
      if best is None or score>best[0]:best=(score,placed)

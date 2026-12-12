@@ -3,7 +3,7 @@ import copy
 import numpy as np
 
 from . import barge_reviewed
-from .barge_reviewed_decals import distpoly
+from .surface_geometry import distpoly
 
 def period_structure(pixels, ids, normals, local, parts, *, fore_roof=None):
     windows = barge_reviewed.paint(pixels, ids, normals, local, parts, fore_roof=fore_roof)

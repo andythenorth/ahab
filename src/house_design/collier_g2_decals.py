@@ -1,10 +1,13 @@
 """Face-local collier markings. No screen-space edits or cargo geometry."""
 import numpy as np
+from .aperture_layout import interior4 as inner
+from .companionways import stair_plan, projected_stair
+from .structure_shader import legacy_or_view_tones
 from .decals import paint_faces as native_paint
 from . import steam_glazing as sg
 
 def _base_paint(pixels,hits,normals,world,parts,landing,**kw):
-    windows=native_paint(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int);rail=np.asarray([8,11,13])
+    windows=native_paint(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape);shade=legacy_or_view_tones(normals);rail=np.asarray([8,11,13])
     for i,p in enumerate(parts,1):
         v=hits==i;roof=v&(normals[...,2]>.9);wall=v&~roof
         if 'cylinder' in p:
@@ -38,7 +41,7 @@ def _foundation_paint(pixels,hits,normals,world,parts,landing,**kw):
  w=_base_paint(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);yy,xx=np.indices(hits.shape)
  for i,p in enumerate(parts,1):
   if p['name']=='wheelhouse' and p.get('inset_glazing'):
-   v=hits==i; wall=v&(abs(normals[...,2])<.2);a,b,l,r,z0,z1=p['box'];shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+   v=hits==i; wall=v&(abs(normals[...,2])<.2);a,b,l,r,z0,z1=p['box'];shade=legacy_or_view_tones(normals)
    pixels[wall]=np.asarray([11,13,14])[shade[wall]];w[wall]=False
    for axis in (0,1):
     for sign in (-1,1):
@@ -51,75 +54,16 @@ def _foundation_paint(pixels,hits,normals,world,parts,landing,**kw):
   if not p.get('island_foundation'):continue
   v=hits==i;roof=v&(normals[...,2]>.9);wall=v&~roof;a,b,l,r,z0,z1=p['box'];poly=np.asarray(p['poly']);half=len(poly)//2
   edge=np.minimum(y-np.interp(x,poly[:half,0],poly[:half,1]),np.interp(x,poly[half:,0][::-1],poly[half:,1][::-1])-y)
-  shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+  shade=legacy_or_view_tones(normals)
   pixels[wall]=np.asarray([138,139,140])[shade[wall]];pixels[wall&(z>z1-.38)]=141;pixels[roof]=141
   inner=roof&(edge>.68)&(x>a+.55)&(x<b-.55);pixels[inner]=np.asarray([71,72])[(xx[inner]+yy[inner])%2];w[v]=False
  return w
 
-def inner(face):
- p=np.pad(face,1);return face&p[:-2,1:-1]&p[2:,1:-1]&p[1:-1,:-2]&p[1:-1,2:]
 
-def stair_plan(face,x,z,box,direction):
- rr,cc=np.where(face)
- if len(rr)<9 or np.ptp(cc)<3:return None
- a,b,l,r,z0,z1=box;step=(1 if np.cov(cc,x[face])[0,1]>0 else -1)*direction;choices=[]
- for k in range(2,min(5,int(np.ptp(rr))+2)):
-  for row in range(int(rr.min()),int(rr.max())-k+2):
-   for col in range(int(cc.min()),int(cc.max())+1):
-    path=[(row+j,col+step*j) for j in range(k)];toes=[(i,j+step) for i,j in path];pts=path+toes
-    if not all(0<=j<face.shape[1] and face[i,j] for i,j in pts):continue
-    if abs(z[path[0]]-z1)>1.65 or abs(z[path[-1]]-z0)>1.65:continue
-    doors=[]
-    for dc in range(int(cc.min())+1,int(cc.max())):
-     rows=np.where(face[:,dc])[0]
-     if len(rows)<2:continue
-     for dh in (3,2):
-      dp=[(int(rows.max())-j,dc) for j in range(dh)]
-      if min(i for i,j in dp)<0:continue
-      if not all(face[i,j] and face[i,j-1] and face[i,j+1] for i,j in dp):continue
-      if any(abs(i-u)<=1 and abs(j-v)<=1 for i,j in dp for u,v in pts):continue
-      if z[dp[-1]]>z1-.55:continue
-      doors.append((abs(x[dp[0]]-(a+1.6 if direction>0 else b-1.6))-.12*dh,dp))
-    door=min(doors,key=lambda v:v[0])[1] if doors else []
-    cost=abs(z[path[0]]-z1)+abs(z[path[-1]]-z0)+.20*abs(x[path[-1]]-(b-1.4 if direction>0 else a+1.4))-.18*k+(0 if door else 3.5)
-    choices.append((cost,path,toes,door))
- return min(choices,key=lambda v:v[0])[1:] if choices else None
 
-def projected_stair(face,x,z,box,direction,other_door=False):
- """Adapt the same longitudinal stair to a foreshortened visible side face."""
- rr,cc=np.where(face)
- if len(rr)<7 or np.ptp(cc)<2:return None
- a,b,l,r,z0,z1=box;h=z1-z0
- # Fit the local affine face projection from ray hits, not a screen-space bbox.
- mat=np.c_[x[face],z[face],np.ones(len(rr))];coef=np.linalg.lstsq(mat,np.c_[rr,cc],rcond=None)[0]
- if abs(coef[0,0])<.12: return stair_plan(face,x,z,box,direction)
- step=(1 if coef[0,1]>0 else -1)*direction
- tops=list(zip(*np.where(face&(z>z1-1.9))));bottoms=list(zip(*np.where(face&(z<z0+1.9))));choices=[]
- for first in tops:
-  for last in bottoms:
-   dx=direction*(x[last]-x[first]);dz=z[first]-z[last]
-   if not .40*h<dx<1.55*h or dz<.36*h:continue
-   dy=last[0]-first[0];dc=last[1]-first[1];k=max(abs(dy),abs(dc))+1
-   if k<3 or k>9 or dc*step<1:continue
-   path=list(dict.fromkeys(zip(np.rint(np.linspace(first[0],last[0],k)).astype(int),np.rint(np.linspace(first[1],last[1],k)).astype(int))))
-   toes=list(dict.fromkeys((i,j+step) for i,j in path if (i,j+step) not in path and 0<=j+step<face.shape[1] and face[i,j+step]));pts=path+toes
-   if not all(0<=j<face.shape[1] and face[i,j] for i,j in pts):continue
-   doors=[]
-   for c in range(int(cc.min())+1,int(cc.max())):
-    rows=np.where(face[:,c])[0]
-    if len(rows)<2:continue
-    for dh in (3,2):
-     dp=[(int(rows.max())-j,c) for j in range(dh)]
-     if min(i for i,j in dp)<0 or not all(face[i,j] and face[i,j-1] and face[i,j+1] for i,j in dp):continue
-     if z[dp[-1]]>z1-.55 or any(abs(i-u)<=1 and abs(j-v)<=1 for i,j in dp for u,v in pts):continue
-     doors.append((abs(x[dp[0]]-(a+1.6 if direction>0 else b-1.6))-.12*dh,dp))
-   if not doors and not other_door:continue
-   door=min(doors,key=lambda v:v[0])[1] if doors else [];cost=abs(z[first]-z1)+abs(z[last]-z0)+.5*abs(dx-dz*.866)+.15*abs(x[last]-(b-1.4 if direction>0 else a+1.4))
-   choices.append((cost,path,toes,door))
- return min(choices,key=lambda v:v[0])[1:] if choices else None
 
 def paint_faces(pixels,hits,normals,world,parts,landing,**kw):
- w=_foundation_paint(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);shade=np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+ w=_foundation_paint(pixels,hits,normals,world,parts,landing,**kw);x,y,z=world.transpose(2,0,1);shade=legacy_or_view_tones(normals)
  for i,p in enumerate(parts,1):
   style=p.get('study_finish');v=hits==i;wall=v&(abs(normals[...,2])<.2)
   if not style or 'box' not in p:continue

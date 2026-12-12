@@ -8,6 +8,7 @@ import copy, json, random
 from functools import lru_cache
 from dataclasses import replace
 import numpy as np
+from ..house_design.structure_shader import working_craft_light, paint_indexed_ramp
 from ..primitives import box, cyl, beam, sweep
 from ..sprites import HEAD
 from ..paths import APP_ROOT as ROOT
@@ -157,12 +158,12 @@ def utility_parts(r):
 
 def trawler_base_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None):
  if surface_data:return fg.paint(r,m,d,surface_data=True,frozen=frozen)
- pix,win,data=fg.paint(r,m,d,with_surface_data=True,frozen=frozen,extra_ramps=TRAWLER_RAMPS);ids,n,loc,names=data;tone=np.clip((n[...,0]*.56+n[...,1]*.35+n[...,2]*.8+1)/1.9,0,.999)
+ pix,win,data=fg.paint(r,m,d,with_surface_data=True,frozen=frozen,extra_ramps=TRAWLER_RAMPS);ids,n,loc,names=data;tone=working_craft_light(n)
  from src.sprites import HEAD
  a=np.radians(HEAD[d]);rot=np.array([[np.cos(a),-np.sin(a),0],[np.sin(a),np.cos(a),0],[0,0,1.]])
  ln=n@rot
  def shade(mask,ramp):
-  ramp=np.asarray(ramp,np.uint8);pix[mask]=ramp[(tone[mask]*len(ramp)).astype(int)]
+  paint_indexed_ramp(pix,mask,tone,ramp)
  for i,name in enumerate(names,1):
   if i<=frozen['count']:continue
   mask=ids==i
@@ -179,9 +180,9 @@ def trawler_base_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen
 
 def trawler_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None):
  if surface_data:return trawler_base_paint(r,m,d,surface_data=True,frozen=frozen)
- pix,win,data=trawler_base_paint(r,m,d,with_surface_data=True,frozen=frozen);ids,n,loc,names=data;x,y,z=loc.transpose(2,0,1);zz=2.2+r['free'];ang=np.radians(HEAD[d]);rot=np.array([[np.cos(ang),-np.sin(ang),0],[np.sin(ang),np.cos(ang),0],[0,0,1.]]);ln=n@rot;tone=np.clip((n[...,0]*.56+n[...,1]*.35+n[...,2]*.8+1)/1.9,0,.999)
+ pix,win,data=trawler_base_paint(r,m,d,with_surface_data=True,frozen=frozen);ids,n,loc,names=data;x,y,z=loc.transpose(2,0,1);zz=2.2+r['free'];ang=np.radians(HEAD[d]);rot=np.array([[np.cos(ang),-np.sin(ang),0],[np.sin(ang),np.cos(ang),0],[0,0,1.]]);ln=n@rot;tone=working_craft_light(n)
  def shade(mask,ramp):
-  ramp=np.array(ramp,np.uint8);pix[mask]=ramp[(tone[mask]*len(ramp)).astype(int)]
+  paint_indexed_ramp(pix,mask,tone,ramp)
  ca,cb,ch=r['case'];ah,al,_=r['aft_module']
  for i,name in enumerate(names,1):
   if i<=frozen['count']:continue
@@ -201,11 +202,11 @@ def utility_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None
  if not r.get('study_finish') or surface_data:
   return fg.paint(r,m,d,surface_data=surface_data,with_surface_data=with_surface_data,frozen=frozen)
  pix,win,data=fg.paint(r,m,d,with_surface_data=True,frozen=frozen)
- ids,n,loc,names=data;z=2.2+r['free'];x,y,h=loc.transpose(2,0,1);tone=np.clip((n[...,0]*.56+n[...,1]*.35+n[...,2]*.8+1)/1.9,0,.999)
+ ids,n,loc,names=data;z=2.2+r['free'];x,y,h=loc.transpose(2,0,1);tone=working_craft_light(n)
  from src.sprites import HEAD
  a=np.radians(HEAD[d]);rot=np.array([[np.cos(a),-np.sin(a),0],[np.sin(a),np.cos(a),0],[0,0,1.]]);ln=n@rot
  def shade(mask,ramp):
-  ramp=np.asarray(ramp,np.uint8);pix[mask]=ramp[(tone[mask]*len(ramp)).astype(int)]
+  paint_indexed_ramp(pix,mask,tone,ramp)
  for i,name in enumerate(names,1):
   if i<=frozen['count']:continue
   mask=ids==i

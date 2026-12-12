@@ -130,7 +130,7 @@ def finish(m,recipe,parts,heading):
     o[row,col]=7 if depth>1 else 136;placed.append((row,col))
    # Remove residual hull paint from visible service-house walls, without
    # touching window pixels. Define their tops by real roof boundaries.
-   from src.house_design.barge_reviewed_decals import distpoly
+   from src.house_design.surface_geometry import distpoly
    yy,xx=np.indices(b.shape)
    # Deck plane of the island is distinct from the raised side wall.
    decktop=(hits==i)&actual&(m['normals'][...,2]>.88)&~equip&(x>=f)&(x<=a)&np.isin(o,[40,41,42,43,44,45]);o[decktop]=41+(xx[decktop]+yy[decktop])%2
