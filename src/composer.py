@@ -151,7 +151,7 @@ def small_ferry_limit(r,n,f):
 def _generate(g,f,n,hull_choice,seed,index,strength=1):
  options=compatible(g,f,n)
  if hull_choice=='auto':options=[h for h in options if h.get('auto_eligible',True)]
- elif hull_choice.startswith('archetype:'):options=[h for h in options if h.get('archetype')==hull_choice.split(':',1)[1] and not h.get('superseded_by')]
+ elif hull_choice.startswith('archetype:'):options=[h for h in options if h.get('archetype')==hull_choice.split(':',1)[1] and not h.get('superseded_by') and not h['id'].endswith('-notch')]
  elif hull_choice=='passenger-mail':options=[h for h in options if g==2 and f=='mail' and h.get('steam_pax')]
  elif hull_choice=='continuous':options=[h for h in options if h.get('deck_profile')=='continuous' and h.get('profile_version')==2]
  else:options=[h for h in options if h['id']==hull_choice]
@@ -224,6 +224,9 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
   return freight.compose(h,f,seed,index,strength,hull_choice)
  if h.get("gen4_cargo"):
   return gen4_cargo.compose(h,seed,index,strength,hull_choice)
+ if g==2 and h.get('study_family')=='T136-frozen' and f in ('trawler','deck-cargo'):
+  from .vessels import steam_working
+  return steam_working.compose(h,f,seed,index,strength,hull_choice)
  if h.get("deck_cargo"):
   return deck_cargo.compose(h,seed,index,strength,hull_choice)
  if h.get("fishing"):

@@ -2,6 +2,10 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.6.55-development — Gen 2 steam working craft
+
+Activate F061–F085 trawler house/gear/face finish templates (44–96px), including F083 raised bridge at 96px, and a fourth provisional 44px single-storey adaptation. Enable Gen 2 Deck cargo (44–112px) with U014–U025-derived tender arrangements. All funnels plumb; T140 notch explicit-only; T148 reserved. New runtime module and seeded templates, no study monkeypatching or frozen hull changes. Production retains reviewed face finish rather than generic hint overpaint. Tested 36 normal previews, explicit notch, F083 eight-heading reference equality, glazing reroll, 37-vessel export and two Gen 3 smoke previews. See steam-working design-review case for limitations.
+
 ## 0.6.54-development — Activate R26 in production
 
 Corrects 0.6.53, which shipped the R26 painter but omitted its production activation flag. The R20 collier composer now sets D for 80/96 and C for 112/128 on the wheelhouse part and resolved graph, for both auto and explicit R20 selection. Legacy R19 and other families are unchanged. No geometry changes.

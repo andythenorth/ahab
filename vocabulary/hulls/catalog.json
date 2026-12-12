@@ -3105,10 +3105,11 @@
     "id": "fishing-g2-44a-steam",
     "generation": 2,
     "length_px": 44,
-    "status": "reviewed interim \u2014 T136 family",
+    "status": "interim \u2014 steam working architecture",
     "description": "T144 frozen steam working hull / 9.075px beam",
     "families": [
-      "trawler"
+      "trawler",
+      "deck-cargo"
     ],
     "archetype": "fishing-round",
     "fishing": true,
@@ -3159,10 +3160,11 @@
     "id": "fishing-g2-64a-sirius",
     "generation": 2,
     "length_px": 64,
-    "status": "reviewed interim \u2014 T136 family",
+    "status": "interim \u2014 steam working architecture",
     "description": "T145 frozen steam working hull / 13.2px beam",
     "families": [
-      "trawler"
+      "trawler",
+      "deck-cargo"
     ],
     "archetype": "fishing-round",
     "fishing": true,
@@ -3213,10 +3215,11 @@
     "id": "fishing-g2-80a-side-fishing",
     "generation": 2,
     "length_px": 80,
-    "status": "reviewed interim \u2014 T136 family",
+    "status": "interim \u2014 steam working architecture",
     "description": "T136 frozen steam working hull / 16.5px beam",
     "families": [
-      "trawler"
+      "trawler",
+      "deck-cargo"
     ],
     "archetype": "fishing-round",
     "fishing": true,
@@ -3241,10 +3244,11 @@
     "id": "fishing-g2-80a-side-fishing-notch",
     "generation": 2,
     "length_px": 80,
-    "status": "trial \u2014 optional notch",
+    "status": "interim \u2014 steam working architecture",
     "description": "T140 frozen steam working hull / 16.5px beam / optional notch",
     "families": [
-      "trawler"
+      "trawler",
+      "deck-cargo"
     ],
     "fishing": true,
     "beam_px": 16.5,
@@ -3294,10 +3298,11 @@
     "id": "fishing-g2-96a-heavy-steam",
     "generation": 2,
     "length_px": 96,
-    "status": "reviewed interim \u2014 T136 family",
+    "status": "interim \u2014 steam working architecture",
     "description": "T146 frozen steam working hull / 19.8px beam",
     "families": [
-      "trawler"
+      "trawler",
+      "deck-cargo"
     ],
     "archetype": "fishing-round",
     "fishing": true,
@@ -5190,10 +5195,12 @@
     "id": "steam-working-g2-112-t147",
     "generation": 2,
     "length_px": 112,
-    "status": "frozen \u2014 reserved, no generator route",
+    "status": "interim \u2014 large steam tender",
     "description": "T147 steam working hull / 23.1px beam",
-    "families": [],
-    "auto_eligible": false,
+    "families": [
+      "deck-cargo"
+    ],
+    "auto_eligible": true,
     "study_family": "T136-frozen",
     "beam_px": 23.099999999999998,
     "sha256": {

@@ -13,7 +13,7 @@ def runtime_files(root):
         root/'README.md', root/'CHANGELOG.md', root/'requirements.txt', root/'data/ttd-dos.act',
         root/'vocabulary/hulls/catalog.json',
         *(root/'vocabulary'/name for name in (
-            'primitives.json', 'grammars.json', 'fishing.json', 'hovercraft.json', 'deck-cargo.json',
+            'primitives.json', 'grammars.json', 'fishing.json', 'hovercraft.json', 'deck-cargo.json', 'steam-working.json',
         )),
         *root.joinpath('src').rglob('*.py'),
         *root.joinpath('vocabulary/gcv-g2').rglob('*.json'),

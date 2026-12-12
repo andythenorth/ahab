@@ -101,7 +101,7 @@ def working_hits(r,m,d,frozen):
     rot=np.array([[co,-si,0],[si,co,0],[0,0,1.]])
     return depth,n,ids,loc,n@rot
 
-def paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None):
+def paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None,extra_ramps=None):
     if frozen is not None:
         sc=frozen["scale"]; depth,n,ids,loc,ln=working_hits(r,m,d,frozen)
         vis=np.isfinite(depth)
@@ -116,7 +116,7 @@ def paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None):
         return ids,n,loc,m.component_names
     light=np.clip((n[...,0]*.56+n[...,1]*.35+n[...,2]*.8+1)/1.9,0,.999);pix=np.zeros(ids.shape,np.uint8);win=pix.copy()
     def fill(mask,role,tone=light):
-        ramp=np.array(RAMPS[role],np.uint8);pix[mask]=ramp[np.clip((tone[mask]*len(ramp)).astype(int),0,len(ramp)-1)]
+        ramp=np.array(extra_ramps[role] if extra_ramps and role in extra_ramps else RAMPS[role],np.uint8);pix[mask]=ramp[np.clip((tone[mask]*len(ramp)).astype(int),0,len(ramp)-1)]
     z=2.2+r['free']
     for i,name in enumerate(m.component_names,1):
         mask=ids==i

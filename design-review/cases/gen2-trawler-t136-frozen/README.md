@@ -9,3 +9,7 @@
 ## 0.6.45 interim renderer repair
 
 The conventional frozen meshes use positive transverse coordinates and per-heading scales, unlike the legacy fishing meshes. The renderer now uses the frozen hull ray hits, preserving accepted hull/deck indices while depth-compositing the existing fishing parts. Interim support fit only: lower the part base to the actual deck and reduce accommodation widths to the available beam. Optional semantic hints no longer replace the accepted hull paint; grey deck selection intentionally remaps timber indices. The larger hulls are present in the vocabulary but have no family assignments. T140 has no shared auto archetype.
+
+## 0.6.55 architecture integration
+
+The interim accommodation has been superseded for normal generation by [Gen 2 steam working craft](../gen2-steam-working/README.md). T147 is now enabled for G2 Deck cargo only; T148 remains reserved. T140 remains explicit-only. The frozen hull bytes have not changed.

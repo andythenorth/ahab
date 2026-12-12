@@ -62,7 +62,10 @@ def render(r,headings,dest):
     dest=Path(dest);dest.mkdir(parents=True,exist_ok=True);root=ROOT/'vocabulary/hulls'/r['hull_id'];base=mesh_load(root/'mesh.npz')
     spec=json.loads((root/'spec.json').read_text());working=bool(spec.get('hull_serial'))
     if working:r=fit_frozen(r,spec)
-    body,hold,gear,masts=build_parts(r)
+    if r.get('steam_working'):
+        from . import steam_working
+        body,hold,gear,masts=steam_working.build_parts(r);paint=steam_working.paint
+    else:body,hold,gear,masts=build_parts(r);paint=fg.paint
     if working:
         centre_y=spec['beam']/2
         scales={rec['heading']:rec['scale'] for rec in json.loads((root/'headings.json').read_text())['sprites']}
@@ -87,7 +90,7 @@ def render(r,headings,dest):
                 raise ValueError(f'{r["hull_id"]}/{d}: frozen hull raster and ray hits disagree')
             frozen=dict(hits=hits,scale=scales[d],centre_y=centre_y,count=len(base.component_names),pixels=a)
         for m in meshes[1:]:
-            rendered=fg.paint(r,m,d,with_surface_data=hints and m is meshes[-1],frozen=frozen);p,w=rendered[:2];p=p if working else lut[p];parts.append(np.where(p!=prior,p,0).astype(np.uint8));prior=p
+            rendered=paint(r,m,d,with_surface_data=hints and m is meshes[-1],frozen=frozen);p,w=rendered[:2];p=p if working else lut[p];parts.append(np.where(p!=prior,p,0).astype(np.uint8));prior=p
         v=np.where(w!=0,w,p).astype(np.uint8);re=a.copy()
         for q in (*parts,w):re=np.where(q!=0,q,re)
         assert np.array_equal(re,v)
@@ -95,7 +98,12 @@ def render(r,headings,dest):
         if hints:
             hull_data=(hits[2],hits[1],hits[3],base.component_names) if working else (*hull_surface_cache.maps(cache_key,d,lambda: fg.paint(r,base,d,surface_data=True)[:3]),base.component_names)
             full_data=rendered[2]
-            overlay,details=pixel_hints.special_layers(r,hull_data,full_data,v,w,2.2+r['free'],spec['draft']*fg.S if working else 2.2,d,preserve_hull=working)
+            if r.get('steam_working'):
+                # The reviewed hull and face shaders already supply the finish.
+                # Generic roof markers and deck fittings would overwrite it.
+                overlay=np.zeros_like(v);details={k:np.zeros_like(v) for k in ('roof-marker','fittings')}
+            else:
+                overlay,details=pixel_hints.special_layers(r,hull_data,full_data,v,w,2.2+r['free'],spec['draft']*fg.S if working else 2.2,d,preserve_hull=working)
             sprites.save(overlay,dest/f'{d}-pixel-hints.png')
             sprites.save(pixel_hints.apply_overlay(v,overlay),dest/f'{d}-pixel-hinted.png')
             for role,layer in details.items():

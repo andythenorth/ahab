@@ -1,0 +1,2190 @@
+{
+  "trawler": [
+    {
+      "id": "F061",
+      "gen": 2,
+      "L": 44,
+      "B": 7.075000000000001,
+      "free": 0.5299504458551829,
+      "profile": "round",
+      "fore": 0.22,
+      "fore_h": 2.5,
+      "house": [
+        19.4,
+        26.6,
+        6.199999999999999,
+        4
+      ],
+      "helm": [
+        20,
+        26,
+        5.6,
+        3.8
+      ],
+      "stack": [
+        28.3,
+        3.2,
+        11.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        8.8,
+        16.678702971162956
+      ],
+      "helm_front": 0.65,
+      "roof_front": 0.8,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "44A-steam",
+      "hull_id": "fishing-g2-44a-steam",
+      "study_layout": "low",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T144",
+      "notch": false,
+      "case": [
+        25.9,
+        32.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "angled",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 18,
+      "aft_h": 13,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 5.3,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F062",
+      "gen": 2,
+      "L": 44,
+      "B": 7.075000000000001,
+      "free": 0.5299504458551829,
+      "profile": "round",
+      "fore": 0.22,
+      "fore_h": 2.5,
+      "house": [
+        19.4,
+        26.6,
+        6.199999999999999,
+        4
+      ],
+      "helm": [
+        20,
+        26,
+        5.6,
+        3.8
+      ],
+      "stack": [
+        28.3,
+        3.2,
+        11.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        8.8,
+        16.678702971162956
+      ],
+      "helm_front": 0.65,
+      "roof_front": 0.8,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "44A-steam",
+      "hull_id": "fishing-g2-44a-steam",
+      "study_layout": "full",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T144",
+      "notch": false,
+      "case": [
+        25.9,
+        32.5,
+        3.8
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "angled",
+      "study_massing": "case 3.8px",
+      "study_finish": "timber",
+      "mast_h": 18,
+      "aft_h": 13,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 5.3,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F063",
+      "gen": 2,
+      "L": 44,
+      "B": 7.075000000000001,
+      "free": 0.5299504458551829,
+      "profile": "round",
+      "fore": 0.22,
+      "fore_h": 2.5,
+      "house": [
+        19.4,
+        26.6,
+        6.199999999999999,
+        4
+      ],
+      "helm": [
+        20,
+        26,
+        5.6,
+        3.8
+      ],
+      "stack": [
+        28.3,
+        3.2,
+        11.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        8.8,
+        16.678702971162956
+      ],
+      "helm_front": 0.65,
+      "roof_front": 0.8,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "44A-steam",
+      "hull_id": "fishing-g2-44a-steam",
+      "study_layout": "step",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T144",
+      "notch": false,
+      "case": [
+        25.9,
+        32.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "angled",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 18,
+      "aft_h": 13,
+      "stays": false,
+      "aft_module": [
+        3.8,
+        2.1999999999999993,
+        0
+      ],
+      "case_width": 5.3,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F064",
+      "gen": 2,
+      "L": 64,
+      "B": 11.200000000000001,
+      "free": 1.770837012152993,
+      "profile": "round",
+      "fore": 0.21,
+      "fore_h": 3.8,
+      "house": [
+        28.4,
+        36.6,
+        8.6,
+        4
+      ],
+      "helm": [
+        29,
+        36,
+        8,
+        3.8
+      ],
+      "stack": [
+        38.8,
+        3.6,
+        14
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        12.8,
+        24.723773220691758
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "64A-sirius",
+      "hull_id": "fishing-g2-64a-sirius",
+      "study_layout": "low",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T145",
+      "notch": false,
+      "case": [
+        35.9,
+        48,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 22,
+      "aft_h": 16,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 7.4,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F065",
+      "gen": 2,
+      "L": 64,
+      "B": 11.200000000000001,
+      "free": 1.770837012152993,
+      "profile": "round",
+      "fore": 0.21,
+      "fore_h": 3.8,
+      "house": [
+        28.4,
+        36.6,
+        8.6,
+        4
+      ],
+      "helm": [
+        29,
+        36,
+        8,
+        3.8
+      ],
+      "stack": [
+        38.8,
+        3.6,
+        14
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        12.8,
+        24.723773220691758
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "64A-sirius",
+      "hull_id": "fishing-g2-64a-sirius",
+      "study_layout": "full",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T145",
+      "notch": false,
+      "case": [
+        35.9,
+        48,
+        3.8
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 3.8px",
+      "study_finish": "timber",
+      "mast_h": 22,
+      "aft_h": 16,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 7.4,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F066",
+      "gen": 2,
+      "L": 64,
+      "B": 11.200000000000001,
+      "free": 1.770837012152993,
+      "profile": "round",
+      "fore": 0.21,
+      "fore_h": 3.8,
+      "house": [
+        28.4,
+        36.6,
+        8.6,
+        4
+      ],
+      "helm": [
+        29,
+        36,
+        8,
+        3.8
+      ],
+      "stack": [
+        38.8,
+        3.6,
+        14
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        12.8,
+        24.723773220691758
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "64A-sirius",
+      "hull_id": "fishing-g2-64a-sirius",
+      "study_layout": "step",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T145",
+      "notch": false,
+      "case": [
+        35.9,
+        48,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 22,
+      "aft_h": 16,
+      "stays": false,
+      "aft_module": [
+        3.8,
+        6,
+        0
+      ],
+      "case_width": 7.4,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F067",
+      "gen": 2,
+      "L": 64,
+      "B": 11.200000000000001,
+      "free": 1.770837012152993,
+      "profile": "round",
+      "fore": 0.21,
+      "fore_h": 3.8,
+      "house": [
+        28.4,
+        36.6,
+        8.6,
+        4
+      ],
+      "helm": [
+        29,
+        36,
+        8,
+        3.8
+      ],
+      "stack": [
+        38.8,
+        3.6,
+        14
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        12.8,
+        24.723773220691758
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "64A-sirius",
+      "hull_id": "fishing-g2-64a-sirius",
+      "study_layout": "inset",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T145",
+      "notch": false,
+      "case": [
+        35.9,
+        48,
+        2.4
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 2.4px",
+      "study_finish": "timber",
+      "mast_h": 22,
+      "aft_h": 16,
+      "stays": false,
+      "aft_module": [
+        4.4,
+        5,
+        1
+      ],
+      "case_width": 7.4,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F068",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        35.4,
+        43.6,
+        10.2,
+        4
+      ],
+      "helm": [
+        36,
+        43,
+        9.6,
+        3.8
+      ],
+      "stack": [
+        46,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        16.0,
+        31.200000000000003
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing",
+      "study_layout": "low",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T136",
+      "notch": false,
+      "case": [
+        42.9,
+        60.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 25,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 9,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F069",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        35.4,
+        43.6,
+        10.2,
+        4
+      ],
+      "helm": [
+        36,
+        43,
+        9.6,
+        3.8
+      ],
+      "stack": [
+        46,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        16.0,
+        31.200000000000003
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing",
+      "study_layout": "short",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T136",
+      "notch": false,
+      "case": [
+        42.9,
+        55.5,
+        2.4
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 2.4px",
+      "study_finish": "timber",
+      "mast_h": 25,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 9,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F070",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        35.4,
+        43.6,
+        10.2,
+        4
+      ],
+      "helm": [
+        36,
+        43,
+        9.6,
+        3.8
+      ],
+      "stack": [
+        46,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        16.0,
+        31.200000000000003
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing",
+      "study_layout": "full",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T136",
+      "notch": false,
+      "case": [
+        42.9,
+        60.5,
+        3.8
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 3.8px",
+      "study_finish": "timber",
+      "mast_h": 25,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 9,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F071",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        35.4,
+        43.6,
+        10.2,
+        4
+      ],
+      "helm": [
+        36,
+        43,
+        9.6,
+        3.8
+      ],
+      "stack": [
+        46,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        16.0,
+        31.200000000000003
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing",
+      "study_layout": "step",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T136",
+      "notch": false,
+      "case": [
+        42.9,
+        60.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 25,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        3.8,
+        6,
+        0
+      ],
+      "case_width": 9,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F072",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        35.4,
+        43.6,
+        10.2,
+        4
+      ],
+      "helm": [
+        36,
+        43,
+        9.6,
+        3.8
+      ],
+      "stack": [
+        46,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        16.0,
+        31.200000000000003
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing",
+      "study_layout": "inset",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T136",
+      "notch": false,
+      "case": [
+        42.9,
+        60.5,
+        2.4
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 2.4px",
+      "study_finish": "timber",
+      "mast_h": 25,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        4.4,
+        5,
+        1
+      ],
+      "case_width": 9,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F073",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        43.4,
+        52.6,
+        11.6,
+        4
+      ],
+      "helm": [
+        44,
+        52,
+        11,
+        3.8
+      ],
+      "stack": [
+        55,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        19.200000000000003,
+        37.700500982970176
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "low",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T146",
+      "notch": false,
+      "case": [
+        51.9,
+        73.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 26,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 10.5,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F074",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        43.4,
+        52.6,
+        11.6,
+        4
+      ],
+      "helm": [
+        44,
+        52,
+        11,
+        3.8
+      ],
+      "stack": [
+        55,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        19.200000000000003,
+        37.700500982970176
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "full",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T146",
+      "notch": false,
+      "case": [
+        51.9,
+        73.5,
+        3.8
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 3.8px",
+      "study_finish": "timber",
+      "mast_h": 26,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 10.5,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F075",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        43.4,
+        52.6,
+        11.6,
+        4
+      ],
+      "helm": [
+        44,
+        52,
+        11,
+        3.8
+      ],
+      "stack": [
+        55,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        19.200000000000003,
+        37.700500982970176
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "step",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T146",
+      "notch": false,
+      "case": [
+        51.9,
+        73.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 26,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        3.8,
+        6,
+        0
+      ],
+      "case_width": 10.5,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F076",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        43.4,
+        52.6,
+        11.6,
+        4
+      ],
+      "helm": [
+        44,
+        52,
+        11,
+        3.8
+      ],
+      "stack": [
+        55,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        19.200000000000003,
+        37.700500982970176
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "split",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T146",
+      "notch": false,
+      "case": [
+        51.9,
+        73.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 26,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        4.4,
+        7,
+        1
+      ],
+      "case_width": 10.5,
+      "raised_bridge": 0
+    },
+    {
+      "id": "F077",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        43.4,
+        52.6,
+        11.6,
+        6.2
+      ],
+      "helm": [
+        43.45,
+        52.55,
+        13.0,
+        3.8
+      ],
+      "stack": [
+        55,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        19.200000000000003,
+        37.700500982970176
+      ],
+      "helm_front": 2.0,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "step / raised 1",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T146",
+      "notch": false,
+      "case": [
+        51.9,
+        73.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 26,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        3.8,
+        6,
+        0
+      ],
+      "case_width": 10.5,
+      "raised_bridge": 1
+    },
+    {
+      "id": "F078",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        43.4,
+        52.6,
+        11.6,
+        7.6
+      ],
+      "helm": [
+        43.45,
+        52.55,
+        14.0,
+        3.8
+      ],
+      "stack": [
+        55,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        19.200000000000003,
+        37.700500982970176
+      ],
+      "helm_front": 2.8,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "full / raised 2",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T146",
+      "notch": false,
+      "case": [
+        51.9,
+        73.5,
+        3.8
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 3.8px",
+      "study_finish": "timber",
+      "mast_h": 26,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 10.5,
+      "raised_bridge": 2
+    },
+    {
+      "id": "F079",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        43.4,
+        52.6,
+        11.6,
+        6.8
+      ],
+      "helm": [
+        43.45,
+        52.55,
+        12.4,
+        3.8
+      ],
+      "stack": [
+        55,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        19.200000000000003,
+        37.700500982970176
+      ],
+      "helm_front": 1.2,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "inset / raised 3",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T146",
+      "notch": false,
+      "case": [
+        51.9,
+        73.5,
+        2.4
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 2.4px",
+      "study_finish": "timber",
+      "mast_h": 26,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        4.4,
+        5,
+        1
+      ],
+      "case_width": 10.5,
+      "raised_bridge": 3
+    },
+    {
+      "id": "F080",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        35.4,
+        43.6,
+        10.2,
+        4
+      ],
+      "helm": [
+        36,
+        43,
+        9.6,
+        3.8
+      ],
+      "stack": [
+        46,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        16.0,
+        31.200000000000003
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing",
+      "study_layout": "tall aft cabin",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T136",
+      "notch": false,
+      "case": [
+        42.9,
+        60.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 25,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        4.9,
+        7.5,
+        0
+      ],
+      "case_width": 9,
+      "raised_bridge": 0,
+      "refined": true
+    },
+    {
+      "id": "F081",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        35.4,
+        43.6,
+        10.2,
+        4
+      ],
+      "helm": [
+        36,
+        43,
+        9.6,
+        3.8
+      ],
+      "stack": [
+        46,
+        4,
+        15.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        16.0,
+        31.200000000000003
+      ],
+      "helm_front": 0.65,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing",
+      "study_layout": "long inset aft cabin",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T136",
+      "notch": false,
+      "case": [
+        42.9,
+        60.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 25,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        4.0,
+        9,
+        1
+      ],
+      "case_width": 9,
+      "raised_bridge": 0,
+      "refined": true
+    },
+    {
+      "id": "F082",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        43.4,
+        52.6,
+        11.6,
+        6.2
+      ],
+      "helm": [
+        43.050000000000004,
+        52.949999999999996,
+        13.0,
+        3.8
+      ],
+      "stack": [
+        55,
+        4,
+        17.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        19.200000000000003,
+        37.700500982970176
+      ],
+      "helm_front": 2.8,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "rounded bridge / step",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T146",
+      "notch": false,
+      "case": [
+        51.9,
+        73.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 26,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        3.8,
+        6,
+        0
+      ],
+      "case_width": 10.5,
+      "raised_bridge": 1,
+      "refined": true
+    },
+    {
+      "id": "F083",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        43.4,
+        52.6,
+        11.6,
+        7.6
+      ],
+      "helm": [
+        43.050000000000004,
+        52.949999999999996,
+        14.0,
+        3.8
+      ],
+      "stack": [
+        55,
+        4,
+        17.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        19.200000000000003,
+        37.700500982970176
+      ],
+      "helm_front": 2.8,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "rounded bridge / full",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T146",
+      "notch": false,
+      "case": [
+        51.9,
+        73.5,
+        3.8
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 3.8px",
+      "study_finish": "timber",
+      "mast_h": 26,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 10.5,
+      "raised_bridge": 2,
+      "refined": true
+    },
+    {
+      "id": "F084",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        43.4,
+        52.6,
+        11.6,
+        6.8
+      ],
+      "helm": [
+        43.050000000000004,
+        52.949999999999996,
+        12.4,
+        3.8
+      ],
+      "stack": [
+        55,
+        4,
+        17.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        19.200000000000003,
+        37.700500982970176
+      ],
+      "helm_front": 1.8,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "rounded bridge / inset",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T146",
+      "notch": false,
+      "case": [
+        51.9,
+        73.5,
+        2.4
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 2.4px",
+      "study_finish": "timber",
+      "mast_h": 26,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        4.4,
+        5,
+        1
+      ],
+      "case_width": 10.5,
+      "raised_bridge": 3,
+      "refined": true
+    },
+    {
+      "id": "F085",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        43.4,
+        52.6,
+        11.6,
+        7.6
+      ],
+      "helm": [
+        43.050000000000004,
+        52.949999999999996,
+        14.0,
+        3.8
+      ],
+      "stack": [
+        55,
+        4,
+        17.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        19.200000000000003,
+        37.700500982970176
+      ],
+      "helm_front": 2.8,
+      "roof_front": 2.6,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "rounded bridge / split",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T146",
+      "notch": false,
+      "case": [
+        51.9,
+        73.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "arch",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 26,
+      "aft_h": 20,
+      "stays": false,
+      "aft_module": [
+        4.4,
+        7,
+        1
+      ],
+      "case_width": 10.5,
+      "raised_bridge": 2,
+      "refined": true
+    },
+    {
+      "id": "F056",
+      "gen": 2,
+      "L": 44,
+      "B": 7.075000000000001,
+      "free": 0.5299504458551829,
+      "profile": "round",
+      "fore": 0.22,
+      "fore_h": 2.5,
+      "house": [
+        20.4,
+        27.6,
+        6.4,
+        1.3
+      ],
+      "helm": [
+        21,
+        27,
+        5.8,
+        3.8
+      ],
+      "stack": [
+        29.3,
+        3.2,
+        11.5
+      ],
+      "gear": "trawl-tall",
+      "work": [
+        8.8,
+        16.678702971162956
+      ],
+      "helm_front": 0.65,
+      "roof_front": 0.8,
+      "window_style": "divided",
+      "enclosed_forecastle": false,
+      "anchor": "44A-steam",
+      "hull_id": "fishing-g2-44a-steam",
+      "study_layout": "single-storey / low casing",
+      "study_gear": "side trawl",
+      "study_role": "trawler",
+      "hull_serial": "T144",
+      "notch": false,
+      "case": [
+        26.9,
+        34.5,
+        1.6
+      ],
+      "rake": 0.0,
+      "rig": "aft-derrick",
+      "gallows": "angled",
+      "study_massing": "case 1.6px",
+      "study_finish": "timber",
+      "mast_h": 18,
+      "aft_h": 13,
+      "stays": false,
+      "aft_module": [
+        0,
+        0,
+        0
+      ],
+      "case_width": 5.3,
+      "raised_bridge": 0
+    }
+  ],
+  "utility": [
+    {
+      "id": "U014",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        46.4,
+        70.4,
+        12.209999999999999,
+        3.2
+      ],
+      "helm": [
+        48.0,
+        58.4,
+        11.055000000000001,
+        4.4
+      ],
+      "stack": [
+        64.80000000000001,
+        3.6,
+        10.6
+      ],
+      "gear": "derrick-long",
+      "work": [
+        16.0,
+        44.0
+      ],
+      "helm_front": 1.3,
+      "roof_front": 2.6,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing-notch",
+      "study_layout": "U-b",
+      "study_gear": "derrick-long",
+      "study_role": "utility",
+      "hull_serial": "T140",
+      "notch": true,
+      "study_massing": "split",
+      "study_finish": "buff"
+    },
+    {
+      "id": "U015",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        46.4,
+        70.4,
+        12.209999999999999,
+        3.2
+      ],
+      "helm": [
+        48.0,
+        58.4,
+        11.055000000000001,
+        4.4
+      ],
+      "stack": [
+        64.80000000000001,
+        3.6,
+        10.6
+      ],
+      "gear": "derrick",
+      "work": [
+        16.0,
+        44.0
+      ],
+      "helm_front": 1.3,
+      "roof_front": 2.6,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing",
+      "study_layout": "U-b",
+      "study_gear": "derrick",
+      "study_role": "utility",
+      "hull_serial": "T136",
+      "notch": false,
+      "study_massing": "split",
+      "study_finish": "black"
+    },
+    {
+      "id": "U016",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        46.4,
+        68.0,
+        12.209999999999999,
+        3.0
+      ],
+      "helm": [
+        47.199999999999996,
+        56.8,
+        10.725,
+        5.0
+      ],
+      "stack": [
+        62.400000000000006,
+        3.5,
+        10.5
+      ],
+      "gear": "derrick-low",
+      "work": [
+        16.0,
+        44.0
+      ],
+      "helm_front": 1.3,
+      "roof_front": 2.6,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing-notch",
+      "study_layout": "U-e",
+      "study_gear": "derrick-low",
+      "study_role": "utility",
+      "hull_serial": "T140",
+      "notch": true,
+      "study_massing": "compact",
+      "study_finish": "buff"
+    },
+    {
+      "id": "U017",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        42.400000000000006,
+        69.6,
+        13.200000000000001,
+        3.4
+      ],
+      "helm": [
+        44.0,
+        55.199999999999996,
+        11.879999999999999,
+        4.0
+      ],
+      "stack": [
+        62.400000000000006,
+        4.1,
+        10.5
+      ],
+      "gear": "goalpost",
+      "work": [
+        16.0,
+        40.00000000000001
+      ],
+      "helm_front": 1.3,
+      "roof_front": 2.6,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing-notch",
+      "study_layout": "U-d",
+      "study_gear": "goalpost",
+      "study_role": "utility",
+      "hull_serial": "T140",
+      "notch": true,
+      "study_massing": "continuous",
+      "study_finish": "buff"
+    },
+    {
+      "id": "U018",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        40.0,
+        64.80000000000001,
+        12.209999999999999,
+        3.8
+      ],
+      "helm": [
+        40.8,
+        51.2,
+        11.22,
+        4.4
+      ],
+      "stack": [
+        57.599999999999994,
+        3.6,
+        9.8
+      ],
+      "gear": "derrick-long",
+      "work": [
+        16.0,
+        37.6
+      ],
+      "helm_front": 1.3,
+      "roof_front": 2.6,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing",
+      "study_layout": "U-a",
+      "study_gear": "derrick-long",
+      "study_role": "utility",
+      "hull_serial": "T136",
+      "notch": false,
+      "study_massing": "shelter",
+      "study_finish": "buff"
+    },
+    {
+      "id": "U019",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        34.4,
+        58.4,
+        12.540000000000001,
+        4.0
+      ],
+      "helm": [
+        35.2,
+        46.4,
+        11.385,
+        4.1
+      ],
+      "stack": [
+        52.800000000000004,
+        3.9,
+        10.4
+      ],
+      "gear": "derrick",
+      "work": [
+        16.0,
+        32.0
+      ],
+      "helm_front": 1.3,
+      "roof_front": 2.6,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing",
+      "study_layout": "U-c",
+      "study_gear": "derrick",
+      "study_role": "utility",
+      "hull_serial": "T136",
+      "notch": false,
+      "study_massing": "compact",
+      "study_finish": "black"
+    },
+    {
+      "id": "U020",
+      "gen": 2,
+      "L": 44,
+      "B": 7.075000000000001,
+      "free": 0.5299504458551829,
+      "profile": "round",
+      "fore": 0.22,
+      "fore_h": 2.5,
+      "house": [
+        25.52,
+        38.72,
+        6.7155000000000005,
+        2.401729371782727
+      ],
+      "helm": [
+        26.4,
+        32.12,
+        6.080250000000001,
+        3.3023778862012496
+      ],
+      "stack": [
+        35.64,
+        2.701945543255568,
+        7.955728544030283
+      ],
+      "gear": "derrick-low",
+      "work": [
+        8.8,
+        23.718702971162955
+      ],
+      "helm_front": 0.9757025572867328,
+      "roof_front": 0.8,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "44A-steam",
+      "hull_id": "fishing-g2-44a-steam",
+      "study_layout": "U-b",
+      "study_gear": "derrick-low",
+      "study_role": "utility",
+      "hull_serial": "T144",
+      "notch": false,
+      "study_massing": "split",
+      "study_finish": "buff"
+    },
+    {
+      "id": "U021",
+      "gen": 2,
+      "L": 64,
+      "B": 11.200000000000001,
+      "free": 1.770837012152993,
+      "profile": "round",
+      "fore": 0.21,
+      "fore_h": 3.8,
+      "house": [
+        37.12,
+        56.32,
+        9.768,
+        2.8749690390776568
+      ],
+      "helm": [
+        38.4,
+        46.72,
+        8.844000000000001,
+        3.953082428731778
+      ],
+      "stack": [
+        51.84,
+        3.2343401689623636,
+        9.523334941944736
+      ],
+      "gear": "derrick-long",
+      "work": [
+        12.8,
+        34.963773220691756
+      ],
+      "helm_front": 1.167956172125298,
+      "roof_front": 2.6,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "64A-sirius",
+      "hull_id": "fishing-g2-64a-sirius",
+      "study_layout": "U-b",
+      "study_gear": "derrick-long",
+      "study_role": "utility",
+      "hull_serial": "T145",
+      "notch": false,
+      "study_massing": "split",
+      "study_finish": "buff"
+    },
+    {
+      "id": "U022",
+      "gen": 2,
+      "L": 96,
+      "B": 17.8,
+      "free": 3.756255518229489,
+      "profile": "round",
+      "fore": 0.19,
+      "fore_h": 4.5,
+      "house": [
+        55.67999999999999,
+        84.48,
+        14.652000000000001,
+        3.492665356039767
+      ],
+      "helm": [
+        57.599999999999994,
+        70.08,
+        13.266000000000002,
+        4.80241486455468
+      ],
+      "stack": [
+        77.76,
+        3.929248525544738,
+        11.569453991881726
+      ],
+      "gear": "derrick-long",
+      "work": [
+        19.200000000000003,
+        53.06050098297017
+      ],
+      "helm_front": 1.4188953008911553,
+      "roof_front": 2.6,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "96A-heavy-steam",
+      "hull_id": "fishing-g2-96a-heavy-steam",
+      "study_layout": "U-b",
+      "study_gear": "derrick-long",
+      "study_role": "utility",
+      "hull_serial": "T146",
+      "notch": false,
+      "study_massing": "split",
+      "study_finish": "buff"
+    },
+    {
+      "id": "U023",
+      "gen": 2,
+      "L": 112,
+      "B": 21.099999999999998,
+      "free": 4.748964771267738,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        64.96,
+        98.56,
+        17.093999999999998,
+        3.7119999999999997
+      ],
+      "helm": [
+        67.2,
+        81.75999999999999,
+        15.477,
+        5.104
+      ],
+      "stack": [
+        90.72,
+        4.176,
+        12.296
+      ],
+      "gear": "derrick-long",
+      "work": [
+        22.400000000000002,
+        62.175999999999995
+      ],
+      "helm_front": 1.508,
+      "roof_front": 2.6,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "steam-working-g2-112-t147",
+      "study_layout": "U-b",
+      "study_gear": "derrick-long",
+      "study_role": "utility",
+      "hull_serial": "T147",
+      "notch": false,
+      "study_massing": "split",
+      "study_finish": "buff"
+    },
+    {
+      "id": "U024",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        46.4,
+        70.4,
+        12.209999999999999,
+        3.2
+      ],
+      "helm": [
+        48.0,
+        58.4,
+        11.055000000000001,
+        4.4
+      ],
+      "stack": [
+        64.80000000000001,
+        3.6,
+        10.6
+      ],
+      "gear": "derrick-long",
+      "work": [
+        16.0,
+        44.0
+      ],
+      "helm_front": 1.3,
+      "roof_front": 2.6,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing",
+      "study_layout": "U-b",
+      "study_gear": "derrick-long",
+      "study_role": "utility",
+      "hull_serial": "T136",
+      "notch": false,
+      "study_massing": "split",
+      "study_finish": "buff"
+    },
+    {
+      "id": "U025",
+      "gen": 2,
+      "L": 80,
+      "B": 14.5,
+      "free": 2.7635462651912412,
+      "profile": "round",
+      "fore": 0.2,
+      "fore_h": 4.2,
+      "house": [
+        46.4,
+        70.4,
+        12.209999999999999,
+        3.2
+      ],
+      "helm": [
+        48.0,
+        58.4,
+        11.055000000000001,
+        4.4
+      ],
+      "stack": [
+        64.80000000000001,
+        3.6,
+        10.6
+      ],
+      "gear": "derrick-long",
+      "work": [
+        16.0,
+        44.0
+      ],
+      "helm_front": 1.3,
+      "roof_front": 2.6,
+      "window_style": "panes",
+      "enclosed_forecastle": false,
+      "anchor": "80A-side-fishing",
+      "hull_id": "fishing-g2-80a-side-fishing-notch",
+      "study_layout": "U-b",
+      "study_gear": "derrick-long",
+      "study_role": "utility",
+      "hull_serial": "T140",
+      "notch": true,
+      "study_massing": "split",
+      "study_finish": "buff"
+    }
+  ]
+}

@@ -40,6 +40,7 @@ For passenger and mail storey variations and ferry exports, see [the passenger g
 - [Gen 2 freight calibration](cases/gen2-freight-0633/README.md)
 - [Gen 2 tanker](cases/gen2-tanker/README.md)
 - [Gen 3 RoPax](cases/gen3-ropax/README.md)
+- [Gen 2 steam trawlers and utility vessels](cases/gen2-steam-working/README.md)
 
 This directory is curated for mesh, procedural and decal design. Full historical runs are available in the original development archives. The retained-files manifest controls development packaging; new generated results belong in `runs/`.
 

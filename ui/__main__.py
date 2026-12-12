@@ -122,6 +122,7 @@ def start_job(recipes,headings,export=False):
      z.write(ROOT/'vocabulary/primitives.json','vocabulary/primitives.json')
      z.write(ROOT/'vocabulary/grammars.json','vocabulary/grammars.json')
      if any(r.get('hover') for r in recipes):z.write(ROOT/'vocabulary/hovercraft.json','vocabulary/hovercraft.json')
+     if any(r.get('steam_working') for r in recipes):z.write(ROOT/'vocabulary/steam-working.json','vocabulary/steam-working.json')
      if any(r.get('fishing') for r in recipes):z.write(ROOT/'vocabulary/fishing.json','vocabulary/fishing.json')
      if any(r.get('deck_cargo') for r in recipes):z.write(ROOT/'vocabulary/deck-cargo.json','vocabulary/deck-cargo.json')
      z.writestr('manifest.json',json.dumps(dict(state,status='complete',download=f'/runs/{jid}/export.zip'),indent=2))
@@ -134,7 +135,7 @@ def start_job(recipes,headings,export=False):
  threading.Thread(target=run,daemon=True).start();return jid
 
 def overlay_options(r,q,old=None):
- source=old or {};cfg=q.get('overlays',source.get('overlays',r.get('overlays',{}) if r.get('ropax') or r.get('barge_reviewed') or r.get('frozen_freight') or r.get('mail_packet') or r.get('collier_reviewed') else {}))
+ source=old or {};cfg=q.get('overlays',source.get('overlays',r.get('overlays',{}) if r.get('ropax') or r.get('barge_reviewed') or r.get('frozen_freight') or r.get('mail_packet') or r.get('collier_reviewed') or r.get('steam_working') else {}))
  r['overlays']={k:bool(cfg.get(k,False)) for k in ('hatches','gear','masts')}
  if r.get('hover'):
   r['overlays']['gear']=False;r['overlays']['masts']=False
@@ -162,7 +163,7 @@ def overlay_options(r,q,old=None):
  if q.get('working_massing',source.get('working_massing',False)) and not r.get('working_massing'):
   from src.house_design.working_boats import apply_massing
   h=next(h for h in HULLS if h['id']==r['hull_id'])
-  if (r['family']=='barge' and h.get('house_library')) or r.get('fishing'):
+  if (r['family']=='barge' and h.get('house_library')) or (r.get('fishing') and not r.get('steam_working')):
    spec=json.loads((ROOT/'vocabulary/hulls'/h['id']/'spec.json').read_text())
    apply_massing(r,spec)
    r['working_massing']=True
@@ -272,6 +273,8 @@ class Handler(BaseHTTPRequestHandler):
      options=hovercraft.WINDOWS if r['family']=='hover-pax' else hovercraft.WINDOWS[:3];r['window_style']=random.Random(int(q['seed'])).choice([v for v in options if v!=r['window_style']])
      if r['family']=='hover-utility' and r.get('reviewed_hover'):r['utility_glazing']={'divided':'reviewed','small-panes':'small-panes','wraparound':'wraparound'}[r['window_style']]
      return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
+    if r.get('steam_working'):
+     raise ValueError('Steam working equipment is fixed to its arrangement; reroll the vessel')
     if r.get('hover'):
      raise ValueError('Hovercraft: only windows can be rerolled independently; cargo proxy follows working deck')
     if r.get('barge_reviewed'):

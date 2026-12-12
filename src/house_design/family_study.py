@@ -6,6 +6,7 @@ from .operations import rng
 
 
 def apply_family_grammar(recipe):
+    if recipe.get('steam_working'):return
     family=recipe['family']
     g=recipe['generation']
     n=recipe['length_px']

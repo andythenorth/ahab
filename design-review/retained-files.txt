@@ -65,29 +65,6 @@ design-review/cases/gen2-gcv/release-validation/80/recipes.json
 design-review/cases/gen2-gcv/release-validation/96/recipes.json
 design-review/cases/gen2-gcv/release-validation/integrated-S-2x.png
 design-review/cases/gen2-gcv/release-validation/integrated-SW-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_aft/aft-NE-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_aft/aft-S-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_aft/aft-SW-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_compact/comparison-S-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_compact/comparison-SW-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_deck_finish/decals-S-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_deck_finish/decals-SW-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_deck_finish/house-S-4x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_deck_finish/house-SW-4x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_native_decals/house-NE-4x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_native_decals/house-S-4x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_native_decals/house-SW-4x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_native_decals/refined/decals-NE-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_native_decals/refined/decals-S-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gcv_native_decals/refined/decals-SW-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gen2_study/branches-2x.png
-design-review/cases/gen2-gcv/rounds/ahab_gen2_study/rake-comparison-2x.png
-design-review/cases/gen2-gcv/rounds/gen2_studies/01_gcv.svg
-design-review/cases/gen2-gcv/rounds/gen2_studies/02_cargo_liner.svg
-design-review/cases/gen2-gcv/rounds/gen2_studies/03_mini_bulker.svg
-design-review/cases/gen2-gcv/rounds/gen2_studies/04_length_study.svg
-design-review/cases/gen2-gcv/rounds/gen2_studies/05_gcv_reference_study.svg
-design-review/cases/gen2-gcv/rounds/gen2_studies/06_gcv_length_study.svg
 design-review/cases/gen2-tanker/README.md
 design-review/cases/gen2-tanker/ga-history/early-bridge-plans.png
 design-review/cases/gen2-tanker/ga-history/round28-elevations.png
@@ -246,3 +223,17 @@ design-review/cases/gen2-collier/r24/README.md
 design-review/cases/gen2-collier/r24/R24-casing-comparison.png
 
 design-review/cases/gen2-collier/r24/R24-112-E-all-3x.png
+
+# Gen 2 steam working craft
+design-review/cases/gen2-steam-working/README.md
+design-review/cases/gen2-steam-working/references/FD265-raised-bridge.webp
+design-review/cases/gen2-steam-working/references/Robert-Stroud-GA.webp
+design-review/cases/gen2-steam-working/references/aft-machinery-casings.webp
+design-review/cases/gen2-steam-working/references/trawler-photo.webp
+design-review/cases/gen2-steam-working/trawler-preview-2x.png
+design-review/cases/gen2-steam-working/utility-preview-2x.png
+design-review/cases/gen2-collier/r25/R25-production-3x.png
+design-review/cases/gen2-collier/r25/R25-stern-detail-5x.png
+design-review/cases/gen2-collier/r25/README.md
+design-review/cases/gen2-collier/r26/R26-production-houses-6x.png
+design-review/cases/gen2-collier/r26/README.md

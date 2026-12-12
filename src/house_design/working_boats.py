@@ -94,6 +94,7 @@ def vary_trawler(recipe, variant):
 
 def apply_massing(recipe, hull_spec):
     """Apply a repeatable layout choice to a fresh eligible recipe in Studio."""
+    if recipe.get('steam_working'):return
     variant = (rng(recipe['seed'],recipe['family'],recipe['length_px'],'working-boat-massing').randrange(3)
                + recipe['ordinal']) % 3 if recipe['strength'] else 1
     family = recipe['family']
