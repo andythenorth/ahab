@@ -1,3 +1,7 @@
+# Gen 2 collier
+
+Current default at 80–128px: [R19 integration](r19/README.md). The following is the historical legacy grammar, still selectable by explicit hull ID; 44/64 remain unchanged.
+
 # Gen 2 collier — production candidate, 0.6.31
 
 Production routes: `src/house_design/collier_g2.py` and `collier_g2_decals.py`, called only for Gen 2 bulkers on `coastal-g2-{44,64,80,96,112,128}-v1`. Existing hulls are frozen and all upper works are fitted to the original deck profile. Three weighted island types (forward, Dyna, flatiron), independent seeded support/bridge/plant/hold/mast/decal domains, compact/stepped/long aft casings. Wheelhouse longitudinal depth 4.6–6.9 native units, minimum height 3; no thin bridges. Original forward bulwark preserved. Flatirons have lower supports and shorter masts/funnels; conventional vessels have taller funnels. Main wells have size-dependent asymmetric divisions; larger vessels can acquire a raised quarterdeck hold where sufficient level deck remains. No cargo derricks. Face-local doors, bays, portholes, bridge glazing and white-edged deck or warm weather decks. All finishes are indexed palette and rendered natively.

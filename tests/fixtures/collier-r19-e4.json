@@ -1,0 +1,162 @@
+[
+  {
+    "size": 80,
+    "heading": "NE",
+    "sha256": "002264e45cd98d0bb93abfeb5b659099a4ef7255878c9d9dfc60e9058add13d3"
+  },
+  {
+    "size": 80,
+    "heading": "N",
+    "sha256": "12d5cb7280fa84cbd65259901007147def683888ee8fd3e89c2ff79bada0d943"
+  },
+  {
+    "size": 80,
+    "heading": "SE",
+    "sha256": "9f8eb76a47f693f866a6fdd05689cc3a361ccde4d09fc9ab52819e53213b38b0"
+  },
+  {
+    "size": 80,
+    "heading": "E",
+    "sha256": "c2ec7c560ab5cab3a73a7a690b988b03293ad3f8ae4b650a1c5cacd54c772df2"
+  },
+  {
+    "size": 80,
+    "heading": "SW",
+    "sha256": "aa2dbb68721bd08f5d819364863677d3bf7df6262c71bbd638132659a1b7e847"
+  },
+  {
+    "size": 80,
+    "heading": "S",
+    "sha256": "bab0aab9dc92c7a10a746f8ab78982b98b51ed238774ff463166eaaf554c8d51"
+  },
+  {
+    "size": 80,
+    "heading": "NW",
+    "sha256": "01d6ca1c258a47e184a7a153f42b89b6dda9f07c936e2f56b065b8a4ca60c9d5"
+  },
+  {
+    "size": 80,
+    "heading": "W",
+    "sha256": "9688529eebbb980265d5f7e01416c81c72f364516a46ec4a5751d5e6b811a1c3"
+  },
+  {
+    "size": 96,
+    "heading": "NE",
+    "sha256": "970aaed1f885fa8fdc76d475f126a159f40acb1fe15f17cdd0e61cb4f2f9bc37"
+  },
+  {
+    "size": 96,
+    "heading": "N",
+    "sha256": "e91c851d499f71db8ac27ee6d80a44abc3d1004eaf2858ca3a557212894fd448"
+  },
+  {
+    "size": 96,
+    "heading": "SE",
+    "sha256": "b66bdbd26dfcddaad1324f1bdc3533c8ffe4208ab859ff20e634c010cf75b3a9"
+  },
+  {
+    "size": 96,
+    "heading": "E",
+    "sha256": "554a3420e7145097b7755a8779e2a0ae19ce25290af8bf8b51a12c0e0ecdd7bc"
+  },
+  {
+    "size": 96,
+    "heading": "SW",
+    "sha256": "7553aa8ea065fd08db40a40142eb1047f678846d06cb8290e5429040ef944ab8"
+  },
+  {
+    "size": 96,
+    "heading": "S",
+    "sha256": "8c04a0e90814c97418135cf2c34b507d86fcd20e25b9992fb009d61f585935b3"
+  },
+  {
+    "size": 96,
+    "heading": "NW",
+    "sha256": "52044b5e36332c4c79e4901a9cfb6d14bf83c8fd6376093c3eb944f692ae5aa0"
+  },
+  {
+    "size": 96,
+    "heading": "W",
+    "sha256": "1b2f58b339b17594dc1257459793b9058c4a7ad66a8ab759b1a0b97778c62a49"
+  },
+  {
+    "size": 112,
+    "heading": "NE",
+    "sha256": "5b6f96c286ebebb5fdb8a5288eaa095dc3ed6c13e4b347d3f78123be90bc0495"
+  },
+  {
+    "size": 112,
+    "heading": "N",
+    "sha256": "346db8fba9ce06ff506b51b2f317dfd010f8820ccaeed8146473f8cc8bd88920"
+  },
+  {
+    "size": 112,
+    "heading": "SE",
+    "sha256": "ed6b8ba63c4405c38a43136a9fd2a5906724a9010e45746cf0bf10f6100ef6c4"
+  },
+  {
+    "size": 112,
+    "heading": "E",
+    "sha256": "9c025b6aef8b1b37e87f3bcbe3b30d4e51b14de356ad5daa20670c3ff0adb045"
+  },
+  {
+    "size": 112,
+    "heading": "SW",
+    "sha256": "f6edd2f5ca052a46dc5534e73f547ec51c113fc5d401b2e65adc40f32e472757"
+  },
+  {
+    "size": 112,
+    "heading": "S",
+    "sha256": "32af65b9584933b3ffc8504f1821157d06022ebbdf24a19dd9313f3ac445482b"
+  },
+  {
+    "size": 112,
+    "heading": "NW",
+    "sha256": "cbc7f82a62788c98e3797f0e3e6875640a32e37dd6836d88d7759de978b4915b"
+  },
+  {
+    "size": 112,
+    "heading": "W",
+    "sha256": "2c9fa5d6c72c9c887499085e3f16e5aa27570c356e2db9384d523d9e625504b2"
+  },
+  {
+    "size": 128,
+    "heading": "NE",
+    "sha256": "088da1111c167f9ffb53e23d58c4c075a753e2c33c7b7454fa90bc2fbc44101e"
+  },
+  {
+    "size": 128,
+    "heading": "N",
+    "sha256": "370fa6637f1fb524803d333ae6efb4e0c1dfadd3976cc78400a7c5c27a04a8fe"
+  },
+  {
+    "size": 128,
+    "heading": "SE",
+    "sha256": "fa7db5da81952e255cae6f4842406ffe70199ba546fc77959c8cf61ebee3a54c"
+  },
+  {
+    "size": 128,
+    "heading": "E",
+    "sha256": "c2e7b134cd6a8765de25fe76f249b7bdd5b36be0810b9ad4f0d9bef53fa5d156"
+  },
+  {
+    "size": 128,
+    "heading": "SW",
+    "sha256": "083f9f6481bab52e7f755b63c495e59fd4885a7657c9cf4f1c16d64bdbe7f575"
+  },
+  {
+    "size": 128,
+    "heading": "S",
+    "sha256": "f1cdf9df95913b32b550f229911f9ae0ddf71c1c2b23e918dd86fc3e0a76ebba"
+  },
+  {
+    "size": 128,
+    "heading": "NW",
+    "sha256": "b060b40b598e153c6bf535c6d8d881379e2da72ed5041903393d284fb0440551"
+  },
+  {
+    "size": 128,
+    "heading": "W",
+    "sha256": "5ab99670e82480d4846a0b9ae252710e3c43700c095c9bd98125c4c2c32eff2e"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "size": 80,
+    "layout": "E",
+    "arrangement": "E / 80-F1-timber-2/80-B3",
+    "diameter": 4.882378521220328,
+    "top": 20.2934
+  },
+  {
+    "size": 80,
+    "layout": "E",
+    "arrangement": "E / 80-F3-white-2-barge/80-B3",
+    "diameter": 4.882378521220328,
+    "top": 20.2934
+  },
+  {
+    "size": 80,
+    "layout": "E",
+    "arrangement": "E / 80-F1-timber-2/80-B5",
+    "diameter": 4.882378521220328,
+    "top": 20.2934
+  },
+  {
+    "size": 80,
+    "layout": "E",
+    "arrangement": "E / 80-F3-white-2-barge/80-B5",
+    "diameter": 4.882378521220328,
+    "top": 20.2934
+  },
+  {
+    "size": 80,
+    "layout": "B",
+    "arrangement": "B / 80-F1-timber-2/80-B3",
+    "diameter": 4.882378521220328,
+    "top": 20.2934
+  },
+  {
+    "size": 80,
+    "layout": "B",
+    "arrangement": "B / 80-F3-white-2-barge/80-B3",
+    "diameter": 4.882378521220328,
+    "top": 20.2934
+  },
+  {
+    "size": 80,
+    "layout": "B",
+    "arrangement": "B / 80-F1-timber-2/80-B5",
+    "diameter": 4.882378521220328,
+    "top": 20.2934
+  },
+  {
+    "size": 80,
+    "layout": "B",
+    "arrangement": "B / 80-F3-white-2-barge/80-B5",
+    "diameter": 4.882378521220328,
+    "top": 20.2934
+  },
+  {
+    "size": 96,
+    "layout": "E",
+    "arrangement": "E / 96-F1-timber-2/96-B3",
+    "diameter": 5.643633735762581,
+    "top": 21.8356
+  },
+  {
+    "size": 96,
+    "layout": "E",
+    "arrangement": "E / 96-F4-timber-3/96-B5",
+    "diameter": 5.643633735762581,
+    "top": 22.1856
+  },
+  {
+    "size": 96,
+    "layout": "E",
+    "arrangement": "E / 96-F1-timber-2/96-B5",
+    "diameter": 5.643633735762581,
+    "top": 21.8356
+  },
+  {
+    "size": 96,
+    "layout": "E",
+    "arrangement": "E / 96-F4-timber-3/96-B3",
+    "diameter": 5.643633735762581,
+    "top": 22.1856
+  },
+  {
+    "size": 96,
+    "layout": "A",
+    "arrangement": "A / 96-F1-timber-2/96-B3",
+    "diameter": 5.643633735762581,
+    "top": 21.8356
+  },
+  {
+    "size": 96,
+    "layout": "A",
+    "arrangement": "A / 96-F4-timber-3/96-B5",
+    "diameter": 5.643633735762581,
+    "top": 22.1856
+  },
+  {
+    "size": 96,
+    "layout": "A",
+    "arrangement": "A / 96-F1-timber-2/96-B5",
+    "diameter": 5.643633735762581,
+    "top": 21.8356
+  },
+  {
+    "size": 96,
+    "layout": "A",
+    "arrangement": "A / 96-F4-timber-3/96-B3",
+    "diameter": 5.643633735762581,
+    "top": 22.1856
+  },
+  {
+    "size": 112,
+    "layout": "A",
+    "arrangement": "A / 112-F1-timber-2/112-B5",
+    "diameter": 5.748780101825449,
+    "top": 23.87470053837925
+  },
+  {
+    "size": 112,
+    "layout": "A",
+    "arrangement": "A / 112-F3-white-2-barge/112-B4",
+    "diameter": 5.748780101825449,
+    "top": 23.87470053837925
+  },
+  {
+    "size": 112,
+    "layout": "A",
+    "arrangement": "A / 112-F3-white-2-barge/112-B5",
+    "diameter": 5.748780101825449,
+    "top": 23.87470053837925
+  },
+  {
+    "size": 112,
+    "layout": "A",
+    "arrangement": "A / 112-F1-timber-2/112-B4",
+    "diameter": 5.748780101825449,
+    "top": 23.87470053837925
+  },
+  {
+    "size": 112,
+    "layout": "A",
+    "arrangement": "A / 112-F4-timber-3/112-B5",
+    "diameter": 5.748780101825449,
+    "top": 24.224700538379253
+  },
+  {
+    "size": 112,
+    "layout": "A",
+    "arrangement": "A / 112-F4-timber-3/112-B4",
+    "diameter": 5.748780101825449,
+    "top": 24.224700538379253
+  },
+  {
+    "size": 112,
+    "layout": "E",
+    "arrangement": "E / 112-F1-timber-2/112-B5",
+    "diameter": 5.748780101825449,
+    "top": 23.87470053837925
+  },
+  {
+    "size": 112,
+    "layout": "E",
+    "arrangement": "E / 112-F3-white-2-barge/112-B4",
+    "diameter": 5.748780101825449,
+    "top": 23.87470053837925
+  },
+  {
+    "size": 112,
+    "layout": "E",
+    "arrangement": "E / 112-F3-white-2-barge/112-B5",
+    "diameter": 5.748780101825449,
+    "top": 23.87470053837925
+  },
+  {
+    "size": 112,
+    "layout": "E",
+    "arrangement": "E / 112-F1-timber-2/112-B4",
+    "diameter": 5.748780101825449,
+    "top": 23.87470053837925
+  },
+  {
+    "size": 112,
+    "layout": "E",
+    "arrangement": "E / 112-F4-timber-3/112-B5",
+    "diameter": 5.748780101825449,
+    "top": 24.224700538379253
+  },
+  {
+    "size": 112,
+    "layout": "E",
+    "arrangement": "E / 112-F4-timber-3/112-B4",
+    "diameter": 5.748780101825449,
+    "top": 24.224700538379253
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D4-timber-grey/128-B5",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D3-timber-red/128-B5",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D2-ochre-grey/128-B5",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D1-ochre-red/128-B4",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D1-ochre-red/128-B5",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D5-timber-2/128-B5",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D3-timber-red/128-B4",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D6-white-wide/128-B4",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D6-white-wide/128-B5",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D5-timber-2/128-B4",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D4-timber-grey/128-B4",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  },
+  {
+    "size": 128,
+    "layout": "A",
+    "arrangement": "A / D2-ochre-grey/128-B4",
+    "diameter": 5.908658658660974,
+    "top": 24.774700538379257
+  }
+]

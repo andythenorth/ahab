@@ -10,7 +10,7 @@ from src import inland_windows
 from src.composer import HULLS,FAMILIES,SIZES,compatible,generate,hull_input
 from src.paths import APP_ROOT as ROOT
 from src.render_variants import task,DIRS
-from src.sheets import write_sheet,write_layer_sheets
+from src.sheets import write_sheet,write_layer_sheets,review_layout
 from src.vessels import deck_cargo, fishing, hovercraft
 PREVIEW_HEADINGS=['SW','S']
 RUNS=ROOT/'runs';RUNS.mkdir(exist_ok=True)
@@ -27,16 +27,16 @@ def get_pool():
 
 
 def write_json(p,data):p.write_text(json.dumps(data,indent=2))
-def add_hint_sheets(item, recipe, folder, hinted, overlays, details):
+def add_hint_sheets(item, recipe, folder, hinted, overlays, details, *, layout=None):
  def url(path):return '/runs/'+path.relative_to(RUNS).as_posix()
  hinted_sheet=folder/'pixel-hinted-row.png'
  overlay_sheet=folder/'pixel-hints-row.png'
- dims=write_sheet(hinted,hinted_sheet)
- write_sheet(overlays,overlay_sheet,aligned_to=hinted)
+ dims=write_sheet(hinted,hinted_sheet,layout=layout)
+ write_sheet(overlays,overlay_sheet,aligned_to=hinted,layout=layout)
  detail_sheets={}
  for role,files in details.items():
   sheet=folder/f'hint-{role}-row.png'
-  write_sheet(files,sheet,aligned_to=hinted)
+  write_sheet(files,sheet,aligned_to=hinted,layout=layout)
   detail_sheets[role]=dict(sheet=url(sheet),files={d:url(p) for d,p in files.items()})
  item['pixel_hints']=dict(mode='semantic',base_sheet=item['sheet'],
   hinted_sheet=url(hinted_sheet),overlay_sheet=url(overlay_sheet),
@@ -87,18 +87,20 @@ def start_job(recipes,headings,export=False):
      candidate_records=[x for x in result['records'] if x['cls']==r['id']]
      paths={x['heading']:'/runs/'+(dest/x['file']).relative_to(RUNS).as_posix() for x in candidate_records}
      sheet=dest/'sheets'/(r['id']+'.png')
-     dims=write_sheet({d:RUNS/p[6:] for d,p in paths.items()},sheet)
+     base_paths={d:RUNS/p[6:] for d,p in paths.items()}
+     hint_records=[x for x in candidate_records if 'pixel_hint_overlay' in x]
+     layout=review_layout(base_paths,*([{x['heading']:dest/x['pixel_hint_applied'] for x in hint_records}] if hint_records else []))
+     dims=write_sheet(base_paths,sheet,layout=layout)
      public_recipe={k:v for k,v in r.items() if not k.startswith('_render_')}
      item=dict(recipe=public_recipe,images=paths,sheet='/runs/'+sheet.relative_to(RUNS).as_posix(),sheet_size=dims,geometry=result['geometry'][r['id']+'/P-adaptive'])
      if 'overlays' in r and not r.get('barge_reviewed'):
-      rows=write_layer_sheets([x for x in result['records'] if x['cls']==r['id']],dest,dest/'overlay-rows'/r['id']);item['layer_sheets']={k:'/runs/'+v.relative_to(RUNS).as_posix() for k,v in rows.items()};item['equipment_geometry']=result['deck_equipment'][r['id']+'/P-adaptive'];item['sheet']=item['layer_sheets']['composite']
-     hint_records=[x for x in candidate_records if 'pixel_hint_overlay' in x]
+      rows=write_layer_sheets([x for x in result['records'] if x['cls']==r['id']],dest,dest/'overlay-rows'/r['id'],layout=layout);item['layer_sheets']={k:'/runs/'+v.relative_to(RUNS).as_posix() for k,v in rows.items()};item['equipment_geometry']=result['deck_equipment'][r['id']+'/P-adaptive'];item['sheet']=item['layer_sheets']['composite']
      if hint_records:
       add_hint_sheets(item,r,dest/'sheets'/r['id'],
                       {x['heading']:dest/x['pixel_hint_applied'] for x in hint_records},
                       {x['heading']:dest/x['pixel_hint_overlay'] for x in hint_records},
                       {role:{x['heading']:dest/x['pixel_hint_details'][role] for x in hint_records}
-                       for role in hint_records[0]['pixel_hint_details']})
+                       for role in hint_records[0]['pixel_hint_details']},layout=layout)
      item.setdefault('production_sheet',item['sheet']);item.setdefault('production_images',item['images']);items.append(item)
     with LOCK:state['items'].extend(items);state['done']+=len(items)
    if export:
@@ -132,7 +134,7 @@ def start_job(recipes,headings,export=False):
  threading.Thread(target=run,daemon=True).start();return jid
 
 def overlay_options(r,q,old=None):
- source=old or {};cfg=q.get('overlays',source.get('overlays',r.get('overlays',{}) if r.get('ropax') or r.get('barge_reviewed') or r.get('frozen_freight') or r.get('mail_packet') else {}))
+ source=old or {};cfg=q.get('overlays',source.get('overlays',r.get('overlays',{}) if r.get('ropax') or r.get('barge_reviewed') or r.get('frozen_freight') or r.get('mail_packet') or r.get('collier_reviewed') else {}))
  r['overlays']={k:bool(cfg.get(k,False)) for k in ('hatches','gear','masts')}
  if r.get('hover'):
   r['overlays']['gear']=False;r['overlays']['masts']=False
@@ -276,6 +278,8 @@ class Handler(BaseHTTPRequestHandler):
      raise ValueError('Reviewed barge fittings use fixed placements')
     if r.get('mail_packet'):
      raise ValueError('Mail packet equipment is fixed to the arrangement; reroll the vessel')
+    if r.get('collier_reviewed'):
+     raise ValueError('Reviewed collier holds and mast positions are fixed; reroll the whole vessel')
     if r.get('frozen_freight'):
      raise ValueError('Frozen freight equipment uses fixed placements; reroll the whole vessel')
     if layer=='windows':

@@ -1,0 +1,4 @@
+# R26 — production wheelhouse decals
+Production activates `collier_r26.prepare` for every R20 recipe, with D at 80/96 and C at 112/128. Explicit R19 and 44/64 retain the former painter. The selected mode is attached to both preview parts and resolved graph; no mesh or equipment changes. Window height is two raster pixels, width one or two, with face-owned roof clearance. Narrow D side faces may show a door alone. Oblique projection has minor world-height quantisation.
+
+The seven layout references were generated normally using seed 0, ordinal 0, strength 1, explicit R20 hull IDs, in E/SW/N/NE. All 28 hinted rasters matched the corresponding R26 study rasters pixel-for-pixel. See `R26-production-houses-6x.png` and `tests/fixtures/collier-r26.json`. Reproduce via `python -m unittest tests.test_collier_r26` from the project root. Existing R25 reference regression explicitly disables R26 metadata to preserve its historical baseline.

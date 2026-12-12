@@ -5233,5 +5233,364 @@
       "NW.png": "c28177d6d0ea0bf83ca0d02bf871181c36e403774bf4444143cfe40166ddaeb2",
       "mesh.npz": "7ec02fe0b32db1b2ba1796a6aee5288b68acc49422b37b6bfc4a40db566af045"
     }
+  },
+  {
+    "id": "collier-g2-80-r19",
+    "generation": 2,
+    "length_px": 80,
+    "status": "frozen \u2014 R19 E4",
+    "description": "Straight-stem collier, forward well and continuous aft deck",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "archetype": "steam collier",
+    "families": [
+      "bulker"
+    ],
+    "collier_reviewed": true,
+    "sha256": {
+      "mesh.npz": "016bff5e97a758b3e1833baf0591bed31dad09c86d9501cbaf1cfb422ec22d55",
+      "spec.json": "71e07b3fcd340a23d643373d2c74f8ed593660120c29a52e36730020aa3068d9",
+      "headings.json": "2bab2a15e578c3a08329247098379fae1f60d37f33da4c589269feceb3b95c5f",
+      "profile.json": "d0c49f1621c2ab2a08ab19ae0ba3bdb991cd39d9e3792dae46b9931d722b6b69",
+      "surface_ids.npy": "e9d2a4a3a360337f18d1e124daaa0fc1579ae4a6b09677dbfccfd91ae0ae533c",
+      "NE.png": "abbe49fdd4dc34b6e4397901c82356da03a364b511cc128823a1608a2ca9325f",
+      "N.png": "26fc01bf48b06ad62d42bc149f3e513cf768bde4ae28b297ef99bcc77c91f65c",
+      "SE.png": "a53bd1367122a8de2bf0f218755dd42d74113c64e052f8582238f98fd2cd2f51",
+      "E.png": "770d6b51db04d3aa242a33ce0c76789ed5631a44209c242def887098dd68e1cd",
+      "SW.png": "dca172a4bdb0d543558dfd61a191b07aff7a65abfe142687a7da96136b438c85",
+      "S.png": "2df4652b5f8d38cf168ccb7aca6cad3cad1eb26efd6052d60456289ef5409374",
+      "NW.png": "9e94677cf05eefde34a7b6bbc0c1a3631af691870bb1de8383b33fd39e4ea787",
+      "W.png": "897350c8a248a5b6218e6999c2708a211d62054d0a88b03afb729f8b1f989e51"
+    },
+    "superseded_by": [
+      "collier-g2-80-r20-e",
+      "collier-g2-80-r20-b"
+    ]
+  },
+  {
+    "id": "collier-g2-96-r19",
+    "generation": 2,
+    "length_px": 96,
+    "status": "frozen \u2014 R19 E4",
+    "description": "Straight-stem collier, forward well and continuous aft deck",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "archetype": "steam collier",
+    "families": [
+      "bulker"
+    ],
+    "collier_reviewed": true,
+    "sha256": {
+      "mesh.npz": "741ccbd7e1fe6c5093828aeec6e8384e6fd3e62045a5bdce221b0fb1882844da",
+      "spec.json": "70bf5f254d78ef8722d8358cb515304372f7ed2b1babfc644fb695e66e27c9d7",
+      "headings.json": "2c1b9c810956da49b55d61f7a46a2ea6e1e8e9b2d1bd35559f4ed1187bf21040",
+      "profile.json": "0015b127af4a2d8011f195c6f978832848011a3f463e9dcebaae7607ca0e070f",
+      "surface_ids.npy": "be340b1e988f938a3c6b549a055bef77cf56a0c8273ca2e9916609dde11f8660",
+      "NE.png": "acf3fbeee3822e8c88beeebdee5c490596b1fbebaddaaa36b5a16bf89139dd2d",
+      "N.png": "5dae8c37fd4403b697355c2fdde67df0eb256af77afb9a656eecc771f08d9919",
+      "SE.png": "c663bc07476acd25c7bcbdef693216176e40ca34e4e7d12c56714f7685a9157f",
+      "E.png": "5ae5bbeaccf0b9810f7f6aa98415c2927753674cdc0b6f1e656df493783b5177",
+      "SW.png": "f86e76188de310fb83579d417b0f3dfe7e074213d584fd7e547c1c0654c83849",
+      "S.png": "a1012a62a4a956f1876efeba9469711af3be465961a97036d88b37cc9ccfe4d0",
+      "NW.png": "7d75265653c8adc2869c791c327cdde4227360470b510205d8289a07b42dbee4",
+      "W.png": "86e6097743d46b1fbaddeb57d02024672a0c52a699d4dc524b5d0f727826e852"
+    },
+    "superseded_by": [
+      "collier-g2-96-r20-e",
+      "collier-g2-96-r20-a"
+    ]
+  },
+  {
+    "id": "collier-g2-112-r19",
+    "generation": 2,
+    "length_px": 112,
+    "status": "frozen \u2014 R19 E4",
+    "description": "Straight-stem collier, forward well and continuous aft deck",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "archetype": "steam collier",
+    "families": [
+      "bulker"
+    ],
+    "collier_reviewed": true,
+    "sha256": {
+      "mesh.npz": "a54efbb3f91d30dd8780184a3175ba85cdc506ea56f1ec5503caaf6adc585d45",
+      "spec.json": "79e470aad8dd3bc33fc01ff63cb2a28bd4c10df5cd4128f6cfd4e1d4c3ebcb77",
+      "headings.json": "52e21300f0d9817537f22261c59098f16180c87fdf0d1b046b043dc5960eddf1",
+      "profile.json": "378e2b6b5a03cf3051c0fcf5bdd7729cba3224f179fbfb296beed689209e23fc",
+      "surface_ids.npy": "6957d292520e2add6efac7654af7428325778a850ecae138eb018cfca4c1dd2f",
+      "NE.png": "dec9e4fec4f8ceb25ec08e8a0ee9b9a504d73573ddc7b231b9a4ec0c518f4bbb",
+      "N.png": "a0acba3fbde52e9e2ae13b5c8a93f0990adb2dad6a7aeea963e0fd1f2859d951",
+      "SE.png": "71d3d90e59cb39bb04171936631e5c60acbe7f43742db75733ea165a93002d9d",
+      "E.png": "fe9d27c38fcd03b4f595e931ae686c7e086dfb342dc827c28fd8b979eda72ca2",
+      "SW.png": "6fe71ac822f7b3c7b6c34b3a668753799f96f9df6e848872da15abdbc91693fe",
+      "S.png": "54929f0acecf27c65fcbacaa8ea1341609edb9976a627166c70479f37706c3fe",
+      "NW.png": "51da160fe569477248bd4c8f5a86354d3c6206f786e6eb1872eb5320181356f8",
+      "W.png": "a004c2abba45cbbf6492124cb7f0428ed9986ac83201f24c6d30e8df3a574f2c"
+    },
+    "superseded_by": [
+      "collier-g2-112-r20-a",
+      "collier-g2-112-r20-e"
+    ]
+  },
+  {
+    "id": "collier-g2-128-r19",
+    "generation": 2,
+    "length_px": 128,
+    "status": "frozen \u2014 R19 E4",
+    "description": "Straight-stem collier, forward well and continuous aft deck",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": false,
+    "archetype": "steam collier",
+    "families": [
+      "bulker"
+    ],
+    "collier_reviewed": true,
+    "sha256": {
+      "mesh.npz": "a08650bc73e4094af85bca826d39bdfbecbe93c09e34807f707fb4cd144e59dd",
+      "spec.json": "497daa2f3d4c6b3fc2acd33d57c306e62f0414e6eb1bb5bc9171f48915c96154",
+      "headings.json": "b25478d49ca3e7aec15bba8882f3fdc395bc6b263b839768c0990867fde839c6",
+      "profile.json": "338d5aff04e03b5bbad6e512d0552a38902bd6a499e01900859f089a8077aac5",
+      "surface_ids.npy": "aac058bdf23b073916827f64c83868ebf86dac16be0c4dafa778e7fd4d870ede",
+      "NE.png": "bbc77a6aab52a25fd4242888dc249f8d462a7c704c6e51304f205e6558280537",
+      "N.png": "4e06a5f89152b5856c226e800c40c87a3987f0ad238b72308dc49fe8e2759150",
+      "SE.png": "df44fd972d36bc7e0317853b85a3f154f6418981c81b77ed557987e907fc60b0",
+      "E.png": "4f07c4c8aa667aef129186e6eeba43b42e4f32a59322816083eaf3e87bbb1b44",
+      "SW.png": "ea7989261aa6dc4ff41bca07fceb64188764fed690d3d576ac33765f0cf4ca77",
+      "S.png": "b68394dffe8d5fc4c3b35c38facf8da633077a138ac813e73b3ce719ee01dc9f",
+      "NW.png": "270290301e919a7a02fa524601d6107efcd5f454d1525a8dba3da55e88eea663",
+      "W.png": "757ec7c997f61771f4a6bcdc107ee55ef38d85f0de8f2748fdeb86e903ff47bf"
+    },
+    "superseded_by": [
+      "collier-g2-128-r20-a"
+    ]
+  },
+  {
+    "id": "collier-g2-80-r20-e",
+    "generation": 2,
+    "length_px": 80,
+    "status": "frozen \u2014 R20 E",
+    "description": "Short forecastle; original R19 hull sweep; 2 equal holds",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "archetype": "steam collier",
+    "families": [
+      "bulker"
+    ],
+    "collier_reviewed": true,
+    "collier_layout_variant": "E",
+    "paint_sweep_id": "collier-g2-80-r19",
+    "sha256": {
+      "E.png": "a6da1954c63d728833760eb2f5bdf324aa42acbeec943c6e9bce2fca9480311d",
+      "N.png": "a34853b146f9b45edcd0b325d5d0c30f0e0b3414e82c7752c3547a31500c0043",
+      "NE.png": "73ccd275e8830e0bcdb3d962b098797eb6ff626a4493e78191bfa897f01c2487",
+      "NW.png": "2feab5f801dfb3ef63c7aaf392a897624eec19ee3a954d9234a08cff0ea11e33",
+      "S.png": "b95966ecf544a2f7f89b23cd271d2d9eddcfba1ef59e9f40518dde3dd165c1bc",
+      "SE.png": "e3d0e2c7cb6b8c97631110d3f7723203bb0bf2f850bd970a9682b6d5408e6adf",
+      "SW.png": "383f147c77838117289ed3cf465464e5fba8bac65c587479b347f7ad53659749",
+      "W.png": "12cd845adb79e160737bc021d29744efcffac4c208a017f05656cdd3d1145213",
+      "headings.json": "22af14e3a1e5c6afbc380a0245f9d7353029ae759157fb92d852183bb50a03b0",
+      "mesh.npz": "16f0052984c16c3a218aef79088b4ca720d49bd1fdb27e4f79102b7a580bdc37",
+      "profile.json": "5c0878cb242641c2d4e997a2a478bcb4ce41a455b0196c56049d995c5505c778",
+      "spec.json": "71e07b3fcd340a23d643373d2c74f8ed593660120c29a52e36730020aa3068d9",
+      "surface_ids.npy": "3a4adb31854c9d543648a64a9fe118a08f051ce7c4a0d234036e72215f8b5d74"
+    }
+  },
+  {
+    "id": "collier-g2-80-r20-b",
+    "generation": 2,
+    "length_px": 80,
+    "status": "frozen \u2014 R20 B",
+    "description": "Short forecastle; original R19 hull sweep; 2 equal holds",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "archetype": "steam collier",
+    "families": [
+      "bulker"
+    ],
+    "collier_reviewed": true,
+    "collier_layout_variant": "B",
+    "paint_sweep_id": "collier-g2-80-r19",
+    "sha256": {
+      "E.png": "55e7712542a2cf3093802fe64890eb3aa07c2466cdaa9307d20475e8fec87a48",
+      "N.png": "737ae6b190f468bd7a01e0fad8541c9e54cf4c5bef5bcf4cf56c4c3789b2d8a9",
+      "NE.png": "d3051129890540b631709765d0d9fe79e393ce0803a586f2ff0c45858475d37a",
+      "NW.png": "2feab5f801dfb3ef63c7aaf392a897624eec19ee3a954d9234a08cff0ea11e33",
+      "S.png": "93e016bf288883d99245fd9d88c9bb033b2216a3c3bb6e610b9685e7165bb052",
+      "SE.png": "246a49ebe04141625d46cee0878e9217ce3f1f24ede9e613510978790b262231",
+      "SW.png": "67045cb8052e70fc8f5e737dd230cd543a3b1d313728aa6ffb132ca5a86eb05f",
+      "W.png": "fbf4707332ff9156ec3aaa58af158311b04f6d129b98eadca35e7908c422dccd",
+      "headings.json": "04c6d92ceb53f273c2dbf06a75ca20e40bdfcff6f082842d7d34714f4bddb409",
+      "mesh.npz": "178a1da0bc46878e3a373c9859a75f813e2a6fe02cdd4f72f5d6acc937172b15",
+      "profile.json": "b359edbe4e0d948e9691b6e3578282b3a100fade72a64ec341db7b11d31c6c76",
+      "spec.json": "71e07b3fcd340a23d643373d2c74f8ed593660120c29a52e36730020aa3068d9",
+      "surface_ids.npy": "3a4adb31854c9d543648a64a9fe118a08f051ce7c4a0d234036e72215f8b5d74"
+    }
+  },
+  {
+    "id": "collier-g2-96-r20-e",
+    "generation": 2,
+    "length_px": 96,
+    "status": "frozen \u2014 R20 E",
+    "description": "Short forecastle; original R19 hull sweep; 2 equal holds",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "archetype": "steam collier",
+    "families": [
+      "bulker"
+    ],
+    "collier_reviewed": true,
+    "collier_layout_variant": "E",
+    "paint_sweep_id": "collier-g2-96-r19",
+    "sha256": {
+      "E.png": "d60013bbdeb7690bc660f76a3b4e1b89b26aa988cde6e77bd164ddba426dbac4",
+      "N.png": "44589bf302679e17a524b6533eb6cc9b43f23d74b471634c463932cdf9f831be",
+      "NE.png": "40502f67049f1e7cd38caa12b6fbba1c49c4210effb2dd692714106ca1bc5db9",
+      "NW.png": "0d1d5faa648cf232c49a98860e4cbc3b1de00d636cc4fdb55d95eaefbf2270a2",
+      "S.png": "dbb6f8af0042aad1a003bc6b6292c2e90bbb4bdce8d39dc4a9575e807dd26f54",
+      "SE.png": "225e1be075d63542ee895853c3b7865abfeac668488db77fdb65f8b9eaf77916",
+      "SW.png": "64802d58e4959d9b0528d95e7517d1da0b7b69936c291108aff190ec0e4d8383",
+      "W.png": "6b167c452e1dbf783ce195456eda7757eeebf689f1d207b58236f1dfd0351d75",
+      "headings.json": "ce27bd28492d2b397552be248a07ba13ac4ba5384525ac6a3ae084d0d5716919",
+      "mesh.npz": "b623715fd9960a0e446ccf332ea74a5b3deec8db599249dcfa28e3357854d00e",
+      "profile.json": "77191e0a9d0ae64c745ba383748ce5047f2a309bb2e2b22df8953d38c36fe281",
+      "spec.json": "70bf5f254d78ef8722d8358cb515304372f7ed2b1babfc644fb695e66e27c9d7",
+      "surface_ids.npy": "8ddb5ef902214e54a130c4afd759025431a6d80e5f45ab9fddda1527dcacdbc2"
+    }
+  },
+  {
+    "id": "collier-g2-96-r20-a",
+    "generation": 2,
+    "length_px": 96,
+    "status": "frozen \u2014 R20 A",
+    "description": "Short forecastle; original R19 hull sweep; 3 equal holds",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "archetype": "steam collier",
+    "families": [
+      "bulker"
+    ],
+    "collier_reviewed": true,
+    "collier_layout_variant": "A",
+    "paint_sweep_id": "collier-g2-96-r19",
+    "sha256": {
+      "E.png": "5ed35da32e4e68f45c3e17b5a64a1991bfb3220ecb911f373f54f3cb11d2922d",
+      "N.png": "d39acfe0c7708ee68c61f47c08884ad7c3ecaedf3308304705df6703dd01ed21",
+      "NE.png": "fdf309c577468b216da14bf290d0c86b58d0ec5aa4ddca1c8c9220e7068f23f9",
+      "NW.png": "8701575b4efc635d84c6b809791083fa9130eafd8d87c1a68e7e6108860d73c3",
+      "S.png": "c4f2061f2ad2022dcacd3aa28ca49b6e8d6eb1c623823b5da733e430c07cc098",
+      "SE.png": "f53e809aaaf2ec678d8cf58134063c44818ba2701204d39f3b799591ab84c44e",
+      "SW.png": "6d2614519ce6faacaf54717153704f8d59657154b3d0acca973fc189d9243feb",
+      "W.png": "63bfd63884189ed004a3974ea2d0740c1ebf7eaf9fe500f2ec51550d4140a80f",
+      "headings.json": "f22b432df5ec822fd3a64d6c40bc8e5329a63e33f7cbe97aa357d45139519f89",
+      "mesh.npz": "ecaac4fc1093841ae9118dcff29b21e88fbc26c273fdf3b7afb37f0f4c7596e1",
+      "profile.json": "ffe287e6a2534f0af00f53f377f6e7a8438185bd8192bf957a0f2f5cb57a46ab",
+      "spec.json": "70bf5f254d78ef8722d8358cb515304372f7ed2b1babfc644fb695e66e27c9d7",
+      "surface_ids.npy": "55be382a2341f6b471add28ed0a51aea3c651dc4260a74aceee319cb561e67de"
+    }
+  },
+  {
+    "id": "collier-g2-112-r20-a",
+    "generation": 2,
+    "length_px": 112,
+    "status": "frozen \u2014 R20 A",
+    "description": "Short forecastle; original R19 hull sweep; 3 equal holds",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "archetype": "steam collier",
+    "families": [
+      "bulker"
+    ],
+    "collier_reviewed": true,
+    "collier_layout_variant": "A",
+    "paint_sweep_id": "collier-g2-112-r19",
+    "sha256": {
+      "E.png": "6ec70bf001880409d6545ea6419a972212b2e88ea2c334da3d65b7ced876108b",
+      "N.png": "e05362aaf3903db3b36d453eca724eba3a4ea243836a7b03a568ea1f225b3b2d",
+      "NE.png": "b83f82e7a409b727b007b536c7be1f2bea301983474c4975e4c502ac8628d8c1",
+      "NW.png": "e4aaccc0b593dd348d3bed0ac2dfd7966dac81f68e73df0ef96517447be5bcc9",
+      "S.png": "0021289de9d07dd4a5481e47f33b911273871d24fc4520facee0eb7c939aeb26",
+      "SE.png": "8375b88a6405dc460364a488d5a146060a8be098b1bd1164b907dbfd0d9c0164",
+      "SW.png": "04ec7d4acffe4b22736d5fe2751a9e073c6a9bc1edf4c173958813a0db4b65f6",
+      "W.png": "5af0557694170ecf546430b2fbbb1ea23378c646670b804ddfcd211d58f92ccf",
+      "headings.json": "b3a21ee28d0ca5cb24e1a347eaa5cb81babd1c7ac9a530c1ad8be8747c3fcfdc",
+      "mesh.npz": "f487181a06f982082f2c0bc6708e1918fcb63e8d7d5c518e77da3d35e8de535d",
+      "profile.json": "5db9410d4f0f33f917cff7e0310d53b2d7e08cca06139c80593535b6db6d31f1",
+      "spec.json": "79e470aad8dd3bc33fc01ff63cb2a28bd4c10df5cd4128f6cfd4e1d4c3ebcb77",
+      "surface_ids.npy": "dc47982aeb048c2c11d14253f2a5ab1d450788a41078b65b42a87aa137dddc5c"
+    }
+  },
+  {
+    "id": "collier-g2-112-r20-e",
+    "generation": 2,
+    "length_px": 112,
+    "status": "frozen \u2014 R20 E",
+    "description": "Short forecastle; original R19 hull sweep; 2 equal holds",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "archetype": "steam collier",
+    "families": [
+      "bulker"
+    ],
+    "collier_reviewed": true,
+    "collier_layout_variant": "E",
+    "paint_sweep_id": "collier-g2-112-r19",
+    "sha256": {
+      "E.png": "36447bdd4ea8a358b8a94a235dd3ec1a7b4547dd372fb8291387d1ffbb7f7a96",
+      "N.png": "d926e18ee9c2fdb0e570b6f585cefb3c1c595e684077dde5caa69dc69d039f59",
+      "NE.png": "89a39ec531f5daf8ca8f52e3cfae47cfabbd63f6e9860b3b3989364fd6435d94",
+      "NW.png": "3fcaab4f80242ff547b58be69a4d9eb02691487b6e4be7254e370c20c2ae8f58",
+      "S.png": "daf3de56bc4eca8ace56d0a1bb6d7a8c29fe711847aefbd7b10d005730ddef17",
+      "SE.png": "e90246bfd1a220c58a5ac4be893e51057809a4a32e2b3ce28781dc64c3739316",
+      "SW.png": "8eee97329ec1c8c8277bd6f7d004c3541b050baf5e89074d91ed9e29c1d5f49f",
+      "W.png": "ecbc8f7faa6969c88515e72849bca8226fc52105c97d45c109d47356de14c33c",
+      "headings.json": "535c8ed6dff079fe2856a47655a9e61e12b2a31db036d5f90c010fc326a1aa69",
+      "mesh.npz": "d4b7cf9014abad779640c3e5330e164baef66f4d1aab1d7b6e36401f7433084e",
+      "profile.json": "26014a4830f7a2ddfe6d5f8c68a2175422b17b031685d11df5d314e7767dfd8a",
+      "spec.json": "79e470aad8dd3bc33fc01ff63cb2a28bd4c10df5cd4128f6cfd4e1d4c3ebcb77",
+      "surface_ids.npy": "c8784d1788a297ccc9b628d6e08e28905807b5603c66e798d2112f6246d98ad6"
+    }
+  },
+  {
+    "id": "collier-g2-128-r20-a",
+    "generation": 2,
+    "length_px": 128,
+    "status": "frozen \u2014 R20 A",
+    "description": "Short forecastle; original R19 hull sweep; 3 equal holds",
+    "profile_version": 2,
+    "deck_profile": "continuous",
+    "auto_eligible": true,
+    "archetype": "steam collier",
+    "families": [
+      "bulker"
+    ],
+    "collier_reviewed": true,
+    "collier_layout_variant": "A",
+    "paint_sweep_id": "collier-g2-128-r19",
+    "sha256": {
+      "E.png": "28c7cc6b03461cfaafcb09b7b53a4a111eeeaeb91582676d73adb73fdb981c5c",
+      "N.png": "6e859e377ae5c2ae86b221e983bf45aacfffe01b5c287d0b293e59fc172112b6",
+      "NE.png": "74146c844e1aada519400d9a339f91508aff40cc8da71bced57278555ce4fac8",
+      "NW.png": "e4bf2669189e72445591776355f80af514a8c5395e9387f130c8f7682c8f61d0",
+      "S.png": "963b8d7e70d61e10faf2be1172490ca9b0f17de997be90c6a54809cc1eeb3187",
+      "SE.png": "461c89209bb79bfa0e64fa24a9294b8bdff560408d380aa1fe591a62fa48ec39",
+      "SW.png": "376618c53c0f20c9f36ccce4937883d8a81e29d885fbc08af2f5d7db8151abcc",
+      "W.png": "a578070b2963fb52703ece6fad202630d6ebfa21c05d80967f9d17c2b78298c3",
+      "headings.json": "a7e8b48c86d159bffd4741968929b784cde4b01fe6367a2470d70c2293748b6b",
+      "mesh.npz": "6e29afcc62229bbd110582bf4575f1816b694f2baf1519cafeacff3014557a85",
+      "profile.json": "94adc52b137cb872ddd15d78c3dd7217ac5b489a65bdd48cafe96096216e0983",
+      "spec.json": "497daa2f3d4c6b3fc2acd33d57c306e62f0414e6eb1bb5bc9171f48915c96154",
+      "surface_ids.npy": "de1809e8a01e0c000f8fa85a5f2f7773861d252db3f5e09eebc414aff51b7cde"
+    }
   }
 ]

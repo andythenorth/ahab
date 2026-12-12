@@ -2,6 +2,38 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.6.54-development — Activate R26 in production
+
+Corrects 0.6.53, which shipped the R26 painter but omitted its production activation flag. The R20 collier composer now sets D for 80/96 and C for 112/128 on the wheelhouse part and resolved graph, for both auto and explicit R20 selection. Legacy R19 and other families are unchanged. No geometry changes.
+
+## 0.6.53-development — Collier wheelhouse decal grammar integration
+
+Integrates the R26 wheelhouse decal grammar for the reviewed Gen 2 collier/mini bulker family. Wheelhouse windows are now strictly two pixels high and one to two pixels wide, set below the roofline, aligned with the door head, and grouped with one-pixel end pillars on bow-facing faces. Narrow projected side faces fall back to a door-led treatment instead of clipped glazing. No hull, hold, funnel, mast or poop geometry changes are introduced by this release; the change is purely a production decal-grammar integration for the fixed reviewed collier houses at 80–128 px.
+
+## 0.6.52-development — R25 upper poop production integration
+
+Corrects the incomplete 0.6.51 archive. Both 112px R20 layouts now select G (B4, lowered cabin) or H (B5, open poop with locker) in the production composer. E uses the reviewed working-deck dimensions; A uses a compact transverse fitting group. Lower house envelope, rails, funnel, hull, holds and R23 masts are unchanged. The recipe label identifies the selected finish. Other sizes and legacy layouts retain their existing geometry.
+
+## 0.6.50-development — Collier R23 freeze and 112-E casing repair
+
+Approved mast/roof modes: 80 P, 96 P/Q/T, 112 and 128 Q/T. Equal holds retain the R23 mast clearances. All six 112-E stern arrangements extend the boiler casing forward to a 1.1-unit margin from the lower machinery-house front; the funnel and rear cabin remain fixed. Original hull sweeps, H funnel and R22 hold finish retained. Other stern layouts unchanged.
+
+## 0.6.49-development — Collier funnel H and hold finish
+
+R21 H is fixed for all R20 collier arrangements (45% larger diameter, funnel top 2 canonical units above the actual wheelhouse roof, reviewed cylindrical finish). R22c applies one light-to-dark projected-depth ramp across the open hold aperture with aligned procedural internal stiffener shadows, and projection-aware exterior ribs. E4 coaming geometry, lip, palette index and all hold allocations are unchanged. The explicit R19 route and other families retain their prior rendering. See the R22 design-review case for validation and reproduction.
+
+## 0.6.48-development — Original-sweep R20 collier deck profiles
+
+Default Gen 2 Mini bulker at 80/96/112/128px now uses shortened forecastles and equal-hold layouts: 80 B/E (two), 96 E/A (two/three, provisional), 112 A/E (three/two), 128 A (three). The seven deck-profile meshes share the four existing R19 plan sweeps; station data, vertical deck datums and nominal dimensions are unchanged. Forty seeded house/stern/layout combinations retain every R19 architectural finish. E's forward rail return follows its extended machinery deck. E4 coamings and forecastle mast retained. R19 remains explicit-only; 44/64 and other families are unchanged.
+
+## 0.6.47-development — Review sheet overflow repair
+
+Sam-style review cells retain their original dimensions unless a native sprite exceeds them. The sheet then expands without resampling or clipping. The normal Studio route shares its crop layout across base, hinted and editable layers. No vessel geometry, palette or rasteriser changes.
+
+## 0.6.46-development — Reviewed Gen 2 steam colliers (R19 E4)
+
+Default Mini bulker generation at 80/96/112/128px uses four frozen collier hulls, 26 seeded house/stern combinations, fixed equal ribbed holds abutting the forecastle, tall stepped foremast, white aft rails and optional aft service cabins at the two larger lengths. E4 coaming thickness 1.20, lip .65, index 150. Opt-in face-local shaders and decals ported from the study. 44/64 and explicit legacy hull selections retained. All 32 E4 reference rasters match exactly. See the Gen 2 collier R19 case for validation scope and limitations.
+
 ## 0.6.45-development — Gen 2 frozen trawler renderer repair
 
 Fix the 0.6.44 fishing renderer crash on the new T136 mesh roles and projection. Frozen hull ray hits use the original centre and heading scales, and the accepted indexed hull rasters supply exposed hull/deck pixels. Existing house/gear grammar is retained with interim beam/deck-height fitting. T140 is explicit-only at 80px; T147/T148 are retained as reserved hulls with no active family. Gen 3 fishing continues through its original renderer. No final accommodation/gear study.

@@ -1,0 +1,4 @@
+# R25 approved upper poop
+Production implementation: `src/house_design/collier_r25.py`, called from `collier_reviewed.compose`. B4 selects G-low-cabin; B5 selects H-open-poop, for both 112 A/E. E matches the original G study and H locker geometry; B5 retains its original lower rails. A has less deck ahead of the funnel, so the skylight and vents are arranged transversely. All other sizes and explicit R19 unchanged.
+
+`R25-production-3x.png` uses native output from `generate(2, 'bulker', 112, hull_id, 0, ordinal, 1)` on both explicit R20 hulls, first ordinal matching F1-timber-2, B4 or B5, and Q-combined. Headings E/SW/NE/N are the renderer's heading IDs. `R25-stern-detail-5x.png` is the original study comparison. Reference fixtures cover the default recipe of both 112 layouts in eight headings; other fixture rows retained from R24. Geometry checks cover all 24 arrangement/mast combinations.

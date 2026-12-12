@@ -93,6 +93,10 @@ def requested(recipe):
 
 def deck_breaks(spec):
     """Find steep authored ramp segments in native hull coordinates."""
+    if spec.get('_collier_reviewed_hull'):
+        import json
+        from pathlib import Path
+        return json.loads((Path(spec['_hull_dir'])/'profile.json').read_text())['breaks']
     if not spec.get('rectangular_deck'):
         return ()
     length = spec['length_px']

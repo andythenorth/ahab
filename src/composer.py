@@ -18,6 +18,7 @@ def hull_input(h):
  s=json.loads((p/'spec.json').read_text());s.update(_mesh=str(p/'mesh.npz'),_hull_dir=str(p))
  if h.get('frozen_freight'):s.update(_frozen_freight_hull=True,new_hull=True)
  if h.get('mail_packet'):s['_mail_packet_hull']=True
+ if h.get('collier_reviewed'):s['_collier_reviewed_hull']=True
  return s,json.loads((p/'headings.json').read_text())
 PRIMITIVES=json.loads((ROOT/'vocabulary/primitives.json').read_text())
 GRAMMARS=json.loads((ROOT/'vocabulary/grammars.json').read_text())
@@ -161,6 +162,8 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
    packet=not strength or index%4!=3
    options=[h for h in options if h.get('mail_packet' if packet else 'steam_pax')]
   else:options=[h for h in options if h.get('steam_pax')] or options
+ if g==2 and f=='bulker' and hull_choice=='auto':
+  options=[h for h in options if h.get('collier_reviewed')] or options
  # The reviewed passenger hull is the default for the new Gen 3 grammar.
  if f=='barge' and hull_choice=='auto':
   options=[h for h in options if h.get('barge_reviewed')] or options
@@ -171,6 +174,16 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
  if g==3 and f=='hover-pax' and hull_choice=='auto':
   options=[h for h in options if '80b-vehicle' not in h['id']] or options
  rng=random.Random(f'{seed}:{g}:{f}:{n}:{index}');h=rng.choice(options)
+ # Cycle supported deck profiles, independently of architecture. A 4-up
+ # mixed preview contains both approved layouts, with a seeded phase.
+ arrangement_index=None
+ if g==2 and f=='bulker' and hull_choice in ('auto','archetype:steam collier') and all(q.get('collier_layout_variant') for q in options):
+  phase=random.Random(f'{seed}:collier-r20:{n}:layout').randrange(len(options)) if strength else 0
+  h=options[((index if strength else 0)+phase)%len(options)]
+  arrangement_index=index//len(options) if strength else 0
+ if h.get('collier_reviewed'):
+  from .house_design import collier_reviewed
+  return collier_reviewed.compose(h,seed,index,strength,hull_choice,arrangement_index)
  if h.get('frozen_freight'):
   from .freight_layout.arrangements import select
   _,_,r=select(n,'reefer' if f=='reefer' else 'liner',seed,index if strength else 0,mixed=bool(strength))

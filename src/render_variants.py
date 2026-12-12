@@ -12,6 +12,7 @@ from .mesh import compile_faces,sweep_rings,trace,mesh_save
 from .palette import load_palette
 from .experiment import render_candidates
 from . import deck_gear, inland_windows, pixel_hints, hull_surface_cache
+from .house_design.structure_shader import funnel as shade_funnel, rounded_funnel, vessel_funnel_material
 from .house_design import barge_reviewed, paint_faces
 from . import barge_hull_paint
 from .paths import APP_ROOT as ROOT
@@ -151,10 +152,12 @@ def _task(pair):
  OUT=Path(out);n=s['length_px'];pal=load_palette();hull=SimpleNamespace(**dict(np.load(s['_mesh'],allow_pickle=False))) if '_mesh' in s else compile_faces(ship_faces(s));centre=np.array([n/(2*SCALE),s['beam']/2,0.]);cam=np.array([np.sqrt(.75)/np.sqrt(2),-np.sqrt(.75)/np.sqrt(2),.5]);right=np.array([1,1,0])/np.sqrt(2);up=np.cross(cam,right);sx,sy=np.meshgrid((np.arange(W)+.5-W/2)/SCALE,(H/2-np.arange(H)-.5)/SCALE);origins=np.array([centre[0],centre[1],.43])+sx[...,None]*right+sy[...,None]*up+cam*3
  hint_requested=any(pixel_hints.requested(r) or r.get("foundation_join") for r in recipes)
  hint_mesh=None
- freight_hull=bool(s.get('_frozen_freight_hull'))
+ freight_hull=bool(s.get('_frozen_freight_hull') or s.get('_collier_reviewed_hull'))
  cache_key=hull_surface_cache.frozen_key(s['_hull_dir'],'conventional',{'spec':{k:v for k,v in s.items() if not k.startswith('_')},'headings':idx}) if '_hull_dir' in s and not s.get('new_hull') else None
  def semantic_mesh():
   nonlocal hint_mesh
+  if hint_mesh is None and s.get('_collier_reviewed_hull'):
+   hint_mesh=SimpleNamespace(vertices=hull.vertices,normals=hull.normals,materials=hull.materials,component_ids=np.load(Path(s['_hull_dir'])/'surface_ids.npy',allow_pickle=False))
   if hint_mesh is None:
    hint_faces=ship_faces(s);hint_compiled=compile_faces(hint_faces)
    surface_ids=pixel_hints.classify_hull_faces(s,hint_faces,hull_rings)
@@ -163,6 +166,10 @@ def _task(pair):
    hint_mesh=SimpleNamespace(vertices=hint_compiled.vertices,normals=hint_compiled.normals,materials=hint_compiled.materials,component_ids=surface_ids)
   return hint_mesh
  jobs=[(r['id'],'P-adaptive') for r in recipes];defs={(r['id'],'P-adaptive'):design(s,r) for r in recipes};records=[]; recipe_map={r['id']:r for r in recipes};gear_defs={(c,v):deck_gear.make(s,recipe_map[c],defs[c,v]) for c,v in jobs if 'overlays' in recipe_map[c] and not recipe_map[c].get('barge_reviewed')}
+ for c,v in jobs:
+  if recipe_map[c].get('structure_shader',{}).get('funnel_contact')=='plinth':
+   from .house_design.structure_shader import study_stack_foundations
+   defs[c,v]=study_stack_foundations(defs[c,v])
  # Export canonical, unpainted house mesh and the graph alongside each recipe.
  for c,v in jobs:
   if recipe_map[c].get('house_graph'):
@@ -260,6 +267,8 @@ def _task(pair):
       from .freight_finish import paint_faces as painter
      elif recipe.get("tanker_g2"):
       from .house_design.tanker_g2_decals import paint_faces as painter
+     elif recipe.get("collier_reviewed"):
+      from .house_design.collier_reviewed_decals import paint_faces as painter
      elif recipe.get("collier_g2"):
       from .house_design.collier_g2_decals import paint_faces as painter
      elif recipe.get("gcv_g2"):
@@ -278,15 +287,25 @@ def _task(pair):
        barge_painter=barge_reviewed.paint
       painted = barge_painter(pixels,visible_ids,bn@rot,loc,ps,fore_roof=fore_roof)
      else:
+      shader=recipe.get('structure_shader',{})
+      shader_kw={}
+      if shader.get('walls') and any(recipe.get(k) for k in ('collier_g2','tanker_g2','gcv_g2')):shader_kw['lighting_heading']=heading
+      if shader.get('roof_edges') and recipe.get('tanker_g2'):shader_kw['physical_roof_edges']=True
+      if shader.get('funnel_rail_clearance') and not recipe.get('frozen_freight'):shader_kw['funnel_rail_clearance']=shader['funnel_rail_clearance']
       painted = painter(pixels, visible_ids, bn@rot, loc, ps, landing,
                         grouped_family=recipe['family'] if recipe.get('decal_style')=='grouped-bays' else None,
-                        deck_colour=recipe.get('deck_colour','warm'))
+                        deck_colour=recipe.get('deck_colour','warm'),**shader_kw)
      windows |= painted
      wc += int(painted.sum())
      if (recipe.get('collier_g2') or recipe.get('tanker_g2')) and recipe.get('foundation_join') and not recipe.get('isolated_preview'):
       from .house_design.foundation_join import join
       source=pixel_hints.paint(hint_surface_ids,hint_normals,hint_loc,s['draft']*SCALE,s['deck_z']*SCALE,ps,grey=recipe.get('deck_colour')=='grey',blocked=visible,generation=s['generation'],heading=heading,breaks=pixel_hints.deck_breaks(s)) if pixel_hints.requested(recipe) else base_pixels
       join(pixels,visible,ids,bd,hd,loc,bn@rot,ps,source,hint_surface_ids,hint_loc)
+    if recipe.get('structure_shader',{}).get('funnel') and not recipe.get('freight_layout'):
+     for i,p in enumerate(ps,1):
+      if p['name'].startswith('funnel') and 'cylinder' in p:
+       painter_funnel=rounded_funnel if p.get("funnel_finish")=="r21-h" else shade_funnel
+       painter_funnel(pixels,visible&(ids==i),bn@rot,loc[...,2],p['cylinder'],heading,vessel_funnel_material(p,recipe['structure_shader']['funnel']=='banded', 'red' if recipe.get('ferry_house') else 'ochre' if p.get('steam_funnel') else 'generic'))
     assert np.array_equal(pixels[~visible],base_pixels[~visible]);assert np.all(pixels[visible]!=0)
     return pixels,visible,windows,funnel_mask,wc,fc,fw,tc,funnel_widths,unpainted
    pixels,visible,windows,funnel_mask,wc,fc,fw,tc,funnel_widths,unpainted=shade_structure(bd,bn,ids,ps)
@@ -346,6 +365,9 @@ def _task(pair):
     roof_ids=[i for i,p in enumerate(ps,1) if p['name'].startswith(('wheelhouse','helm')) and not p.get('house_decals', {}).get('roof')]
     roof=visible&np.isin(ids,roof_ids)&(bn[...,2]>.85)&~windows&~equipment
     cap=funnel_mask&np.isin(pixels,CAP)&~equipment
+    if recipe.get('structure_shader',{}).get('funnel') and not recipe.get('freight_layout'):
+     owned=[i for i,p in enumerate(ps,1) if p['name'].startswith('funnel') and 'cylinder' in p]
+     cap &= ~np.isin(ids,owned)
     fittings=np.zeros_like(paint) if recipe.get('barge_reviewed') else pixel_hints.fitting_paint(recipe,paint,hint_surface_ids,hint_loc,hint_normals@rot,
                                       ~blockers,s['beam']*SCALE/2,deck_z)
     if recipe.get('frozen_freight'):
@@ -358,6 +380,12 @@ def _task(pair):
                   if p['name'] in ('lower-house','upper-saloon','aft-return')
                   and not p.get('house_decals',{}).get('roof')]
      terrace=pixel_hints.terrace_paint(ids,visible&(bn[...,2]>.9)&~equipment&~windows,terrace_ids)
+     if recipe.get('structure_shader',{}).get('funnel_rail_clearance')=='strict':
+      from .house_design.structure_shader import funnel_rail_exclusion
+      hw=(origins-np.where(visible,bd,0)[...,None]*cam-centre)@rot
+      hw[...,0]/=scale;hw=(hw+centre)*SCALE
+      clear=funnel_rail_exclusion(np.where(visible,ids,0),bn@rot,hw,ps,casing=True,strict=True)&np.isin(ids,terrace_ids)&~equipment&~windows
+      terrace[clear]=71+np.indices(ids.shape).sum(0)[clear]%2
     texture,details=pixel_hints.finish(final_pixels,paint,blockers,roof,cap,fittings,terrace=terrace)
     hinted=pixel_hints.apply_overlay(final_pixels,texture)
     if recipe.get('frozen_freight'):
@@ -373,6 +401,29 @@ def _task(pair):
       from .freight_layout.finish import finish as layout_finish
       hinted=layout_finish(m,recipe,ps,heading,hinted)
      details['freight-finish']=np.where(hinted!=prior,hinted,0).astype(np.uint8)
+     texture=np.where(hinted!=final_pixels,hinted,0).astype(np.uint8)
+     assert np.array_equal(pixel_hints.apply_overlay(final_pixels,texture),hinted)
+    contact_mode=recipe.get('structure_shader',{}).get('funnel_contact')
+    if recipe.get('structure_shader',{}).get('funnel_rail_clearance'):
+     from .house_design.structure_shader import funnel_rail_exclusion
+     hw=(origins-np.where(visible,bd,0)[...,None]*cam-centre)@rot
+     hw[...,0]/=scale;hw=(hw+centre)*SCALE
+     audit=funnel_rail_exclusion(np.where(visible,ids,0),bn@rot,hw,ps,casing=False,strict=True)&~equipment&~windows&~funnel_mask
+     records[-1]['contact_pale_pixels']=int(np.count_nonzero(audit & np.isin(hinted,[12,13,14,15])))
+     details['contact-audit']=np.where(audit,15,0).astype(np.uint8)
+    if contact_mode:
+     from .house_design.structure_shader import funnel_contact_finish
+     hit_world=(origins-np.where(visible,bd,0)[...,None]*cam-centre)@rot
+     hit_world[...,0]/=scale;hit_world=(hit_world+centre)*SCALE
+     centres={}
+     if k in (13,15,16):
+      for ii,p in enumerate(ps,1):
+       if 'cylinder' not in p:continue
+       x,y,z,r,h=p['cylinder'];pt=np.array([x/SCALE,y/SCALE,(z+h)/SCALE]);pt[0]=centre[0]+(pt[0]-centre[0])*scale;pt=(pt-centre)@rot.T+centre
+       q=(pt-origins[0,0])@right*SCALE;phase=.5 if k==13 or round(2*r)%2==0 else 0.;delta=((round(q-phase)+phase-q)*right)@rot;delta[0]/=scale
+       centres[ii]=(x+delta[0],y+delta[1])
+     mask=funnel_contact_finish(hinted,np.where(visible,ids,0),bn@rot,hit_world,ps,recipe,pal,windows|equipment|funnel_mask,scale=scale,centres=centres,mode=contact_mode)
+     details['funnel-contact']=np.where(mask,hinted,0).astype(np.uint8)
      texture=np.where(hinted!=final_pixels,hinted,0).astype(np.uint8)
      assert np.array_equal(pixel_hints.apply_overlay(final_pixels,texture),hinted)
     hint_dir=layerdir/'pixel-hints';hint_dir.mkdir(parents=True,exist_ok=True)

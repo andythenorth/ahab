@@ -1,0 +1,108 @@
+{
+  "sprites": [
+    {
+      "heading": "SE",
+      "scale": 1.0655909478664398,
+      "bounds": [
+        54,
+        48,
+        74,
+        115
+      ],
+      "width": 20,
+      "height": 67,
+      "file": "collier-g2-112-r19/SE.png"
+    },
+    {
+      "heading": "N",
+      "scale": 0.7766672074794769,
+      "bounds": [
+        29,
+        61,
+        96,
+        102
+      ],
+      "width": 67,
+      "height": 41,
+      "file": "collier-g2-112-r19/N.png"
+    },
+    {
+      "heading": "NE",
+      "scale": 1.0,
+      "bounds": [
+        8,
+        73,
+        120,
+        91
+      ],
+      "width": 112,
+      "height": 18,
+      "file": "collier-g2-112-r19/NE.png"
+    },
+    {
+      "heading": "E",
+      "scale": 0.7766672074794769,
+      "bounds": [
+        29,
+        60,
+        96,
+        102
+      ],
+      "width": 67,
+      "height": 42,
+      "file": "collier-g2-112-r19/E.png"
+    },
+    {
+      "heading": "NW",
+      "scale": 1.0561130344867706,
+      "bounds": [
+        54,
+        48,
+        74,
+        115
+      ],
+      "width": 20,
+      "height": 67,
+      "file": "collier-g2-112-r19/NW.png"
+    },
+    {
+      "heading": "S",
+      "scale": 0.7766672074794769,
+      "bounds": [
+        32,
+        60,
+        99,
+        102
+      ],
+      "width": 67,
+      "height": 42,
+      "file": "collier-g2-112-r19/S.png"
+    },
+    {
+      "heading": "SW",
+      "scale": 1.0,
+      "bounds": [
+        8,
+        73,
+        120,
+        91
+      ],
+      "width": 112,
+      "height": 18,
+      "file": "collier-g2-112-r19/SW.png"
+    },
+    {
+      "heading": "W",
+      "scale": 0.7766672074794769,
+      "bounds": [
+        32,
+        61,
+        99,
+        102
+      ],
+      "width": 67,
+      "height": 41,
+      "file": "collier-g2-112-r19/W.png"
+    }
+  ]
+}

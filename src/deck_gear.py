@@ -19,6 +19,9 @@ def make(s,r,parts):
  if r.get("tanker_g2"):
   from .house_design.tanker_g2 import equipment
   return equipment(s,r,parts)
+ if r.get("collier_reviewed"):
+  from .house_design.collier_reviewed import equipment
+  return equipment(s,r,parts)
  if r.get("collier_g2"):
   from .house_design.collier_g2 import equipment
   return equipment(s,r,parts)
@@ -130,8 +133,40 @@ def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
   if not parts:return out
   dd,nn,_,ids=tr(trans(mesh(parts,scale)));vis=dd<depth-1e-8
   shade=np.where(nn[...,2]>.9,3,np.clip(np.floor((nn[...,0]*.65+nn[...,1]*.35+1)*1.45),0,2)).astype(int)
+  floor_boxes={tuple(p["hold_span"]):p["box"] for p in parts if p.get("hold_style")=="floor"}
+  hold_tops={tuple(p["hold_span"]):p["box"][5] for p in parts if p.get("hold_style")=="port"}
   for j,p in enumerate(parts):
    mask=vis&(ids==j+1);out[mask]=np.asarray(ramps(p))[shade[mask]]
+   if spec.get('r18') and 'hold_style' in p:
+    world=(origins-np.where(mask,dd,0)[...,None]*cam-centre)@rot+centre
+    world[...,0]=centre[0]+(world[...,0]-centre[0])/scale
+    x,y,z=(world*SCALE).transpose(2,0,1)
+    normal=nn@rot; a,b,l,u,z0,z1=p['box'];role=p['hold_style'];top=mask&(normal[...,2]>.85);wall=mask&(abs(normal[...,2])<.3)
+    finish=spec.get('hold_finish')
+    if role=='floor':
+     out[mask]=2 if finish in ('r22','r22-soft','r22-depth','r22-depth-soft') else 3
+     if finish=='r22-unified':
+      from .house_design.hold_shader import paint_interior
+      paint_interior(out,mask,x,y,z,p['box'],hold_tops[tuple(p['hold_span'])],(up@rot)*np.array([scale,1,1]),abs(right@rot[:,0])*scale)
+     elif finish in ('r22-depth','r22-depth-soft'):
+      from .house_design.hold_shader import paint_floor
+      paint_floor(out,mask,x,y,p,cam@rot,soft=finish=='r22-depth-soft')
+    else:
+     inner=wall&(((normal[...,1]>.8)&(role=='port'))|((normal[...,1]<-.8)&(role=='starboard'))|((normal[...,0]>.8)&(role=='fore'))|((normal[...,0]<-.8)&(role=='aft')))
+     outer=wall&~inner;out[outer]=np.asarray([145,146,147,148])[shade[outer]];out[top]=150
+     t=np.clip((z-z0)/(z1-z0),0,1);out[inner]=np.select([t[inner]<.28,t[inner]<.58,t[inner]<.82],[2,4,6],default=7)
+     if role in ('port','starboard'):
+      start,end=p['hold_span'];pitch=(end-start)/max(2,round((end-start)/4.2));phase=np.mod(x-start,pitch)
+      out[inner&(abs(phase-pitch/2)<.37)]=3
+      q=(end-start)/max(3,round((end-start)/2.05));out[outer&(np.mod(x-start,q)<.72)&(t<.76)]=144
+     if finish in ('r22','r22-soft','r22-depth','r22-depth-soft','r22-unified'):
+      from .house_design.hold_shader import paint_coaming
+      paint_coaming(out,inner,outer,shade,x,z,p,floor_boxes[tuple(p['hold_span'])][5],abs(right@rot[:,0])*scale,soft=finish in ('r22-soft','r22-depth-soft'))
+     if finish=='r22-unified':
+      from .house_design.hold_shader import paint_interior
+      paint_interior(out,inner,x,y,z,floor_boxes[tuple(p['hold_span'])],z1,(up@rot)*np.array([scale,1,1]),abs(right@rot[:,0])*scale,stiffeners=role in ('port','starboard'))
+     if spec.get('r19'):
+      mode=spec['r19'];lip=wall&(z>z1-mode['lip']);out[top|lip]=mode['colour']
   depth[:]=np.minimum(depth,dd);return out
  def strokes(lines,out):
   for A,B,width,col in lines:
@@ -146,12 +181,13 @@ def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
   return out
  ha=solids(spec['hatches'],lambda p:spec.get('hold_ramp',HOLD) if p['name'].startswith('hold') else spec.get('coaming_ramp',COAMING) if p['name'].startswith('coaming') else spec.get('hatch_ramp',HATCH))
  def gear_ramp(p):
+  if p.get('r23_role'):return {'foot':[5,7,9,10],'head':[3,4,5,7],'vent':[7,9,11,12]}[p['r23_role']]
   if not spec.get('role_ramps'):return GEAR
   name=p['name']
   if name.startswith(('winch','paired-foot','mast-step')):return [3,5,7,8]
   if name.startswith(('paired-post','crosshead')):return [61,63,64,65]
   return GEAR
- ge=strokes(spec['gear_lines'],solids(spec['gear_solids'],gear_ramp));ma=strokes(spec['mast_lines'],np.zeros_like(base))
+ ge=strokes(spec['gear_lines'],solids(spec['gear_solids'],gear_ramp));ma=strokes(spec['mast_lines'],solids(spec.get('mast_solids',[]),lambda p: {'solid-shaft':[64,65,66,67],'shaft':[63,64,65,66],'crossbar':[3,4,5,7],'head':[2,3,4,5]}.get(p.get('r23_role'),[61,63,65,66])))
  # If a nearer later layer occludes prior layers, painting in order is exact.
  return ha,ge,ma
 

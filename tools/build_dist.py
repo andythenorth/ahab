@@ -17,6 +17,7 @@ def runtime_files(root):
         )),
         *root.joinpath('src').rglob('*.py'),
         *root.joinpath('vocabulary/gcv-g2').rglob('*.json'),
+        *root.joinpath('vocabulary/collier-g2').rglob('*.json'),
         *(p for p in root.joinpath('vocabulary/gen2-cargo-liner').rglob('*') if p.is_file()),
         *root.joinpath('ui').glob('*.py'),
         *root.joinpath('ui').glob('*.html'),

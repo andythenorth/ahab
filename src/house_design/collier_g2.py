@@ -23,6 +23,12 @@ def _profile(serialized):
     return a[:,0,0],a[:,0,2],a[:,-1,1]-a[:,0,1]
 
 def profile(s):
+    if s.get('_collier_reviewed_hull'):
+        from pathlib import Path
+        meta=json.loads((Path(s['_hull_dir'])/'profile.json').read_text())
+        xs,zs,width=_profile(json.dumps({k:v for k,v in s.items() if not k.startswith('_')},sort_keys=True))
+        xx=np.unique(np.r_[xs,meta['profile_x']])
+        return xx,np.interp(xx,meta['profile_x'],meta['profile_z']),np.interp(xx,xs,width)
     return _profile(json.dumps({k:v for k,v in s.items() if not k.startswith('_')},sort_keys=True))
 
 def compose(h,seed,index,strength,selection):
@@ -112,6 +118,7 @@ def integrate_foundation(s,r):
     aftzone[0]=newb+shoulder+.75; r['collier_layout']['bridge_fraction']=(a+newb)/2/n
 
 def holds(s,r):
+    if r.get('collier_reviewed'):return [tuple(q) for q in r['study_equal_holds']]
     n=s['length_px'];xs,zs,width=profile(s);B=s['beam']*SCALE;er=rng(f"{r['collier_trial']}:{r.get('hatch_seed',0)}",'collier',n,'holds');out=[]
     for a,b,c in r['collier_layout']['zones']:
         if b-a<4.2:continue
@@ -128,6 +135,9 @@ def holds(s,r):
     return out
 
 def equipment(s,r,parts):
+    if r.get('collier_reviewed'):
+        from .collier_reviewed import equipment as reviewed_equipment
+        return reviewed_equipment(s,r,parts)
     n=s['length_px'];xs,zs,width=profile(s);cy=s['beam']*SCALE/2;deck=lambda x:float(np.interp(x,xs,zs));opt=r['overlays'];h=[];gear=[];masts=[];R=deck_gear.rect
     if opt.get('hatches'):
         for i,(a,b,w,height) in enumerate(holds(s,r)):

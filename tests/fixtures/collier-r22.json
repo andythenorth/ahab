@@ -1,0 +1,282 @@
+[
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "SE",
+    "sha256": "a04bca1b9dd28b817b33292c11a0a0078d799d3a9066f698d165ffd06e2ebbdb"
+  },
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "N",
+    "sha256": "f628ec584bfbbcf7b6ee4b7643871ebab0318271be57f816be25ceff3228fdc8"
+  },
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "NE",
+    "sha256": "8abaeddba645ff78d8aaaef5e03f262fa12f21647a50ac359d3c2dbf17f00003"
+  },
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "E",
+    "sha256": "3b7dcbe11e4a9519d3930e2f4c31176457ecb37c2ae93f84cba4a88bbc4d9f6b"
+  },
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "NW",
+    "sha256": "ba131ea295a8805137c08e1ff7a19866cdcde7458f97c91243923d0844036a6b"
+  },
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "S",
+    "sha256": "066556efebc13e2cfbc250a0069322fe5dbc16b14f54af2265f05f9c01cc2f9a"
+  },
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "SW",
+    "sha256": "d95603ca91051dd95f8551eae8b95815e60ff03458051d5f630060e8ba1c575b"
+  },
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "W",
+    "sha256": "34f60cf04f4d6f7929fb3c971b2b3e518339df18e3f5cfb3193fb9112b282fdd"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "SE",
+    "sha256": "f5fad9580307c32ab33116da747ebd50639d55931aaa50144afe856d3464e09b"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "N",
+    "sha256": "8f83f8260f09261e93b81a5b75e36942c4f5d8bbe600922523fc7045196be17d"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "NE",
+    "sha256": "7b57ce2a09f1aebb41120ba155a642b450bc052982e8cd99d1370db6214b01c6"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "E",
+    "sha256": "a8f62683b5c7105a9a9300eee0eed06dd730b1b3409ddc41fd94627843bde5ef"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "NW",
+    "sha256": "1d8a39002f36d41807339bab0c9d78d253a214cd0fa9bca19f108d45a8559cd8"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "S",
+    "sha256": "5e18da107e39954351b17fe12554558888f5b47fa08267854863c06ad67b539e"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "SW",
+    "sha256": "29510cad66cace658a5fdce0f7eed48f291014bb9f124f518961b9de993d67a6"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "W",
+    "sha256": "e05ec3f5a8fb4a495de03e5c51ce1c27403bada566398dd3dae9dda6391a475c"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "SE",
+    "sha256": "6eb588ef5e9797d4a03808e0749830f09402035df078686fadc04018927a74cb"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "N",
+    "sha256": "be942d1b01858cc4fb27dafe50463965e247f6251fb0d272dc469d9dacb49353"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "NE",
+    "sha256": "6e850057da6b0578c039d11051536d2bb4f5ee0f513a09cf75f1b4d487153dc1"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "E",
+    "sha256": "36980885759a39375c99d8480038ea8e3ac71e26e4e17233dfe8e8e134884db4"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "NW",
+    "sha256": "52655037f05bab46a9b330a59aba5904acec0d9f04ac0ad89e44066a96917ead"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "S",
+    "sha256": "abee6e7936313cf3f66781a7772c1912f5009c10f70bc1d0abbd5a9fbf6f2fd1"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "SW",
+    "sha256": "fb7be1dbb9044d809773dce78ea33da51ed4da299f5b693f0aa77cf9fa5d4cd9"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "W",
+    "sha256": "77e15ce439b943ce7324d1444ced8ee71dc974d3a6ee06630cfb9cae1c699d6c"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "SE",
+    "sha256": "91f79144189213d524315a4513e333b1d863f470860d4f228896b8b3989aa617"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "N",
+    "sha256": "82b2d7de8263e348faa298c4dd4d76d8358565d45d091dc4d8e437cc9f5f9ba1"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "NE",
+    "sha256": "41996a279927c92defcb1907f9262dc99d3cc9c9429f4607e885fb10e452b73b"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "E",
+    "sha256": "b6027b30b4cdd07c425b3fc017fe3cd0e9c7244d2f7ec9654bf0cc78cbc3748e"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "NW",
+    "sha256": "86a80bb2b2d4eacdfa1c8b36cc2fc519bf6aa54bf91b4110943d63f1865e60b2"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "S",
+    "sha256": "9543703c3d9bba67036dbdeba969b30fae45dd565116b367cf15a690ff5de370"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "SW",
+    "sha256": "15d2813073afc6389b6c341f2c648e57566229f4fb7f448e9631f3262d573db0"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "W",
+    "sha256": "cbeeb086e0f6869c3899f0578a717f0f5f816f7bccabbc1f87a4296d4a54d537"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "SE",
+    "sha256": "22695f0e9e740eedfd6c8936b82140b04cb32def6969596a4e3ebdb77f21d0f9"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "N",
+    "sha256": "9c9978e9d38df136fe701715b86cc9d2a1be3167929f6408cc92b2014df79fee"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "NE",
+    "sha256": "3e60b64033b45b33db3f81e79b898a35dbd6d286dc211329c16006c95d0d8eaf"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "E",
+    "sha256": "0d5cb4196f118a774eb15020e9bb14e272f1364a9dee7d931f38a42ebef6da00"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "NW",
+    "sha256": "47068ae5f1a1c874930f40e85f34667d1644747fdcfde27c2c12b2246bb07a45"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "S",
+    "sha256": "296cab80af9af25879581ef8837b02a0dd2b8ad1a4dd3fee67d838d752ec4993"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "SW",
+    "sha256": "815d91c172c07bdfb1c183be5fb0709180c3d12c9844e39269fae08d33eafe75"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "W",
+    "sha256": "f569a60d486e8d84b05cdbc31fc12a4dac0020c0e1537a7ecbe54175fd901529"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "SE",
+    "sha256": "46356206ac51b1d2cda09bb30faf5b874d033976667af6aeea4840142f6b6b0a"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "N",
+    "sha256": "9ead2353ded66f3ad19a3847ce485fbfd69c60f40de8771770d3134fe91e7767"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "NE",
+    "sha256": "19787b6bb22a1720ff05245fced278d4440766cf9beb4615861437c093275350"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "E",
+    "sha256": "afbb01eb86f06ab35651cbb40b808c723651801636568371034c898ab711302b"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "NW",
+    "sha256": "126812c00609e0abe8bcb07f5027a06cb05d84218f50085822abf9934c36f0f0"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "S",
+    "sha256": "55d616959cf327bb52a7142a26ab76eb2132a8cfd89750f7e4cdcf6f9400e85b"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "SW",
+    "sha256": "78f29f7b5fb2788c7aab201934034720ff72404661e6d047fb8deb7527d7857a"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "W",
+    "sha256": "3ff5a33291db67e749fa0dcf392b21f799ac56e790f0178174d5a3a77ca7b868"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "SE",
+    "sha256": "dffcd386a6ab2f55388e499bc1adc90c1de8ee1ed84c14285dfa72cb7f30bd61"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "N",
+    "sha256": "8280d4a043c54b01a29e0c8ac12e696426ab324aae772eaab714adb34668d108"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "NE",
+    "sha256": "71adef93b1a80d491a432166b667fbb60dbdf1e74d7357f89e75a38c5e6df2b6"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "E",
+    "sha256": "2561fd31e3ee0986dd0fc1997f56e0d374ef2587a8b2f4e1bef34c61a018c4df"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "NW",
+    "sha256": "4865f3bf45ec339c341e230bfc490618ab1b80a41056a75cadfde66cdfcc4314"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "S",
+    "sha256": "f9ce42b18683c391c8cf9390a7382ebc96ff27510f48a8914055bc97b28d2473"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "SW",
+    "sha256": "859fcfe5ed7cb15ffb0886adc10329de6f42312b46055647c8b4b4fcd737663b"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "W",
+    "sha256": "2d477311e0d89478158a27a93f26048244f846a8a01efd214f4e8c35aa0cdfc0"
+  }
+]

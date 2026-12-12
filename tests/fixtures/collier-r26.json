@@ -1,0 +1,226 @@
+[
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "N",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "065b05f806d2b702362454b0279a7d6f9c020de1287572cb5b2edcb5e4b86a73"
+  },
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "NE",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "2191c080cca384320538bdb0a8708a9f77e32c3561fbdc9cc19411ef47b1e943"
+  },
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "E",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "2f2742f6a89db41b75ff5a315e86c02bc3ad8f4bc00bbd89090bbd7fbf197686"
+  },
+  {
+    "hull": "collier-g2-80-r20-e",
+    "heading": "SW",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "648424369f7d4edbffe3a135ee833324618c62232189f8d433886b266e964ba4"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "N",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "fa2a8510a8b52769ff1ae0028c1c0775b2f7658b81e91cc8135ab5770f23f27d"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "NE",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "ae6984876ab32d3c831b6c86214e5b8389b04c61a1bb0f336b777c5f51900b4c"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "E",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "a6a683075eb5cbdac9ecda73669e2812ace281dbfda7b94d83ff4f0a9ad27da6"
+  },
+  {
+    "hull": "collier-g2-80-r20-b",
+    "heading": "SW",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "ea3408ce8d31c90635bfd741add5d6ec9d0cf6d098c4205f477df24dcb7d3148"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "N",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "63b5480c6982da5b4ed1493557b97882180bb1b0b23727c66e61b8ad07d3b28a"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "NE",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "4fe18d15b1d13b01dd7e384d28c137f04d8bedaecd3c40c2fea3c53e2ed23f8b"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "E",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "f48b9c5f64d792900ba1af65b5a0ad4482cf20f3c43ee7008a0d6226c27cdcdb"
+  },
+  {
+    "hull": "collier-g2-96-r20-e",
+    "heading": "SW",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "1d5f349fe5486df2962408c6e1fa1fe12500e56409c14b327fd8c18e90fb0157"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "N",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "6696acfada44924a38f9fffca46a35eb64ff4779d33f8479d6545b85de3aec60"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "NE",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "1c05d00ad6e6a90942557b038bdcff2db6211f9d1b693453120768da89631886"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "E",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "af7bf0d1dbe2592804065a5a7445638088507baa1bde13bada5aa6f64f980ada"
+  },
+  {
+    "hull": "collier-g2-96-r20-a",
+    "heading": "SW",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "dabd498f97c81d65e26f189428fcc1f6379dfa4659a32e26f13ed445853097ae"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "N",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "c3a2866f1af799a30ad8a1c8cf242e8a8b1fce6fe3608334a96506c126fe373d"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "NE",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "a13028a2e764987162daf7e991f058e96f44938d541dd2342867acac9a446221"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "E",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "08c79dcb6b4a736e4f5fbb41dc491ad2f84ca112188aa7d5f7cd76498aa0051e"
+  },
+  {
+    "hull": "collier-g2-112-r20-a",
+    "heading": "SW",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "452610e2f0b2fa55ffd8cc3087540da34b12e585841665e180018d77e874a9d4"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "N",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "acafeb0c7f74f80446a7d1b655506425b82bfaee8d0b590d3082100980684185"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "NE",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "4561ed5ed99d37f1a9f9f4a49ea794176de39b463b8517198e21d9bb2f1b87c4"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "E",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "c4e2a0e65bae8d8c30fe933ccd057a536c7ea04a6121333865128d0cfbd01670"
+  },
+  {
+    "hull": "collier-g2-112-r20-e",
+    "heading": "SW",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "92e4ee8f0e5df7b4329d6a7384e9bd31f2707adbda2146b5e55f36a959036dc8"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "N",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "7eeac791412d2e4755d035ca6056250a477a276c633be302801e13f3e3842767"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "NE",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "c20e062e743039c2b48bbc6c3f912425d1e4eab1ea5621712443539091925efc"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "E",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "facfe9e912532ca315fda34875903272efbd5c371c70b1118df73c15010b6856"
+  },
+  {
+    "hull": "collier-g2-128-r20-a",
+    "heading": "SW",
+    "seed": 0,
+    "ordinal": 0,
+    "strength": 1,
+    "sha256": "c612b9ac775853776d42b0425185568fc6212663e4135626191e704a23c6efb0"
+  }
+]

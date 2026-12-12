@@ -1,4 +1,4 @@
-"""Native collier seed and compositor validation. Run with PYTHONPATH=."""
+"""Historical legacy collier seed and compositor validation. Run with PYTHONPATH=."""
 import copy,json
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
@@ -13,7 +13,7 @@ def run(n):
  h=next(h for h in HULLS if h['id']==f'coastal-g2-{n}-v1');s,idx=hull_input(h);rows=[];rs=[]
  for seed in range(16):
   for ordinal in (0,1):
-   r=generate(2,'bulker',n,'auto',seed,ordinal);check(s,r);assert r==generate(2,'bulker',n,'auto',seed,ordinal);a=deck_gear.make(s,r,r['preview_parts']);assert a['hatches'] and a['mast_lines'] and not a['gear_lines']
+   r=generate(2,'bulker',n,h['id'],seed,ordinal);check(s,r);assert r==generate(2,'bulker',n,h['id'],seed,ordinal);a=deck_gear.make(s,r,r['preview_parts']);assert a['hatches'] and a['mast_lines'] and not a['gear_lines']
    for layer in ('hatches','masts','gear'):
     q=copy.deepcopy(r);q['overlays'][layer]=False;b=deck_gear.make(s,q,q['preview_parts']);keys={'hatches':['hatches'],'masts':['mast_lines'],'gear':['gear_lines','gear_solids']}[layer]
     for k in ('hatches','mast_lines','gear_lines','gear_solids'):assert b[k]==([] if k in keys else a[k])
@@ -21,7 +21,7 @@ def run(n):
     q=copy.deepcopy(r);q[name]=7;b=deck_gear.make(s,q,q['preview_parts']);assert all(a[k]==b[k] for k in keys)
    rows.append(dict(seed=seed,ordinal=ordinal,branch=r['collier_layout']['branch'],plant=r['collier_layout']['plant'],retries=r['collier_retries'],bridge_depth=next(p['box'][1]-p['box'][0] for p in r['preview_parts'] if p['name']=='wheelhouse'),holds=len(holds(s,r))))
  for seed in (11,42,67):
-  r=generate(2,'bulker',n,'auto',seed,0);r['id']=f'collier-{seed}';r['house_graph']['candidate']=r['id'];rs.append(r)
+  r=generate(2,'bulker',n,h['id'],seed,0);r['id']=f'collier-{seed}';r['house_graph']['candidate']=r['id'];rs.append(r)
  d=OUT/str(n);d.mkdir(parents=True,exist_ok=True);(d/'recipes.json').write_text(json.dumps(rs,indent=2));(d/'seed-validation.json').write_text(json.dumps(rows,indent=2));print(n,'seed sweep',len(rows),'max retries',max(r['retries'] for r in rows),flush=True)
  result=task((s,idx,rs,DIRS,d/'native'));print(n,'renders',len(result['records']),flush=True)
  toggles=[]

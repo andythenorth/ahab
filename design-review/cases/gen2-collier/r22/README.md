@@ -1,0 +1,7 @@
+# R21 H / R22c — collier funnel and hold finish
+
+Approved H funnel geometry and cylindrical shading, frozen in the normal R20 composer. The selected interior shader uses physical ray-hit positions in the aperture to produce a monotone light-to-dark depth gradient across both inner walls and floor. Internal divisions share longitudinal stations. The exterior ribs are procedural shader stripes, widened in canonical coordinates to cover a native sample at oblique headings. E4 1.20 coaming thickness, .65 lip and index 150 are unchanged. No hold mesh changes.
+
+Validation: all 40 arrangements checked for H diameter, placement, unchanged other parts, equipment and support. The representative H-only renders matched R21 in all eight SW/E comparisons. 72 study rasters (three passes, 4 sizes x 3 variants x 2 headings); all 56 current layout references rendered in eight headings. Eight matched hold-only comparisons preserve coaming coverage, index-150 rim masks and all non-hold pixels exactly. Full seed raster sweep and browser regression not run.
+
+Reproduce from the application root: `PYTHONPATH=. python tools/study_collier_r22.py unified` and `PYTHONPATH=. python tools/study_collier_r22.py production`. Set R22_OUTPUT to an external run directory. See tests/fixtures/collier-r22.json for selected hashes. The retained R20 fixture is historical; the current R20 regression checks the new R22 fixture.

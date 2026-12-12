@@ -33,13 +33,15 @@ def _windows(row, span, width, gap, reserved):
     return painted
 
 
-def paint_faces(pixels, hits, normals, world, parts, landing, *, grouped_family=None, deck_colour="warm"):
+def paint_faces(pixels, hits, normals, world, parts, landing, *, grouped_family=None, deck_colour="warm", funnel_rail_clearance=False):
     """Paint before equipment occlusion. Inputs are visible IDs and hull-local hits.
 
     Reserve door and light spans before placing windows. The returned
     window mask lets the normal hint pass keep paint off the glazing.
     """
     windows = np.zeros(hits.shape, bool)
+    from .structure_shader import funnel_rail_exclusion
+    clear = funnel_rail_exclusion(hits,normals,world,parts,casing=funnel_rail_clearance in ("casing","strict"),strict=funnel_rail_clearance=="strict") if funnel_rail_clearance else np.zeros_like(hits,dtype=bool)
     for i, part in enumerate(parts, 1):
         spec = part.get('house_decals')
         if not spec:
@@ -48,9 +50,9 @@ def paint_faces(pixels, hits, normals, world, parts, landing, *, grouped_family=
         roof = visible & (normals[...,2] > .9)
         if spec.get('roof') in ROOF:
             inside = _interior(roof)
-            if inside.any():
-                pixels[roof] = 13
-                y,x = np.where(inside)
+            if inside.any() or (funnel_rail_clearance=="strict" and (roof & clear).any()):
+                pixels[roof & ~clear] = 13
+                y,x = np.where(inside | (roof & clear))
                 pixels[y,x] = np.asarray(ROOF[spec['roof']])[(x+y)%2]
         if spec.get('roof') == 'weather-deck':
             x,y,z = world.transpose(2,0,1)
@@ -58,8 +60,8 @@ def paint_faces(pixels, hits, normals, world, parts, landing, *, grouped_family=
             left=np.interp(x,outline[:,0],outline[:,1]); right=np.interp(x,outline[:,0],outline[:,2])
             edge=np.minimum(y-left,right-y)
             # A solid pale edge stands in for railings at sprite scale.
-            deck=roof & (edge>=spec['edge_inset'])
-            pixels[roof]=13
+            deck=roof & ((edge>=spec['edge_inset']) | clear)
+            pixels[roof & ~clear]=13
             rr,cc=np.where(deck)
             pixels[rr,cc]=np.asarray((109,110) if deck_colour=='warm' else (8,9))[(rr+cc)%2]
             continue
@@ -193,10 +195,10 @@ def paint_faces(pixels, hits, normals, world, parts, landing, *, grouped_family=
                 width = 2 if spec['glazing']=='bridge' and len(span)>=7 else 1
                 painted = _windows(pixels[y],span[1:-1],width,1 if spec['glazing']=='bridge' else 2,spare)
                 windows[y,painted] = True
-    return paint_ferry_faces(pixels,hits,normals,world,parts,windows,grouped_family=grouped_family)
+    return paint_ferry_faces(pixels,hits,normals,world,parts,windows,grouped_family=grouped_family,rail_clear=clear)
 
 
-def paint_ferry_faces(pixels,hits,normals,world,parts,windows,*,grouped_family=None):
+def paint_ferry_faces(pixels,hits,normals,world,parts,windows,*,grouped_family=None,rail_clear=None):
  x,y,z=world.transpose(2,0,1)
  for i,p in enumerate(parts,1):
   sp=p.get('ferry_decal')
@@ -221,7 +223,7 @@ def paint_ferry_faces(pixels,hits,normals,world,parts,windows,*,grouped_family=N
    bp=3.1 if sp.get('glazing')=='wide' else 2.8; bw=2.05 if sp.get('glazing')=='wide' else 1.85
    panes=(ends&(y>l+.55)&(y<r-.55)&((y-l-.55)%bp<bw))|(side&(x>a+.6)&(x<b-.6)&((x-a-.6)%3<1.95));panes&=(z>z1-2.6)&(z<z1-.48)&(z>z0+.4);pixels[panes]=np.where(z[panes]>z1-1.5,17,16);windows|=panes
   if sp.get('roof'):
-   inside=_interior(roof);pixels[roof]=12;rr,cc=np.where(inside);pixels[rr,cc]=np.asarray((109,110) if sp['roof']=='warm' else (8,9))[(rr+cc)%2]
+   inside=_interior(roof);inside |= roof & rail_clear if rail_clear is not None else False;pixels[roof & ~rail_clear if rail_clear is not None else roof]=12;rr,cc=np.where(inside);pixels[rr,cc]=np.asarray((109,110) if sp['roof']=='warm' else (8,9))[(rr+cc)%2]
  return windows
 
 

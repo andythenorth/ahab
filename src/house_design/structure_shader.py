@@ -1,0 +1,274 @@
+"""Opt-in native-pixel structure lighting, independent of vessel geometry.
+
+Normals are in vessel-local coordinates; heading maps them to the view.
+Material choices and the decision to use these primitives belong to the caller.
+"""
+from dataclasses import dataclass
+import numpy as np
+from ..hull import HEADING_DEGREES
+
+
+def heading_axes(heading):
+    angle = np.deg2rad(HEADING_DEGREES[heading])
+    return np.cos(angle), np.sin(angle)
+
+
+def wall_tones(normals, heading):
+    co, si = heading_axes(heading)
+    x, y = normals[..., 0], normals[..., 1]
+    return np.digitize((x*co-y*si)*.65+(x*si+y*co)*.35, [-.25, .35])
+
+
+def legacy_or_view_tones(normals, heading=None):
+    """Keep legacy horizontal/trim shading; optionally relight vertical faces."""
+    old = np.clip(np.floor((normals[...,0]*.65+normals[...,1]*.35+1)*1.45),0,2).astype(int)
+    if heading is None:
+        return old
+    return np.where(abs(normals[...,2]) < .25, wall_tones(normals, heading), old)
+
+
+@dataclass(frozen=True)
+class FunnelMaterial:
+    body: tuple[int, int, int, int]
+    cap: tuple[int, int, int, int] = (2, 3, 5, 3)
+    top: int = 2
+    stripe: tuple[int, int, int, int] | None = None
+    stripe_limits: tuple[float, float] = (.54, .68)
+
+
+R124_FUNNEL = FunnelMaterial((60,63,65,62))
+# Indexed ramps are explicit; do not infer livery from rendered pixel colours.
+MATERIALS = {
+    'ochre': R124_FUNNEL,
+    'black': FunnelMaterial((2,4,6,4)),
+    'red': FunnelMaterial((40,42,44,42)),
+    'buff': FunnelMaterial((105,108,111,109)),
+    'generic': FunnelMaterial((155,157,160,159)),
+}
+
+
+def funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FUNNEL):
+    """Shade the body, geometric black cap, and optional livery stripe together.
+
+    The caller owns the visibility/equipment mask. No topology or alpha edits.
+    The default is exactly the R124 final funnel shader.
+    """
+    _, _, z0, _, h = cylinder
+    co, si = heading_axes(heading)
+    side = visible & (abs(normals[...,2]) < .6)
+    top = visible & (normals[...,2] > .7)
+    t = (normals[...,0]*(co+si)+normals[...,1]*(co-si))/np.sqrt(2)
+    q = np.digitize(t, [-.65,-.15,.55])
+    cap = side & (height > z0+h-min(2.6,h*.26))
+    body = side & ~cap
+    pixels[body] = np.asarray(material.body)[q[body]]
+    pixels[cap] = np.asarray(material.cap)[q[cap]]
+    pixels[top] = material.top
+    if material.stripe is not None:
+        lo, hi = material.stripe_limits
+        stripe = body & (height > z0+h*lo) & (height < z0+h*hi)
+        pixels[stripe] = np.asarray(material.stripe)[q[stripe]]
+    return side | top
+
+
+def rounded_funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FUNNEL):
+    """Reviewed R21 H: face-local round barrel and deep black cap."""
+    _, _, base, _, h = cylinder
+    co, si = heading_axes(heading)
+    side = visible & (abs(normals[...,2]) < .6)
+    roof = visible & (normals[...,2] > .7)
+    t = (normals[...,0]*(co+si)+normals[...,1]*(co-si))/np.sqrt(2)
+    q = np.digitize(t, [-.67,-.18,.52])
+    barrel = (2,4,7,5) if material.body==(2,4,6,4) else (40,42,44,43) if material.body==(40,42,44,42) else material.body
+    capdepth = min(2.2,max(1.35,h*.24))
+    cap = side & (height > base+h-capdepth)
+    body = side & ~cap
+    pixels[body] = np.asarray(barrel)[q[body]]
+    pixels[cap] = np.asarray((1,2,4,3))[q[cap]]
+    pixels[roof] = 2
+    return side | roof
+
+
+def vessel_funnel_material(part, banded=False, default='ochre'):
+    """Adapter for the older steam stack grammars. Non-funnel cylinders excluded."""
+    from dataclasses import replace
+    style = part.get('collier_stack') or part.get('stack_finish') or default
+    material = MATERIALS[style]
+    if banded and (part.get('collier_stack') or part.get('stack_finish')):
+        stripe = (7,8,10,9) if style != 'buff' else (40,41,43,42)
+        limits = (.58,.71) if part.get('stack_finish') else (.54,.68)
+        material = replace(material,stripe=stripe,stripe_limits=limits)
+    return material
+
+
+def roof_polygon(part):
+    a,b,l,r,_,_ = part['box']; c=part.get('ch',0)
+    return np.asarray(part.get('poly', [(a,l),(b,l),(b,r),(a,r)] if not c else
+        [(a+c,l),(b-c,l),(b,l+c),(b,r-c),(b-c,r),(a+c,r),(a,r-c),(a,l+c)]))
+
+
+def _contains(x,y,poly):
+    inside=np.zeros(x.shape,bool)
+    for (a,b),(c,d) in zip(poly,np.roll(poly,-1,axis=0)):
+        inside ^= ((b>y)!=(d>y)) & (x<(c-a)*(y-b)/(d-b if d!=b else 1e-20)+a)
+    return inside
+
+
+def physical_roof_edges(roof, candidates, world, part):
+    """Keep only candidate pixels adjoining the actual projected footprint.
+
+    A hole in the visible roof mask is not a perimeter. Degenerate projected
+    roofs are left to the caller's existing mesh-local finish, conservatively.
+    Supports planar box/polygon roofs; not arbitrary swept or curved surfaces.
+    """
+    rr,cc=np.where(roof)
+    mat=np.c_[rr,cc,np.ones(len(rr))]
+    result=np.zeros_like(roof)
+    if len(rr)<3 or np.linalg.matrix_rank(mat)<3:
+        return result
+    coef=np.linalg.lstsq(mat,world[roof,:2],rcond=None)[0]
+    if np.max(abs(mat@coef-world[roof,:2]))>1e-5:
+        return result
+    er,ec=np.where(candidates & roof)
+    perimeter=np.zeros(len(er),bool);poly=roof_polygon(part)
+    for dr,dc in ((-1,0),(1,0),(0,-1),(0,1)):
+        x,y=(np.c_[er+dr,ec+dc,np.ones(len(er))]@coef).T
+        perimeter |= ~_contains(x,y,poly)
+    result[er[perimeter],ec[perimeter]]=True
+    return result
+
+
+def funnel_rail_exclusion(hits, normals, world, parts, clearance=1.35, *, casing=False, strict=False):
+    """Suppress decorative roof rail at the actual stack/deck junction.
+
+    A local footprint and support-plane test protects unrelated roof edges,
+    even when a tall funnel happens to occlude them in projection. Only
+    visible horizontal supporting faces qualify; callers supply deck material.
+    """
+    x,y,z=world.transpose(2,0,1)
+    roof=(hits>0)&(normals[...,2]>.88)
+    out=np.zeros_like(roof)
+    for i,p in enumerate(parts,1):
+        if not p['name'].startswith('funnel') or 'cylinder' not in p:
+            continue
+        cx,cy,base,r,_=p['cylinder']
+        stack=hits==i
+        if not stack.any():continue
+        pad=np.pad(stack,1)
+        adjacent=np.logical_or.reduce([pad[dy:dy+hits.shape[0],dx:dx+hits.shape[1]]
+            for dy in range(3) for dx in range(3) if (dy,dx)!=(1,1)])
+        if strict:
+            out |= roof & (abs(z-base)<.45) & (np.hypot(x-cx,y-cy)<=r+2.75)
+        else:
+            out |= roof & adjacent & (abs(z-base)<.45) & (np.hypot(x-cx,y-cy)<=r+clearance)
+        if casing:
+            for j,q in enumerate(parts,1):
+                if q['name']!='boiler-casing' or 'box' not in q:continue
+                a,b,l,h,_,top=q['box']
+                if abs(top-base)<.45 and a<=cx<=b and l<=cy<=h:
+                    out |= roof & (hits==j)
+    return out
+
+_DECK_RAMPS=((5,6,7,8,9,10,11),(40,41,42,43,44),(70,71,72,73,74,75),(105,106,107,108,109,110,111))
+
+def _stack_support(parts, stack):
+    cx,cy,z,_,_=stack['cylinder']
+    for j,p in enumerate(parts,1):
+        if 'box' in p and abs(p['box'][5]-z)<.45 and _contains(np.array(cx),np.array(cy),roof_polygon(p)):
+            return j,p
+    return None
+
+def _deck_fallback(part, recipe):
+    if recipe.get('freight_layout'):return 5 if recipe.get('r89_kind')=='reefer' else 41
+    if part.get('collier_finish'):return 71 if part['collier_finish']=='deck' else 109
+    if part.get('weather_finish'):return 71 if part['weather_finish']=='deck' else 109
+    spec=part.get('house_decals',{}).get('roof')
+    return {'steam-deck':8,'steam-roof':10,'deck':71,'warm':71,'cargo-grey':8,'weather-deck':109 if recipe.get('deck_colour','warm')=='warm' else 8}.get(spec)
+
+def _local_deck_colour(pixels, support, distance, radius, part, recipe, palette):
+    for sample in (support & (distance<=radius+4.5),support):
+        counts=[np.count_nonzero(sample & np.isin(pixels,r)) for r in _DECK_RAMPS]
+        if max(counts,default=0):
+            ramp=_DECK_RAMPS[int(np.argmax(counts))]
+            candidates=np.unique(pixels[sample & np.isin(pixels,ramp)])
+            rgb=np.asarray(palette).reshape(256,3)[candidates]
+            return int(candidates[np.argmin(rgb@np.array([.2126,.7152,.0722]))])
+    return _deck_fallback(part,recipe)
+
+def darker_contact_colour(colour, palette, strength):
+    rgb=np.asarray(palette,dtype=float).reshape(256,3)
+    lum=rgb@np.array([.2126,.7152,.0722]); candidates=np.array([*range(1,10),*range(40,45),*range(70,76),*range(104,112)])
+    candidates=candidates[lum[candidates]<lum[colour]]
+    if not len(candidates):return colour
+    return int(candidates[np.argmin(np.sum((rgb[candidates]-rgb[colour]*strength)**2,axis=1))])
+
+
+def funnel_contact_finish(pixels,hits,normals,world,parts,recipe,palette,protected,*,scale=1.,centres=None,mode='shadow'):
+    """Shade visible horizontal supporting faces; never existing walls."""
+    x,y,z=world.transpose(2,0,1)
+    roof=(hits>0)&(normals[...,2]>.9)&~protected
+    before=pixels.copy();changed=np.zeros_like(roof)
+    for i,p in enumerate(parts,1):
+        if not p['name'].startswith('funnel') or 'cylinder' not in p:continue
+        support=_stack_support(parts,p)
+        if support is None:continue
+        j,q=support;cx,cy,base,r,_=p['cylinder'];cx,cy=(centres or {}).get(i,(cx,cy))
+        dx=(x-cx)*scale;dy=y-cy;rx=r if p.get('fixed') else r*scale
+        d=np.hypot(dx*r/max(rx,1e-6),dy)
+        same=roof&(hits==j)&(abs(z-q['box'][5])<.15)
+        colour=_local_deck_colour(before,same,d,r,q,recipe,palette)
+        if colour is None:continue
+        if mode=='plinth':
+            sel=np.zeros_like(roof)
+            for k,part in enumerate(parts,1):
+                if part.get('stack_foundation_for')==p['name']:sel|=(hits==k)&~protected
+        elif mode=='faceted':
+            u=abs(dx);v=abs(dy);a=rx+1.;b=r+1.
+            sel=same&(u<=a)&(v<=b)&(u/a+v/b<=1.42)
+        else:
+            sel=same & ((dx/(rx+1.))**2+(dy/(r+1.))**2<=1.)
+            if mode=='shadow-trim':
+                # Wider reach only for pale roof trim, not deck texture.
+                sel |= same & np.isin(before,[12,13,14,15]) & ((dx/(rx+2.25))**2+(dy/(r+2.25))**2<=1.)
+        if mode in ('dark','deep'):
+            # Shadow never hides residual pale trim.
+            sel &= ~np.isin(before,[12,13,14,15])
+            colour=darker_contact_colour(colour,palette,.65 if mode=='dark' else .40)
+        pixels[sel]=colour;changed|=sel&(before!=colour)
+    return changed
+
+def study_stack_foundations(parts):
+    """Study-only raised 1px chamfered plate; skip supports too narrow."""
+    from copy import deepcopy
+    out=deepcopy(parts)
+    for p in parts:
+        if not p['name'].startswith('funnel') or 'cylinder' not in p:continue
+        s=_stack_support(parts,p)
+        if s is None:continue
+        _,q=s;cx,cy,_,r,_=p['cylinder'];z=q['box'][5];a=r+1.;ch=a*.58
+        plate={'name':'stack-foundation-'+p['name'],'box':[cx-a,cx+a,cy-a,cy+a,z-.05,z+1.], 'ch':ch,'window':False,'stack_foundation_for':p['name']}
+        poly=roof_polygon(plate);parent=roof_polygon(q)
+        if not _contains(poly[:,0],poly[:,1],parent).all():continue
+        blocked=False
+        for other in parts:
+            if other is p or other is q or 'box' not in other:continue
+            l,h,b,t,lo,hi=other['box']
+            if hi>z+.02 and lo<z+1 and l<cx+a and h>cx-a and b<cy+a and t>cy-a:blocked=True;break
+        if not blocked:out.append(plate)
+    return out
+
+
+# Reviewed D3 policy for newly generated conventional vessels. Small sprites
+# and specialised rendering paths remain on their existing finishes.
+D3_FAMILIES = {2: frozenset(('tanker', 'bulker', 'gcv', 'packet', 'reefer', 'mail', 'pax')),
+               3: frozenset(('gcv', 'pax', 'roro', 'bidi'))}
+
+def default_structure_shader(recipe):
+    """Return independent, family-scoped shader choices, not a global override."""
+    g, f, n = recipe['generation'], recipe['family'], recipe['length_px']
+    if n not in (80, 96, 112, 128) or f not in D3_FAMILIES.get(g, ()):
+        return {}
+    options = {'funnel_rail_clearance': 'strict', 'funnel_contact': 'deep'}
+    if g == 2 and f in ('tanker', 'bulker', 'gcv'):
+        options.update(funnel='plain', roof_edges=True)
+    return options
