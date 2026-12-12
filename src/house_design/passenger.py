@@ -6,15 +6,10 @@ from itertools import product
 import numpy as np
 
 from ..composer import generate
-from ..hull import SCALE, hull_rings
+from ..hull import SCALE, hull_rings, native_deck_profile
 from ..render_variants import design, rect
-
-def shell(name, stations, widths, centre, z0, z1):
-    left=centre-np.asarray(widths)
-    right=centre+np.asarray(widths)
-    polygon=np.vstack((np.c_[stations,left],np.c_[stations[::-1],right[::-1]]))
-    return dict(name=name,box=[float(stations[0]),float(stations[-1]),float(left.min()),
-        float(right.max()),float(z0),float(z1)],poly=polygon.tolist(),ch=0,window=False)
+from ..component_geometry import shell
+from .resolved import graph_from_parts, _vehicle_support
 
 
 def ferry_variants(original,n,f):
@@ -72,10 +67,8 @@ def ferry_variants(original,n,f):
         yield parts,dict(lower='original vehicle deck',upper='glazing control',paired=(f=='bidi'))
 
 def passenger_variants(spec,f,g,n,combinations):
-    rings=np.asarray(hull_rings(spec))*SCALE
-    x=rings[:,0,0]
-    deck=rings[:,0,2]
-    half=(rings[:,-1,1]-rings[:,0,1])*.5
+    x,deck,width=native_deck_profile(spec)
+    half=width*.5
     cy=spec['beam']*SCALE*.5
     lowers={'mail':[(.29,.83),(.36,.85),(.23,.79)],'pax':[(.16,.85),(.24,.83),(.19,.89)]}
     compact=n<=64
@@ -155,43 +148,6 @@ def alternate_ferry(base,spec):
         architecture=candidate['architecture'],vehicle_openings='both ends' if f=='bidi' else 'stern',
         clear_width=lane[1]['box'][2]-lane[0]['box'][3],clear_height=roof['box'][4]-lane[0]['box'][4])
 
-
-def graph_from_parts(recipe, parts, layout):
-    """Write resolved meshes and their support edges as an editable graph."""
-    edges = {child: parent for parent, child in layout.get('support', [])}
-    nodes = []
-    for part in parts:
-        name = part['name']
-        parent = edges.get(name)
-        if parent is None:
-            parent = _vehicle_support(part, parts)
-        nodes.append(dict(id=name, on=parent, part=deepcopy(part)))
-    return dict(version=1, kind='resolved-house', hull_id=recipe['hull_id'],
-                family=recipe['family'], candidate=recipe['id'],
-                layout=layout, nodes=nodes)
-
-
-def _vehicle_support(part, parts):
-    name = part['name']
-    if name.startswith('vehicle-deck-'):
-        return 'hull'
-    if 'box' in part:
-        a, b, _, _, z, _ = part['box']
-        x = (a+b)/2
-    else:
-        x, _, z, _, _ = part['cylinder']
-    roofs = [
-        p for p in parts
-        if p is not part and 'box' in p and not p['name'].startswith(('wheelhouse', 'vehicle-deck-port', 'vehicle-deck-starboard', 'vehicle-deck-bulkhead'))
-        and p['box'][0] <= x <= p['box'][1] and abs(p['box'][5]-z) <= .24
-    ]
-    if roofs:
-        return min(roofs, key=lambda p: abs(p['box'][5]-z))['name']
-    bridges = [
-        p for p in parts if p['name'].startswith('wheelhouse') and p is not part
-        and p['box'][0] <= x <= p['box'][1] and abs(p['box'][5]-z) <= .24
-    ]
-    return bridges[0]['name'] if bridges else 'hull'
 
 
 def candidate_graphs(spec, recipe, *, matrix=False):

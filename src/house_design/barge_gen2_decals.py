@@ -1,5 +1,6 @@
 """Face-local timber, hold ribs and access fittings for Gen 2 barges."""
 import copy
+from src.house_design.material_profiles import DECK_BROWN
 import numpy as np
 
 from . import barge_reviewed
@@ -36,7 +37,7 @@ def period_structure(pixels, ids, normals, local, parts, *, fore_roof=None):
                 rim_distance = np.minimum.reduce((x-a,b-x,y-l,r-y))
                 yy,xx = np.indices(ids.shape)
                 deck = roof & (rim_distance>=1.0)
-                pixels[deck] = np.array([71,72])[(xx[deck]+yy[deck])%2]
+                pixels[deck] = np.array(DECK_BROWN)[(xx[deck]+yy[deck])%2]
         elif name == 'exhaust':
             pixels[face] = np.where(normals[...,2][face]>.85, 2,
                                     np.where(normals[...,0][face]<0, 4, 5))

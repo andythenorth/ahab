@@ -1,8 +1,9 @@
 """Paint role-specific details on visible projected faces."""
+from src.house_design.material_profiles import DECK_BROWN, DECK_TAN, DECK_BROWN_CONTRAST, DECK_NEUTRAL
 import numpy as np
 from .aperture_layout import interior4 as _interior
 
-ROOF = {'steam-deck': (8, 9), 'steam-roof': (10, 11), 'deck': (71, 72), 'warm': (71, 73), 'cargo-grey': (8, 9)}
+ROOF = {'steam-deck': DECK_NEUTRAL, 'steam-roof': (10, 11), 'deck': DECK_BROWN, 'warm': DECK_BROWN_CONTRAST, 'cargo-grey': DECK_NEUTRAL}
 
 
 def _span(mask):
@@ -61,7 +62,7 @@ def paint_faces(pixels, hits, normals, world, parts, landing, *, grouped_family=
             deck=roof & ((edge>=spec['edge_inset']) | clear)
             pixels[roof & ~clear]=13
             rr,cc=np.where(deck)
-            pixels[rr,cc]=np.asarray((109,110) if deck_colour=='warm' else (8,9))[(rr+cc)%2]
+            pixels[rr,cc]=np.asarray(DECK_TAN if deck_colour=='warm' else DECK_NEUTRAL)[(rr+cc)%2]
             continue
         facade = spec.get('facade')
         if facade == 'mail-end-ports':
@@ -221,7 +222,7 @@ def paint_ferry_faces(pixels,hits,normals,world,parts,windows,*,grouped_family=N
    bp=3.1 if sp.get('glazing')=='wide' else 2.8; bw=2.05 if sp.get('glazing')=='wide' else 1.85
    panes=(ends&(y>l+.55)&(y<r-.55)&((y-l-.55)%bp<bw))|(side&(x>a+.6)&(x<b-.6)&((x-a-.6)%3<1.95));panes&=(z>z1-2.6)&(z<z1-.48)&(z>z0+.4);pixels[panes]=np.where(z[panes]>z1-1.5,17,16);windows|=panes
   if sp.get('roof'):
-   inside=_interior(roof);inside |= roof & rail_clear if rail_clear is not None else False;pixels[roof & ~rail_clear if rail_clear is not None else roof]=12;rr,cc=np.where(inside);pixels[rr,cc]=np.asarray((109,110) if sp['roof']=='warm' else (8,9))[(rr+cc)%2]
+   inside=_interior(roof);inside |= roof & rail_clear if rail_clear is not None else False;pixels[roof & ~rail_clear if rail_clear is not None else roof]=12;rr,cc=np.where(inside);pixels[rr,cc]=np.asarray(DECK_TAN if sp['roof']=='warm' else DECK_NEUTRAL)[(rr+cc)%2]
  return windows
 
 

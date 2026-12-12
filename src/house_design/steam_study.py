@@ -2,15 +2,16 @@
 import numpy as np
 from shapely.geometry import Polygon, Point, box
 from .operations import rng, footprint, top, bottom
-from .passenger import shell, graph_from_parts
-from ..hull import hull_rings, SCALE
+from ..component_geometry import shell
+from .resolved import graph_from_parts
+from ..hull import hull_rings, SCALE, native_deck_profile
 from ..render_variants import rect, mesh
 from ..composer import hull_input, generate
 
 
 def compose_study(h,f,seed,index,mode):
     s,_=hull_input(h); n=s['length_px']; B=s['beam']*SCALE; cy=B/2
-    ring=np.asarray(hull_rings(s))*SCALE; xs=ring[:,0,0]; zs=ring[:,0,2]; hw=(ring[:,-1,1]-ring[:,0,1])/2
+    xs,zs,width=native_deck_profile(s);hw=width/2
     def z(x): return float(np.interp(x,xs,zs))
     def w(x): return float(np.interp(x,xs,hw))
     def choose(k,vals): return rng(seed,f,n,k).choice(vals)

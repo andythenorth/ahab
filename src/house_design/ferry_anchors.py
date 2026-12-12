@@ -1,9 +1,9 @@
 """Reviewed Gen 3 ferry anchor massing; no renderer or process side effects."""
 import numpy as np
 from ..composer import HULLS,hull_input
-from ..hull import SCALE,hull_rings
+from ..hull import SCALE,hull_rings, native_deck_profile
 from ..render_variants import rect
-from .passenger import shell
+from ..component_geometry import shell, span_stations
 from .resolved import build_resolved_parts
 from types import SimpleNamespace
 rv=SimpleNamespace(rect=rect)
@@ -11,10 +11,10 @@ SIZES=(44,64,80,96,112,128)
 D={44:(3.6,2.9,3.1,3.9),64:(4.1,3.25,3.4,4.4),80:(4.5,3.45,3.5,4.8),96:(4.65,3.6,3.7,5),112:(4.8,3.7,3.8,5.3),128:(5,3.8,3.9,5.6)}
 def make(n,f,alt=False,hull=None):
  hid=f'coastal-g3-{n}-continuous-v2' if f=='pax' else f'{f}-g3-{n}-v1';h=hull or next(h for h in HULLS if h['id']==hid);hid=h['id'];s,idx=hull_input(h)
- rings=np.asarray(hull_rings(s))*SCALE;xs=rings[:,0,0];zs=rings[:,0,2];half=(rings[:,-1,1]-rings[:,0,1])/2;cy=s['beam']*SCALE/2;B=2*cy;hl,hu,hbr,hclear=D[n];parts=[];nodes=[];name=f'{f.upper()}-{n}'+('-B' if alt else '-A')
+ xs,zs,width=native_deck_profile(s);half=width/2;cy=s['beam']*SCALE/2;B=2*cy;hl,hu,hbr,hclear=D[n];parts=[];nodes=[];name=f'{f.upper()}-{n}'+('-B' if alt else '-A')
  def deck(a,b):
-  xx=np.r_[a,xs[(xs>a)&(xs<b)],b];zz=np.interp(xx,xs,zs);return float(zz.min()),float(zz.max())
- def fit(a,b):return float(np.interp(np.r_[a,xs[(xs>a)&(xs<b)],b],xs,half).min())
+  xx=span_stations(xs,a,b);zz=np.interp(xx,xs,zs);return float(zz.min()),float(zz.max())
+ def fit(a,b):return float(np.interp(span_stations(xs,a,b),xs,half).min())
  def add(p,parent='hull',role=None,roof=None,**extra):
   if role:p['ferry_decal']=dict(role=role,roof=roof,**extra);p['house_decals']={'study':True,**({'roof':'study'} if roof else {})}
   nodes.append(dict(id=p['name'],on=parent,part=p));parts.append(p);return p

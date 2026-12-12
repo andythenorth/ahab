@@ -4,8 +4,9 @@ Native-unit hull-following geometry, independent role streams, cargo reservation
 import copy
 import numpy as np
 from shapely.geometry import Polygon, box, Point
-from ..hull import SCALE, hull_rings
-from .passenger import shell, graph_from_parts
+from ..hull import SCALE, hull_rings, native_deck_profile
+from ..component_geometry import shell, span_stations
+from .resolved import graph_from_parts
 from .operations import footprint, top, bottom, rng
 from ..render_variants import mesh, rect
 from .resolved import build_resolved_parts
@@ -69,13 +70,13 @@ def paint(pixels,visible,normals,world,part):
  pixels[panes]=16;return panes
 
 def _base_recipe(s,h,mode,seed,style='D1'):
- n=s['length_px'];rings=np.asarray(hull_rings(s))*SCALE;xs=rings[:,0,0];zs=rings[:,0,2];hw=(rings[:,-1,1]-rings[:,0,1])/2;B=s['beam']*SCALE;cy=B/2
+ n=s['length_px'];xs,zs,width=native_deck_profile(s);hw=width/2;B=s['beam']*SCALE;cy=B/2
  def pick(role,vs):return rng(seed,'mail-noninset',n,role).choice(vs)
  def z(x):return float(np.interp(x,xs,zs))
  def w(x):return float(np.interp(x,xs,hw))
  deck=Polygon([(x,cy-v) for x,v in zip(xs,hw)]+[(x,cy+v) for x,v in zip(xs[::-1],hw[::-1])]);parts=[];edges=[];holds=[]
  def knots(a,b):
-  return np.r_[a,xs[(xs>a+1e-5)&(xs<b-1e-5)],b]
+  return span_stations(xs,a,b,1e-5)
  def add(p,parent='hull'):
   parts.append(p);edges.append([parent,p['name']]);return p
  def low(name,a,b,height):
@@ -181,11 +182,11 @@ def generate(s,h,mode,seed=42,style='C1'):
  n=s['length_px'];
  if mode not in eligible_modes(n):raise ValueError(('mail topology',mode,n))
  B=s['beam']*SCALE;cy=B/2
- rings=np.asarray(hull_rings(s))*SCALE;xs=rings[:,0,0];zz=rings[:,0,2];hw=(rings[:,-1,1]-rings[:,0,1])/2
+ xs,zz,width=native_deck_profile(s);hw=width/2
  def pick(role,vs):return rng(seed,'mail-companionway',n,role).choice(vs)
  def z(x):return float(np.interp(x,xs,zz))
  def w(x):return float(np.interp(x,xs,hw))
- def knots(a,b):return np.r_[a,xs[(xs>a+1e-5)&(xs<b-1e-5)],b]
+ def knots(a,b):return span_stations(xs,a,b,1e-5)
  old=_base_recipe(s,h,'C' if mode in ('G','J') and n>=80 else 'A',seed,'D4');parts=[];edges=[];sections=[]
  def add(p,parent='hull'):
   parts.append(p);edges.append([parent,p['name']]);return p

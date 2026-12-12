@@ -1,5 +1,6 @@
 """Reviewed face-owned wheelhouse decal grammar."""
 import itertools, os, json
+from src.house_design.material_profiles import HOUSE_FINISHES
 import numpy as np
 from .structure_shader import legacy_or_view_tones
 
@@ -68,7 +69,7 @@ def paint(pix,hits,norm,world,parts,windows,heading=None):
     cab=next((p for p in parts if p['name']=='wheelhouse' and p.get('r26_mode')),None)
     if cab is None:return
     x,y,z=world.transpose(2,0,1);own=hits==parts.index(cab)+1;wall=own&(abs(norm[...,2])<.25)
-    tone=legacy_or_view_tones(norm,heading);ramp=np.asarray({'timber':[107,109,111],'white':[11,13,14],'ochre':[105,108,110]}[cab['r15_finish']]);pix[wall]=ramp[tone[wall]];windows[wall]=False
+    tone=legacy_or_view_tones(norm,heading);ramp=np.asarray(HOUSE_FINISHES[cab['r15_finish']]);pix[wall]=ramp[tone[wall]];windows[wall]=False
     for axis in (0,1):
         for sign in (-1,1):
             face=wall&(norm[...,axis]*sign>.85)

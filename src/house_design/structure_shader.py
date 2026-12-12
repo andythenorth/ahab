@@ -4,6 +4,7 @@ Normals are in vessel-local coordinates; heading maps them to the view.
 Material choices and the decision to use these primitives belong to the caller.
 """
 from dataclasses import dataclass
+from ..component_geometry import box_plan
 import numpy as np
 from ..hull import HEADING_DEGREES
 
@@ -106,6 +107,25 @@ def rounded_funnel(pixels, visible, normals, height, cylinder, heading, material
     return side | roof
 
 
+
+def legacy_banded_body(pixels, wall, height, cylinder, shade, body_ramp, stripe_ramp, stripe_limits):
+    """Three-tone steam-body overlay; retain existing cap and top pixels.
+
+    The legacy painters use a strict upper-body cutoff, distinct from the
+    newer radial material shader. The family owns the ramp and stripe limits.
+    """
+    _,_,lo,_,h=cylinder
+    body=wall&(height<lo+h-min(1.8,h*.23))
+    pixels[body]=np.asarray(body_ramp)[shade[body]]
+    start,end=stripe_limits
+    band=body&(height>lo+h*start)&(height<lo+h*end)
+    pixels[band]=np.asarray(stripe_ramp)[shade[band]]
+
+
+def legacy_collier_body(pixels, wall, height, part, shade):
+    ramp={'black':(3,4,6),'ochre':(62,63,64),'red':(42,43,44)}[part.get('collier_stack','ochre')]
+    legacy_banded_body(pixels,wall,height,part['cylinder'],shade,ramp,(10,12,13),(.54,.68))
+
 def vessel_funnel_material(part, banded=False, default='ochre'):
     """Adapter for the older steam stack grammars. Non-funnel cylinders excluded."""
     from dataclasses import replace
@@ -119,9 +139,7 @@ def vessel_funnel_material(part, banded=False, default='ochre'):
 
 
 def roof_polygon(part):
-    a,b,l,r,_,_ = part['box']; c=part.get('ch',0)
-    return np.asarray(part.get('poly', [(a,l),(b,l),(b,r),(a,r)] if not c else
-        [(a+c,l),(b-c,l),(b,l+c),(b,r-c),(b-c,r),(a+c,r),(a,r-c),(a,l+c)]))
+    return np.asarray(box_plan(part))
 
 
 def _contains(x,y,poly):
@@ -131,21 +149,21 @@ def _contains(x,y,poly):
     return inside
 
 
-def physical_roof_edges(roof, candidates, world, part):
+def projected_roof_perimeter(roof, candidates, world, part):
     """Keep only candidate pixels adjoining the actual projected footprint.
 
-    A hole in the visible roof mask is not a perimeter. Degenerate projected
-    roofs are left to the caller's existing mesh-local finish, conservatively.
+    A hole in the visible roof mask is not a perimeter. Return None when
+    the visible samples cannot establish an affine roof projection.
     Supports planar box/polygon roofs; not arbitrary swept or curved surfaces.
     """
     rr,cc=np.where(roof)
     mat=np.c_[rr,cc,np.ones(len(rr))]
     result=np.zeros_like(roof)
     if len(rr)<3 or np.linalg.matrix_rank(mat)<3:
-        return result
+        return None
     coef=np.linalg.lstsq(mat,world[roof,:2],rcond=None)[0]
     if np.max(abs(mat@coef-world[roof,:2]))>1e-5:
-        return result
+        return None
     er,ec=np.where(candidates & roof)
     perimeter=np.zeros(len(er),bool);poly=roof_polygon(part)
     for dr,dc in ((-1,0),(1,0),(0,-1),(0,1)):
@@ -153,6 +171,12 @@ def physical_roof_edges(roof, candidates, world, part):
         perimeter |= ~_contains(x,y,poly)
     result[er[perimeter],ec[perimeter]]=True
     return result
+
+
+def physical_roof_edges(roof, candidates, world, part):
+    """Legacy study adapter: unsupported projection returns an empty mask."""
+    result=projected_roof_perimeter(roof,candidates,world,part)
+    return np.zeros_like(roof) if result is None else result
 
 
 def funnel_rail_exclusion(hits, normals, world, parts, clearance=1.35, *, casing=False, strict=False):
@@ -247,10 +271,14 @@ def funnel_contact_finish(pixels,hits,normals,world,parts,recipe,palette,protect
             if mode=='shadow-trim':
                 # Wider reach only for pale roof trim, not deck texture.
                 sel |= same & np.isin(before,[12,13,14,15]) & ((dx/(rx+2.25))**2+(dy/(r+2.25))**2<=1.)
-        if mode in ('dark','deep'):
+        if mode in ('dark','deep','deep-monotone'):
             # Shadow never hides residual pale trim.
             sel &= ~np.isin(before,[12,13,14,15])
             colour=darker_contact_colour(colour,palette,.65 if mode=='dark' else .40)
+        if mode=='deep-monotone':
+            # Strictly darken the current material; never overwrite a darker pixel.
+            luminance=np.asarray(palette,dtype=float).reshape(256,3)@np.array([.2126,.7152,.0722])
+            sel &= luminance[before]>luminance[colour]
         pixels[sel]=colour;changed|=sel&(before!=colour)
     return changed
 

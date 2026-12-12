@@ -1,16 +1,17 @@
 """Seeded Gen 2 collier grammar on the six frozen coastal hulls.
 Geometry domains and equipment rerolls are independent. No cargo derricks.
 """
+from ..component_geometry import hold_sections
 import numpy as np
 import json
 from functools import lru_cache
-from .passenger import graph_from_parts, shell
-from .resolved import build_resolved_parts
-from ..hull import hull_rings,SCALE
+from ..component_geometry import shell
+from .resolved import graph_from_parts, build_resolved_parts
+from ..hull import hull_rings,SCALE, native_deck_profile
 from .. import deck_gear
 from ..composer import hull_input
 from .graph import build_parts
-from .operations import rng,footprint,top,bottom
+from .operations import rng,footprint,top,bottom, supported_on
 
 SIZES=(44,64,80,96,112,128)
 # Position is the centre of the forward island, from the bow.
@@ -19,8 +20,7 @@ BRANCHES=('forward','dyna','flatiron')
 
 @lru_cache(maxsize=32)
 def _profile(serialized):
-    a=np.asarray(hull_rings(json.loads(serialized)))*SCALE
-    return a[:,0,0],a[:,0,2],a[:,-1,1]-a[:,0,1]
+    return native_deck_profile(json.loads(serialized))
 
 def profile(s):
     if s.get('_collier_reviewed_hull'):
@@ -142,7 +142,7 @@ def equipment(s,r,parts):
     if opt.get('hatches'):
         for i,(a,b,w,height) in enumerate(holds(s,r)):
             t=.85;ds=np.interp(np.r_[a,xs[(xs>a)&(xs<b)],b],xs,zs);bottom=float(ds.min())-.12;floor=float(ds.max())+.10;top=floor+height;y0,y1=cy-w/2,cy+w/2
-            h.extend([R(f'hold-{i}',a+t,b-t,y0+t,y1-t,bottom,floor),R(f'coaming-{i}-port',a,b,y0,y0+t,bottom,top),R(f'coaming-{i}-starboard',a,b,y1-t,y1,bottom,top),R(f'coaming-{i}-fore',a,a+t,y0+t,y1-t,bottom,top),R(f'coaming-{i}-aft',b-t,b,y0+t,y1-t,bottom,top)])
+            h.extend(R(f'hold-{i}' if role=='floor' else f'coaming-{i}-{role}',*bounds) for role,bounds in hold_sections(a,b,y0,y1,bottom,floor,top,t))
     mr=rng(f"{r['collier_trial']}:{r.get('mast_seed',0)}",'collier',n,'masts');gr=rng(f"{r['collier_trial']}:{r.get('gear_seed',0)}",'collier',n,'gear');by={p['name']:p for p in parts};fore=r['collier_layout']['fore'];flat=r['collier_layout']['branch']=='flatiron';H=(7+n*.065)*(.65 if flat else 1)*mr.uniform(.90,1.12)
     x=float(fore*mr.uniform(.50,.66));z=deck(x)
     if opt.get('masts'):
@@ -164,7 +164,7 @@ def check(s,r):
     names={'bridge':'wheelhouse','stack':'funnel-stack'}
     for node in r['house_graph']['nodes']:
         if node['on']!='hull':
-            pa=by[names.get(node['on'],node['on'])];ch=by[names.get(node['id'],node['id'])];assert footprint(pa).buffer(.05).covers(footprint(ch));assert abs(top(pa)-bottom(ch))<.15
+            pa=by[names.get(node['on'],node['on'])];ch=by[names.get(node['id'],node['id'])];assert supported_on(pa,ch,plan_tolerance=.05,vertical_tolerance=.15)
     hs=holds(s,r);assert hs
     for a,b,w,height in hs:
         assert b-a>=4.2 and w>=4.2 and all(b<=p['box'][0] or a>=p['box'][1] for p in parts if 'box' in p)

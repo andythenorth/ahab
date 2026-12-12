@@ -2,6 +2,7 @@
 import copy,json
 from functools import lru_cache
 from pathlib import Path
+from ..component_geometry import hold_sections
 import numpy as np
 from ..paths import APP_ROOT
 from ..hull import SCALE
@@ -57,7 +58,7 @@ def equipment(s,r,parts):
     if opt.get('hatches'):
         for i,(a,b,w,height) in enumerate(r['study_equal_holds']):
             floor=max(deck(a),deck(b))+.10;bottom=min(deck(a),deck(b))-.12;top=floor+height;l,u=cy-w/2,cy+w/2
-            for role,box in [('floor',(a+t,b-t,l+t,u-t,bottom,floor)),('port',(a,b,l,l+t,bottom,top)),('starboard',(a,b,u-t,u,bottom,top)),('fore',(a,a+t,l+t,u-t,bottom,top)),('aft',(b-t,b,l+t,u-t,bottom,top))]:
+            for role,box in hold_sections(a,b,l,u,bottom,floor,top,t):
                 p=R(('hold-' if role=='floor' else 'coaming-')+f'{i}-{role}',*box);p.update(hold_style=role,hold_span=[a,b]);h.append(p)
     x=r['collier_layout']['fore']*.60;z=deck(x);H=r['r18']['mast_height']
     if opt.get('masts'):

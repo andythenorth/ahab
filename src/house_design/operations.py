@@ -2,16 +2,26 @@
 import hashlib,random,copy
 from shapely.geometry import Polygon, Point, box as clip_box
 from shapely.geometry.polygon import orient
+from ..component_geometry import box_plan
 def rng(seed, family, n, role):
     return random.Random(int.from_bytes(hashlib.sha256(f'{seed}:{family}:{n}:{role}'.encode()).digest()[:8],'big'))
 
 def footprint(p):
     if 'cylinder' in p:
         x,y,_,r,_=p['cylinder']; return Point(x,y).buffer(r,quad_segs=12)
-    a,b,l,r,_,_=p['box']; t=p['ch']; return Polygon(p.get('poly',[(a+t,l),(b-t,l),(b,l+t),(b,r-t),(b-t,r),(a+t,r),(a,r-t),(a,l+t)] if t else [(a,l),(b,l),(b,r),(a,r)]))
+    return Polygon(box_plan(p))
 
 def top(p):return p['box'][5] if 'box' in p else p['cylinder'][2]+p['cylinder'][4]
 def bottom(p):return p['box'][4] if 'box' in p else p['cylinder'][2]
+def supported_on(parent, child, *, plan_tolerance, vertical_tolerance):
+    """Plan containment and vertical contact for conventional resolved parts.
+
+    Callers retain their tolerances and explicit exceptions. This is a footprint
+    check, not a load-bearing or swept-roof analysis.
+    """
+    return (footprint(parent).buffer(plan_tolerance).covers(footprint(child))
+            and abs(top(parent)-bottom(child)) < vertical_tolerance)
+
 def from_polygon(p,polygon,z0,z1,name):
     q=copy.deepcopy(p);polygon=orient(polygon,sign=1);a,l,b,r=polygon.bounds
     q.update(name=name,box=[a,b,l,r,z0,z1],poly=[list(v) for v in list(polygon.exterior.coords)[:-1]],ch=0)

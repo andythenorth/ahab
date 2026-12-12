@@ -8,6 +8,7 @@ import json
 import hashlib
 from pathlib import Path
 
+from src.house_design.material_profiles import WHITE_HOUSE
 import numpy as np
 from .house_design.structure_shader import legacy_house_tones
 from PIL import Image
@@ -57,7 +58,7 @@ def house_layers(rec,house,face,plan,bp,heading,scale,deck,roof_mode,lights=None
     roof=vis&(ids==i)&(norm[...,2]>.88)
     walls=vis&(ids==i)&~roof
     sh=legacy_house_tones(norm)
-    white=np.array([11,13,14],np.uint8)[sh]
+    white=np.array(WHITE_HOUSE,np.uint8)[sh]
     win=bridge_windows(face,i,bp)
     if apertures is not None:
         apertures[walls]=False;apertures|=win
@@ -249,7 +250,7 @@ def task(pair):
             raw_hull=d['raw'].copy()
             plain=raw_hull.copy()
             sides=d['ids']==1
-            first_storey=sides&np.isin(bg,[11,13,14])
+            first_storey=sides&np.isin(bg,WHITE_HOUSE)
             plain[first_storey]=bg[first_storey]
             for mod in (val['minor'],val['major']):
                 for aperture in rays.module_mask(d,mod['start'],mod['width'],mod['gap'],mod['count'],mod['z0'],mod['z1']):
@@ -263,7 +264,7 @@ def task(pair):
             base=plain.copy();base[vis]=hp[vis]
             full=bg.copy();full[vis]=hinted[vis]
             # Raw structure paint is a mesh-only layer, separate from decals.
-            raw=raw_hull.copy();sh=legacy_house_tones(norm);raw[vis]=np.array([11,13,14],np.uint8)[sh[vis]];raw[vis&(norm[...,2]>.88)]=9;raw[stack]=hp[stack]
+            raw=raw_hull.copy();sh=legacy_house_tones(norm);raw[vis]=np.array(WHITE_HOUSE,np.uint8)[sh[vis]];raw[vis&(norm[...,2]>.88)]=9;raw[stack]=hp[stack]
             bare=base.copy()
             if stack.any():
                 dd,ii,nn,ll=rays.trace_house(s,bare_mesh,idx,hd);ff=(ii,nn,ll,(ii!=0)&(dd<d['depth']));barehp,*_=house_layers(rec,house,ff,plan,bp,hd,scale,deck,opts['roof'],lights);under=plain.copy();under[ff[-1]]=barehp[ff[-1]];bare[stack]=under[stack]

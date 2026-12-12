@@ -1,4 +1,5 @@
 """Native face-local industrial finishes for the R124 layout grammar."""
+from src.house_design.material_profiles import checkerboard
 import numpy as np
 from ..house_design.structure_shader import wall_tones, funnel
 from ..house_design.aperture_layout import interior4 as _interior
@@ -9,7 +10,7 @@ from .. import pixel_hints as ph
 def finish(m,r,parts,heading,out):
     hits=m['hits']; n=m['normals']; x,y,z=m['world'].transpose(2,0,1)
     safe=~m['equipment']; actual=np.linalg.norm(n,axis=-1)>.5
-    par=np.indices(out.shape).sum(0)%2
+    par=checkerboard(out.shape)
     shade=wall_tones(n,heading)
     before=out.copy()
     for i,p in enumerate(parts,1):

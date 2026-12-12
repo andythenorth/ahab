@@ -2,6 +2,7 @@
 Inputs are Ahab's visible structure and hull semantic ray hits, in native pixels.
 No sprite-coordinate constants, equipment edits or silhouette changes.
 """
+from src.house_design.material_profiles import checkerboard
 import numpy as np
 from .pixel_hints import _shift
 from .hull import HEADING_DEGREES
@@ -9,7 +10,7 @@ from .hull import HEADING_DEGREES
 
 def apply(m, recipe, parts, heading, *, bow_taper=False, white_deck=False):
     base=m['hinted'];out=base.copy();prior=m['prior'];hits=m['hits'];x,y,z=m['world'].transpose(2,0,1)
-    hx,hy,hz=m['loc'].transpose(2,0,1);hids=m['hids'];eligible=m['eligible'];equipment=m['equipment'];norm=m['normals'];parity=np.indices(base.shape).sum(axis=0)%2
+    hx,hy,hz=m['loc'].transpose(2,0,1);hids=m['hids'];eligible=m['eligible'];equipment=m['equipment'];norm=m['normals'];parity=checkerboard(base.shape)
     purple=(base>=136)&(base<=142);angle=np.deg2rad(HEADING_DEGREES[heading]);side=-np.sin(angle)-np.cos(angle)
     # Foundation join can reclassify a base lip as island. Require an actual
     # ray hit normal for both deck and wall; zero normals identify synthetic joins.

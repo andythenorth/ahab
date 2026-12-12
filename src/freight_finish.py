@@ -2,6 +2,7 @@
 Ported from the validated study chain, retaining semantic face selection and
 native indexed colours. No archived sprite input or study runtime dependencies.
 """
+from src.house_design.material_profiles import WHITE_HOUSE, DECK_TAN
 import numpy as np
 from .house_design.aperture_layout import interior4
 from .house_design.companionways import staircase
@@ -31,7 +32,7 @@ def paint_recovery(pixels,hits,normals,world,parts,landing,**kw):
    rim=roof&((x<a+.6)|(x>b-.6)|(y<l+.55)|(y>r-.55));pixels[rim]=11
    # One painted pale strip, not a new mesh or a pax saloon.
    if name in ('accommodation','aft-casing'):
-    band=wall&(z>z1-.82);pixels[band]=np.array([11,13,14] if p.get('dense') else [9,11,13])[shade[band]]
+    band=wall&(z>z1-.82);pixels[band]=np.array(WHITE_HOUSE if p.get('dense') else [9,11,13])[shade[band]]
     for sign in (-1,1):
      face=wall&(normals[...,1]*sign>.83);safe=interior4(face)&(x>a+.85)&(x<b-.85)&(z<z1-.95)
      pitch=4.0 if p.get('workhorse') else 3.3;dots=safe&(abs(z-(z0+z1)*.5)<.65)&(abs((x-a-1.8+pitch/2)%pitch-pitch/2)<.55);
@@ -77,7 +78,7 @@ def paint_shoulder(pixels,hits,normals,world,parts,landing,**kw):
  for i,p in enumerate(parts,1):
   if not p.get('working_shoulder'):continue
   a,b,l,rr,z0,z1=p['box'];v=hits==i;wall=v&(abs(normals[...,2])<.2);roof=v&(normals[...,2]>.9);w[v]=False
-  pixels[wall]=np.array([8,10,12])[shade[wall]];pixels[wall&(z>z1-.65)]=np.array([11,13,14])[shade[wall&(z>z1-.65)]]
+  pixels[wall]=np.array([8,10,12])[shade[wall]];pixels[wall&(z>z1-.65)]=np.array(WHITE_HOUSE)[shade[wall&(z>z1-.65)]]
   # Pale perimeter, dark warm deck field. Retain window pixels only in safe wall interior.
   pixels[roof]=13;inside=roof&(x>a+.65)&(x<b-.65)&(y>l+.65)&(y<rr-.65);pixels[inside]=108+(xx[inside]+yy[inside])%2
   for sign in [-1,1]:
@@ -463,7 +464,7 @@ def draw_legacy(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,
  style=spec.get('recovery_texture')
  if style:
   yy,xx=np.indices(ha.shape);top=ha==spec['hatch_ramp'][3];safe=top&~PH._near4(~top)
-  tones={'steel':(8,9),'canvas':(109,110),'green':(99,100)}[style]
+  tones={'steel':(8,9),'canvas':DECK_TAN,'green':(99,100)}[style]
   ha[safe]=np.asarray(tones)[(xx[safe]+yy[safe])%2]
  return ha,ge,ma
 

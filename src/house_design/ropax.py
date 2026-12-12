@@ -1,5 +1,7 @@
 """Bridge-led Gen 3 RoPax grammar. Coordinates are native sprite geometry units."""
 import math, random, copy, json
+from src.house_design.material_profiles import WHITE_HOUSE, checkerboard
+from ..component_geometry import chamfered_plan
 import numpy as np
 from .structure_shader import legacy_house_tones
 from shapely.geometry import Polygon, LineString, box
@@ -8,8 +10,7 @@ from ..hull import SCALE
 from ..mesh import mesh_load
 from ..paths import APP_ROOT
 from ..render_variants import mesh, rect
-from .passenger import graph_from_parts
-from .resolved import build_resolved_parts
+from .resolved import graph_from_parts, build_resolved_parts
 Q=math.sqrt(.75)
 
 OPTIONS={80:{'Jura':(.19,6.3,3.5,.47,'forward',.65,.73,.97,2.8,6.7,5.5,False),'Compact':(.22,6.4,3.7,.34,'joined',.66,.74,.98,3.,6.5,5.6,False),'Island':(.28,6.1,3.5,.43,'split',.69,.75,.79,2.8,6.6,5.4,False)},96:{'Liner':(.23,7,4.1,.37,'split',.68,.75,.95,3.2,7.4,7,False),'Forward':(.19,6.8,4.4,.46,'forward',.64,.75,.98,3.1,7.8,7,False),'Inset':(.21,7,4.4,.31,'joined',.55,.75,.99,3.2,8.3,7.2,False)},112:{'Arran-light':(.19,7.8,4.8,.28,'arran',.52,.77,.99,3.4,9.4,9,True),'Long-house':(.19,7.6,4.2,.48,'forward',.67,.76,.97,3.5,8.7,8.5,False),'Island':(.27,7.4,4.8,.40,'split',.64,.76,.85,3.6,9,8,False)},128:{'Arran':(.19,8.4,4.9,.275,'arran',.515,.78,.995,3.5,10,10.5,True),'Long-house':(.17,8.4,4.6,.43,'joined',.67,.78,.98,4.,9.2,9.5,True),'Cargo-lineage':(.25,8.,5.1,.36,'split',.65,.76,.94,3.3,9.8,10,False)}}
@@ -31,8 +32,7 @@ def make(n,branch,c,hm,s,cfg):
  a=max(cfg['FORE']*n+.12,ba-.05*n);e=max(ex*n,bb+1.05);rake=sh*Q;foot=e+rake
  def outline(a,b,hw,y,ch=0):
   t=min(ch,(b-a)*.2,hw*.35)
-  if not t:return [[a,y-hw],[b,y-hw],[b,y+hw],[a,y+hw]]
-  return [[a+t,y-hw],[b-t,y-hw],[b,y-hw+t],[b,y+hw-t],[b-t,y+hw],[a+t,y+hw],[a,y+hw-t],[a,y-hw+t]]
+  return [list(p) for p in chamfered_plan(a,b,y-hw,y+hw,t)]
  def add(name,role,bp,tp,z0,z1,parent='hull'):
   bot,roof=Polygon(bp),Polygon(tp);assert bot.is_valid and roof.is_valid and bot.area>0 and roof.area>0
   bp=np.array(bp);tp=np.array(tp);allp=np.vstack([bp,tp]);p=dict(name=name,box=[float(allp[:,0].min()),float(allp[:,0].max()),float(allp[:,1].min()),float(allp[:,1].max()),float(z0),float(z1)],poly=bp.tolist(),ch=0,window=False,sweep=[np.c_[bp,np.full(len(bp),z0)].tolist(),np.c_[tp,np.full(len(tp),z1)].tolist()],house_decals=dict(role=role))
@@ -96,7 +96,7 @@ def make(n,branch,c,hm,s,cfg):
  return rec,graph,checks,mesh(parts,1)
 
 def basic_paint(rec,m,ids,normal,loc,visible,style,apertures=None):
- x,y,z=loc.transpose(2,0,1);sh=legacy_house_tones(normal);white=np.array([11,13,14],np.uint8)[sh];pix=np.zeros(ids.shape,np.uint8);parity=np.indices(ids.shape).sum(axis=0)%2;by={p['name']:p for p in rec['preview_parts']};stats={}
+ x,y,z=loc.transpose(2,0,1);sh=legacy_house_tones(normal);white=np.array(WHITE_HOUSE,np.uint8)[sh];pix=np.zeros(ids.shape,np.uint8);parity=checkerboard(ids.shape);by={p['name']:p for p in rec['preview_parts']};stats={}
  for i,name in enumerate(m.component_names,1):
   p=by[name];role=p['house_decals']['role'];a,b,l,rr,z0,zt=p['box'];vis=(ids==i)&visible;roof=vis&(normal[...,2]>.86);side=vis&(abs(normal[...,1])>.70)&(abs(normal[...,2])<.28);front=vis&(normal[...,0]<-.63)&(abs(normal[...,2])<.28)
   pix[vis]=white[vis];pix[roof]=(8+parity[roof] if style=='navigation' else 12) if role=='bridge' else (10+parity[roof]);mask=np.zeros_like(vis)

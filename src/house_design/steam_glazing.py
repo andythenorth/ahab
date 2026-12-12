@@ -39,7 +39,7 @@ def paint(pixels,visible,normals,world,part):
 
 PRODUCTION_STYLES=('period-regular','period-grouped')
 def set_recipe_style(r,style):
- from .passenger import graph_from_parts
+ from .resolved import graph_from_parts
  apply_style(r['preview_parts'],style)
  r['window_style']=style
  r['house_graph']=graph_from_parts(r,r['preview_parts'],r['house_graph']['layout'])

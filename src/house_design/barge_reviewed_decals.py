@@ -1,4 +1,5 @@
 """Face-local shading for the reviewed motor barge structures."""
+from src.house_design.material_profiles import DECK_BROWN
 import numpy as np
 from .surface_geometry import distpoly
 from .aperture_layout import interior4 as erode, panes
@@ -38,7 +39,7 @@ def paint_accommodation(pix, ids, norm, loc, parts, *, large=False):
             if q.any():
                 pix.flat[np.where(q, (x - a - 2) ** 2 + (y - (l + r) / 2) ** 2, np.inf).argmin()] = 13
             continue
-        pix[roof] = np.array([71, 72])[(xx[roof] + yy[roof]) % 2]
+        pix[roof] = np.array(DECK_BROWN)[(xx[roof] + yy[roof]) % 2]
         pix[roof & (d < 0.85)] = 12
         helm = name == 'wheelhouse'
         occ = np.zeros_like(v)

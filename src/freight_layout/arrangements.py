@@ -4,8 +4,9 @@ building hatches and gear: no longitudinal scaling of fittings.
 """
 import copy
 import random
+from ..component_geometry import hold_sections
 import numpy as np
-from ..hull import hull_rings, SCALE
+from ..hull import hull_rings, SCALE, native_deck_profile
 from ..deck_gear import rect
 from ..frozen_freight import load
 from .geometry import parts, proportions, station, wing_variant
@@ -81,7 +82,7 @@ def cargo(s,r,slot,profile=0):
     masts=[q for q in old['mast_lines'] if any(abs(q[0][0]-x)<.08 and abs(q[1][0]-x)<.08 for x in kx)]
     r['preview_parts']=[q for q in r['preview_parts'] if q['name'] not in ('fore-crane-plinth','aft-crane-plinth','fore-cold-store','fore-cold-store-crane-house')]
     g=dict(old,hatches=[],gear_solids=keep,mast_lines=masts,gear_lines=[]);r['frozen_freight_gear']=g
-    rings=np.asarray(hull_rings(s))*SCALE; xs=rings[:,0,0]; zs=rings[:,0,2]; widths=rings[:,-1,1]-rings[:,0,1];cy=s['beam']*SCALE/2
+    xs,zs,widths=native_deck_profile(s);cy=s['beam']*SCALE/2
     deck=lambda x:float(np.interp(x,xs,zs))
     def half(a,b):return float(min(np.interp(np.r_[a,xs[(xs>a)&(xs<b)],b],xs,widths))*.5)
     island=pp['island']['box']; sternpart=pp.get('enclosed-poop',pp.get('aft-promenade-house')); end=sternpart['box'][0]
@@ -111,7 +112,7 @@ def cargo(s,r,slot,profile=0):
         for lo,hi in bank_h:
             j=len(holds); h=half(lo,hi)-.75;z=min(deck(lo),deck(hi))-.12
             if h<2:raise ValueError('Hatch too narrow')
-            l,rr=cy-h,cy+h; g['hatches'] += [rect(f'cover-{j}',lo+co,hi-co,l+co,rr-co,z,z+.85,.08),rect(f'coaming-{j}-p',lo,hi,l,l+co,z,z+1,.06),rect(f'coaming-{j}-s',lo,hi,rr-co,rr,z,z+1,.06),rect(f'coaming-{j}-f',lo,lo+co,l+co,rr-co,z,z+1,.06),rect(f'coaming-{j}-a',hi-co,hi,l+co,rr-co,z,z+1,.06)]
+            l,rr=cy-h,cy+h; g['hatches'] += [rect(f'cover-{j}' if role=='floor' else f'coaming-{j}-{role[0]}',*bounds,.08 if role=='floor' else .06) for role,bounds in hold_sections(lo,hi,l,rr,z,z+.85,z+1,co)]
             # Two or three native panel joints, modelled at hatch height.
             for k,t in enumerate(np.linspace(lo+co,hi-co,4 if hi-lo>=12 else 3)[1:-1]):
                 g['hatches'].append(rect(f'hold-seam-cover-{j}-{k}',t-.30,t+.30,l+co,rr-co,z+.85,z+.96))

@@ -5,6 +5,7 @@ Reviewed studies: passenger R2, freight R7/R8/R10. No frozen hull mutation.
 """
 import json, math, random
 from pathlib import Path
+from src.house_design.material_profiles import checkerboard
 import numpy as np
 from PIL import Image
 from shapely.geometry import Polygon, box
@@ -163,7 +164,7 @@ def paint_freight(r,m,direction):
     p,ids,vents,windows,loc,ln,light=hs.shade(r,m,direction,hc.scale(direction),paint=REVIEW_PAINT,surface_data=True)
     dec=np.where(windows!=0,windows,vents).astype(np.uint8)
     hint=np.zeros_like(p)
-    parity=np.indices(p.shape).sum(axis=0)%2
+    parity=checkerboard(p.shape)
     sc=hc.scale(direction)
     x,y,z=loc.transpose(2,0,1)
     cargo_zone=r.get('cargo_zone')
@@ -283,7 +284,7 @@ def paint_freight(r,m,direction):
     return p,dec,comp,hint,final
 
 def paint_passenger(r,m,direction):
- p,ids,vents,windows,loc,ln,light=hs.shade(r,m,direction,hc.scale(direction),paint=REVIEW_PAINT,surface_data=True);dec=np.where(windows!=0,windows,vents).astype(np.uint8);hint=np.zeros_like(p);parity=np.indices(p.shape).sum(axis=0)%2;sc=hc.scale(direction);x,y,z=loc.transpose(2,0,1)
+ p,ids,vents,windows,loc,ln,light=hs.shade(r,m,direction,hc.scale(direction),paint=REVIEW_PAINT,surface_data=True);dec=np.where(windows!=0,windows,vents).astype(np.uint8);hint=np.zeros_like(p);parity=checkerboard(p.shape);sc=hc.scale(direction);x,y,z=loc.transpose(2,0,1)
  # Face-space, role-specific graphics: separate glazing, trim, vents, roof features.
  for i,n in enumerate(m.component_names,1):
   mask=ids==i

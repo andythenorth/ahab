@@ -2,6 +2,22 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.6.64-development — Approved freight contact shading and common support queries
+
+Activate the owner-approved 0.6.63 darken-only funnel contact study in reviewed Gen 2 tankers, cargo liners and reefers. Retain the earlier rail correction, reviewed GCV and collier contact policies, and all component geometry. Preserve historical rail-only fixture replay and add native indexed raster/palette reference hashes for the twenty approved cases. Share native hull station/deck/beam extraction across nine conventional modules and the existing plan-containment/vertical-contact predicate across four house grammars, without changing caller tolerances or selection policies. These support checks remain conventional plan-based approximations, not general swept-roof support verification. Isolate comparator-owned Studio process groups on POSIX and terminate their workers during cleanup; retain parent-only fallback on other platforms.
+
+## 0.6.63-development — Physical rail ownership at funnel occlusions
+
+Activate the owner-approved 0.6.63 rail study in Gen 2 tanker and freight-layout roof painters. A visible funnel is not a descending weatherdeck edge: retain only physical perimeter candidates adjacent to visible funnels where the planar projection is established. Retain genuine perimeter rails, existing rail ownership, deck materials and all geometry. Share the roof projection test and existing eight-neighbour mask helper. Preserve the legacy rim when projection evidence is insufficient. Freeze ten approved and ten extended same-policy reference recipes. Wider funnel-contact shading remains review-only.
+
+## 0.6.62-development — Approved GCV grounding and shared support infrastructure
+
+Activate the owner-approved 0.6.61 deep funnel contact-only study for the reviewed Gen 2 GCV composer (all six LOAs). Retain all geometry, body livery and rail policy. Freeze the eight reviewed recipes' native sprite hashes. Move the common resolved support graph writer and symmetric station shell builder out of passenger-family code; preserve legacy import aliases, support selection and per-caller station tolerance/uniqueness policy. Share the legacy banded steam funnel body painting across GCV and both collier painters without altering their ramps or cap treatment. Further contact-shadow trials remain review-only.
+
+## 0.6.61-development — Shared component plans and material profiles
+
+Consolidate conventional chamfered box footprints and prism rings across mesh, house support and surface queries, plus recessed hold and coaming section geometry across freight and collier planners. Centralise reviewed indexed house/deck material profiles and native checkerboard phase without changing palette indices or family choices. Preserve authored polygons/sweeps, part order, dimensional policies and all frozen hulls. Add component geometry contracts. GCV deep contact-shadow activation remains a separate review-only trial; no intentional production raster change.
+
 ## 0.6.60-development — Approved RoPax navigation-light grammar
 
 Activate the 0.6.59 reviewed physical pair with dark lateral backing, native aperture clearance and minimum-disruption aperture planning. Owner approved all 14 sampled placements and leading-pane adjustments. No intentional hull, geometry, equipment or material changes; other vessel-family light painters retain existing behaviour. Reuse unchanged aperture fits and masks during the reservation search; consolidate eight-neighbour clearance in the existing collier and freight painters. See design-review/grammar for validation scope.

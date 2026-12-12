@@ -5,9 +5,9 @@ from copy import deepcopy
 import numpy as np
 from shapely.geometry import Point
 from . import collier_g2 as C
-from .operations import rng,footprint,top,bottom
-from .passenger import shell,graph_from_parts
-from .resolved import build_resolved_parts
+from .operations import rng,footprint,top,bottom, supported_on
+from ..component_geometry import shell
+from .resolved import graph_from_parts, build_resolved_parts
 from ..composer import hull_input
 from ..hull import SCALE
 
@@ -22,6 +22,7 @@ def compose(h,seed,index,strength,selection):
     rid=f'g2-tanker-{n}-{index:04d}';r.update(id=rid,seed=seed,ordinal=index,strength=strength,hull_selection=selection,variant='generated',grammar_version=4,tanker_g2=True,freight_house=True,architecture_family='tanker',tanker_retries=i)
     r['house_graph']=graph_from_parts(r,r['preview_parts'],dict(support=r.pop('_edges'),**r['tanker_layout']))
     assert build_resolved_parts(r['house_graph'])==r['preview_parts']
+    r.setdefault('structure_shader', {})['funnel_contact'] = 'deep-monotone'
     return r
 
 
@@ -152,7 +153,7 @@ def check(s,r):
         fp=footprint(p);assert fp.is_valid
         for x,y in fp.exterior.coords:assert abs(y-cy)<=np.interp(x,xs,width)/2+.05,(p['name'],x,y)
     for pa,ch in r.get('_edges',r.get('house_graph',{}).get('layout',{}).get('support',[])):
-        if pa!='hull':assert footprint(by[pa]).buffer(.06).covers(footprint(by[ch])) and abs(top(by[pa])-bottom(by[ch]))<.15,(pa,ch)
+        if pa!='hull':assert supported_on(by[pa],by[ch],plan_tolerance=.06,vertical_tolerance=.15),(pa,ch)
     q=by['wheelhouse']['box'];assert q[1]-q[0]>=(3.5 if r.get('gcv_donor') else 4.59) and q[5]-q[4]>=3
     return True
 

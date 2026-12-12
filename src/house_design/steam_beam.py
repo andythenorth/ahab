@@ -3,7 +3,7 @@ Preserve longitudinal spans, support heights and circular funnel diameters.
 Foundation.json remains an authoring reference in its original coordinates.
 """
 from copy import deepcopy
-from .passenger import graph_from_parts
+from .resolved import graph_from_parts
 
 
 def fit_parts(parts, ratio):

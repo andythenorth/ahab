@@ -2,6 +2,7 @@
 import numpy as np
 
 from ..hull import SCALE, hull_rings
+from ..component_geometry import station_plan
 
 
 def build_parts(hull, graph):
@@ -80,8 +81,7 @@ def build_parts(hull, graph):
                         house_decals=node.get('decals', {}))
             if tapered:
                 part['box'][2:4] = [float(left.min()), float(right.max())]
-                part['poly'] = list(zip(np.r_[sample,sample[::-1]].tolist(),
-                                        np.r_[left,right[::-1]].tolist()))
+                part['poly'] = [tuple(v) for v in station_plan(sample,left,right).tolist()]
             if role == 'bridge':
                 bridges.append((a,parent))
         parts[name] = part

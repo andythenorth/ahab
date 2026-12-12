@@ -2,15 +2,15 @@
 import copy, json, hashlib
 from functools import lru_cache
 from itertools import combinations
+from ..component_geometry import hold_sections, shell, span_stations
 import numpy as np
 from shapely.geometry import Point
 from ..paths import APP_ROOT
 from ..composer import HULLS, hull_input
 from ..hull import hull_rings, SCALE
 from .. import deck_gear
-from .operations import rng, footprint, top, bottom
-from .passenger import shell, graph_from_parts
-from .resolved import build_resolved_parts
+from .operations import rng, footprint, top, bottom, supported_on
+from .resolved import graph_from_parts, build_resolved_parts
 SIZES=(44,64,80,96,112,128)
 TEMPLATES=APP_ROOT/'vocabulary/gcv-g2'
 GCV={44: (0, 0, 0, 0), 64: (0.1, 0.15, 0.15, 0.1), 80: (0.35, 0.35, 0.3, 0.35), 96: (0.6, 0.55, 0.55, 0.55), 112: (0.8, 0.75, 0.75, 0.75), 128: (0.9, 0.85, 0.8, 0.8)}
@@ -21,7 +21,7 @@ def seeded(s,old,n,seed):
  oldbase=p['accommodation'];oldwh=p['wheelhouse'];f=p['funnel-1'];rad=f['cylinder'][3];a=oldbase['box'][0]+hr.uniform(0,.9);end=max(v['box'][1] for v in p.values() if v['name'] in ('accommodation','aft-casing'))-hr.uniform(0,.65);span=end-a;dd,dw,dh,db=GCV[n];wl=(oldwh['box'][1]-oldwh['box'][0])*br.uniform(.84,1.0)+dd;whend=a+.35+wl;service=sr.random()<.65 and n>=80
  minlen=wl+2*rad+2.0+(2.9 if service else 0);split=hr.random()<.65 and span-minlen>3.4;be=min(end-3.4,a+max(span*hr.uniform(.65,.82),minlen)) if split else end
  def loft(name,a,b,z0,z1,w,kind):
-  xx=np.unique(np.r_[a,xs[(xs>a)&(xs<b)],b]);ww=np.maximum(np.interp(xx,xs,hw)*w-.15,.02);q=shell(name,xx,ww,cy,z0,z1);q.update(finish='Ivory',house_decals={'roof':'steam-deck'},gcv_paint=dict(kind=kind,outline=np.c_[xx,cy-ww,cy+ww].tolist(),inset=.65,style='W'));return q
+  xx=np.unique(span_stations(xs,a,b));ww=np.maximum(np.interp(xx,xs,hw)*w-.15,.02);q=shell(name,xx,ww,cy,z0,z1);q.update(finish='Ivory',house_decals={'roof':'steam-deck'},gcv_paint=dict(kind=kind,outline=np.c_[xx,cy-ww,cy+ww].tolist(),inset=.65,style='W'));return q
  base=loft('accommodation',a,be,top(poop)-.07,top(oldbase)+hr.uniform(-.2,.3)+db+(.35 if n>=96 else 0),min(.96,hr.uniform(.74,.92)+dw/B),'base');ww=B*br.uniform(.43,.61)+dw;h=top(oldwh)-bottom(oldwh)+dh+(.35 if n>=96 else 0)
  while ww>2.5:
   c=.45;wh=shell('wheelhouse',[a+.35,a+.35+c,whend-c,whend],[ww/2-.2,ww/2,ww/2,ww/2-.2],cy,top(base)-.07,top(base)+h-.07);wh.update(finish='Ivory',house_decals=dict(facade='wheelhouse',roof='steam-roof',lights=False))
@@ -41,7 +41,7 @@ def seeded(s,old,n,seed):
   if footprint(base).buffer(.025).covers(footprint(svc)):parts.append(svc);edges.append(['accommodation','service-room'])
  parts.append(f);edges.append(['accommodation','funnel-1']);by={q['name']:q for q in parts}
  for pa,ch in edges:
-  if pa!='hull':assert footprint(by[pa]).buffer(.04).covers(footprint(by[ch])) and abs(top(by[pa])-bottom(by[ch]))<.16,(n,seed,ch)
+  if pa!='hull':assert supported_on(by[pa],by[ch],plan_tolerance=.04,vertical_tolerance=.16),(n,seed,ch)
  assert span<=l['gen3_house_length']+3.1
  a,b=r['study_equipment']['spans'][0];cnt=er.choice({44:[1],64:[1,1,2],80:[2,2,2,2,1],96:[2],112:[2,2,3],128:[2,3,3]}[n]);mode=gr.choice({1:['F','A','F'],2:['C','FA','FC'],3:['CC','FC','CA']}[cnt]);mode='F' if n==44 else mode
  if n==96:mode=gr.choice(['FA','FA','C'])
@@ -97,7 +97,7 @@ def adapt(s,h,old):
  l.update(support=edges,cargo_reserve=[lo,hi],bridge_floor=bottom(by['wheelhouse'])-z,bridge_roof=top(by['wheelhouse'])-z,forecastle_break=fore,poop_break=aft,base_deck_range=[float(ds.min()),float(ds.max())],frozen_hull=True)
  r.update(hull_id=h['id'],preview_parts=parts,deck_colour='warm');r['house_graph']=graph_from_parts(r,parts,l);build_resolved_parts(r['house_graph'])
  for parent,ch in edges:
-  if parent!='hull':assert footprint(by[parent]).buffer(.04).covers(footprint(by[ch])) and abs(top(by[parent])-bottom(by[ch]))<.16
+  if parent!='hull':assert supported_on(by[parent],by[ch],plan_tolerance=.04,vertical_tolerance=.16)
  return r
 
 def aft_candidate(s,old,mode):
@@ -137,7 +137,7 @@ def aft_candidate(s,old,mode):
  if 'aft-casing' in p and be<ne:parts.insert(2,fit(p['aft-casing'],be+.12,ne,False))
  by={q['name']:q for q in parts};edges=[edge for edge in r['house_graph']['layout']['support'] if edge[1] in by]
  for pa,ch in edges:
-  if pa!='hull':assert footprint(by[pa]).buffer(.04).covers(footprint(by[ch])) and abs(top(by[pa])-bottom(by[ch]))<.16,(n,seed,mode,ch)
+  if pa!='hull':assert supported_on(by[pa],by[ch],plan_tolerance=.04,vertical_tolerance=.16),(n,seed,mode,ch)
  for q in parts:
   if 'box' not in q:continue
   for x,y in list(footprint(q).exterior.coords):assert abs(y-cy)<=np.interp(x,xs,hw)+.03,(n,seed,mode,q['name'],x,y)
@@ -176,7 +176,7 @@ def check(n,r):
  for p in by.values():
   for x,y in footprint(p).exterior.coords:assert abs(y-cy)<=np.interp(x,xs,hw)+.04,(n,p['name'],x,y)
  for pa,ch in r['house_graph']['layout']['support']:
-  if pa!='hull':assert footprint(by[pa]).buffer(.04).covers(footprint(by[ch])) and abs(top(by[pa])-bottom(by[ch]))<.16
+  if pa!='hull':assert supported_on(by[pa],by[ch],plan_tolerance=.04,vertical_tolerance=.16)
  return True
 
 def reserve(r,n,seed):
@@ -224,7 +224,7 @@ def equipment_base(s,r,parts):
  e=r['study_equipment'];n=s['length_px'];z=s['deck_z']*SCALE;B=s['beam']*SCALE;cy=B/2;o=r['overlays'];rings=np.asarray(hull_rings(s))*SCALE;xs=rings[:,0,0];ww=rings[:,-1,1]-rings[:,0,1];hs=[];sol=[];lines=[];masts=[];R=deck_gear.rect
  for j,(a,b) in enumerate(e['holds']):
   w=min(B*e['width'],min(np.interp(np.linspace(a,b,24),xs,ww))-.9);c=cy-w/2;d=cy+w/2;t=z+e['coaming'];rim=.65;assert w>3
-  if o['hatches']:hs.extend([R(f'cover-{j}',a+rim,b-rim,c+rim,d-rim,z-.08,t-.12,.12),R(f'coaming-{j}-p',a,b,c,c+rim,z-.08,t+.04),R(f'coaming-{j}-s',a,b,d-rim,d,z-.08,t+.04),R(f'coaming-{j}-f',a,a+rim,c+rim,d-rim,z-.08,t+.04),R(f'coaming-{j}-a',b-rim,b,c+rim,d-rim,z-.08,t+.04)])
+  if o['hatches']:hs.extend(R(f'cover-{j}' if role=='floor' else f'coaming-{j}-{role[0]}',*bounds,.12 if role=='floor' else 0) for role,bounds in hold_sections(a,b,c,d,z-.08,t-.12,t+.04,rim))
  for i,m in enumerate(e['masts']):
   x=m['x'];h=m['height']
   if o['masts']:masts.append(([x,cy,z],[x,cy,z+h],1 if n<=64 else 2,65))
@@ -257,6 +257,8 @@ def compose(h, seed, index, strength, selection):
              label=f'compact steam coaster / {mode} / {r["decal_study"]}',
              gcv_trial=trial, gcv_retries=attempt, primitive_ids=dict(plan='aft', envelope=mode))
     r['house_graph']['candidate']=rid
+    # P007: owner-approved contact-only treatment (0.6.61 study).
+    r.setdefault('structure_shader',{})['funnel_contact']='deep'
     return r
 
 

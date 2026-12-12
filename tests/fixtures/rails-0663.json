@@ -1,0 +1,382 @@
+[
+  {
+    "family": "packet",
+    "length": 112,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-112-r99",
+    "architecture": "amidships",
+    "reviewed": true,
+    "hashes": {
+      "SE": "27ac8178890b6f30df53a0df637e0e203d2e30ca711f59fda5ca0d941c9135a9",
+      "N": "3e28c333145adc4a86b91502e2c98f8ea3f2d9a1189bd7844be0929b7264a923",
+      "NE": "2c4c550a0f7ff3c97135fed2980581da1ff79961b8ff333c383e7c343bb83fa8",
+      "E": "da953a39ef18eea5fb9da28873a32a0b8e770b0cd84f9d407342eaa46efa3d13",
+      "NW": "41a28b8ebcdd32abb3d198b4e72ac4c68eadb5b2b47d1113be01ba2df97846fd",
+      "S": "99390fa8ecc934f3dd6a410e3f0a037982a91af885bce39b4d0486360242dc2b",
+      "SW": "929014bfdc3351a790715f3fd72c9fa69bee08198d05f0f5058146b846d41fa5",
+      "W": "ac5055caa33db3c4353212da7944fe28cb8b181389f8690ffa5632f33b912807"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 128,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-128-r99",
+    "architecture": "amidships",
+    "reviewed": true,
+    "hashes": {
+      "SE": "91aa7d4ea130fe5e9639b064614cd68f425ba11c454b3ae8f436ff4d5ac5fa42",
+      "N": "1206e5b2aa34ed6d8ee0a9897d86a814890436f964b1d51de0ce6a280ea3da8e",
+      "NE": "0ea93c83f8e12bb0ae74f1576379069777bc358f3d5c2de367902ce66e2e315b",
+      "E": "1f3547dfe6b095ddca8b726ea918456514fd9cf4c94a390922836ec33fe637eb",
+      "NW": "8658d7f5352ae5dedbff17639ad0b67e382a4c9c66c9fe8c3d499fab03dc9ae5",
+      "S": "c5d61dc4e6bff648315ad494e750deec376b5d645ae3b12197ffd4a3314facda",
+      "SW": "4299a77a3ede9b6a57c3e0a9cf0a855bab856782a6edc956685e872d5e12b248",
+      "W": "7427b6911ef99c374d11c6da2e0ce50f5a6dfba1d2922222265fdbc6339a6451"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 128,
+    "seed": 23,
+    "ordinal": 1,
+    "hull": "freight-g2-128-r99",
+    "architecture": "amidships",
+    "reviewed": true,
+    "hashes": {
+      "SE": "c605cff32a2742dab2a4986b23c36a4c0556669b3848d9e15adcdcbb846c4986",
+      "N": "a51a60fbd2a6414dee0c878439ea7a7eae120a88124ae090de1bfa527c36c3c9",
+      "NE": "497e1d59414ca46adf72627a3828719433049f71b2c9e5ed0cac443a4507e1ab",
+      "E": "66f91fcd40800778e390cea24a5334c351b6a60e50aa1788265558329e1dfbbb",
+      "NW": "46e37cc96e5e7eb75e06fe97948f657cad4d3765967d121cb210963da5a8ee14",
+      "S": "feaa2058e27d70358d7da9736da00f28ab6a2e465222bc21848427841df72420",
+      "SW": "34858c4691699baf4a70299d86dbb7655082deb32b26e8a9f2f7f3175b4bc9fb",
+      "W": "1060b21386253d54f42f1ca238c153e9d78dac8a45d2cf1789bfd6e9a0a71f53"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 80,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-80-r99",
+    "architecture": "amidships",
+    "reviewed": true,
+    "hashes": {
+      "SE": "57e68a3845f29a85fe2761bda22411310b1d9c7a580917c60e86e13d3a9df7ec",
+      "N": "1920bbdbbade2faa147a572a6f4b18753e01aa5934e35effe61b27d7ffa8e1f6",
+      "NE": "66d9343c2f8482253e00eacfed42d8c35818f762991c54c9b7a1956ca530082b",
+      "E": "841c2c23867fb76dbe802038cb44198214e0c62cc76521e3f82ff4715e3ca04d",
+      "NW": "49e60a72887ca99f32ec0b405c54584e4a58b84754e10f94073969ea889eb13d",
+      "S": "2f0e97d9c6dbbaf4745551ac99c703b3bff18fc2f88c9d3dc4d47a0530dfdfbd",
+      "SW": "1c53536559aaea8c8e34812d9a85eaf0e2099194fa4e25d4f86b65bb3a4b2fde",
+      "W": "cc45235b57ffd347effc449822a493556eed7a862e43f206415835eb89506ec8"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 80,
+    "seed": 23,
+    "ordinal": 1,
+    "hull": "freight-g2-80-r99",
+    "architecture": "amidships",
+    "reviewed": true,
+    "hashes": {
+      "SE": "3566e4fc912f6143b03f1dd2674848ded7e4998214f1166b17ab629a4388384f",
+      "N": "056fe60023c9d3b587a9c87d068b808fd1143489f12b0a6b6b620e9a0c7634b7",
+      "NE": "aa9a49fd2a621784a6871f061df4708a63eff4fe99a1c1d3cae1c7675fdd3513",
+      "E": "55ded5624725367f0537877c74172451005b16cf57f95bb96c56daa23c241de2",
+      "NW": "81da91ee110dd2720d9b22cbe5e3b458c6161d8b4aac141aaa75c818c4461556",
+      "S": "e0952fede2219fcdf6cc85f56b5bd3ff2552ba37090856b67dbb2ae474e846c0",
+      "SW": "d895c90625f0a9669bcaec921292755c6cb8aa42e514fdb9717caf750ef798b4",
+      "W": "831d596f828b82cf0ff2474e2d40f77f55f081016c3e8ed0b0c9223cfa524f7c"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 96,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-96-r99",
+    "architecture": "amidships",
+    "reviewed": true,
+    "hashes": {
+      "SE": "ed341c09209635e8a8b4720fcd4e813e0abbf671dedd0c1836aa861e4067f69e",
+      "N": "48d18f78ab4337b24f4763731c7027ac2208d683f3a54e2a8593998183679b88",
+      "NE": "71a33fd0ba8b104dbb0e00a3b8bea28bff7d1d8dbf028d73b875e34212bd9881",
+      "E": "6f831a604e57e9a680ab916948dd9ba3eedc03090f6b5e407801ebb1de590838",
+      "NW": "3ec24b477d5efd9c64fedc33748ff902148ce877b08ad4bb9c5616383e87a9c9",
+      "S": "ac8d1e41bb1ff1dde0bee44b274b973f41c84770724064433be5297959f808dd",
+      "SW": "0406ce0ed20102a7f800e307afe5344af1bf33a3b56eb59caafe9447e9d3c823",
+      "W": "890ac6e151994a2f6024b626e3d22fba5f2476271f639c7c9ffb801503c2f3e8"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 112,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-112-r99",
+    "architecture": "amidships",
+    "reviewed": true,
+    "hashes": {
+      "SE": "61a6e763340a62e83f313c2923bf3a5aef4d73965b7cd219132236499106487f",
+      "N": "1a8174ccf7640511568fe3c9e61037fb277dc41a351b9c16055f4a7fb7dc2cb0",
+      "NE": "37e6bc3033e033ba72d6cca10e2e2be6d137de8f0fd81040121ffc0a0b51a02c",
+      "E": "e89e4e19ba8f394c55499ace27dbb5bbf320a31ec261bf6bff84a8b9ea1d901d",
+      "NW": "faf1d0e5f4cf5cbec175c804b1313a9305bfdde5c13a6be754c413cf02e28981",
+      "S": "d3e39be199c6c308305a38c5eb981ffe0abaf2fd20f616e96185bf2defc0663a",
+      "SW": "04c48c5c0fc609623c1fbd07774a6467f24b577bfc5cdce1912bad39bc55eca3",
+      "W": "58630457bdc3debb4f94934f37c9752f59e6ccca1e41799370f323b961f0ece7"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 128,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-128-r99",
+    "architecture": "amidships",
+    "reviewed": true,
+    "hashes": {
+      "SE": "1f2848c42c5cd64d0b16a7f64beee90833b8adff4091e509e82eb4740f768d00",
+      "N": "8a0c4716efb6b478db0ac960e9dfc7f010d694398d3b16d27f682378f3376ad1",
+      "NE": "61f7c6dd40606d6882cd27ec630b0c5824997f1ff9e6bcc5bfaeb42162cd3407",
+      "E": "0724d7e62b00d051dc82481f275c353441ba55fa58b2d0f36754572d1fbd2f35",
+      "NW": "f172ec3d076e29fbe1782bbb6f1a79e31eb1ff03c79d5be900c1e5d2550689c5",
+      "S": "cd049e9bd4030a00c1a97da7d0dbec4b9946aa62fd2e7fa10d7156e07aba616e",
+      "SW": "1cc6846d7d111c3cdeea8db0e1a4b805caf94f4fad3658426063073335f18376",
+      "W": "329c226ef89bfe763fa7204709b18364c78e80713a737cb4509d40eda300dabf"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 128,
+    "seed": 23,
+    "ordinal": 1,
+    "hull": "freight-g2-128-r99",
+    "architecture": "amidships",
+    "reviewed": false,
+    "hashes": {
+      "SE": "514179a1d76ee7c4f648c9429a73a665a1645a70d828d749ee2fa48f7f5b47a2",
+      "N": "7ee04f23d44a51399b56615f8e128945b8de1bffcd63a89ab7a07b99b418213b",
+      "NE": "4083c5b5a18aa263155ddecf2e03a55c0c6e01838947eddbe169da8340cefab8",
+      "E": "a07fec66f7e7d822dc4573c57a1e08a1966b449cf9c73aaf2b632ca73c1ee1a0",
+      "NW": "f6d0b492b5be99d5ff30e809af9835521a0e865daa9f5906956dbe69d9e5fa69",
+      "S": "3fbf51d61e7605e624bbe6db2ed1ca41010fe635a144d463f1749b45d98f2784",
+      "SW": "bc5cd4b9279c31c3fd60fd86facad9334df77d571bb6d89274c1e8158812222f",
+      "W": "ce4d1482c258c8020cbdaca3aea1f80e460e741691ed193e41e886e63e167242"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 80,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-80-r99",
+    "architecture": "amidships",
+    "reviewed": false,
+    "hashes": {
+      "SE": "6f00cc0fa8dbcbded30dd8735347d54cee8ff4ec2e8d5cb76ed13bfbfa9ed341",
+      "N": "d79c2451d9808a4169b6314f0aedfec6164682b0013db12e368e72a7da25ffb9",
+      "NE": "0fd5fc2d04a189253437ce4a436281099ba4439bd42b8a32937e6923a7072e1c",
+      "E": "c27a2b971931634a772ca1a07429d781b70f47c2467606e11a5865acb59e5489",
+      "NW": "3f733058b9c4c16665a6d123d96cdf1d8596399eeb494aa12b107c3bf4f15767",
+      "S": "c929654d1657becbea7a72465babb41957a4cfd5f80f9bf774e6e9c0be3fcf12",
+      "SW": "53b2058af9a0f8cb27141f6837bf35ff007c120b17a46b1545d413f455365dd4",
+      "W": "950ff853cdc3086b2ea0a0d3c5915c996e4e7bfa6a3cf313c0b80c8217689d2c"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 80,
+    "seed": 23,
+    "ordinal": 1,
+    "hull": "freight-g2-80-r99",
+    "architecture": "amidships",
+    "reviewed": false,
+    "hashes": {
+      "SE": "8a9231aa64cc7cbd789d116711c812fe78b3f1ddaf32f62004faa6c95ef22b7e",
+      "N": "8fe95cef740087807884b4581523cf689ba2d5ab6df178340441e0584591a047",
+      "NE": "e9e45ef74408b2428f5d12819f9d3e1933e9cda5caff6ac6505b211af041cec8",
+      "E": "5f81a7020bddb2ddd3119461572639b346a187af342970bd9bcee59f0ab04813",
+      "NW": "2ea1af17a3ca5cc0f850a4e969258d1c5300e1dc49e669a7d6f36717131539df",
+      "S": "664949babfc28afa6ad24359216c64678236cbeb68b12776283c67b8ba089f32",
+      "SW": "2561a4a5b4439edfec4d31310d0e80eb751b3f76c1b53828d68d32505e30977b",
+      "W": "a9e4666c9778f29716bb4a71e0e6893c54ded82feacfea0d9a49cea005bff1e7"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 96,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-96-r99",
+    "architecture": "amidships",
+    "reviewed": false,
+    "hashes": {
+      "SE": "55acefe73d774fa3d34bb42f930786e957a1a69b64afe730f2bae8138a29edd5",
+      "N": "c91cb898a04519b054b92c09647d0ccfc5231ef8a992c46dcf96902dd83557d7",
+      "NE": "96cc62c30c51463701abe121bfa97eef650f75ff2583bfd9fac6b4e2b03aec62",
+      "E": "9a5df154859ac07af31650ee550a7331e711a656c58e920837548deb256eb73d",
+      "NW": "e2dfad0f7fc92f240f4dce1e7b1f1933b331721fa88804734407970d77480f77",
+      "S": "e0547d54c6e00694bfdcb54627297cfbf44eba2cc9fbcbcd98a2d4469dd7c699",
+      "SW": "3a10d16e4a9593ec8852da0cdcde50fbb421bea71f2eb21600f443f3419fd572",
+      "W": "ca269b7ec6edff149d4ddda9080840fdb4d649ce924280ee7f4c86d25eef5f58"
+    }
+  },
+  {
+    "family": "tanker",
+    "length": 112,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-112-v1",
+    "architecture": "N/A",
+    "reviewed": false,
+    "hashes": {
+      "SE": "8771b1664f4a42930e7a0279c479b4b5d4a59339875d708ecfa0c72b45930ae4",
+      "N": "ac09fd09483188cd0ee211c9eec1d8a10e922f1ef24f23b560d537de605baa40",
+      "NE": "969f0c60c4a348b83f607928f8c3b4f81ce0f70d5a8bb77966739cec151facbf",
+      "E": "ef29ba1822c97acb72a7bf0024605d36ed4b55b6b141068deabf86e38f542eeb",
+      "NW": "c3cf092c865f10cccb549e2243b9391b00734681355abc87825dcf3ddaff11da",
+      "S": "f08baecd7df19e6159c60a42f26b926c4bea9556460ff26e08ac168663089cf4",
+      "SW": "a5111ffe69af0ab3af66c6e1eddff4a72eedea56610c244d77b987b0bc31f02e",
+      "W": "adea62476e6122327539e1f98bdfebe2a485dc8034e89e4cebef089820a5f032"
+    }
+  },
+  {
+    "family": "tanker",
+    "length": 128,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-128-v1",
+    "architecture": "N/B",
+    "reviewed": true,
+    "hashes": {
+      "SE": "8c32f6f27590a0d476c64e66abdaaeca0f7f8bcd16674a1ca1b2d622c5a5e52d",
+      "N": "99ed5bd536e4b726862bb01033a8524c1567582612c37fae05c3a38f8c368060",
+      "NE": "f559e0a62b7a2119abba7a0e1c8e55e9790a0573a2c1ae3dba609ae6797dc61e",
+      "E": "5c302c0da699532701fde756fb0c23b9c214470e99ada05d6d5ffbd07c9fe7b4",
+      "NW": "56b615d8ef13e55ddaa847750088e776815cb130409a1b60dd2e1f9c30b8455f",
+      "S": "4d887c26859f2eed555d2262add874bcfd91b409b29409d31d167e483ba430a2",
+      "SW": "800c2102381d1e9790762e97ea3492dc1d835561008f3af73113d2d0514a4ac7",
+      "W": "07602765b3a269478e078994df591f9301092070b1e0fc358b3794883dac04ae"
+    }
+  },
+  {
+    "family": "tanker",
+    "length": 128,
+    "seed": 23,
+    "ordinal": 1,
+    "hull": "coastal-g2-128-v1",
+    "architecture": "J/A",
+    "reviewed": false,
+    "hashes": {
+      "SE": "78ab2cd80558b1331ffea84ea4868923e6147f66e77df84698491cb50f05f05a",
+      "N": "c2d53b649b687f06e59e303b761c036e4451d6929059f74d535b2f0f35008ee5",
+      "NE": "f02405882af3afc96aace17bb2b3227424b3e1805069c149e87903411dbea20e",
+      "E": "e31f4566e2558b1efc6ca70adf7dcb49242e5d0df007315751611ff86b95a851",
+      "NW": "bac4fd9916621f5d11f580fee0a5c89cc38cdbc9db75cea792b24833709c7f9e",
+      "S": "78c137a7b4f88a52b0b790ffde2dc68cf173154397e7ae9bd74b387194c85731",
+      "SW": "bb12e697372832fa61cec729384352817190a4fa685d67d925a780d3f7bd08c2",
+      "W": "9329d562d41f56927bb2b7a16b27f8d49cd83772354600de8c44e3a1ed6d4be2"
+    }
+  },
+  {
+    "family": "tanker",
+    "length": 44,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-44-v1",
+    "architecture": "GCV aft",
+    "reviewed": false,
+    "hashes": {
+      "SE": "557f4be051a89b3ad3fdefb77e7cd01f882b453dc7c0d11ca00ff96320506b38",
+      "N": "3ccb3436aa6b54e96cd4bdfede57079afccb9dbb7bbef92799d05783a5deecc5",
+      "NE": "2dad030f40678f60e0c4c2f662c9b360416e5960f6b27ee01c3ca18cddee30ba",
+      "E": "9f514d46002868debc11b47e146c80cb04068b088484ae0df8784e0f31bc1aab",
+      "NW": "44b4cbaed63a4c1d86b3b7111ae4c1efa2a0b6aaf89103236c66063cb15c12e0",
+      "S": "284fb30dbae95b6ca756bb0812333be9ded6b47e0a3f95cb747895d87a09c076",
+      "SW": "92e6c92ce34381425076fda6413ce67d408d90096ce3d1ccd02302d7ac1d32bc",
+      "W": "aca27a1b9e2ad01e228eb55cbd223e4644e257a5f3bc69d1c1552b7339f6828a"
+    }
+  },
+  {
+    "family": "tanker",
+    "length": 64,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-64-v1",
+    "architecture": "J/A",
+    "reviewed": false,
+    "hashes": {
+      "SE": "cd764adc88325c3947b0e5d2617e73a260738fb541e17ee9f265551399ef31a5",
+      "N": "4d1324541bd03860b40d5f1eda1cbb106e891a04903237ac140694085813ffa3",
+      "NE": "b27ae0765e2c1a56ccf0344ff6258fa6d074d914743efad31713807301438dcc",
+      "E": "1942d2598e79b5fc2980ce3a4de5dc57a5fd29d690393689545cd5c864b3ceae",
+      "NW": "6b05e45e13412a4f66d5fd586a0de85753d9db7c43cf6bbb1219469ccfd11352",
+      "S": "25d8754b8326b31ad82e8105eec13a18eafc08c0530c9065944c1688c2fc38bf",
+      "SW": "e92cb564f8c58268717c913795ac5ebe2f1427640c849c3199061e7df699b701",
+      "W": "58e911124237faeb5429ccefb86d4005bd25a5ddac1fef30b2e90706c4dc7954"
+    }
+  },
+  {
+    "family": "tanker",
+    "length": 80,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-80-v1",
+    "architecture": "Q/A",
+    "reviewed": true,
+    "hashes": {
+      "SE": "6a0d3f84b68493cdeaaf86d8e5cc58c0498a85e0580ae0ebe1e2b0b6deafbddc",
+      "N": "33e4c0645a22505cef7b9a8cbfc518f1117e827d1b99867b18d7d8c19568810c",
+      "NE": "683ae39776bd62b2ed5eb92870c6111f5171cf15adbdcccc5c8f6cf46c2bba9e",
+      "E": "a8fba50141a0eb7f3bc1f4463365fcd356174cbf384e6ca5d3117f3fb425cb83",
+      "NW": "e78eac3d46ad15cd3b054b08d2366f13cce87135385830fd6bf080c2dc03cf05",
+      "S": "b0f862309baa4e9884fbfc6d6b5aecb134da4cd39dfa0e80b4c550125cf9613d",
+      "SW": "c6b46f0ef8c51865006e4243517b560d59313dee27d2527c532a2076b09340fc",
+      "W": "109a70978c3bbabd18cbc8ca1a8e6a3478d194a2c9c7c35682fdb2373755620c"
+    }
+  },
+  {
+    "family": "tanker",
+    "length": 80,
+    "seed": 23,
+    "ordinal": 1,
+    "hull": "coastal-g2-80-v1",
+    "architecture": "Q/A",
+    "reviewed": false,
+    "hashes": {
+      "SE": "6681d67200866bb0e021c3b5569a8e7167e85a70ede1b5d676b102a4622c7d12",
+      "N": "825c6f561cad319c41004a1fff88d419e0066b30f9597f2e872180686eddbec2",
+      "NE": "52584239ec094a6fe54a7b20e7d4e165cd7315bcd59473e36b4b7735433e16ca",
+      "E": "20953442089af8a8dc3deaa4e2e2cc99dbd4d0d3b4d477f87b4e667d367033d8",
+      "NW": "81f034517c2693924ddb08597f926ec91f91559aa99b8d53f2f30df56b4039a5",
+      "S": "8adbc2744c078954134a5a6801ef99c8db31539de86937afa0d789d5b215aaa6",
+      "SW": "e552e40aaed51d1fb9d0889f2da2f8c348937c0d8cb66c14c719d18b036abf77",
+      "W": "87c4374878ac185cb6d3653282d821fff73fca5bbf7c65aa545696edcbd27a41"
+    }
+  },
+  {
+    "family": "tanker",
+    "length": 96,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-96-v1",
+    "architecture": "Q/C",
+    "reviewed": false,
+    "hashes": {
+      "SE": "930bd48076a7ecf9938299762ff683caf8343ec7238b60ee942e0aeb1103be0f",
+      "N": "84d00184bf67d2c047418dd97d39e1ecb8654fc2b56dd490de38ff9ff60bc263",
+      "NE": "9c494e8652fa5da28ff4c083a331cf4bcdadf0251917c85f17b9597ee98af5e0",
+      "E": "558c7c3ebf26a53f8a81140b95f1bce8bf2296687486622ee9e9a5028c02e9a7",
+      "NW": "b2e59ace01243fa72b20e5d00850e51d8db4470eaeb975cb32a7ea89be40e84b",
+      "S": "12f074bcf4718a59dbfbb358313a4d998389b65788980628a30cb74ee355a928",
+      "SW": "6088f14febd8a5867ab9d35516cb66fb2df4d9cce87f95c6dffe833e43eca20c",
+      "W": "a9575db70ecab4f58f2f3ed10937525cf459d35b9734857d26af233a7e0c8cbf"
+    }
+  }
+]

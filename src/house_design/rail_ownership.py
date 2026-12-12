@@ -66,3 +66,21 @@ def shared_rails(pix,flat,ids,norm,vis,m,rec,mode):
  return out,counts,remove,records
 
 
+
+
+def funnel_occlusion_rim(roof, candidates, hits, world, part, parts):
+ """Keep real perimeter pixels when a funnel interrupts a visible roof mask.
+
+ Restrict this migration to candidates touching a visible funnel. Use the
+ actual projected footprint rather than treating visibility holes as edges.
+ If the planar projection cannot be recovered, leave the legacy rim intact.
+ """
+ from .structure_shader import projected_roof_perimeter
+ from .aperture_layout import clearance8
+ stack=np.isin(hits,[i for i,p in enumerate(parts,1) if p['name'].startswith('funnel') and 'cylinder' in p])
+ near=clearance8(stack)&~stack
+ local=roof&candidates&near
+ if not local.any():return candidates.copy()
+ physical=projected_roof_perimeter(roof,local,world,part)
+ if physical is None:return candidates.copy()
+ return candidates & (~local | physical)

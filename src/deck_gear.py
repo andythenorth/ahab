@@ -2,6 +2,7 @@
 Solids use the existing ray tracer; thin members are depth-tested projected strokes.
 """
 import random
+from .component_geometry import hold_sections
 import numpy as np
 from .house_design.structure_shader import legacy_or_view_tones
 from .hull import SCALE,hull_rings
@@ -87,7 +88,7 @@ def make(s,r,parts):
     y0,y1=yc-w/2,yc+w/2
     if style=='open' and R-L>4 and w>4:
      t=1.;floor=max(deck(L),deck(R))+.08
-     hatch.extend([rect(f'hold-{i}-{j}',L+t,R-t,y0+t,y1-t,bottom,floor),rect(f'coaming-{i}-{j}-port',L,R,y0,y0+t,bottom,top),rect(f'coaming-{i}-{j}-starboard',L,R,y1-t,y1,bottom,top),rect(f'coaming-{i}-{j}-fore',L,L+t,y0+t,y1-t,bottom,top),rect(f'coaming-{i}-{j}-aft',R-t,R,y0+t,y1-t,bottom,top)])
+     hatch.extend(rect(f'hold-{i}-{j}' if role=='floor' else f'coaming-{i}-{j}-{role}',*bounds) for role,bounds in hold_sections(L,R,y0,y1,bottom,floor,top,t))
     else:
      ht=top if style=='covered' else max(deck(L),deck(R))+.8
      hatch.append(rect(f'cover-{i}-{j}',L,R,y0,y1,bottom,ht,.35))

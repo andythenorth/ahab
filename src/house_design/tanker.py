@@ -2,9 +2,10 @@
 import numpy as np
 
 from . import freight
-from .passenger import graph_from_parts, shell
+from ..component_geometry import shell, span_stations
+from .resolved import graph_from_parts
 from ..composer import hull_input
-from ..hull import SCALE, hull_rings
+from ..hull import SCALE, hull_rings, native_deck_profile
 from ..render_variants import rect
 
 
@@ -34,14 +35,13 @@ def compose(hull, seed, index, strength, selection):
 def add_bridge_island(hull, recipe, *, forward):
     spec, _ = hull_input(hull)
     length = recipe['length_px']
-    rings = np.asarray(hull_rings(spec)) * SCALE
-    x, deck = rings[:, 0, 0], rings[:, 0, 2]
-    half = (rings[:, -1, 1] - rings[:, 0, 1]) / 2
+    x, deck, width = native_deck_profile(spec)
+    half = width / 2
     centre = spec['beam'] * SCALE / 2
     anchor = length * (.315 if forward else .43)
     island_length = 13 if length == 96 else 16
     start, end = anchor - island_length / 2, anchor + island_length / 2
-    stations = np.unique(np.r_[start, x[(x > start) & (x < end)], end])
+    stations = np.unique(span_stations(x,start,end))
     widths = np.interp(stations, x, half) - .02
     terrain = np.interp(stations, x, deck)
     roof = float(terrain.max()) + 3.65

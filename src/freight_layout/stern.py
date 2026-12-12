@@ -1,3 +1,4 @@
+from src.house_design.material_profiles import checkerboard
 from src.house_design.structure_shader import wall_tones
 import numpy as np
 from src.hull import hull_rings,SCALE
@@ -25,7 +26,7 @@ def stern(r,s,mode):
  r['study_poop']={'front':lo,'top':top,'height':height,'outline_knots':len(knots)};return r
 
 def poop_finish(m,r,ps,h,pix):
- ids=m['hits'];norm=m['normals'];x,y,z=m['world'].transpose(2,0,1);safe=~m['equipment'];par=np.indices(pix.shape).sum(0)%2;reefer=r['r89_kind']=='reefer';port=0;roofcount=0
+ ids=m['hits'];norm=m['normals'];x,y,z=m['world'].transpose(2,0,1);safe=~m['equipment'];par=checkerboard(pix.shape);reefer=r['r89_kind']=='reefer';port=0;roofcount=0
  for i,p in enumerate(ps,1):
   v=(ids==i)&safe&(np.linalg.norm(norm,axis=-1)>.5)
   if p['name']=='enclosed-poop':

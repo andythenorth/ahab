@@ -1,15 +1,16 @@
 """R107 roof finish study; uses the common reviewed shared-rail shader."""
 from shapely.geometry import Polygon
+from src.house_design.material_profiles import checkerboard
+from ..component_geometry import box_rings
 import numpy as np
-from src.house_design.rail_ownership import roof_contacts, removal_mask, MODES
+from src.house_design.rail_ownership import roof_contacts, removal_mask, MODES, funnel_occlusion_rim
 from src.house_design.aperture_layout import interior4 as _interior
 MASS={'accommodation','aft-casing','after-store','after-store-low','aft-promenade-house','aft-promenade-access'}
 def roof_sweep(p):
     if 'sweep' in p:return np.asarray(p['sweep'])
-    a,b,c,d,e,f=p['box'];t=p['ch'];poly=p.get('poly',[(a,c),(b,c),(b,d),(a,d)] if t==0 else [(a+t,c),(b-t,c),(b,c+t),(b,d-t),(b-t,d),(a+t,d),(a,d-t),(a,c+t)])
-    return np.array([[(x,y,z) for x,y in poly] for z in (e,f)])
+    return np.array(box_rings(p))
 def rails(m,r,parts,b):
-    ids=m['hits'];norm=m['normals'];safe=~m['equipment'];vis=(ids>0)&(norm[...,2]>.88);par=np.indices(b.shape).sum(0)%2
+    ids=m['hits'];norm=m['normals'];safe=~m['equipment'];vis=(ids>0)&(norm[...,2]>.88);par=checkerboard(b.shape)
     # Perimeter computed before equipment occlusion: a mast or vent cannot create a rim.
     field=np.zeros_like(vis);rim=np.zeros_like(vis);eligible=[];tiny=[]
     for i,p in enumerate(parts,1):
@@ -18,7 +19,7 @@ def rails(m,r,parts,b):
         if not interior.any():
             if roof.any():tiny.append(p['name'])
             continue
-        field|=roof;rim|=roof&~interior;eligible.append(i)
+        field|=roof;rim|=funnel_occlusion_rim(roof,roof&~interior,ids,m['world'],p,parts);eligible.append(i)
     roofs={}
     for i in eligible:
         p=parts[i-1];top=roof_sweep(p)[-1];assert np.ptp(top[:,2])<1e-6

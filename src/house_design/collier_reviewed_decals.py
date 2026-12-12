@@ -2,6 +2,7 @@
 All decals use ray-hit ownership. No study workspace dependencies.
 """
 import itertools
+from src.house_design.material_profiles import HOUSE_FINISHES
 import numpy as np
 from .aperture_layout import clearance8
 from .. import pixel_hints as PH
@@ -256,7 +257,7 @@ def paint_timber(pix,hits,norm,world,parts,landing,**kw):
  w=paint_architecture(pix,hits,norm,world,parts,landing,**kw);cab=next(p for p in parts if p['name']=='wheelhouse');mode=cab.get('r15_finish');count=cab.get('r15_front')
  if not mode:return w
  x,y,z=world.transpose(2,0,1);tone=legacy_or_view_tones(norm,kw.get('lighting_heading'));a,b,l,u,z0,z1=cab['box'];v=hits==parts.index(cab)+1;wall=v&(abs(norm[...,2])<.25);roof=v&(norm[...,2]>.88)
- ramp={'white':[11,13,14],'ochre':[105,108,110],'timber':[107,109,111]}[mode];glass=wall&w&np.isin(pix,[16,17,18,19]);door=wall&w&(pix==70);body=wall&~glass&~door;pix[body]=np.array(ramp)[tone[body]]
+ ramp=HOUSE_FINISHES[mode];glass=wall&w&np.isin(pix,[16,17,18,19]);door=wall&w&(pix==70);body=wall&~glass&~door;pix[body]=np.array(ramp)[tone[body]]
  if mode!='white':
   edge=np.minimum.reduce([x-a,b-x,y-l,u-y]);rr=(105,107,109) if mode=='ochre' else (107,109,111);pix[roof]=rr[1];pix[roof&(y>(l+u)/2)]=rr[2];pix[roof&(edge<.85)]=rr[0]
  if count:
@@ -299,7 +300,7 @@ def paint_wide(pix,hits,norm,world,parts,landing,**kw):
  w=paint_timber(pix,hits,norm,world,parts,landing,**kw);cab=next(p for p in parts if p['name']=='wheelhouse');lab=cab.get('r15_id','');mode=cab.get('r15_finish');
  if not lab.startswith('D'):return w
  x,y,z=world.transpose(2,0,1);tone=legacy_or_view_tones(norm,kw.get('lighting_heading'));a,b,l,u,z0,z1=cab['box'];v=hits==parts.index(cab)+1;wall=v&(abs(norm[...,2])<.25);roof=v&(norm[...,2]>.88)
- ramp={'white':[11,13,14],'ochre':[105,108,110],'timber':[107,109,111]}[mode];face=wall&(norm[...,0]<-.85);pix[face]=np.array(ramp)[tone[face]];w[face]=False
+ ramp=HOUSE_FINISHES[mode];face=wall&(norm[...,0]<-.85);pix[face]=np.array(ramp)[tone[face]];w[face]=False
  pp=broad(face,y,z,cab['box'],cab['r15_front'])
  for row,col,ww,hh in pp:
   pix[row:row+hh,col:col+ww]=17
@@ -332,7 +333,7 @@ def _paint_faces_r22(pix,hits,norm,world,parts,landing,**kw):
  cab=next(p for p in parts if p['name']=='wheelhouse');mode=cab.get('r16_refine');micro=cab.get('r16_micro');
  w=(paint_access if micro=='wing' else legacy if micro else paint_wide)(pix,hits,norm,world,parts,landing,**kw)
  if not mode:return w
- x,y,z=world.transpose(2,0,1);a,b,l,u,z0,z1=cab['box'];v=hits==parts.index(cab)+1;wall=v&(abs(norm[...,2])<.25);roof=v&(norm[...,2]>.88);tone=legacy_or_view_tones(norm,kw.get('lighting_heading'));ramp=np.array({'timber':[107,109,111],'white':[11,13,14],'ochre':[105,108,110]}[cab['r15_finish']]);door=wall&w&(pix==70);glass=wall&w&np.isin(pix,[16,17,18,19]);pix[wall&~glass&~door]=ramp[tone[wall&~glass&~door]]
+ x,y,z=world.transpose(2,0,1);a,b,l,u,z0,z1=cab['box'];v=hits==parts.index(cab)+1;wall=v&(abs(norm[...,2])<.25);roof=v&(norm[...,2]>.88);tone=legacy_or_view_tones(norm,kw.get('lighting_heading'));ramp=np.array(HOUSE_FINISHES[cab['r15_finish']]);door=wall&w&(pix==70);glass=wall&w&np.isin(pix,[16,17,18,19]);pix[wall&~glass&~door]=ramp[tone[wall&~glass&~door]]
  edge=np.minimum.reduce([x-a,b-x,y-l,u-y]);rr=(5,7,8) if cab.get('r9_roof')=='grey' else (40,42,43);pix[roof]=rr[1];pix[roof&(y>(l+u)/2)]=rr[2];pix[roof&(edge<.85)]=rr[0]
  for sign in (-1,1):
   face=wall&(norm[...,0]*sign>.85);pix[face]=ramp[tone[face]];w[face]=False

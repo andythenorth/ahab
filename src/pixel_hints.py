@@ -1,4 +1,6 @@
 """Optional native-pixel paint, using only visible renderer surfaces."""
+from src.house_design.material_profiles import checkerboard
+from .component_geometry import box_plan
 import numpy as np
 from .hull import HEADING_DEGREES
 
@@ -80,7 +82,7 @@ def apply_overlay(base_pixels, overlay):
     return result
 
 def footprint(x,y,p):
- a,b,c,d,_,_=p['box'];ch=p['ch'];poly=np.array(p.get('poly',[(a,c),(b,c),(b,d),(a,d)] if ch==0 else [(a+ch,c),(b-ch,c),(b,c+ch),(b,d-ch),(b-ch,d),(a+ch,d),(a,d-ch),(a,c+ch)]));dist=np.full(x.shape,np.inf);inside=np.zeros(x.shape,bool)
+ poly=np.array(box_plan(p));dist=np.full(x.shape,np.inf);inside=np.zeros(x.shape,bool)
  for (ax,ay),(bx,by) in zip(poly,np.roll(poly,-1,axis=0)):
   dx,dy=bx-ax,by-ay;den=dx*dx+dy*dy
   if den<1e-12:continue
@@ -115,7 +117,7 @@ def paint(ids, normals, loc, draft, deck_height, parts=(), grey=False, *,
     inner = ids == 4
     cap = ids == 5
     x, y, z = loc.transpose(2, 0, 1)
-    parity = (np.indices(ids.shape).sum(axis=0) % 2).astype(np.uint8)
+    parity = (checkerboard(ids.shape)).astype(np.uint8)
     horizontal = normals.copy()
     horizontal[..., 2] = 0
     horizontal /= np.maximum(np.linalg.norm(horizontal, axis=-1, keepdims=True), 1e-8)
@@ -227,7 +229,7 @@ def fitting_paint(recipe, paint, ids, loc, local_normals, eligible, centre_y, de
 def terrace_paint(ids, eligible, part_ids):
     """Give each exposed terrace a warm interior and retain its pale perimeter."""
     paint = np.zeros(ids.shape, np.uint8)
-    parity = np.indices(ids.shape).sum(axis=0) % 2
+    parity = checkerboard(ids.shape)
     for part_id in part_ids:
         visible = eligible & (ids == part_id)
         interior = visible & ~_near4(~visible)

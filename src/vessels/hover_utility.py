@@ -3,6 +3,7 @@ Six bounded topologies, shared footprint/support/clearance builder. Native sprit
 Doors are closed face decals; ramps are fixed stowed proxies; optional low deck-cargo proxy retained.
 """
 import json, random
+from src.house_design.material_profiles import checkerboard
 import numpy as np
 from shapely.geometry import Polygon, box
 from shapely.affinity import translate, scale as reflect_poly
@@ -94,7 +95,7 @@ def recipe(suffix,mode,seed):
   payload=[[center-length/2,center+length/2,cy,min(cw-1.2,8),.9]]
  r.update(id=f'U-{mode}-{suffix}-{seed}',family='hover-utility',hull_id=hid,architecture=mode,assembly=parts,fan_specs=fans,fan_positions=[(f['x'],f['y']) for f in fans],fans=count,D=D,fan_depth=5.8,window_style=pick('glazing',['divided','small-panes','wraparound']),cargo_zone=cargo,payload=payload,ramp=None,work_zones=zones,ramps=ramps,doors=doors,seed=seed,support_graph=[dict(name=p['name'],parent=p['parent'],bottom=p['bottom'],top=p['top'],polygon=list(p['poly'].exterior.coords)) for p in nodes]);return r
 def paint(r,m,d,style=2):
- p,ids,vents,windows,loc,ln,light=hs.shade(r,m,d,hc.scale(d),paint=hr.REVIEW_PAINT,surface_data=True);dec=np.where(windows!=0,windows,vents).astype(np.uint8);hint=np.zeros_like(p);sc=hc.scale(d);x,y,z=loc.transpose(2,0,1);parity=np.indices(p.shape).sum(0)%2
+ p,ids,vents,windows,loc,ln,light=hs.shade(r,m,d,hc.scale(d),paint=hr.REVIEW_PAINT,surface_data=True);dec=np.where(windows!=0,windows,vents).astype(np.uint8);hint=np.zeros_like(p);sc=hc.scale(d);x,y,z=loc.transpose(2,0,1);parity=checkerboard(p.shape)
  for i,n in enumerate(m.component_names,1):
   mask=ids==i
   if not mask.any():continue

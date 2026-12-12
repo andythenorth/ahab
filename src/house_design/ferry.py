@@ -6,7 +6,7 @@ import numpy as np
 from . import ferry_anchors as A, ferry_roles as P
 from .operations import transform, footprint, top, bottom, rng
 from .resolved import build_resolved_parts
-from ..hull import SCALE,hull_rings
+from ..hull import SCALE,hull_rings, native_deck_profile
 from ..render_variants import rect
 def build(n,f,seed,label=None,hull=None):
  s,idx,r,g=A.make(n,f,False,hull=hull);orig=copy.deepcopy(g['nodes']);nodes=copy.deepcopy(orig);by={q['id']:q['part'] for q in nodes};old=copy.deepcopy(by);lane=g['layout']['vehicle_lane'];cy=s['beam']*SCALE/2
@@ -18,7 +18,7 @@ def build(n,f,seed,label=None,hull=None):
  elif f=='bidi' and n<=80:aa=max(a,(a+b)/2-span*fac/2);bb=n-aa
  elif f=='roro':aa=max(by['vehicle-roof']['box'][0]+1,a);bb=min(by['vehicle-roof']['box'][1]-1,aa+span*fac)
  else:aa=(a+b)/2-span*fac/2;bb=(a+b)/2+span*fac/2
- rings=np.asarray(hull_rings(s))*SCALE;xs=rings[:,0,0];zs=rings[:,0,2];half=(rings[:,-1,1]-rings[:,0,1])/2
+ xs,zs,width=native_deck_profile(s);half=width/2
  if by[root] is None:raise AssertionError()
  if next(q for q in nodes if q['id']==root)['on']=='hull':
   xx=np.r_[aa,xs[(xs>aa)&(xs<bb)],bb];deck=np.interp(xx,xs,zs);lo=deck.min()-.15;hi=deck.max()+A.D[n][0]+dh

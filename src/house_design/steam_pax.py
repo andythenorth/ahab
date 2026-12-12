@@ -3,8 +3,8 @@ import copy,random,json
 import numpy as np
 from shapely.geometry import Point
 from ..paths import APP_ROOT as ROOT
-from .passenger import graph_from_parts
-from .operations import footprint,top,bottom,rng
+from .resolved import graph_from_parts
+from .operations import footprint,top,bottom,rng, supported_on
 from ..render_variants import mesh
 from .resolved import build_resolved_parts
 FORMS={'I':((.10,.76),None,.94,0,0,.17),'J':((.075,.49),(.52,.90),.94,.90,.68,.20),'K':((.10,.43),(.49,.91),.86,.95,.96,.23),'L':((.14,.85),None,.98,0,0,.18)}
@@ -42,7 +42,7 @@ def validate(r):
  by={p['name']:p for p in r['preview_parts']};solid=[p for p in by.values() if not p['name'].startswith('bulwark')]
  for parent,child in r['house_graph']['layout']['support']:
   if parent=='hull':continue
-  p,q=by[parent],by[child];assert abs(top(p)-bottom(q))<.15 and footprint(p).buffer(.035).covers(footprint(q)),(parent,child)
+  p,q=by[parent],by[child];assert supported_on(p,q,plan_tolerance=.035,vertical_tolerance=.15),(parent,child)
  for i,p in enumerate(solid):
   assert footprint(p).is_valid and footprint(p).area>0
   for q in solid[:i]:

@@ -36,3 +36,12 @@ The original RoPax painter remains active pending review of the separate reserve
 ## 0.6.60 — Navigation activation
 
 The approved RoPax placement is active; the 0.6.59 baseline violation described above is historical. The P017 checker remains independent and opt-in. An absent or occluded light remains unchecked; do not silently claim compliance. Individual anchor refinements are allowed without routine prompting, provided P017 remains satisfied; material visual departures or precept exceptions require review.
+
+
+## 0.6.62 — GCV contact activation
+
+The previous inactive GCV contact finding is historical for the reviewed `gcv_g2` production composer. The owner-approved deep contact-only mode is now selected there; all eight approved reference recipes are tested against study raster hashes and existing contact evidence. No edit/no evidence is still unchecked, and the audit does not establish radius or completeness. Other freight families retain their own policies. No exceptions or suppressions added.
+
+## 0.6.63 — Rail ownership correction
+
+P023: a projected visibility hole caused by a funnel is not a physical descending deck edge. The approved correction is active in the Gen 2 tanker and freight-layout painters. Reference fixtures distinguish ten owner-reviewed recipes from ten extended same-policy cases; native raster hashes freeze both sets. Projection uncertainty retains the legacy rim and is not evidence of compliance. The unit contracts cover interior funnel holes, genuine perimeter contacts and insufficient/non-affine roof projection. No new blanket P023 validator or suppression.

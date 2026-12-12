@@ -5,6 +5,7 @@ import json,math
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
 from types import SimpleNamespace
+from .component_geometry import box_rings, coaming_walls
 import numpy as np
 from .house_design.structure_shader import legacy_or_view_tones
 from PIL import Image
@@ -35,7 +36,7 @@ def vehicle_parts(a,b,yc,width,z,height,plan):
 def coaming_parts(a,b,yc,width,z,h,wall=1.5):
  y0,y1=yc-width/2,yc+width/2
  if width<=2*wall+1:raise ValueError('Cargo coaming too narrow')
- return [rect('cargo-coaming-port',a,b,y0,y0+wall,z,z+h),rect('cargo-coaming-starboard',a,b,y1-wall,y1,z,z+h),rect('cargo-coaming-fore',a,a+wall,y0+wall,y1-wall,z,z+h),rect('cargo-coaming-aft',b-wall,b,y0+wall,y1-wall,z,z+h)]
+ return [rect('cargo-coaming-'+role,*bounds) for role,bounds in coaming_walls(a,b,y0,y1,z,z+h,wall)]
 def design(s,r):
  if r.get('barge_reviewed'):return barge_reviewed.parts(r)
  if 'preview_parts' in r:return r['preview_parts']
@@ -106,7 +107,7 @@ def mesh(parts,scale):
   if 'sweep' in p:
    rings=np.asarray(p['sweep'])/SCALE
   elif 'box' in p:
-   a,b,c,d,e,f=p['box'];t=p['ch'];poly=[(a,c),(b,c),(b,d),(a,d)] if t==0 else [(a+t,c),(b-t,c),(b,c+t),(b,d-t),(b-t,d),(a+t,d),(a,d-t),(a,c+t)];poly=p.get('poly',poly);rings=[[(x/SCALE,y/SCALE,z/SCALE) for x,y in poly] for z in (e,f)]
+   rings=box_rings(p,SCALE)
   else:
    x,y,z,r,h=p['cylinder'];th=np.arange(p['segments'])*2*np.pi/p['segments'];rx=r/(scale if p['fixed'] else 1);rings=[[( (x+rx*np.cos(t))/SCALE,(y+r*np.sin(t))/SCALE,zz/SCALE) for t in th] for zz in (z,z+h)]
   faces.extend(sweep_rings(rings,'metal',p['name']))

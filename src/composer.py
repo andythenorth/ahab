@@ -189,6 +189,8 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
   _,_,r=select(n,'reefer' if f=='reefer' else 'liner',seed,index if strength else 0,mixed=bool(strength))
   r.update(id=f'g{g}-{f}-{n}-{index:04d}',family=f,hull_id=h['id'],hull_selection=hull_choice,seed=seed,ordinal=index,strength=strength,variant='generated',architecture_family=f,label='R124 / '+str(r['freight_layout']['slot'])+' / '+r['freight_layout']['stern']+' / '+r['freight_layout']['profile'])
   r['house_graph'].update(candidate=r['id'],hull_id=h['id'],family=f)
+  if g==2 and f in ('packet','reefer'):
+   r.setdefault('structure_shader', {})['funnel_contact'] = 'deep-monotone'
   return r
  if g==3 and f=="ropax":
   from .house_design import ropax

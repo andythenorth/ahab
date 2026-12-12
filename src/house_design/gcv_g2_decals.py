@@ -1,6 +1,7 @@
 """Face-local Gen 2 GCV decal grammar; native visibility and palette indices."""
+from src.house_design.material_profiles import WHITE_HOUSE, OCHRE_WHEELHOUSE, DECK_BROWN, DECK_TAN
 import numpy as np
-from .structure_shader import legacy_or_view_tones
+from .structure_shader import legacy_or_view_tones, legacy_banded_body
 from . import steam_glazing as sg
 from .decals import paint_faces as native_paint
 def finish_paint(pixels,hits,normals,world,parts,landing,**kw):
@@ -10,9 +11,9 @@ def finish_paint(pixels,hits,normals,world,parts,landing,**kw):
   if not style or 'box' not in p:continue
   a,b,l,r,z0,z1=p['box'];side=v&(abs(normals[...,1])>.84)&(abs(normals[...,2])<.2)
   if name=='wheelhouse':
-   pixels[wall&~windows]=np.asarray([11,13,14] if style!='Ochre' else [105,108,110])[shade[wall&~windows]];pixels[windows&v]=2;pixels[roof]=8 if style=='Slate' else 40 if style=='Ochre' else 10;pixels[wall&~windows&(z>z1-.35)]=8
+   pixels[wall&~windows]=np.asarray(WHITE_HOUSE if style!='Ochre' else OCHRE_WHEELHOUSE)[shade[wall&~windows]];pixels[windows&v]=2;pixels[roof]=8 if style=='Slate' else 40 if style=='Ochre' else 10;pixels[wall&~windows&(z>z1-.35)]=8
   elif d:
-   outline=np.asarray(d['outline']);edge=np.minimum(y-np.interp(x,outline[:,0],outline[:,1]),np.interp(x,outline[:,0],outline[:,2])-y);inner=roof&(edge>=d['inset']);deck=[109,110] if d['kind']=='hull' else [8,9] if style!='Ochre' else [109,110];pixels[roof]=141 if d['kind']=='hull' else 13;pixels[inner]=np.asarray(deck)[(xx[inner]+yy[inner])%2]
+   outline=np.asarray(d['outline']);edge=np.minimum(y-np.interp(x,outline[:,0],outline[:,1]),np.interp(x,outline[:,0],outline[:,2])-y);inner=roof&(edge>=d['inset']);deck=DECK_TAN if d['kind']=='hull' else [8,9] if style!='Ochre' else DECK_TAN;pixels[roof]=141 if d['kind']=='hull' else 13;pixels[inner]=np.asarray(deck)[(xx[inner]+yy[inner])%2]
    if d['kind']!='hull':
     colors=[7,9,11] if style=='Ivory' else [105,107,109] if style=='Ochre' else [5,7,9];pixels[wall]=np.asarray(colors)[shade[wall]];pixels[wall&(z>z1-.62)]=13 if style!='Slate' else 11
     door=side&(abs(x-(a+min(2.,(b-a)*.26)))<.65)&(z>z0+.2)&(z<z0+min(2.65,(z1-z0)*.82));pixels[door]=40 if style=='Ochre' else 5;panes=side&~door&sg.row(x,a+2.,b,6.2,1.1,1.15)&(abs(z-(z0+z1)*.5)<.62);pixels[panes]=17 if style!='Slate' else 16;windows|=panes
@@ -23,9 +24,9 @@ def hybrid_paint(pixels,hits,normals,world,parts,landing,**kw):
  for i,p in enumerate(parts,1):
   v=hits==i;roof=v&(normals[...,2]>.9);wall=v&~roof
   if p.get('stack_finish'):
-   a,b,lo,r,h=p['cylinder'];body=wall&(z<lo+h-min(1.8,h*.23));colors=[3,4,6] if p['stack_finish']=='black' else [107,109,111];pixels[body]=np.asarray(colors)[shade[body]];band=body&(z>lo+h*.58)&(z<lo+h*.71);pixels[band]=np.asarray([10,12,13] if p['stack_finish']=='black' else [40,41,43])[shade[band]]
+   black=p['stack_finish']=='black';legacy_banded_body(pixels,wall,z,p['cylinder'],shade,(3,4,6) if black else (107,109,111),(10,12,13) if black else (40,41,43),(.58,.71))
   elif p['name']=='wheelhouse':
-   pixels[roof]=42;pixels[wall&~windows]=np.asarray([11,13,14])[shade[wall&~windows]]
+   pixels[roof]=42;pixels[wall&~windows]=np.asarray(WHITE_HOUSE)[shade[wall&~windows]]
   elif p['name'] in ('accommodation','aft-casing'):
    a,b,c,d,z0,z1=p['box'];door_or_glass=windows|np.isin(pixels,[5,16,17]);fac=wall&~door_or_glass&(z<z1-.62);pixels[fac]=np.asarray([6,8,10])[shade[fac]];pixels[wall&(z>z1-.62)]=13
  return windows
@@ -41,7 +42,7 @@ def _paint_faces(pixels,hits,normals,world,parts,landing,**kw):
   wall=v&(abs(normals[...,2])<.2);side=wall&(abs(normals[...,1])>.76);front=wall&(normals[...,0]<-.76)
   roof=v&(normals[...,2]>.9);outline=np.array(p['gcv_paint']['outline']);edge=np.minimum(y-np.interp(x,outline[:,0],outline[:,1]),np.interp(x,outline[:,0],outline[:,2])-y)
   interior=roof&(edge>.72)&(x>a+.6)&(x<b-.6)
-  pixels[interior]=np.array([71,72] if finish=='deck' else [109,110],np.uint8)[(xx[interior]+yy[interior])%2];pixels[roof&~interior]=13
+  pixels[interior]=np.array(DECK_BROWN if finish=='deck' else DECK_TAN,np.uint8)[(xx[interior]+yy[interior])%2];pixels[roof&~interior]=13
   profile=np.array(p['decal_deck_profile']);floor=np.interp(x,profile[:,0],profile[:,1]);h=z1-floor;dz=z-floor
   shade=legacy_or_view_tones(normals)
   pixels[wall]=np.array([9,11,13] if style in ('bays','gallery') else [7,9,11],np.uint8)[shade[wall]];windows[wall]=False;pixels[wall&(z>z1-.65)]=13
@@ -73,7 +74,7 @@ def paint_faces(pixels,hits,normals,world,parts,landing,**kw):
     for i,p in enumerate(parts,1):
         v=hits==i;wall=v&(abs(normals[...,2])<.2)
         if p['name']=='wheelhouse':
-            windows[v]=False; pixels[wall]=np.asarray([11,13,14])[shade[wall]]
+            windows[v]=False; pixels[wall]=np.asarray(WHITE_HOUSE)[shade[wall]]
             a,b,l,r,z0,z1=p['box']; centre=(z0+z1)/2
             for ax in (0,1):
                 for sign in (-1,1):

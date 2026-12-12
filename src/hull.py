@@ -92,6 +92,16 @@ def hull_rings(spec: dict):
     return [list(ring) for ring in _cached_hull_rings(key)]
 
 
+def native_deck_profile(spec):
+    """Longitudinal station, deck height and signed beam in native pixel units.
+
+    Extract from the same authored hull rings as conventional geometry. Does not
+    apply family-specific frozen-profile corrections, interpolation or clipping.
+    """
+    rings = np.asarray(hull_rings(spec)) * SCALE
+    return rings[:,0,0], rings[:,0,2], rings[:,-1,1]-rings[:,0,1]
+
+
 def _build_hull_rings(spec: dict):
     """Uncached section builder."""
     if "horizontal_contours" in spec:

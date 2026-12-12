@@ -1,5 +1,5 @@
 import numpy as np
-from ..hull import hull_rings,SCALE
+from ..hull import hull_rings,SCALE, native_deck_profile
 def parts(r):return {p['name']:p for p in r['preview_parts']}
 def proportions(r):
  n=r['length_px'];p=parts(r);wh=p['wheelhouse']['box'];wing=p['bridge-wing']['box'];ac=p['accommodation']['box']
@@ -16,7 +16,7 @@ def station(r,s):
  fore=s['raised_end_cuts']['bow']+.8;aft=cab['box'][0]-.4
  xs=np.array([0,fore,a,b,aft,n]);ys=xs.copy();ys[2:4]+=delta;assert (np.diff(ys)>0).all()
  X=lambda x:float(np.interp(x,xs,ys))
- rings=np.asarray(hull_rings(s))*SCALE;rx=rings[:,0,0];rz=rings[:,0,2];hw=(rings[:,-1,1]-rings[:,0,1])/2;cy=s['beam']*SCALE/2
+ rx,rz,width=native_deck_profile(s);hw=width/2;cy=s['beam']*SCALE/2
  deck=lambda x:float(np.interp(x,rx,rz));half=lambda x:float(np.interp(x,rx,hw))
  def shift(q,ground=False,dz=0):
   if 'cylinder' in q:q['cylinder'][0]=X(q['cylinder'][0]);return

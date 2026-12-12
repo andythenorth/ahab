@@ -12,6 +12,8 @@ from urllib.request import Request, urlopen
 from zipfile import ZipFile
 import io
 import json
+import os
+import signal
 import re
 import socket
 import subprocess
@@ -20,6 +22,32 @@ import time
 
 RUN = re.compile(r'/runs/[0-9a-f]{16}/')
 HEADINGS = {'NW', 'N', 'NE', 'E', 'SE', 'S', 'SW', 'W'}
+
+
+def stop_studio_process(proc, *, isolated_group):
+    """Clean up the Studio and its multiprocessing workers, not just its parent.
+
+    Only use group termination for a process started in its own session by
+    this harness. On non-POSIX systems retain the previous parent cleanup.
+    """
+    if isolated_group:
+        try:
+            os.killpg(proc.pid, signal.SIGTERM)
+        except ProcessLookupError:
+            pass
+    elif proc.poll() is None:
+        proc.terminate()
+    try:
+        proc.wait(timeout=15)
+    except subprocess.TimeoutExpired:
+        if isolated_group:
+            try:
+                os.killpg(proc.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+        else:
+            proc.kill()
+        proc.wait(timeout=15)
 
 
 class Studio:
@@ -34,16 +62,12 @@ class Studio:
     def start(self, stack):
         output = stack.enter_context((self.root.parent / 'studio.log').open('w+'))
         binary = sys.executable
+        isolated_group = os.name == 'posix'
         proc = subprocess.Popen([binary, '-m', 'ui', '--no-browser', '--port',
                                  str(self.port), '--workers', '2'],
-                                cwd=self.root, stdout=output, stderr=output)
-
-        def stop():
-            if proc.poll() is None:
-                proc.terminate()
-                proc.wait(timeout=15)
-
-        stack.callback(stop)
+                                cwd=self.root, stdout=output, stderr=output,
+                                start_new_session=isolated_group)
+        stack.callback(stop_studio_process, proc, isolated_group=isolated_group)
         deadline = time.monotonic() + 15
         while time.monotonic() < deadline:
             if proc.poll() is not None:

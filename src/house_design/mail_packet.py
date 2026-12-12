@@ -8,8 +8,7 @@ import copy,json
 from ..paths import APP_ROOT
 from .operations import rng
 from .steam_mail import set_style,PRODUCTION_STYLES
-from .passenger import graph_from_parts
-from .resolved import build_resolved_parts
+from .resolved import graph_from_parts, build_resolved_parts
 
 PRIMARY={44:'M11',64:'M13',80:'M12',96:'M14',112:'M15',128:'M19'}
 

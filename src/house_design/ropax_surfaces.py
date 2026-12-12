@@ -1,6 +1,7 @@
 """Semantic ray hits for the authored, render-clipped RoPax hulls."""
 import math
 from types import SimpleNamespace
+from src.house_design.material_profiles import WHITE_HOUSE, checkerboard
 import numpy as np
 from .structure_shader import legacy_house_tones
 from ..hull import SCALE, W, H, HEADING_DEGREES
@@ -23,11 +24,11 @@ def trace_heading(s,m,idx,cfg,hd,cache_key=None):
  depth,ids,norm,normlocal,loc=hull_surface_cache.maps(cache_key,hd,lambda:ray_hits(s,m,idx,hd,True))
  x,y,z=loc.transpose(2,0,1)
  translated=np.choose(ids.clip(0,11),[0,1,2,3,4,5,2,4,5,4,4,4]);base=pixel_hints.paint(translated,norm,loc,s['draft']*SCALE,cfg['TOP'],grey=True,heading=hd,generation=3)
- parity=np.indices(ids.shape).sum(axis=0)%2;deck=ids==6;shadow=np.clip((x-cfg['START']*n)/(11*n/128),0,1);base[deck]=(3+np.floor(shadow[deck]*3).astype(int)+parity[deck]);base[ids==7]=4;base[ids==8]=9;base[np.isin(ids,[9,10,11])]=3
+ parity=checkerboard(ids.shape);deck=ids==6;shadow=np.clip((x-cfg['START']*n)/(11*n/128),0,1);base[deck]=(3+np.floor(shadow[deck]*3).astype(int)+parity[deck]);base[ids==7]=4;base[ids==8]=9;base[np.isin(ids,[9,10,11])]=3
  raw=np.zeros(ids.shape,np.uint8);raw[ids!=0]=np.clip(np.floor(7+3*(norm[ids!=0]@np.array([.4,-.3,.8]))),4,12).astype(np.uint8)
  bh=3.3+(n-64)*.9/64;forebh=1.9+(n-64)*.4/64
  bottom=cfg['TOP']-(forebh+(bh-forebh)*np.clip((x/n-.265)/.025,0,1));white=(ids==1)&(z>=bottom)&(z<=cfg['TOP']+.01)&(x<=cfg['START']*n+.01)&(abs(normlocal[...,2])<.75)
- sh=legacy_house_tones(normlocal);band=base.copy();band[white]=np.array([11,13,14],np.uint8)[sh[white]]
+ sh=legacy_house_tones(normlocal);band=base.copy();band[white]=np.array(WHITE_HOUSE,np.uint8)[sh[white]]
  side=white&(abs(normlocal[...,1])>.65)&(abs(normlocal[...,2])<.55)
  return dict(loc=loc,normlocal=normlocal,depth=depth,ids=ids,x=x,z=z,side=side,base=base,raw=raw,band=band)
 

@@ -1,0 +1,138 @@
+[
+  {
+    "length": 112,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-112-v1",
+    "architecture": "compact steam coaster / shift",
+    "hashes": {
+      "NE": "50218909849c9758f7745608c723c813e611dead2719df7763a76410e0e37cb9",
+      "N": "9c20cd1b3640653e5af61375cf0593914b1807a70dacc8fed1d2310875243554",
+      "SE": "065e156e162770d9abee4f196358027f4f28493ca6685b2f9199c252cbc82f21",
+      "E": "5ac464819c203ec5f0328b1078af324f8265393d55051ef29e19335b959919a9",
+      "SW": "3450be459dd17008b7a1a7cf9a3128d85cacb9c281ec3e49ea6846a6e949833f",
+      "S": "2171deb52496c91644849655c3d0db45ec4c502b4c719ab466ecb38d592423de",
+      "NW": "1f1b8e20d1832fb6d4a612ed2445e0f3d7afbd1417284e1c1006709c2f089c49",
+      "W": "1bd4bb29bf604150c92edd5e1fbb1ec0d870d375a63147c9c41852a156c15dc2"
+    }
+  },
+  {
+    "length": 128,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-128-v1",
+    "architecture": "compact steam coaster / short-terrace",
+    "hashes": {
+      "NE": "d1dc0bfc606d0a466a797644ccd95e8d16c7f7f278262be3fd0a4e7cbc0b512d",
+      "N": "24be4b8be6bcfef09123012ce79fa6850cb67939f5268a6109fea6f24c1fd574",
+      "SE": "49b357c5dbd1c57857c88d32e65026cac8f0a12c8f5d1708dfba794fa4447487",
+      "E": "ad3f55c72995aa948da5b790e2e22a0f665c1d30fc6f0efca8857a1592664d97",
+      "SW": "f504ad4406ccf7e726af2dc60e343349082ef4588999f664fe7d9728c5de1671",
+      "S": "8df2811bddb95f80392b44b6831cbf0e6e51ad21f7b385a47af3ee8edfb0092f",
+      "NW": "84ab32149ba50a85f5f2199589081bc641c3a128ed352b15b7939de54e7c08a2",
+      "W": "d45280f899fd421ad18eb92263fb4d443535813029a812c7cb7cae932ab59b23"
+    }
+  },
+  {
+    "length": 128,
+    "seed": 23,
+    "ordinal": 1,
+    "hull": "coastal-g2-128-v1",
+    "architecture": "compact steam coaster / short-terrace",
+    "hashes": {
+      "NE": "69ba70499152d147361fbce69d9390eca12ee74ec9e90464c70f391c093b3b97",
+      "N": "f14b1efdc02afe8b6ae37495c6b8d9e26f0b9237948916ddb4416b2024201e7e",
+      "SE": "53cea51a78190277a366cd08fe7580d9a2909b8391dbf0705ffb3337b945ed8a",
+      "E": "c34686df80433512a274ba0162f0e84b86a38c8a3777a77b1c2d1eb85fe47f1b",
+      "SW": "33087cd5ed57c975aef64fdae27eec2d569477162c8dd78f056bb5391238aea3",
+      "S": "a05c2a053b98871f78ba12d6175ae8b9cdaf6c3042960a925402cdb1ef3a7fc8",
+      "NW": "fdf9d540c128f22becbccf98aff5146b794984a7fcf25b2ef4a1de410c33479a",
+      "W": "9e54fab69fe7466ee17150852ff32dddd78eedfbb4a60e1f5a561ddb19f8a733"
+    }
+  },
+  {
+    "length": 44,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-44-v1",
+    "architecture": "compact steam coaster / standard",
+    "hashes": {
+      "NE": "70b305923e20f6cd831a423444b936ea556fe903746186812489a33d8e48215b",
+      "N": "a14aa08fec7145628ae09da7857d3ad25b0dd85bbddddb1377f3538139a0580a",
+      "SE": "0514c57024eab9a442365d18f7381a254bbbd9d58e32b5cd9e71a733c8c9f171",
+      "E": "57acd9ffe865d37947948068f05aaa6cae88af93f71c4e647e58bac066150757",
+      "SW": "d26283c71fa92c8338e36731fbbdb823224bcaf2230876dc8125c927a093794e",
+      "S": "9a8119f80d0091abc0cc7f23303266dabea6ae7107c6ba20a537213349e78cda",
+      "NW": "78d98ab6c8e271d3612f57ed5d4bb27dd4594a84754df0b3ca3570e6b390cea9",
+      "W": "52fa9911f81c05b0e1c7b6d633e84f7ec2fbf7849d859bd9182720058857eef8"
+    }
+  },
+  {
+    "length": 64,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-64-v1",
+    "architecture": "compact steam coaster / standard",
+    "hashes": {
+      "NE": "310da51218fef1b2e6ffddb2598043697682aac84458c3264e07f7782db039b8",
+      "N": "dc4ac70ac02461e9f6fec2daa0712a636883c40a428f813b1369aa5180af8ed4",
+      "SE": "e9b3930a8b0706affca1ae312a2e7e2b00fa265ed5e13c82588fd469732d6c3e",
+      "E": "21162ebaf76245b17c7fd0ea4b38e70dc15e723cf1a7bc610f1f44c12661075d",
+      "SW": "1c9eaee85ec3e33aa2ce192404a3a1974a3d5e89a159b4e2bf116a55249af2c6",
+      "S": "fc435980ef5fc1005b389eb2891c3a08764fd40028f8c87b128dcc5a05a6a770",
+      "NW": "170c612862c63c3f31b783fe10f99f1e16222cd4f59ad3560ff226c713d5d045",
+      "W": "48f9740cce7b1f66e2b7c40705d29444a2026bac1cb69a8584c5f499d392b021"
+    }
+  },
+  {
+    "length": 80,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-80-v1",
+    "architecture": "compact steam coaster / standard",
+    "hashes": {
+      "NE": "febbcf81035cf9782bf38bce5ff45d7fdd36f114944f58eca142f514fc502390",
+      "N": "1d06d5a3ecdeea116953b5a607f15eeeed2cc63e88f40e7cdc9e35181095f4c9",
+      "SE": "47a1f7da31114a8499016177ba5b5d2f2bf6032e9e73c79603cbecf97a4544b6",
+      "E": "54feea83ea42ca0345eba1a3ec5b64dd022cb83693e42cbbedbf484d6ae5f612",
+      "SW": "90f04c6eb947a194827c92dc82aa52f32c9c1a4c6505805516caa1ecc22735ec",
+      "S": "38edf1f14074ce4ca7cfa43eadafe4aba313f61c022bf131c5e5087d214c86ae",
+      "NW": "ffd21cf831209e9c4975cc9de43db22db9e63adbaf4ed613dfd0643b61c022ef",
+      "W": "54f18c08724798faa146471c77659fea1dafa60349975e8fe658bf5833ac7017"
+    }
+  },
+  {
+    "length": 80,
+    "seed": 23,
+    "ordinal": 1,
+    "hull": "coastal-g2-80-v1",
+    "architecture": "compact steam coaster / standard",
+    "hashes": {
+      "NE": "2b8dfcbff2fd96e6ad990186f43bcee4f6685dbccb16427888d1ee6a79eaa09c",
+      "N": "86d7de7c9eadba1d43493f71bde1707a42a4d352209fb16079a548dc0aefa663",
+      "SE": "9028eef295224e5a36d8982961d91bf6c7ee2945295924f428c70a7a8abb23c4",
+      "E": "f3b9142e6f5ba9d9bf307c2733f2e4412ba793ec5e4a46ac25868573c8b2b8e5",
+      "SW": "5ff09fc9de0afeaecfa05810fbad41ab145a7715999ab31a03f7158fe3693496",
+      "S": "a7141e6e29fc0f4cc7374ebfa98de42d8fbad9dde75a03f9fbb62448cc447479",
+      "NW": "e8130fa4e56357208b555065d75508565dfa847895a58a57b8011c9c798d6f79",
+      "W": "56a69d38892a597d9d04d6547e5473fdb85f638344accc3fa89b28c6c8211e7f"
+    }
+  },
+  {
+    "length": 96,
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "coastal-g2-96-v1",
+    "architecture": "compact steam coaster / truncate",
+    "hashes": {
+      "NE": "d772ee86213892c455fbd637dd6fd066c15cba2fc48d3302413da48bbcf742f7",
+      "N": "7cbf68068a47648943a816a2248c312398516ce67ca6e50eac3a2cb387662433",
+      "SE": "0580008d4273b50db044eb37e98a74b363d8ba2e785215930fb2850e5bf8c42e",
+      "E": "6d2104a93d628929c2ccbca5298613b9ee0a885f38bccd85a68ca2e38d86f5c0",
+      "SW": "d1995ba69d35e4125557f574f2dcab41986d272c027379b20bfdf40b0fad8365",
+      "S": "a54740873c02512db633dfdcc18a9235a226e79d3dd6b0c9bedbcef80c4bf049",
+      "NW": "977c04dd18296d8fdc98d17cf0b96f741250adb7780c31e0735d6e87deb6040a",
+      "W": "97edc0b6f976301eebd9c3bdb888d481c5a36278569c4705918406b618446244"
+    }
+  }
+]
