@@ -8,6 +8,7 @@ from . import collier_g2 as C
 from .operations import rng,footprint,top,bottom, supported_on
 from ..component_geometry import shell
 from .resolved import graph_from_parts, build_resolved_parts
+from .cargo_space import edge_reference, resolve_edge
 from ..composer import hull_input
 from ..hull import SCALE
 
@@ -23,6 +24,8 @@ def compose(h,seed,index,strength,selection):
     r['house_graph']=graph_from_parts(r,r['preview_parts'],dict(support=r.pop('_edges'),**r['tanker_layout']))
     assert build_resolved_parts(r['house_graph'])==r['preview_parts']
     r.setdefault('structure_shader', {})['funnel_contact'] = 'deep-monotone'
+    r['geometry_source']='house_graph'
+    r['house_graph']['tank_deck_reservation']=tank_deck_reservation(r,r['preview_parts'])
     return r
 
 
@@ -158,8 +161,55 @@ def check(s,r):
     return True
 
 
+def tank_deck_reservation(r,parts):
+    """Author the existing forward and aft clearance boundaries, not a new GA."""
+    a,b=r['tanker_layout']['forward_span'];start,end=r['tanker_layout']['aft_span']
+    by={p['name']:p for p in parts}
+    if r['length_px']==44:
+        aft=min((p for p in parts if 'box' in p),key=lambda p:p['box'][0])
+        return dict(fore=None,aft=edge_reference(aft,0,start),stations=deepcopy(r['tanker_stations']))
+    return dict(fore=[edge_reference(by['bridge-island'],0,a),edge_reference(by['bridge-island'],1,b)],
+                aft=edge_reference(by['aft-machinery'],0,start),stations=deepcopy(r['tanker_stations']))
+
+
+def tank_deck_bounds(r,parts):
+    declaration=r.get('house_graph',{}).get('tank_deck_reservation') if r.get('geometry_source')=='house_graph' else None
+    if declaration is None:
+        return (*r['tanker_layout']['forward_span'],r['tanker_layout']['aft_span'][0])
+    fore=declaration['fore'];a,b=(0.,0.) if fore is None else tuple(resolve_edge(d,parts) for d in fore)
+    start=resolve_edge(declaration['aft'],parts)
+    if not 0<=a<=b<start<=r['length_px'] or (fore is not None and (a==b or start-b<=4)):
+        raise ValueError('Invalid tanker deck reservation')
+    return a,b,start
+
+
+def station_coordinates(s,r,parts):
+    """Deck fittings use the same graph-owned gap as the mast planner.
+
+    Preserve exact reviewed values for unchanged geometry and legacy recipes.
+    Re-evaluate the original station formula only after a boundary changes.
+    No new collision or arbitrary clearance guarantees are implied.
+    """
+    declaration=r.get('house_graph',{}).get('tank_deck_reservation') if r.get('geometry_source')=='house_graph' else None
+    if declaration is None:return r.get('tanker_stations',[])
+    a,b,start=tank_deck_bounds(r,parts)
+    fore=declaration['fore'];reference=(0.,0.) if fore is None else tuple(d['position'] for d in fore)
+    if (a,b,start)==(*reference,declaration['aft']['position']):
+        return deepcopy(declaration['stations'])
+    if r['length_px']==44:
+        return [[float(x),float(y)] for x in (5.,start*.55,start-2.) for y in (-1.8,1.8)]
+    xs,_,width=C.profile(s);tip=float(xs[-1]);style=r['tank_deck']
+    positions=[max(2.,a*.55),b+2.,start-2.]+([b+(start-b)*.35,b+(start-b)*.65] if style=='parcel' else [b+(start-b)*.5])
+    stations=[]
+    for x in positions:
+        if 2<x<tip-2:
+            y=min(3.,float(np.interp(x,xs,width))*.5*.45)
+            stations.extend([[float(x),-y],[float(x),y]])
+    return stations
+
+
 def equipment(s,r,parts):
-    n=s['length_px'];xs,zs,width=C.profile(s);cy=s['beam']*SCALE/2;mr=rng(f"{r['tanker_trial']}:{r.get('mast_seed',0)}",'tanker',n,'mast');a,b=r['tanker_layout']['forward_span'];start,end=r['tanker_layout']['aft_span'];m=[]
+    n=s['length_px'];xs,zs,width=C.profile(s);cy=s['beam']*SCALE/2;mr=rng(f"{r['tanker_trial']}:{r.get('mast_seed',0)}",'tanker',n,'mast');a,b,start=tank_deck_bounds(r,parts);m=[]
     if r['overlays'].get('masts'):
         wh=next(p for p in parts if p['name']=='wheelhouse');q=wh['box'];f=next(p for p in parts if 'cylinder' in p);fz=top(f);deck=lambda x:float(np.interp(x,xs,zs))
         def mast(x,z,h):m.append(([float(x),cy,float(z)-.06],[float(x),cy,float(z)+h],1,65))

@@ -68,3 +68,26 @@ def shell(name, stations, widths, centre, z0, z1):
     polygon=station_plan(stations,left,right)
     return dict(name=name,box=[float(stations[0]),float(stations[-1]),float(left.min()),
         float(right.max()),float(z0),float(z1)],poly=polygon.tolist(),ch=0,window=False)
+
+
+def translate_vertical(part, delta):
+    """Translate box/cylinder metadata and explicit sweep vertices together.
+
+    Caller owns attachment and any external equipment or layout references.
+    This operation is for rigid translation, not changing storey height.
+    """
+    if 'box' in part:
+        part['box'][4] += delta
+        part['box'][5] += delta
+    if 'cylinder' in part:
+        part['cylinder'][2] += delta
+    if 'sweep' in part:
+        rings = np.asarray(part['sweep'], dtype=float).copy()
+        rings[..., 2] += delta
+        part['sweep'] = rings.tolist()
+
+
+def sweep_bounds(rings):
+    """Exact native envelope of authored sweep vertices, in box field order."""
+    xyz = np.asarray(rings, dtype=float).reshape(-1, 3)
+    return [float(v) for i in range(3) for v in (xyz[:, i].min(), xyz[:, i].max())]

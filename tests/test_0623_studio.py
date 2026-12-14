@@ -1,5 +1,5 @@
 """Exercise changed families in the packaged runtime."""
-import io,unittest
+import io,re,unittest
 from contextlib import ExitStack
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -18,7 +18,8 @@ class CargoStudio023(unittest.TestCase):
                 self.assertFalse(any('deck-lighter' in p for p in z.namelist()))
                 z.extractall(folder)
             studio=Studio(folder/'ahab-ui');studio.start(stack)
-            self.assertIn(b'0.6.26',studio.get('/'))
+            version=re.search(rb'^## ([^ ]+)',(folder/'ahab-ui'/'CHANGELOG.md').read_bytes(),re.M).group(1)
+            self.assertIn(b'<p>'+version+b'</p>',studio.get('/'))
             self.assertNotIn(b'deck-lighter',studio.get('/api/catalog'))
             self.assertNotIn(b'Low deck lighter',studio.get('/deck-cargo-catalogue'))
             refs=[]

@@ -94,7 +94,7 @@ def recipe(suffix,mode,seed):
   length=min(b-a-1.2,12);center=(a+b)/2
   payload=[[center-length/2,center+length/2,cy,min(cw-1.2,8),.9]]
  r.update(id=f'U-{mode}-{suffix}-{seed}',family='hover-utility',hull_id=hid,architecture=mode,assembly=parts,fan_specs=fans,fan_positions=[(f['x'],f['y']) for f in fans],fans=count,D=D,fan_depth=5.8,window_style=pick('glazing',['divided','small-panes','wraparound']),cargo_zone=cargo,payload=payload,ramp=None,work_zones=zones,ramps=ramps,doors=doors,seed=seed,support_graph=[dict(name=p['name'],parent=p['parent'],bottom=p['bottom'],top=p['top'],polygon=list(p['poly'].exterior.coords)) for p in nodes]);return r
-def paint(r,m,d,style=2):
+def paint(r,m,d,style=2,*,audit=None):
  p,ids,vents,windows,loc,ln,light=hs.shade(r,m,d,hc.scale(d),paint=hr.REVIEW_PAINT,surface_data=True);dec=np.where(windows!=0,windows,vents).astype(np.uint8);hint=np.zeros_like(p);sc=hc.scale(d);x,y,z=loc.transpose(2,0,1);parity=checkerboard(p.shape)
  for i,n in enumerate(m.component_names,1):
   mask=ids==i
@@ -137,7 +137,9 @@ def paint(r,m,d,style=2):
     if door['face']=='bow':face=mask&(ln[...,0]<-.85)&(abs(ln[...,2])<.15);q=y-door['center'];half=door['width']/2
     else:face=mask&(ln[...,1]*(1 if door['face']=='starboard' else -1)>.88)&(abs(ln[...,2])<.15);q=(x-door['center'])*sc;half=door['width']/2*sc
     low=lo[2]+.15;high=low+door['height'];sel=face&(abs(q)<half)&(z>=low)&(z<high);dec[sel]=np.where(light[sel]>.55,5,3);panel=sel&(abs(q)<half-.75)&(z>low+.55)&(z<high-.65);dec[panel]=np.where(light[panel]>.55,9,7);dec[panel&(abs(q)<.45)]=4
- hint[dec!=0]=0;comp=np.where(dec!=0,dec,p).astype(np.uint8);final=pixel_hints.apply_overlay(comp,hint);assert np.array_equal(final,np.where(hint!=0,hint,np.where(dec!=0,dec,p)));return p,dec,comp,hint,final
+ hint[dec!=0]=0;comp=np.where(dec!=0,dec,p).astype(np.uint8);final=pixel_hints.apply_overlay(comp,hint);assert np.array_equal(final,np.where(hint!=0,hint,np.where(dec!=0,dec,p)))
+ if audit is not None:audit.update(ids=ids,names=m.component_names)
+ return p,dec,comp,hint,final
 
 LABELS={'patrol':'Forward control / patrol','survey':'Central survey house','response':'Rear-house response','split':'Split-bridge forward well','bow':'Bow-loading utility','side':'Side-loading utility'}
 

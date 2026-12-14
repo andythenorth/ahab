@@ -1,0 +1,168 @@
+[
+  {
+    "id": "collier-reference",
+    "preset": "collier",
+    "parameters": {}
+  },
+  {
+    "id": "collier-forward-step",
+    "preset": "collier",
+    "parameters": {
+      "transition_delta": -4
+    }
+  },
+  {
+    "id": "collier-aft-step",
+    "preset": "collier",
+    "parameters": {
+      "transition_delta": 4
+    }
+  },
+  {
+    "id": "barge-reference",
+    "preset": "barge",
+    "parameters": {}
+  },
+  {
+    "id": "barge-narrow-low",
+    "preset": "barge",
+    "parameters": {
+      "beam_scale": 0.9,
+      "freeboard_delta": -0.5
+    }
+  },
+  {
+    "id": "barge-wide-high",
+    "preset": "barge",
+    "parameters": {
+      "beam_scale": 1.1,
+      "freeboard_delta": 0.75
+    }
+  },
+  {
+    "id": "trawler-reference",
+    "preset": "trawler",
+    "parameters": {}
+  },
+  {
+    "id": "trawler-upright",
+    "preset": "trawler",
+    "parameters": {
+      "beam_scale": 1.05,
+      "bow_rake_ratio": 0.0,
+      "stern_overhang_ratio": 0.02
+    }
+  },
+  {
+    "id": "trawler-raked",
+    "preset": "trawler",
+    "parameters": {
+      "beam_scale": 0.9,
+      "bow_rake_ratio": 0.06,
+      "stern_overhang_ratio": 0.045,
+      "freeboard_delta": 0.5
+    }
+  },
+  {
+    "id": "deck-cargo-reference",
+    "preset": "deck-cargo",
+    "parameters": {}
+  },
+  {
+    "id": "deck-cargo-low",
+    "preset": "deck-cargo",
+    "parameters": {
+      "fore_end_delta": -4,
+      "fore_h_delta": -1,
+      "rail_delta": -1,
+      "beam_delta": -2
+    }
+  },
+  {
+    "id": "deck-cargo-high",
+    "preset": "deck-cargo",
+    "parameters": {
+      "fore_end_delta": 4,
+      "fore_h_delta": 1,
+      "rail_delta": 0.5,
+      "beam_delta": 2
+    }
+  },
+  {
+    "id": "trawler-short-bow-long-stern",
+    "preset": "trawler",
+    "parameters": {
+      "bow_run_scale": 0.8,
+      "stern_run_scale": 1.2
+    }
+  },
+  {
+    "id": "barge-aft-rectangle",
+    "preset": "barge",
+    "parameters": {},
+    "placement": {
+      "a": 70,
+      "b": 77,
+      "width": 12,
+      "min_width": 4,
+      "height": 3.5,
+      "assembly": "house-only"
+    }
+  },
+  {
+    "id": "barge-aft-tapered",
+    "preset": "barge",
+    "parameters": {},
+    "placement": {
+      "a": 70,
+      "b": 77,
+      "width": 12,
+      "min_width": 4,
+      "height": 3.5,
+      "assembly": "house-only",
+      "style": "tapered"
+    }
+  },
+  {
+    "id": "raised-ends-poop",
+    "preset": "raised-ends",
+    "parameters": {}
+  },
+  {
+    "id": "raised-ends-both-high",
+    "preset": "raised-ends",
+    "parameters": {
+      "bow_lift": 1,
+      "poop_lift": 2
+    }
+  },
+  {
+    "id": "raised-ends-bow-house",
+    "preset": "raised-ends",
+    "parameters": {
+      "bow_lift": 1,
+      "poop_lift": 1
+    },
+    "placement": {
+      "a": 5,
+      "b": 10,
+      "width": 8,
+      "min_width": 4,
+      "height": 3.5,
+      "assembly": "house-only",
+      "style": "tapered"
+    }
+  },
+  {
+    "id": "rejected-step-crossing",
+    "preset": "collier",
+    "parameters": {},
+    "placement": {
+      "a": 32,
+      "b": 42,
+      "width": 5,
+      "min_width": 3,
+      "assembly": "house-only"
+    }
+  }
+]

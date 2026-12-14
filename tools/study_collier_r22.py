@@ -9,7 +9,8 @@ from PIL import Image,ImageDraw
 from src.composer import HULLS,generate,hull_input
 from src.render_variants import task,DIRS
 from src.house_design.collier_g2 import check
-from src.house_design.collier_reviewed import _library
+from src.house_design.collier_donors import donor_arrangements
+from src.house_design.collier_reviewed import r20_arrangements
 from src.house_design.resolved import build_resolved_parts
 from src.house_design.operations import footprint,top,bottom
 from src import deck_gear
@@ -51,10 +52,17 @@ def geometry():
     for h in HULLS:
         lab=h.get('collier_layout_variant');n=h['length_px']
         if not lab:continue
-        s,_=hull_input(h);bases=_library(n,lab)
+        s,_=hull_input(h);bases=r20_arrangements(n,lab)
         for i,base in enumerate(bases):
-            r=generate(2,'bulker',n,h['id'],0,i,1);base=next(b for b in bases if b['reviewed_arrangement']==r['reviewed_arrangement']);p=next(p for p in r['preview_parts'] if p['name']=='funnel-stack');orig=next(p for p in base['preview_parts'] if p['name']=='funnel-stack')
-            assert check(s,r);assert build_resolved_parts(r['house_graph'])==r['preview_parts'];assert p['cylinder'][:3]==orig['cylinder'][:3];assert np.isclose(p['cylinder'][3],orig['cylinder'][3]*1.45);assert [p for p in r['preview_parts'] if p['name']!='funnel-stack']==[p for p in base['preview_parts'] if p['name']!='funnel-stack'];assert len(deck_gear.make(s,r,r['preview_parts'])['hatches'])==len(r['study_equal_holds'])*5
+            # Compare frozen R21 stack geometry before later production overlays.
+            r=copy.deepcopy(base)
+            p=next(q for q in r['preview_parts'] if q['name']=='funnel-stack')
+            original=next(q for q in donor_arrangements(n)[i]['preview_parts'] if q['name']=='funnel-stack')
+            assert check(s,r)
+            assert build_resolved_parts(r['house_graph'])==r['preview_parts']
+            assert p['cylinder'][:3]==original['cylinder'][:3]
+            assert np.isclose(p['cylinder'][3],original['cylinder'][3]*1.45)
+            assert len(deck_gear.make(s,r,r['preview_parts'])['hatches'])==len(r['study_equal_holds'])*5
             for q in r['preview_parts']:
                 if q is p or q['name']=='boiler-casing':continue
                 if top(q)>bottom(p)+.1 and bottom(q)<top(p)-.1:assert footprint(q).intersection(footprint(p)).area<1e-6

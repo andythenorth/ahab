@@ -2,7 +2,7 @@
 Solids use the existing ray tracer; thin members are depth-tested projected strokes.
 """
 import random
-from .component_geometry import hold_sections
+from .component_geometry import hold_sections, span_stations
 import numpy as np
 from .house_design.structure_shader import legacy_or_view_tones
 from .hull import SCALE,hull_rings
@@ -14,10 +14,10 @@ def rect(name,a,b,c,d,e,f,ch=0):return dict(name=name,box=[float(x) for x in (a,
 def make(s,r,parts):
  if r.get("mail_packet"):
   from .house_design.mail_packet import equipment
-  return equipment(r)
+  return equipment(r,parts,spec=s)
  if r.get("frozen_freight"):
   from .frozen_freight import equipment
-  return equipment(r)
+  return equipment(r,parts,spec=s)
  if r.get("tanker_g2"):
   from .house_design.tanker_g2 import equipment
   return equipment(s,r,parts)
@@ -38,7 +38,7 @@ def make(s,r,parts):
  n=s['length_px'];B=s['beam']*SCALE;yc=B/2;g=r['generation'];f=r['family'];source=r.get('architecture_family',f);opt=r.get('overlays',{});rng=random.Random(f'{r.get("seed",0)}:{r.get("ordinal",0)}:{r.get("hatch_seed",0)}:hatch');gr=random.Random(f'{r.get("seed",0)}:{r.get("ordinal",0)}:{r.get("gear_seed",0)}:gear');mr=random.Random(f'{r.get("seed",0)}:{r.get("ordinal",0)}:{r.get("mast_seed",0)}:mast')
  rings=np.asarray(hull_rings(s))*SCALE;xs=rings[:,0,0];zs=rings[:,0,2];widths=abs(rings[:,-1,1]-rings[:,0,1]);
  def deck(x):return float(np.interp(x,xs,zs))
- def beam(a,b):return float(min(np.interp(np.r_[a,xs[(xs>a)&(xs<b)],b],xs,widths)))
+ def beam(a,b):return float(min(np.interp(span_stations(xs,a,b),xs,widths)))
  # Reserve every house footprint, including bridge wings and funnels.
  busy=[]
  for p in parts:
@@ -121,7 +121,10 @@ def make(s,r,parts):
    descriptions.append(style)
  # A navigation mast on the forward exposed deck or wheelhouse roof; vertical shaft and horizontal crossbar only.
  if opt.get('masts') and f not in ('barge','bidi','roro'):
-  roofs=[p for p in parts if p['name'].startswith('wheelhouse') and 'box' in p]
+  if r.get('geometry_source')=='house_graph':
+   from .house_design.resolved import parts_for_role
+   roofs=[p for p in parts_for_role(r,parts,'wheelhouse') if 'box' in p]
+  else:roofs=[p for p in parts if p['name'].startswith('wheelhouse') and 'box' in p]
   if roofs:
    a,b,c,d,e,z=roofs[0]['box'];x=(a+b)/2;y=yc;h=mr.choice([4,5]) if n<=64 else mr.choice([6,8,9]);masts.append(([x,y,z-.1],[x,y,z+h],1,66))
    if n>=80:masts.append(([x,y-1.5,z+h*.73],[x,y+1.5,z+h*.73],1,65))
@@ -198,7 +201,12 @@ def steam_study_equipment(s,r,parts):
  n=s['length_px'];B=s['beam']*SCALE;yc=B/2;opt=r['overlays'];rings=np.asarray(hull_rings(s))*SCALE
  def deck(x):return float(np.interp(x,rings[:,0,0],rings[:,0,2]))
  hatch=[];lines=[];masts=[]
- for i,q in enumerate(r['mail_holds']):
+ rows=r.get('house_graph',{}).get('passenger_mail_cargo') if r.get('geometry_source')=='house_graph' else None
+ if rows is None:holds=r['mail_holds']
+ else:
+  from .house_design.passenger_mail_cargo import resolve
+  holds=resolve(rows,parts,s)
+ for i,q in enumerate(holds):
   a,b=q['span'];w=q['width'];z=min(deck(a),deck(b))-.15;zt=max(deck(a),deck(b))+1.55
   if opt.get('hatches'):hatch.append(rect('cover-'+str(i),a,b,yc-w/2,yc+w/2,z,zt,.3))
   if opt.get('gear'):

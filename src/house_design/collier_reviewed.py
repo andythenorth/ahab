@@ -1,56 +1,94 @@
 """Production Gen 2 colliers: frozen deck profiles and discrete arrangements."""
-import copy,json
-from functools import lru_cache
+import json
 from pathlib import Path
 from ..component_geometry import hold_sections
 import numpy as np
-from ..paths import APP_ROOT
 from ..hull import SCALE
 from .. import deck_gear
-from .operations import rng, top
+from .operations import rng
+from .collier_arrangements import load_arrangements, select_arrangement
 from .resolved import build_resolved_parts
+from .cargo_space import box_edge, resolve_equal_banks
+from ..component_geometry import span_stations
 
-@lru_cache(maxsize=16)
-def _library(n,layout=None):
-    name=f"{n}-r20-{layout.lower()}.json" if layout else f"{n}.json"
-    return json.loads((APP_ROOT/"vocabulary/collier-g2"/name).read_text())
+def r20_arrangements(n, layout):
+    return load_arrangements(f'{n}-r20-{layout.lower()}.json')
+
 
 def compose(h,seed,index,strength,selection,arrangement_index=None):
-    n=h['length_px']; layout=h.get("collier_layout_variant"); variants=_library(n,layout)
+    n=h['length_px']; layout=h['collier_layout_variant']
     ordinal=index if arrangement_index is None else arrangement_index
-    version=20 if layout else 19
-    # Sample reviewed modules without perturbing their supported footprints.
-    order=list(range(len(variants)))
-    if strength:rng(seed,f'collier-r{version}',n,ordinal//len(order)).shuffle(order)
-    slot=order[ordinal%len(order)] if strength else 0
-    r=copy.deepcopy(variants[slot]);rid=f'g2-bulker-{n}-{index:04d}'
-    r.update(id=rid,seed=seed,ordinal=index,strength=strength,hull_selection=selection,variant='generated',grammar_version=version,label=f'R{version} / '+r['reviewed_arrangement'],collier_trial=f'{seed}:{index}',architecture='reviewed collier',primitive_ids={'arrangement':r['reviewed_arrangement']})
-    r['house_graph']['candidate']=rid
-    if layout:
-        # R21 H: preserve the centre and seating; top follows the actual bridge roof.
-        stack=next(p for p in r['preview_parts'] if p['name']=='funnel-stack')
-        cx,cy,z,rad,height=stack['cylinder']
-        roof=max(top(p) for p in r['preview_parts'] if p['name'] in ('wheelhouse','crown-bridge'))
-        stack['cylinder']=[cx,cy,z,rad*1.45,roof+2-z]
-        stack['funnel_finish']='r21-h'
-        next(node for node in r['house_graph']['nodes'] if node['id']==stack['name'])['part']=copy.deepcopy(stack)
-        # R23 frozen architectural modes; independent of the reviewed house slot.
-        from .collier_r23 import prepare, FROZEN_MODES
-        modes=list(FROZEN_MODES[n])
-        if strength:
-            rng(seed,'collier-r23',n,ordinal//len(modes)).shuffle(modes)
-        mode=modes[ordinal%len(modes)] if strength else modes[0]
-        prepare(r,mode,n)
-        # R26: activate the reviewed face-owned glazing in normal recipes.
-        from .collier_r26 import prepare as prepare_glazing
-        prepare_glazing(r,n)
-        if n==112:
-            from .collier_r25 import prepare as prepare_poop
-            prepare_poop(r, "G-low-cabin" if r["reviewed_arrangement"].endswith("/112-B4") else "H-open-poop")
+    r=select_arrangement(n,r20_arrangements(n,layout),20,seed,index,strength,selection,arrangement_index)
+    # R23 frozen architectural modes; independent of the reviewed house slot.
+    from .collier_r23 import prepare, FROZEN_MODES
+    modes=list(FROZEN_MODES[n])
+    if strength:
+        rng(seed,'collier-r23',n,ordinal//len(modes)).shuffle(modes)
+    mode=modes[ordinal%len(modes)] if strength else modes[0]
+    cargo_mast = prepare(r,mode,n)
+    # R26: activate the reviewed face-owned glazing in normal recipes.
+    from .collier_r26 import prepare as prepare_glazing
+    prepare_glazing(r,n)
+    if n==112:
+        from .collier_r25 import prepare as prepare_poop
+        prepare_poop(r, "G-low-cabin" if r["reviewed_arrangement"].endswith("/112-B4") else "H-open-poop")
     assert build_resolved_parts(r['house_graph'])==r['preview_parts']
+    from .collier_linked import allocate
+    allocate(h,r,cargo_mast)
+    from .steam_roles import collier
+    collier(r['house_graph'], reviewed=True)
     return r
 
+
+def resolved_cargo(s,r,parts):
+    """Project reviewed R20 banks and the associated R23 cargo mast."""
+    declaration=r.get('house_graph',{}).get('equal_hold_reservation')
+    if r.get('geometry_source')!='house_graph' or declaration is None:return r
+    holds=resolve_equal_banks(declaration,parts)
+    reference=[h for bank in declaration['banks'] for h in bank['holds']]
+    q=dict(r,study_equal_holds=holds)
+    mast=declaration.get('cargo_mast')
+    if holds!=reference:
+        from .collier_g2 import profile
+        xs,zs,width=profile(s)
+        for a,b,w,_ in holds:
+            if b>s['length_px'] or w>float(np.min(np.interp(span_stations(xs,a,b),xs,width)))-.25+1e-7:
+                raise ValueError('Edited collier hold exceeds deck width or length')
+    if mast is not None:
+        # Reviewed R20 production modes use either the inter-hold gap or the
+        # aft working strip; do not infer a new mast arrangement.
+        if mast['between_holds']:
+            q['r23_cargo_x']=mast['reference_x'] if holds==reference else (holds[1][1]+holds[2][0])/2
+        else:
+            plant=box_edge(parts,mast['owner'],0)
+            unchanged=holds==reference and plant==declaration['banks'][1]['end']['reference']
+            q['r23_cargo_x']=mast['reference_x'] if unchanged else (plant+holds[-1][1])/2
+    return q
+
+
+def validate_derived_profile(s,r,parts):
+    """Refuse infeasible linked cargo/house geometry on a derived R20 deck.
+
+    The family-specific clearance and physical-support constraints stay here,
+    rather than inside the common profile transformer or cargo allocator.
+    """
+    from .collier_g2 import check,profile
+    q=resolved_cargo(s,r,parts)
+    q=dict(q,preview_parts=parts)
+    try:
+        check(s,q)
+    except AssertionError as exc:
+        raise ValueError('Infeasible collier assembly or hold clearance on derived hull') from exc
+    xs,zs,width=profile(s)
+    for a,b,w,_ in q['study_equal_holds']:
+        knots=span_stations(xs,a,b)
+        if not (0<=a<b<=s['length_px']) or np.ptp(np.interp(knots,xs,zs))>1e-7 or w>float(np.min(np.interp(knots,xs,width)))-.25+1e-7:
+            raise ValueError('Derived collier hold crosses deck transition or exceeds available beam')
+    return q
+
+
 def equipment(s,r,parts):
+    r=resolved_cargo(s,r,parts)
     meta=json.loads((Path(s['_hull_dir'])/'profile.json').read_text());cy=s['beam']*SCALE/2
     def deck(x):return float(np.interp(x,meta['profile_x'],meta['profile_z']))
     R=deck_gear.rect;opt=r['overlays'];h=[];masts=[];mast_solids=[];gear=[]

@@ -16,9 +16,28 @@ from src.palette import load_palette
 from src.house_design import collier_g2 as C
 from src.house_design.passenger import graph_from_parts
 from src.house_design.resolved import build_resolved_parts
+from src.house_design.operations import top
+from src.house_design.collier_donors import donor_arrangements
+
 PLANS={80:('E','B'),96:('E','A'),112:('A','E'),128:('A',)}
 LABELS={'A':'A-short-3','B':'B-short-2','E':'E-plant-2'}
 def dump(p,x):p.write_text(json.dumps(x,indent=2)+'\n')
+def freeze_arrangement(recipe):
+    """Store the reviewed funnel once, without duplicating the graph as a preview."""
+    stored = copy.deepcopy(recipe)
+    parts = build_resolved_parts(stored['house_graph'])
+    if parts != stored.pop('preview_parts'):
+        raise ValueError('Graph and collier preview disagree')
+    stack = next(node['part'] for node in stored['house_graph']['nodes']
+                 if node['id'] == 'funnel-stack')
+    if stack.get('funnel_finish') == 'r21-h':
+        raise ValueError('Funnel dimensions already frozen')
+    cx, cy, z, radius, _ = stack['cylinder']
+    roof = max(top(p) for p in parts if p['name'] in ('wheelhouse', 'crown-bridge'))
+    stack.update(cylinder=[cx, cy, z, radius * 1.45, roof + 2 - z], funnel_finish='r21-h')
+    return stored
+
+
 def render(s,m,ids,head,scale,breaks):
     n=s['length_px'];centre=np.array([n/128,s['beam']/2,0.]);cam=np.array([np.sqrt(.75)/np.sqrt(2),-np.sqrt(.75)/np.sqrt(2),.5]);right=np.array([1,1,0])/np.sqrt(2);up=np.cross(cam,right)
     sx,sy=np.meshgrid((np.arange(W)+.5-W/2)/64,(H/2-np.arange(H)-.5)/64);origins=np.array([centre[0],centre[1],.43])+sx[...,None]*right+sy[...,None]*up+cam*3
@@ -42,7 +61,7 @@ def freeze(job):
         if (src/(hd+'.png')).exists():assert np.array_equal(np.array(im),np.array(Image.open(src/(hd+'.png')))),(hid,hd)
         bounds=im.convert('RGBA').getbbox();h.update(bounds=list(bounds),width=bounds[2]-bounds[0],height=bounds[3]-bounds[1],file=hid+'/'+hd+'.png')
     dump(p/'headings.json',idx)
-    bases=json.loads((ROOT/'vocabulary/collier-g2'/f'{n}.json').read_text());ref=json.loads((src/'recipe.json').read_text());count=len(ref['study_equal_holds'])
+    bases=donor_arrangements(n);ref=json.loads((src/'recipe.json').read_text());count=len(ref['study_equal_holds'])
     ref_by={q['name']:q for q in ref['preview_parts']};base_by={q['name']:q for q in bases[0]['preview_parts']}
     dx=ref_by['bridge-island']['box'][0]-base_by['bridge-island']['box'][0];old_aft=base_by['aft-machinery']['box'][0];extra=old_aft-ref_by['aft-machinery']['box'][0]
     rs=[];s=dict(spec,_mesh=str(p/'mesh.npz'),_hull_dir=str(p),_collier_reviewed_hull=True)
@@ -68,7 +87,7 @@ def freeze(job):
         hs=r['study_equal_holds'];assert len(hs)==count;assert len({round(b-a,7) for a,b,_,_ in hs})==1
         for a,b,ww,_ in hs:assert ww<=np.min(np.interp(np.r_[a,xs[(xs>a)&(xs<b)],b],xs,w))-.25
         rs.append(r)
-    dump(ROOT/'vocabulary/collier-g2'/f'{n}-r20-{lab.lower()}.json',rs)
+    dump(ROOT/'vocabulary/collier-g2'/f'{n}-r20-{lab.lower()}.json',[freeze_arrangement(r) for r in rs])
     sh=Image.new('RGB',(900,109),(205,211,214));dr=ImageDraw.Draw(sh);dr.text((4,2),hid,fill='black')
     for j,h in enumerate(idx['sprites']):
         im=Image.open(p/(h['heading']+'.png')).convert('RGBA');im=im.crop(im.getbbox());sh.paste(im,(j*112+(112-im.width)//2,21+(88-im.height)//2),im)

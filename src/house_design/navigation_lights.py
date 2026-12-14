@@ -25,7 +25,7 @@ def running_lights(p,i,face,pix,windows,strict=False):
 
 
 
-def plan_pair(parts, faces, blocked, reference_x, *, tolerance=1.75, min_backing=1, preferred_backing=2):
+def plan_pair(parts, faces, blocked, reference_x, *, tolerance=1.75, min_backing=1, preferred_backing=2, anchor_bounds=None, require_both=False):
     """Choose a symmetric physical (x,z) light pair on one eligible component.
 
     parts: ordered (id, part) candidates. Each candidate must have real lateral
@@ -39,9 +39,12 @@ def plan_pair(parts, faces, blocked, reference_x, *, tolerance=1.75, min_backing
     best=None
     for preference,(i,p) in enumerate(parts):
         a,b,l,r,z0,zt=p['box'];end=min(b-.15,max(a+4.5,reference_x+5.0))
-        xs=np.arange(a+.15,end+.001,.20);zs=np.arange(z0+.15,zt-.14,.20)
+        start=a+.15
+        if anchor_bounds is not None:
+            start=max(start,anchor_bounds[0]);end=min(b-.15,anchor_bounds[1])
+        xs=np.arange(start,end+.001,.20);zs=np.arange(z0+.15,zt-.14,.20)
         if not len(xs) or not len(zs):continue
-        targets=np.array([(x,z) for x in xs for z in zs]);count=np.zeros(len(targets),int);core=np.zeros(len(targets),int);cost=np.zeros(len(targets));backing_score=np.zeros(len(targets),int);by={}
+        targets=np.array([(x,z) for x in xs for z in zs]);count=np.zeros(len(targets),int);core=np.zeros(len(targets),int);cost=np.zeros(len(targets));backing_score=np.zeros(len(targets),int);sides={sign:np.zeros(len(targets),int) for sign in (-1,1)};by={}
         for hd in sorted(faces):
             face=faces[hd]
             forbidden=clearance4(blocked[hd])
@@ -58,12 +61,12 @@ def plan_pair(parts, faces, blocked, reference_x, *, tolerance=1.75, min_backing
                 nearest=distances.argmin(1);d=distances[np.arange(len(targets)),nearest]
                 rows,cols=rr[nearest],cc[nearest];ok=d<=tolerance**2
                 left=left_map[rows,cols];right=right_map[rows,cols];nb=nb_map[rows,cols]
-                count+=ok;cost+=np.where(ok,d,0)
+                count+=ok;sides[sign]+=ok;cost+=np.where(ok,d,0)
                 backing_score+=np.where(ok,np.minimum(nb,preferred_backing),0)
                 if (hd in ("NE","N","E") and sign>0) or (hd in ("SW","S","W") and sign<0):core+=ok
                 by[(hd,sign)]=(rows,cols,ok,left,right)
         for k,(x,z) in enumerate(targets):
-            if not count[k]:continue
+            if not count[k] or (require_both and not all(sides[sign][k] for sign in (-1,1))):continue
             # Maximise visible compliant headings, then prefer more suitable
             # architectural roles, then keep the point near the bridge front.
             score=(-int(core[k]),preference,-int(count[k]),-int(backing_score[k]),abs(x-reference_x)+.25*abs(z-(z0+zt)/2),float(cost[k]),float(x),float(z))

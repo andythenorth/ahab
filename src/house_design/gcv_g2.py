@@ -11,6 +11,7 @@ from ..hull import hull_rings, SCALE
 from .. import deck_gear
 from .operations import rng, footprint, top, bottom, supported_on
 from .resolved import graph_from_parts, build_resolved_parts
+from .cargo_space import forward_reservation, resolve_forward, remap_held_cargo
 SIZES=(44,64,80,96,112,128)
 TEMPLATES=APP_ROOT/'vocabulary/gcv-g2'
 GCV={44: (0, 0, 0, 0), 64: (0.1, 0.15, 0.15, 0.1), 80: (0.35, 0.35, 0.3, 0.35), 96: (0.6, 0.55, 0.55, 0.55), 112: (0.8, 0.75, 0.75, 0.75), 128: (0.9, 0.85, 0.8, 0.8)}
@@ -127,7 +128,7 @@ def aft_candidate(s,old,mode):
  else:be=ne
  assert be>=min_end,(n,seed,mode,be,min_end)
  def fit(oldpart,start,end,isbase):
-  oa,ob,_,_,oz,ot=oldpart['box'];outline=np.array(oldpart['gcv_paint']['outline']);xx=np.unique(np.r_[start,xs[(xs>start+1e-7)&(xs<end-1e-7)],end]);query=oa+(xx-start)/(end-start)*(ob-oa);ww=np.minimum(np.interp(query,outline[:,0],(outline[:,2]-outline[:,1])/2),np.interp(xx,xs,hw)-.50)
+  oa,ob,_,_,oz,ot=oldpart['box'];outline=np.array(oldpart['gcv_paint']['outline']);xx=np.unique(span_stations(xs,start,end,1e-7));query=oa+(xx-start)/(end-start)*(ob-oa);ww=np.minimum(np.interp(query,outline[:,0],(outline[:,2]-outline[:,1])/2),np.interp(xx,xs,hw)-.50)
   ds=np.interp(xx,xs,zs);target=max(ot,float(ds.max())+(2.85 if isbase else 1.45));q=shell(oldpart['name'],xx,ww,cy,float(ds.min())-.10,target);q.update({k:copy.deepcopy(v) for k,v in oldpart.items() if k not in ('box','poly','ch','window','name')});q['gcv_paint']['outline']=np.c_[xx,cy-ww,cy+ww].tolist();return q
  nb=fit(base,na,be,True);shift=top(nb)-top(base)
  for q in upper:
@@ -259,11 +260,20 @@ def compose(h, seed, index, strength, selection):
     r['house_graph']['candidate']=rid
     # P007: owner-approved contact-only treatment (0.6.61 study).
     r.setdefault('structure_shader',{})['funnel_contact']='deep'
+    r['geometry_source']='house_graph'
+    lo,hi=r['study_equipment']['spans'][0]
+    base=next(p for p in r['preview_parts'] if p['name']=='accommodation')
+    r['house_graph']['cargo_reservation']=forward_reservation('accommodation',base,lo,hi,end_limit=r['house_graph']['layout']['poop_break']-.25)
     return r
 
 
 def equipment(s,r,parts):
     q=copy.deepcopy(r);n=s['length_px'];trial=r.get('gcv_trial',r['seed'])
+    declaration=r.get('house_graph',{}).get('cargo_reservation') if r.get('geometry_source')=='house_graph' else None
+    if declaration is not None:
+        if tuple(q['study_equipment']['spans'][0]) != (declaration['start'],declaration['end']):
+            raise ValueError('Reviewed hold reference does not match graph cargo reservation')
+        q['study_equipment']=remap_held_cargo(q['study_equipment'],resolve_forward(declaration,parts,n))
     # The UI can reroll gear without touching house or hold placement.
     hs=r.get('hatch_seed',0);gs=r.get('gear_seed',0);ms=r.get('mast_seed',0)
     if hs:

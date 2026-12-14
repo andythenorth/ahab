@@ -62,8 +62,13 @@ def compose(h,f,seed,index,strength,selection,*,study=False):
     nodes.append(dict(id='stack',on=support,role='funnel',span=[x-fw/2-.05,x+fw/2+.05],width=fw,height=fh))
     graph=dict(version=1,archetype=f'{"steam" if g==2 else "motor"}-coaster-{plan}',hull_id=h['id'],family=f,nodes=nodes)
     parts=build_parts(s,graph)
+    authority = dict(geometry_source='house_graph') if f=='packet' else {}
+    if authority:
+        graph['kind']='parametric-house'
+    if g==3 and f=='packet':
+        authority['structure_shader'] = dict(physical_funnel_rails=True, funnel_contact='deep-monotone')
     label=f'{plan} {"steam" if g==2 else "motor"} house / {envelope} / {bridge}'
-    return dict(id=f'g{g}-{f}-{n}-{index:04d}',generation=g,family=f,length_px=n,hull_id=h['id'],hull_selection=selection,seed=seed,ordinal=index,strength=strength,variant='generated',grammar_version=2,architecture=label,label=label,architecture_family=f,house_graph=graph,preview_parts=parts,freight_house=True,primitive_ids=dict(envelope=envelope,plan=plan,bridge=bridge,stack=stack))
+    return dict(id=f'g{g}-{f}-{n}-{index:04d}',generation=g,family=f,length_px=n,hull_id=h['id'],hull_selection=selection,seed=seed,ordinal=index,strength=strength,variant='generated',grammar_version=2,architecture=label,label=label,architecture_family=f,house_graph=graph,preview_parts=parts,freight_house=True,primitive_ids=dict(envelope=envelope,plan=plan,bridge=bridge,stack=stack),**authority)
 
 
 # Gen 3 conventional freighters: aft-only, full accommodation tiers,
@@ -75,6 +80,27 @@ MOTOR={44:(13,3.3,0,3.8,6,1.8,4.0),
        96:(22,4.6,3.8,4.5,8.5,2.8,5.1),
        112:(25,5.0,4.3,4.8,9.5,3.1,5.5),
        128:(28,5.4,4.7,5.1,10.5,3.4,6.0)}
+
+def plan_motor_helm(n, seed, index, start, stop, base_start, bridge_start, bridge_end, stack_width, tiered):
+    """Reserve the reviewed P033 helm position before deriving support spans.
+
+    Keep the legacy sampled bridge length (including its envelope fit) and
+    aft limit. Project infeasible independent anchors into the feasible span,
+    not by shrinking the helm or moving the stern. The study stream name is
+    retained for exact replay of the owner's approved candidates.
+    """
+    setback=start-base_start
+    length=bridge_end-bridge_start
+    nominal=D[n][0]-MOTOR[n][0]+(1.5 if tiered else 0)+.4
+    shift=rng(f'{seed}:{index}','motor-freight',n,'helm-anchor-study').choice([-.75,0,.75])
+    desired=nominal+shift
+    lower=n*.55+.4+setback+1e-7
+    upper=stop-stack_width-.45-length
+    if lower>upper:
+        raise ValueError('No feasible motor-freight helm reservation')
+    ba=min(max(desired,lower),upper)
+    return ba-.4-setback, ba-.4, ba, ba+length
+
 
 def compose_motor(h,f,seed,index,strength,selection):
     s,_=hull_input(h);n=h['length_px'];B=s['beam']*SCALE
@@ -88,23 +114,30 @@ def compose_motor(h,f,seed,index,strength,selection):
     width=B*choose('base-width',(.78,.83,.88),.83)
     h1+=choose('base-height',(-.25,0,.35),0)
     tiered=n>=96 or (n==80 and choose('tiers',(2,3),3)==3)
-    nodes=[dict(id='main-saloon',on='hull',role='base',span=[a,end],width=width,height=h1,fit_stern=True,decals=dict(glazing='cabin',door='side',roof='deck'))]
     parent='main-saloon';start=a;stop=end;pw=width
     if tiered:
         start=a+choose('upper-setback',(.65,1.5,2.1),1.5)
         stop=end-choose('aft-terrace',(2.0,3.5,4.5),3.5)
         pw=width*choose('upper-width',(.83,.9,.95),.9)
         h2+=choose('upper-height',(-.2,0,.3),0)
-        nodes.append(dict(id='upper-accommodation',on=parent,role='accommodation',span=[start,stop],width=pw,height=h2,decals=dict(glazing='cabin',door='side',roof='deck')))
         parent='upper-accommodation'
     bridge=choose('bridge',('standard','wide'),'standard')
     fw*=choose('stack-width',(.92,1,1.1),1);fh+=choose('stack-height',(-.4,0,.4),0)
     ba=start+.4;bb=min(ba+bl+choose('bridge-length',(-.5,0,.65),0),stop-fw-.45)
     bw=pw*({'standard':.92,'wide':1.0}[bridge]);h3+=choose('bridge-height',(-.25,0,.35),0)
+    if strength:
+        a,start,ba,bb=plan_motor_helm(n,seed,index,start,stop,a,ba,bb,fw,tiered)
+    nodes=[dict(id='main-saloon',on='hull',role='base',span=[a,end],width=width,height=h1,fit_stern=True,decals=dict(glazing='cabin',door='side',roof='deck'))]
+    if tiered:
+        nodes.append(dict(id='upper-accommodation',on='main-saloon',role='accommodation',span=[start,stop],width=pw,height=h2,decals=dict(glazing='cabin',door='side',roof='deck')))
     nodes.append(dict(id='bridge',on=parent,role='bridge',span=[ba,bb],width=bw,height=h3,decals=dict(facade='wheelhouse',roof='deck')))
     x=(bb+stop)/2
     nodes.append(dict(id='stack',on=parent,role='funnel',span=[x-fw/2-.05,x+fw/2+.05],width=fw,height=fh))
     graph=dict(version=1,archetype='motor-freight-aft',hull_id=h['id'],family=f,nodes=nodes)
     parts=build_parts(s,graph)
+    authority = dict(geometry_source='house_graph') if f in ('gcv','bulker') else {}
+    if authority:
+        graph['kind']='parametric-house'
+        authority['structure_shader'] = dict(physical_funnel_rails=True, funnel_contact='deep-monotone')
     label=f'aft {3 if tiered else 2}-storey motor house / {envelope} / {bridge}'
-    return dict(id=f'g3-{f}-{n}-{index:04d}',generation=3,family=f,length_px=n,hull_id=h['id'],hull_selection=selection,seed=seed,ordinal=index,strength=strength,variant='generated',grammar_version=2,architecture=label,label=label,architecture_family=f,house_graph=graph,preview_parts=parts,freight_house=True,primitive_ids=dict(envelope=envelope,plan='aft',bridge=bridge,stack='motor',storeys=3 if tiered else 2))
+    return dict(id=f'g3-{f}-{n}-{index:04d}',generation=3,family=f,length_px=n,hull_id=h['id'],hull_selection=selection,seed=seed,ordinal=index,strength=strength,variant='generated',grammar_version=2,architecture=label,label=label,architecture_family=f,house_graph=graph,preview_parts=parts,freight_house=True,primitive_ids=dict(envelope=envelope,plan='aft',bridge=bridge,stack='motor',storeys=3 if tiered else 2),**authority)

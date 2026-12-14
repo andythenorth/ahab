@@ -1,5 +1,7 @@
 # Gen 2 steam working craft — 0.6.55 interim integration
 
+**0.8.02 update:** T148 (128 px) was removed from the live vocabulary because it had no generation route. References below describe the historical study; recover its mesh from the 0.8.01 development archive if needed. T147 and T140 remain available.
+
 ## Run and continue
 
 In Studio, select **Trawler / G2** (44, 64, 80, 96) or **Deck cargo / G2** (44, 64, 80, 96, 112), default hulls, warm deck, hatches and gear enabled. Generate anew rather than inspecting an older saved gallery. Trawler working masts/derricks belong to gear; the utility stern navigation mast is separately optional. F083 is the preferred raised bridge and occurs once per four 96px mixed candidates; standard bridges remain. In one-arrangement mode F083 is the 96px reference. Geometry/gear/hatches are coupled to the arrangement; reroll the whole vessel for a different arrangement. Window reroll is independent. Semantic hints are intentionally a no-op on these reviewed face shaders; the production output preserves the study's native pixels. Grey deck is an explicit colour override, not the reference finish.

@@ -9,8 +9,10 @@ from tempfile import TemporaryDirectory
 import numpy as np
 from PIL import Image
 from src.composer import HULLS,generate,hull_input
-from src.design_quality import geometry_findings,bridge_fit_findings,navigation_findings,navigation_detail_findings,contact_findings,report
+from src.design_quality import geometry_findings,bridge_fit_findings,navigation_findings,navigation_detail_findings,contact_findings,funnel_palette_findings,report
 from src.render_variants import design,task,DIRS
+from src.house_design.palette_ownership import rendered_ownership,evidence,combine,combine_roles
+from src.palette import load_palette
 
 
 def audit(recipe, render=False):
@@ -23,30 +25,47 @@ def audit(recipe, render=False):
         findings=geometry_findings(recipe)
     else:
         findings=geometry_findings(recipe,parts=design(s,recipe))
-    # Only the RoPax adapter currently has fit and per-heading component/window
-    # evidence. Do not pretend other production paths use the same contract.
-    if render and recipe.get('ropax'):
+    specialised=any(recipe.get(key) for key in ('hover','fishing','deck_cargo','steam_working'))
+    if render and not specialised:
         with TemporaryDirectory() as d:
-            audited=deepcopy(recipe);audited['_audit_design']=True
-            data=task((s,idx,[audited],DIRS,d))
-            findings.extend(bridge_fit_findings(data['validation'][recipe['id']]['bridge']))
+            r=deepcopy(recipe);r.update(_audit_design=True,pixel_hints='semantic')
+            r.setdefault('overlays',dict(hatches=True,gear=True,masts=True))
+            data=task((s,idx,[r],DIRS,d))
+            if r.get('ropax'):
+                findings.extend(bridge_fit_findings(data['validation'][r['id']]['bridge']))
+                for rec in data['records']:findings.extend(navigation_detail_findings(rec.get('design_navigation'),rec['heading']))
+            else:
+                findings.extend(bridge_fit_findings(None))
+                # Backing is a Gen 3 requirement. Other generic paths expose
+                # raw observations in audit_native_roles without imposing it.
+                if r.get('generation')==3 and any('design_generic_navigation' in q for q in data['records']):
+                    for rec in data['records']:findings.extend(navigation_detail_findings(rec.get('design_generic_navigation'),rec['heading']))
+                else:findings.extend(navigation_detail_findings())
+            if r.get('structure_shader',{}).get('funnel_contact') and not r.get('ropax'):
+                for rec in data['records']:findings.extend(contact_findings(rec.get('design_contact'),rec['heading']))
+            else:findings.extend(contact_findings())
+            rows=[]
             for rec in data['records']:
-                findings.extend(navigation_detail_findings(rec.get('design_navigation'),rec['heading']))
+                parts=data['geometry'].get(f"{rec['cls']}/{rec['variant']}",[])
+                owned=rendered_ownership(d,rec,parts)
+                if owned is not None:rows.append(evidence(*owned))
+            typed=[q['design_funnel_roles'] for q in data['records'] if 'design_funnel_roles' in q]
+            findings.extend(funnel_palette_findings(combine(rows,load_palette()) if len(rows)==len(DIRS) else None,
+                                                   combine_roles(typed) if len(typed)==len(DIRS) else None))
+    elif render and specialised:
+        from src.house_design.specialist_evidence import render as specialist_render
+        with TemporaryDirectory() as d:
+            r=deepcopy(recipe);r.update(_audit_design=True,pixel_hints='semantic')
+            r.setdefault('overlays',dict(hatches=True,gear=True,masts=True))
+            data=specialist_render(r,DIRS,d)
+            rows=[q['design_funnel_ownership'] for q in data['records'] if 'design_funnel_ownership' in q]
+            typed=[q['design_funnel_roles'] for q in data['records'] if 'design_funnel_roles' in q]
+            findings.extend(bridge_fit_findings(None));findings.extend(navigation_detail_findings());findings.extend(contact_findings())
+            findings.extend(funnel_palette_findings(combine(rows,load_palette()) if len(rows)==len(DIRS) else None,
+                                                   combine_roles(typed) if len(typed)==len(DIRS) else None))
     else:
         findings.extend(bridge_fit_findings(None));findings.extend(navigation_detail_findings())
-    if (render and recipe.get('structure_shader',{}).get('funnel_contact')
-            and not any(recipe.get(key) for key in ('ropax','hover','fishing','deck_cargo','steam_working'))):
-        # Opt-in evidence from the actual final pass; do not turn an inactive
-        # contact shader on just to make validation succeed.
-        r=deepcopy(recipe)
-        r.update(_audit_design=True,pixel_hints='semantic')
-        r.setdefault('overlays',dict(hatches=True,gear=True,masts=True))
-        with TemporaryDirectory() as d:
-            data=task((s,idx,[r],DIRS,d))
-            for rec in data['records']:
-                findings.extend(contact_findings(rec.get('design_contact'),rec['heading']))
-    else:
-        findings.extend(contact_findings())
+        findings.extend(contact_findings());findings.extend(funnel_palette_findings())
     return findings
 
 

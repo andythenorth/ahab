@@ -19,6 +19,8 @@ from src.design_quality import navigation_detail_findings
 FIXTURES = Path(__file__).with_name('fixtures')
 
 
+from src.house_design.material_profiles import historical_funnel_livery
+
 class RoPax0634(unittest.TestCase):
     def test_eligibility_and_branch_reachability(self):
         for g in (2, 3, 4):
@@ -32,6 +34,7 @@ class RoPax0634(unittest.TestCase):
                 self.assertEqual(r['preview_parts'], build_resolved_parts(r['house_graph']))
                 self.assertEqual(r['house_graph']['layout']['decision_order'][1], 'bridge anchor')
 
+    @historical_funnel_livery()
     def test_reference_sprites_and_layer_contracts(self):
         hashes = json.loads((FIXTURES/'ropax-0660-navigation-hashes.json').read_text())
         for n in OPTIONS:

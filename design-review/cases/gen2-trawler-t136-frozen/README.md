@@ -1,5 +1,7 @@
 # Gen 2 trawler frozen hull handover
 
+**0.8.02 update:** T148 (128 px) was removed from the live vocabulary because it had no generation route. References below describe the historical study; recover its mesh from the 0.8.01 development archive if needed. T147 and T140 remain available.
+
 - Default retained Gen 2 trawler hulls: T144 (44 px), T145 (64 px), T136 (80 px), T146 (96 px).
 - Optional notch variant: T140 at 80 px only, explicit selection only; it is **not** auto/default.
 - Reserved/non-trawler follow-on hulls retained from study: T147 (112 px) and T148 (128 px).

@@ -2,11 +2,11 @@
 Ported from the validated study chain, retaining semantic face selection and
 native indexed colours. No archived sprite input or study runtime dependencies.
 """
-from src.house_design.material_profiles import WHITE_HOUSE, DECK_TAN
+from src.house_design.material_profiles import WHITE_HOUSE, DECK_TAN, LEGACY_FUNNEL_OCHRE, funnel_ramp
 import numpy as np
 from .house_design.aperture_layout import interior4
 from .house_design.companionways import staircase
-from .house_design.structure_shader import legacy_or_view_tones
+from .house_design.structure_shader import legacy_or_view_tones, legacy_stack_tones
 from . import pixel_hints as PH, deck_gear as DG
 from .house_design import collier_g2_decals as C, gcv_g2_decals as G
 from .house_design.surface_geometry import distpoly
@@ -20,7 +20,7 @@ def paint_recovery(pixels,hits,normals,world,parts,landing,**kw):
  for i,p in enumerate(parts,1):
   v=hits==i;roof=v&(normals[...,2]>.88);wall=v&~roof
   if 'cylinder' in p:
-   _,_,lo,rad,h=p['cylinder'];ss=np.clip(np.floor((normals[...,0]*.78+normals[...,1]*.47+1)*1.9),0,3).astype(int);cap=wall&(z>lo+h*.72);body=wall&~cap;pixels[body]=np.array([62,63,64,65])[ss[body]];pixels[cap]=np.array([2,3,4,5])[ss[cap]];pixels[roof]=2
+   _,_,lo,rad,h=p['cylinder'];ss=legacy_stack_tones(normals);cap=wall&(z>lo+h*.72);body=wall&~cap;pixels[body]=np.array(funnel_ramp(LEGACY_FUNNEL_OCHRE))[ss[body]];pixels[cap]=np.array([2,3,4,5])[ss[cap]];pixels[roof]=2
    continue
   a,b,l,r,z0,z1=p['box'];name=p['name']
   if name=='island':

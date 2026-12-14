@@ -3,10 +3,12 @@ import copy
 from shapely.geometry import Point, box as clip_box
 from shapely.affinity import scale as poly_scale
 from ..render_variants import rect
+from ..component_geometry import translate_vertical
 from .operations import rng, footprint, top, bottom, from_polygon
+from .semantics import component_role
 def split(nodes,name,n,f,seed):
     old=next(x for x in nodes if x['id']==name);p=old['part'];a,b,l,r,z0,z1=p['box'];poly=footprint(p)
-    kids=[q for q in nodes if q['on']==name]; bridges=[q for q in kids if q['id'].startswith('wheelhouse')]; stacks=[q for q in kids if 'cylinder' in q['part']]
+    kids=[q for q in nodes if q['on']==name]; bridges=[q for q in kids if component_role(q).value=='wheelhouse']; stacks=[q for q in kids if component_role(q).value=='funnel']
     # Cut only in gaps between supported masses; never cut a bridge or exhaust footprint.
     gen=rng(seed,f,n,'saloon');drop=gen.choice([.9,1.25,1.6]) if n>=80 else gen.choice([.75,1.0]);drop=min(drop,z1-z0-2.45)
     inset=gen.choice([.84,.91,.95]); ratio=gen.choice([.33,.5,.66]); span=b-a
@@ -38,7 +40,7 @@ def split(nodes,name,n,f,seed):
             shape=poly_scale(shape,xfact=1,yfact=inset,origin=(0,(l+r)/2))
         nm=name+'-'+tag;part=from_polygon(p,shape,z0,z1-d,nm)
         if d and n>=80:part['ferry_decal']['roof']='grey' if gen.random()<.5 else 'warm'
-        replacements.append(dict(id=nm,on=old['on'],part=part))
+        replacements.append(dict(id=nm,on=old['on'],part=part,semantic_role=component_role(old).value))
     # Re-anchor dependants to the new roof. Existing bridge overhang is intentional.
     changed=copy.deepcopy(kids)
     for child in changed:
@@ -48,8 +50,7 @@ def split(nodes,name,n,f,seed):
         if overlap < (.52 if 'box' in q else .91):return nodes,'unsplit: inadequate support'
         if 'box' in q:
             if q['box'][0]<pp['box'][0]-.45 or q['box'][1]>pp['box'][1]+.45:return nodes,'unsplit: bridge straddles joint'
-            delta=top(pp)-z1;q['box'][4]+=delta;q['box'][5]+=delta
-        else:q['cylinder'][2]+=top(pp)-z1
+        translate_vertical(q,top(pp)-z1)
         child['on']=parent['id']
     byid={x['id']:x for x in changed};out=[]
     for q in nodes:
@@ -61,7 +62,7 @@ def vary_bridge(nodes,n,f,seed):
     gen=rng(seed,f,n,'bridge');form=gen.choice(['low-wide','tall-compact','visor']);by={q['id']:q for q in nodes};new=[]
     for node in nodes:
         p=node['part'];new.append(node)
-        if not node['id'].startswith('wheelhouse'):continue
+        if component_role(node).value!='wheelhouse':continue
         parent=by[node['on']]['part'];a,b,l,r,z0,z1=p['box'];cx=(a+b)/2;cy=(l+r)/2
         # End-mounted and central helms remain at their authored anchors.
         if form=='tall-compact':
@@ -86,7 +87,7 @@ def vary_bridge(nodes,n,f,seed):
             ext=.22 if n<=64 else .38
             q=rect(node['id']+'-visor',a-ext,b+ext,l-ext,r+ext,z1-.08,z1+(.45 if n<=64 else .62),.45)
             q.update(ferry_decal=dict(role='visor',roof='grey'),house_decals=dict(study=True,roof='study'))
-            new.append(dict(id=q['name'],on=node['id'],part=q))
+            new.append(dict(id=q['name'],on=node['id'],part=q,semantic_role='bridge-visor'))
     return new,form
 
 def vary_exhaust(nodes,n,f,seed):
@@ -103,6 +104,6 @@ def vary_exhaust(nodes,n,f,seed):
                 q=rect(node['id']+'-casing',x-ll,x+ll,y-rr,y+rr,top(parent)-.08,top(parent)+.9,.25)
                 if fp.intersection(footprint(q)).area/footprint(q).area>.95:
                     q.update(ferry_decal=dict(role='service',roof='grey'),house_decals=dict(study=True,roof='study'))
-                    new.append(dict(id=q['name'],on=node['on'],part=q));node['on']=q['name'];z+=.9;h=max(2.5,h-.45)
+                    new.append(dict(id=q['name'],on=node['on'],part=q,semantic_role='service'));node['on']=q['name'];z+=.9;h=max(2.5,h-.45)
         r=max(.65,min(r,clear-.06));p['cylinder']=[x,y,z,r,h];new.append(node)
     return new,form

@@ -1,0 +1,2867 @@
+[
+ {
+  "family": "gcv",
+  "length": 44,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 31.0,
+   "cargo": 20.0,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 31.0,
+   "cargo": 20.0,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 44,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 32.0,
+   "cargo": 21,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 32.0,
+   "cargo": 21,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 44,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 32.45,
+   "cargo": 21.450000000000003,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 32.45,
+   "cargo": 21.450000000000003,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 44,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 30.0,
+   "cargo": 19.0,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 30.0,
+   "cargo": 19.0,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 44,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 31.0,
+   "cargo": 20,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 31.0,
+   "cargo": 20,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 44,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 32.0,
+   "cargo": 21.0,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 32.0,
+   "cargo": 21.0,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 44,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 31.0,
+   "cargo": 20.0,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 31.0,
+   "cargo": 20.0,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 44,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 32.0,
+   "cargo": 21,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 32.0,
+   "cargo": 21,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 44,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 32.45,
+   "cargo": 21.450000000000003,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 32.45,
+   "cargo": 21.450000000000003,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 64,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 46.6,
+   "cargo": 31.6,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 46.6,
+   "cargo": 31.6,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 64,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 48.0,
+   "cargo": 33,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 48.0,
+   "cargo": 33,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 64,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 49.4,
+   "cargo": 34.4,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 49.4,
+   "cargo": 34.4,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 64,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 45.6,
+   "cargo": 30.6,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 45.6,
+   "cargo": 30.6,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 64,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 47.0,
+   "cargo": 32,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 47.0,
+   "cargo": 32,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 64,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 48.4,
+   "cargo": 33.4,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 48.4,
+   "cargo": 33.4,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 64,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 46.6,
+   "cargo": 31.6,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 46.6,
+   "cargo": 31.6,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 64,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 48.0,
+   "cargo": 33,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 48.0,
+   "cargo": 33,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 64,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 49.4,
+   "cargo": 34.4,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 49.4,
+   "cargo": 34.4,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 80,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.2,
+   "cargo": 40.2,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "40ce03cd8cd02e09752abf7fe3855a8e2bfffc81007a39c75d6c9d08983a7150",
+    "SW": "4fc189afb43b25772da12c3942170a548b7901323653e7e859c328dec048b184"
+   }
+  },
+  "new": {
+   "helm": 55.85000000000001,
+   "cargo": 37.85000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "83c059bc950022692c4e0d0b11e4be4d912ce486cecf7e861c023183496efdd4",
+    "SW": "424c1e168f3221e002bd99c1b23f1d131f3bc69a4191ab08dac6760c18edfd28"
+   }
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 80,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 41.45000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "9b050c3d6b53cf078a51bc2d94de4c6dff8bc160c1d011ec6176a6dc43fe5bc1",
+    "SW": "41bf2d729fbbaa0d80b39caefe6a69aa81ecf5a804b50b875d0e0d09f6154fe3"
+   }
+  },
+  "new": {
+   "helm": 57.65000000000001,
+   "cargo": 39.65000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "9f55bbf1df94841cf1ee509a90a18f0f6b6e924c32ac02724f5e3ca594d88115",
+    "SW": "7452649ae57ce40fd43aa837ec27141c02ebf224e27a8c4c57bce766550817e9"
+   }
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 80,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 41.45000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "9b050c3d6b53cf078a51bc2d94de4c6dff8bc160c1d011ec6176a6dc43fe5bc1",
+    "SW": "41bf2d729fbbaa0d80b39caefe6a69aa81ecf5a804b50b875d0e0d09f6154fe3"
+   }
+  },
+  "new": {
+   "helm": 59.45000000000001,
+   "cargo": 41.45000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "9b050c3d6b53cf078a51bc2d94de4c6dff8bc160c1d011ec6176a6dc43fe5bc1",
+    "SW": "41bf2d729fbbaa0d80b39caefe6a69aa81ecf5a804b50b875d0e0d09f6154fe3"
+   }
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 80,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 58.2,
+   "cargo": 39.2,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 55.85000000000001,
+   "cargo": 37.4,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 80,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 41,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 57.65000000000001,
+   "cargo": 39.2,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 80,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 41.45000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 59.45000000000001,
+   "cargo": 41,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 80,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.2,
+   "cargo": 40.2,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 55.85000000000001,
+   "cargo": 37.85000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 80,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 41.45000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 57.65000000000001,
+   "cargo": 39.65000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 80,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 41.45000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 59.45000000000001,
+   "cargo": 41.45000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 96,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 72.9,
+   "cargo": 51.400000000000006,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "8f107cf78737f65e0533c6aa4962d381a8c2f3f3707fac2845d1768e5087e2f0",
+    "SW": "c8713384e9ea50ac03e32459565755523667f49fc86ba16a29610f0221806ec2"
+   }
+  },
+  "new": {
+   "helm": 69.75,
+   "cargo": 49.25,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "942b7feb5c49a747555a489fa9a6cba8db0f4eab50b968d7e59019ec4dd93b91",
+    "SW": "40c6cc9cf07b692c20b026d88fa2c77e7ec688e8f4329539b4c6d25ff95e77fd"
+   }
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 96,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 53.45,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "3fb41b3a19604f826e87a9a638da4d6a09312127fb047feb76f9412ce3fb096c",
+    "SW": "a0294ce453a1feeb4ef0afaabb909ac79b0d7f604ac9e59087a50a90453926bf"
+   }
+  },
+  "new": {
+   "helm": 71.85000000000001,
+   "cargo": 51.35000000000001,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "afafd7f5fffa8f8031c7432eca4da7a98422af0ddd8bcc602be600035f9d50bb",
+    "SW": "26a9e965f1806ca210157e4c41e7586f5b1084a454984ecf0a36362a534ce8d4"
+   }
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 96,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 53.45,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "3fb41b3a19604f826e87a9a638da4d6a09312127fb047feb76f9412ce3fb096c",
+    "SW": "a0294ce453a1feeb4ef0afaabb909ac79b0d7f604ac9e59087a50a90453926bf"
+   }
+  },
+  "new": {
+   "helm": 73.95,
+   "cargo": 53.45,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "3fb41b3a19604f826e87a9a638da4d6a09312127fb047feb76f9412ce3fb096c",
+    "SW": "a0294ce453a1feeb4ef0afaabb909ac79b0d7f604ac9e59087a50a90453926bf"
+   }
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 96,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 71.9,
+   "cargo": 50.400000000000006,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 69.75,
+   "cargo": 48.3,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 96,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 52.5,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 71.85000000000001,
+   "cargo": 50.400000000000006,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 96,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 53.45,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 73.95,
+   "cargo": 52.5,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 96,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 72.9,
+   "cargo": 51.400000000000006,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 69.75,
+   "cargo": 49.25,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 96,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 53.45,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 71.85000000000001,
+   "cargo": 51.35000000000001,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 96,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 53.45,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 73.95,
+   "cargo": 53.45,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 112,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 84.5,
+   "cargo": 60.5,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "532cdc0524e725bc511e165956a3e51f5f9cb1b2a35661b27c50b60db7c78b94",
+    "SW": "5841bffeb80bd71c66993df51475bb0760ee0821fa2e9eafb13720c6ae1cf79d"
+   }
+  },
+  "new": {
+   "helm": 81.95,
+   "cargo": 58.0,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "84d33b19cfd918320f2b29bab212c12a243fd48e5ae60b644eb55c1114660794",
+    "SW": "d9e89c71ae56556e5d4d1b7b1aac1aaf1cde8dc137db6a9fc6ba3cbb83e76d5e"
+   }
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 112,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 86.95,
+   "cargo": 63,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "dce389fe59f5a5c2694f2bc889ad886d8a54f3919d31c56ae9fd4c097ea01a9b",
+    "SW": "297b7336d92b18d80a6b7fa04c4a7cae63a836d6c61db476ea8c2fa55cdfc400"
+   }
+  },
+  "new": {
+   "helm": 84.45,
+   "cargo": 60.5,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "6ead22ddc6452f537e0c3c9b71432ee171d903652d1215ae34a02a8e96df9a65",
+    "SW": "fc8c1d680da623c7b66927cb0f52142930d11da27254bc45c0c4d6aab007b045"
+   }
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 112,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 86.95,
+   "cargo": 63.95,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "dccc0605abcc1be469a33f9fd7a5f9b35ca1960b2054e7c922fd424f4c2381fa",
+    "SW": "19b7bb89bfae2429bd06504bb909d52b6a4131b07c33f63d5619950cf5340350"
+   }
+  },
+  "new": {
+   "helm": 86.95,
+   "cargo": 63,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "dce389fe59f5a5c2694f2bc889ad886d8a54f3919d31c56ae9fd4c097ea01a9b",
+    "SW": "297b7336d92b18d80a6b7fa04c4a7cae63a836d6c61db476ea8c2fa55cdfc400"
+   }
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 112,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 83.5,
+   "cargo": 59.5,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 83.5,
+   "cargo": 59.5,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 112,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 86.0,
+   "cargo": 62,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 86.0,
+   "cargo": 62,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 112,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 86.95,
+   "cargo": 63.95,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 86.95,
+   "cargo": 63.95,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 112,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 84.5,
+   "cargo": 60.5,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 81.95,
+   "cargo": 58.0,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 112,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 86.95,
+   "cargo": 63,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 84.45,
+   "cargo": 60.5,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 112,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 86.95,
+   "cargo": 63.95,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 86.95,
+   "cargo": 63,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 128,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 97.2,
+   "cargo": 70.2,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 97.2,
+   "cargo": 70.2,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 128,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 100.0,
+   "cargo": 73,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 100.0,
+   "cargo": 73,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 128,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 100.45,
+   "cargo": 74.45,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 100.45,
+   "cargo": 74.45,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 128,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 96.2,
+   "cargo": 69.2,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 96.2,
+   "cargo": 69.2,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 128,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 99.0,
+   "cargo": 72,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 99.0,
+   "cargo": 72,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 128,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 100.45,
+   "cargo": 74.45,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 100.45,
+   "cargo": 74.45,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 128,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 97.2,
+   "cargo": 70.2,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 97.2,
+   "cargo": 70.2,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 128,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 100.0,
+   "cargo": 73,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 100.0,
+   "cargo": 73,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "gcv",
+  "length": 128,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 100.45,
+   "cargo": 74.45,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 100.45,
+   "cargo": 74.45,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 44,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": [
+   -2.0,
+   0.0
+  ],
+  "old": {
+   "helm": 32.0,
+   "cargo": 20.3,
+   "funnel": [
+    37.85,
+    40.15
+   ],
+   "hashes": {
+    "S": "15de304ee05c045fee29bd1796944f976b3d647a8bcf43834cb915c58769ea97",
+    "SW": "e61a66065ac8c38f6eef9e2dc9773603fa0fecf29e631c97a55a6d6c8ee123aa"
+   }
+  },
+  "new": {
+   "helm": 30.450000000000003,
+   "cargo": 18.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ],
+   "hashes": {
+    "S": "5895831986dcbe9e214a250f060d08e65691810a77aae2995abb6433d578a316",
+    "SW": "9cb2843f40603cc5217f5b23645c327675d102a84b4622453735487015d682d8"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 44,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": [
+   -2.0,
+   0.0
+  ],
+  "old": {
+   "helm": 32.45,
+   "cargo": 20.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ],
+   "hashes": {
+    "S": "73a8c08f3fec019b7ed3cf34661a87aded0c56b5402299148c76626ed01e8329",
+    "SW": "f421d3121cc3b0d92c189b463272b067a24f2c4dba4bb9f5fa595ee02a00c244"
+   }
+  },
+  "new": {
+   "helm": 31.450000000000003,
+   "cargo": 19.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ],
+   "hashes": {
+    "S": "cdb69218df72cdb2e99e587bd0014baf5155bbe47f0adeeb268da7491ce083f2",
+    "SW": "aca83ebd7708dc8dc4f7c4ca74dd251e307f8ed033443eefa55aafacc5e25db7"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 44,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": [
+   -2.0,
+   0.0
+  ],
+  "old": {
+   "helm": 32.45,
+   "cargo": 20.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ],
+   "hashes": {
+    "S": "73a8c08f3fec019b7ed3cf34661a87aded0c56b5402299148c76626ed01e8329",
+    "SW": "f421d3121cc3b0d92c189b463272b067a24f2c4dba4bb9f5fa595ee02a00c244"
+   }
+  },
+  "new": {
+   "helm": 32.45,
+   "cargo": 20.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ],
+   "hashes": {
+    "S": "73a8c08f3fec019b7ed3cf34661a87aded0c56b5402299148c76626ed01e8329",
+    "SW": "f421d3121cc3b0d92c189b463272b067a24f2c4dba4bb9f5fa595ee02a00c244"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 44,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 31.0,
+   "cargo": 19.3,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 31.0,
+   "cargo": 19.3,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 44,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 32.0,
+   "cargo": 20.3,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 32.0,
+   "cargo": 20.3,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 44,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 32.45,
+   "cargo": 20.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 32.45,
+   "cargo": 20.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 44,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": [
+   -2.0,
+   0.0
+  ],
+  "old": {
+   "helm": 32.0,
+   "cargo": 20.3,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 30.450000000000003,
+   "cargo": 18.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 44,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": [
+   -2.0,
+   0.0
+  ],
+  "old": {
+   "helm": 32.45,
+   "cargo": 20.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 31.450000000000003,
+   "cargo": 19.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 44,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": [
+   -2.0,
+   0.0
+  ],
+  "old": {
+   "helm": 32.45,
+   "cargo": 20.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  },
+  "new": {
+   "helm": 32.45,
+   "cargo": 20.750000000000004,
+   "funnel": [
+    37.85,
+    40.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 64,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 47.6,
+   "cargo": 31.9,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 47.6,
+   "cargo": 31.9,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 64,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 49.0,
+   "cargo": 33.3,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 49.0,
+   "cargo": 33.3,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 64,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 50.4,
+   "cargo": 34.699999999999996,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 50.4,
+   "cargo": 34.699999999999996,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 64,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 46.6,
+   "cargo": 30.9,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 46.6,
+   "cargo": 30.9,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 64,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 48.0,
+   "cargo": 32.3,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 48.0,
+   "cargo": 32.3,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 64,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 49.4,
+   "cargo": 33.699999999999996,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 49.4,
+   "cargo": 33.699999999999996,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 64,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 47.6,
+   "cargo": 31.9,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 47.6,
+   "cargo": 31.9,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 64,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 49.0,
+   "cargo": 33.3,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 49.0,
+   "cargo": 33.3,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 64,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 50.4,
+   "cargo": 34.699999999999996,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  },
+  "new": {
+   "helm": 50.4,
+   "cargo": 34.699999999999996,
+   "funnel": [
+    56.85,
+    59.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 80,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 40.5,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "0a613e2abd86be89bcee29e465854a33d784bedf4df416dd2729553051168e7c",
+    "SW": "dd559512574f7343aa930fe7cac71aa2239565a6edbc3141875215d87c112585"
+   }
+  },
+  "new": {
+   "helm": 55.85000000000001,
+   "cargo": 37.150000000000006,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "2df75c365b075751084ae97980331ed8e5a205bdb60dc611d10d50c58c6e1cb5",
+    "SW": "937e34390bc68bbf58aa40612945e88cac259fd6b9371fff981dce198cb493cb"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 80,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 40.75000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "df170b0d2f5e1025b9db846b3bf77359ee77e62730f9359b0cfc635d06d0456c",
+    "SW": "dd559512574f7343aa930fe7cac71aa2239565a6edbc3141875215d87c112585"
+   }
+  },
+  "new": {
+   "helm": 57.65000000000001,
+   "cargo": 38.95000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "8449412b47da5b440153190c7c9653dc633abaeb4c68ff2d1fa7fca1544d7430",
+    "SW": "0fa17648e1fe86e28aa9bb748094ae67c139a9008b39ac3412a4ab68b21ffa27"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 80,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 40.75000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "df170b0d2f5e1025b9db846b3bf77359ee77e62730f9359b0cfc635d06d0456c",
+    "SW": "dd559512574f7343aa930fe7cac71aa2239565a6edbc3141875215d87c112585"
+   }
+  },
+  "new": {
+   "helm": 59.45000000000001,
+   "cargo": 40.75000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ],
+   "hashes": {
+    "S": "df170b0d2f5e1025b9db846b3bf77359ee77e62730f9359b0cfc635d06d0456c",
+    "SW": "dd559512574f7343aa930fe7cac71aa2239565a6edbc3141875215d87c112585"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 80,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.2,
+   "cargo": 39.5,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 55.85000000000001,
+   "cargo": 37.150000000000006,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 80,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 40.75000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 57.65000000000001,
+   "cargo": 38.95000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 80,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 40.75000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 59.45000000000001,
+   "cargo": 40.75000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 80,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 40.5,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 55.85000000000001,
+   "cargo": 37.150000000000006,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 80,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 40.75000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 57.65000000000001,
+   "cargo": 38.95000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 80,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": [
+   -3.6,
+   0.0
+  ],
+  "old": {
+   "helm": 59.45000000000001,
+   "cargo": 40.75000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  },
+  "new": {
+   "helm": 59.45000000000001,
+   "cargo": 40.75000000000001,
+   "funnel": [
+    66.35000000000001,
+    69.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 96,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.9,
+   "cargo": 51.7,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "8f7a10700417d387b4d40aaa4b2388e91025fae24f628d35faa4a8116d0d4251",
+    "SW": "50ff04ea9ab4ed81f8368df35541072d9f0a790e271d91891c4918d38aba9346"
+   }
+  },
+  "new": {
+   "helm": 69.75,
+   "cargo": 48.55,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "7cbd119f98fbc233fac94ac396e31c2d0500e4aab7879b145c35c3bd3f5b5a4a",
+    "SW": "3c7fe34ce6f0d129d6cf1b65aa8cb11813f09da7215bca09f54b0256e73115c0"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 96,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 52.75,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "1c7d0948019117122fd1293fec82850db6e73df1686e0dac4c40b6c6ea1dcd7c",
+    "SW": "05b439d43cd061ffc1f849bf3946e7d070b5a99c08f0eb0827c5dc147d38a499"
+   }
+  },
+  "new": {
+   "helm": 71.85000000000001,
+   "cargo": 50.650000000000006,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "d974c362e37f0191ee11f84636ec45502d155f96882ea2c9fe2cf3c9be22069e",
+    "SW": "ef9728f91f3541606726f20495022d4101b0fd92d66c60bb6a38252bfe8bcdcf"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 96,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 52.75,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "1c7d0948019117122fd1293fec82850db6e73df1686e0dac4c40b6c6ea1dcd7c",
+    "SW": "05b439d43cd061ffc1f849bf3946e7d070b5a99c08f0eb0827c5dc147d38a499"
+   }
+  },
+  "new": {
+   "helm": 73.95,
+   "cargo": 52.75,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ],
+   "hashes": {
+    "S": "1c7d0948019117122fd1293fec82850db6e73df1686e0dac4c40b6c6ea1dcd7c",
+    "SW": "05b439d43cd061ffc1f849bf3946e7d070b5a99c08f0eb0827c5dc147d38a499"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 96,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 72.9,
+   "cargo": 50.7,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 69.75,
+   "cargo": 48.55,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 96,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 52.75,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 71.85000000000001,
+   "cargo": 50.650000000000006,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 96,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 52.75,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 73.95,
+   "cargo": 52.75,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 96,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.9,
+   "cargo": 51.7,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 69.75,
+   "cargo": 48.55,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 96,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 52.75,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 71.85000000000001,
+   "cargo": 50.650000000000006,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 96,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": [
+   -4.2,
+   0.0
+  ],
+  "old": {
+   "helm": 73.95,
+   "cargo": 52.75,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  },
+  "new": {
+   "helm": 73.95,
+   "cargo": 52.75,
+   "funnel": [
+    81.35000000000001,
+    84.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 112,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 85.5,
+   "cargo": 60.8,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "1220bc10d49f5be644c4454b15413d77b489a87ef3b9f923331501dcad1dd5fe",
+    "SW": "cca2e514a267f2d521ca85d8013b56d8b4c9dd865b1866d9f14cacf21a0760df"
+   }
+  },
+  "new": {
+   "helm": 81.95,
+   "cargo": 58.25,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "69e5512309252e6cbc47563ccca414ef759ca024a0743ec522e0b0a8a08a4534",
+    "SW": "66c65e62acf3547f5c3cf53ebe6b1fe01dd379729eb2ca32e0b395deaed04cbf"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 112,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 86.95,
+   "cargo": 63.25,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "9904da66c5ac6097edd24fdad5af60896027f90fc4d19712c79da7305fe03268",
+    "SW": "649b2bb67b5ffb3767081c60c5c164913e69d3808043ca808d77bcdb0180a9a0"
+   }
+  },
+  "new": {
+   "helm": 84.45,
+   "cargo": 60.75,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "6bb115b2b82fc75021dfa30e6bdf555d0cb8ea7fa3b6e95aae10ba31690fd141",
+    "SW": "e3707c0349f1d024a2098842992e90dfd2cbc48910659722c819af90d5ca8a52"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 112,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 86.95,
+   "cargo": 63.25,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "9904da66c5ac6097edd24fdad5af60896027f90fc4d19712c79da7305fe03268",
+    "SW": "649b2bb67b5ffb3767081c60c5c164913e69d3808043ca808d77bcdb0180a9a0"
+   }
+  },
+  "new": {
+   "helm": 86.95,
+   "cargo": 63.25,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ],
+   "hashes": {
+    "S": "9904da66c5ac6097edd24fdad5af60896027f90fc4d19712c79da7305fe03268",
+    "SW": "649b2bb67b5ffb3767081c60c5c164913e69d3808043ca808d77bcdb0180a9a0"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 112,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 84.5,
+   "cargo": 59.8,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 81.95,
+   "cargo": 57.3,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 112,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 86.95,
+   "cargo": 62.3,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 84.45,
+   "cargo": 59.8,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 112,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 86.95,
+   "cargo": 63.25,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 86.95,
+   "cargo": 62.3,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 112,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 85.5,
+   "cargo": 60.8,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 81.95,
+   "cargo": 58.25,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 112,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 86.95,
+   "cargo": 63.25,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 84.45,
+   "cargo": 60.75,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 112,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": [
+   -5.0,
+   0.0
+  ],
+  "old": {
+   "helm": 86.95,
+   "cargo": 63.25,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  },
+  "new": {
+   "helm": 86.95,
+   "cargo": 63.25,
+   "funnel": [
+    95.35000000000001,
+    98.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 128,
+  "arrangement": "anchor",
+  "mode": "forward",
+  "interval": [
+   -5.6,
+   0.0
+  ],
+  "old": {
+   "helm": 98.2,
+   "cargo": 70.5,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ],
+   "hashes": {
+    "S": "7a284ea1d0b5845edaf459212e6224f35a081190d6f70af78aaa9f15fd828c26",
+    "SW": "76cb3643638d03106632af51c3d6b6f483954edec70f6c0d369cfc78ad764744"
+   }
+  },
+  "new": {
+   "helm": 94.85000000000001,
+   "cargo": 67.7,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ],
+   "hashes": {
+    "S": "0a681ef826cb22df57a5875e1fec24a25af301cb66afd44a0c2364076bec4414",
+    "SW": "5c0941c36cdfa565456c495c2487464aaae01bd589f00f2b04f1670b4439b7e4"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 128,
+  "arrangement": "anchor",
+  "mode": "reference",
+  "interval": [
+   -5.6,
+   0.0
+  ],
+  "old": {
+   "helm": 100.45,
+   "cargo": 73.3,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ],
+   "hashes": {
+    "S": "09aa860d95bc72200387a1e5c6fba567c3ec836ee887b3c944de9905a60e7c5a",
+    "SW": "8abe8b83e91375bc9ebd9ef62aa6965bdce2ca4572255ab2c8814b27e3bcb6f6"
+   }
+  },
+  "new": {
+   "helm": 97.65,
+   "cargo": 70.5,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ],
+   "hashes": {
+    "S": "ee821440efc2aa239d706afeae46a12f6b974af956ec31c83d48f280f9112e53",
+    "SW": "589564e7767f3e462485c95b9bea601aef94cc9924c83b4ed36531980b7777ff"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 128,
+  "arrangement": "anchor",
+  "mode": "aft",
+  "interval": [
+   -5.6,
+   0.0
+  ],
+  "old": {
+   "helm": 100.45,
+   "cargo": 73.75,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ],
+   "hashes": {
+    "S": "acb8dd11cec0317427946b32639a0f0b9d9cb2be933d3194f396254356b457d9",
+    "SW": "31e34a4931eff52cf9551324ca8772e31a67f8ed0f993bb87589feb300448b8c"
+   }
+  },
+  "new": {
+   "helm": 100.45,
+   "cargo": 73.3,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ],
+   "hashes": {
+    "S": "09aa860d95bc72200387a1e5c6fba567c3ec836ee887b3c944de9905a60e7c5a",
+    "SW": "8abe8b83e91375bc9ebd9ef62aa6965bdce2ca4572255ab2c8814b27e3bcb6f6"
+   }
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 128,
+  "arrangement": "extended",
+  "mode": "forward",
+  "interval": null,
+  "old": {
+   "helm": 97.2,
+   "cargo": 69.5,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 97.2,
+   "cargo": 69.5,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 128,
+  "arrangement": "extended",
+  "mode": "reference",
+  "interval": null,
+  "old": {
+   "helm": 100.0,
+   "cargo": 72.3,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 100.0,
+   "cargo": 72.3,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 128,
+  "arrangement": "extended",
+  "mode": "aft",
+  "interval": null,
+  "old": {
+   "helm": 100.45,
+   "cargo": 73.75,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 100.45,
+   "cargo": 73.75,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 128,
+  "arrangement": "tall",
+  "mode": "forward",
+  "interval": [
+   -5.6,
+   0.0
+  ],
+  "old": {
+   "helm": 98.2,
+   "cargo": 70.5,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 94.85000000000001,
+   "cargo": 67.7,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 128,
+  "arrangement": "tall",
+  "mode": "reference",
+  "interval": [
+   -5.6,
+   0.0
+  ],
+  "old": {
+   "helm": 100.45,
+   "cargo": 73.3,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 97.65,
+   "cargo": 70.5,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ },
+ {
+  "family": "bulker",
+  "length": 128,
+  "arrangement": "tall",
+  "mode": "aft",
+  "interval": [
+   -5.6,
+   0.0
+  ],
+  "old": {
+   "helm": 100.45,
+   "cargo": 73.75,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  },
+  "new": {
+   "helm": 100.45,
+   "cargo": 73.3,
+   "funnel": [
+    109.85000000000001,
+    113.15
+   ]
+  }
+ }
+]

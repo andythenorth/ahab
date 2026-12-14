@@ -5,6 +5,16 @@ from ..hull import SCALE, hull_rings
 from ..component_geometry import station_plan
 
 
+def part_name(node):
+    """Canonical renderer name for a parametric graph node (not its graph ID)."""
+    role = node['role']
+    if role == 'bridge':
+        return 'wheelhouse'
+    if role == 'funnel':
+        return f"funnel-{node['id']}"
+    return node['id']
+
+
 def build_parts(hull, graph):
     """Build ordered parts in native hull units. x=0 is bow.
 
@@ -67,21 +77,35 @@ def build_parts(hull, graph):
         lo, hi = float(left.max()), float(right.min())
         if hi-lo < 1:
             raise ValueError(f'{name}: insufficient supported width')
+        wings = node.get('bridge_wing_bounds')
+        if wings is not None:
+            # Preserve the supported core and its chamfer; extend only
+            # the lateral outline of the reviewed rectangular bridge.
+            if role != 'bridge' or parent == 'hull' or tapered or 'poly' in parts[parent]:
+                raise ValueError(f'{name}: wings require a rectangular supported bridge')
+            low, high = map(float, wings)
+            beam = hull['beam'] * SCALE
+            wing_lo, wing_hi = beam * low, beam * high
+            if not (0 <= low < .5 < high <= 1 and abs(low+high-1) < 1e-9
+                    and wing_lo <= lo + 1e-7 and wing_hi >= hi - 1e-7):
+                raise ValueError(f'{name}: invalid bridge wing bounds')
         if role == 'funnel':
             radius = width / 2
             if b-a < width or lo > y-radius+1e-6 or hi < y+radius-1e-6:
                 raise ValueError(f'{name}: funnel does not fit its support')
             x = (a+b)/2
-            part = dict(name=f'funnel-{name}', cylinder=[x,y,bottom,radius,height],
+            part = dict(name=part_name(node), cylinder=[x,y,bottom,radius,height],
                         segments=24, fixed=False, smooth=True, window=False)
             funnels.append(x)
         else:
-            part = dict(name='wheelhouse' if role == 'bridge' else name,
+            part = dict(name=part_name(node),
                         box=[a,b,lo,hi,bottom,top], ch=0 if tapered else min(.45,(b-a)/4,(hi-lo)/4), window=False,
                         house_decals=node.get('decals', {}))
             if tapered:
                 part['box'][2:4] = [float(left.min()), float(right.max())]
                 part['poly'] = [tuple(v) for v in station_plan(sample,left,right).tolist()]
+            if wings is not None:
+                part['box'][2:4] = [wing_lo, wing_hi]
             if role == 'bridge':
                 bridges.append((a,parent))
         parts[name] = part

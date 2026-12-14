@@ -50,8 +50,17 @@ def select(size,kind,seed,index=0,*,experimental=False):
     offset=random.Random(f'R99:{size}:{seed}').randrange(len(pool))
     return load(size,pool[(offset+index)%len(pool)],kind)
 
-def equipment(recipe):
-    g=copy.deepcopy(recipe['frozen_freight_gear']); opt=recipe['overlays']
+def equipment(recipe,parts=None,*,spec=None):
+    from .house_design.equipment_attachments import resolve
+    g=resolve(recipe,recipe['frozen_freight_gear'],parts); opt=recipe['overlays']
+    graph=recipe.get('house_graph',{})
+    if recipe.get('geometry_source')=='house_graph' and 'freight_cargo' in graph:
+        from .freight_layout.cargo_authority import resolve as resolve_cargo
+        from .house_design.resolved import recipe_graph_parts
+        if spec is None:
+            from .composer import HULLS,hull_input
+            spec,_=hull_input(next(h for h in HULLS if h['id']==recipe['hull_id']))
+        g=resolve_cargo(spec,graph['freight_cargo'],parts if parts is not None else recipe_graph_parts(recipe),g,graph['equipment_attachments'])
     for toggle,keys in (('hatches',('hatches',)),('gear',('gear_solids','gear_lines')),('masts',('mast_lines',))):
         if not opt.get(toggle):
             for key in keys:g[key]=[]

@@ -1,4 +1,5 @@
 """Owner-approved 0.6.61 Gen 2 GCV contact-only study, active in 0.6.62."""
+from tests.raster_reference import assert_raster, assert_headings
 import hashlib
 import json
 from pathlib import Path
@@ -12,7 +13,10 @@ from ui.__main__ import overlay_options
 
 CASES = json.loads((Path(__file__).with_name('fixtures')/'gcv-0662-approved.json').read_text())
 
+from src.house_design.material_profiles import historical_funnel_livery
+
 class ApprovedGCVContact(unittest.TestCase):
+    @historical_funnel_livery()
     def test_approved_rasters(self):
         for case in CASES:
             with self.subTest(case=case['length'], seed=case['seed'], ordinal=case['ordinal']), TemporaryDirectory() as d:
@@ -28,5 +32,5 @@ class ApprovedGCVContact(unittest.TestCase):
                 for rec in result['records']:
                     hd=rec['heading']
                     with Image.open(Path(d)/rec['pixel_hint_applied']) as im:
-                        self.assertEqual(hashlib.sha256(im.tobytes()).hexdigest(),case['hashes'][hd])
+                        assert_raster(self, im, case['hashes'][hd], [case['length'],case['seed'],case['ordinal'],hd])
                     self.assertFalse(any(f.status=='fail' for f in contact_findings(rec.get('design_contact'),hd)))

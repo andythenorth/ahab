@@ -242,3 +242,18 @@ design-review/grammar/PRECEPTS.md
 design-review/grammar/AUDIT.md
 design-review/grammar/REGRESSION.md
 design-review/grammar/QUALITY.md
+
+# 0.6.87 approved linked allocation
+design-review/cases/gen2-collier/r87/README.md
+design-review/cases/gen2-collier/r87/approved-R20.png
+
+design-review/regression-diagnostics.md
+
+design-review/final-consolidation-review.md
+
+design-review/regression-test-maintenance.md
+
+design-review/hull-study-harness.md
+design-review/cases/hull-harness/barge-rectangle-taper.png
+design-review/cases/hull-harness/plan.json
+design-review/test-policy.md

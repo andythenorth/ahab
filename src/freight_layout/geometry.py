@@ -1,4 +1,5 @@
 import numpy as np
+from ..component_geometry import sweep_bounds
 from ..hull import hull_rings,SCALE, native_deck_profile
 def parts(r):return {p['name']:p for p in r['preview_parts']}
 def proportions(r):
@@ -31,7 +32,7 @@ def station(r,s):
      if q.get('loft_profile') and len(rr)==4:
       d=deck(rr[0,0])-deck(old[i,0,0]);rr[:2,2]+=d
       if q['name']=='island' and i in (0,len(ar)-1):rr[2:,2]+=d
-   ar[...,2]+=dz;q['sweep']=ar.tolist();bb[:]=[float(ar[...,0].min()),float(ar[...,0].max()),float(ar[...,1].min()),float(ar[...,1].max()),float(ar[...,2].min()),float(ar[...,2].max())]
+   ar[...,2]+=dz;q['sweep']=ar.tolist();bb[:]=sweep_bounds(ar)
   elif ground:
    cap=min(half(x)-.1 for x in np.linspace(newlo,newhi,9));bb[2]=max(bb[2],cy-cap);bb[3]=min(bb[3],cy+cap)
   if 'loft_profile' in q:

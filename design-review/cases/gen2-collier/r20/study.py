@@ -18,20 +18,7 @@ OUT=Path(__file__).resolve().parent
 SIZES=(80,96,112,128); HEADS=('SW','E','SE','NW')
 CASES={'R19':(0,False,3),'A-short-3':(.045,False,3),'B-short-2':(.045,False,2),'C-tight-3':(.045,True,3),'D-tight-2':(.045,True,2),'P-plan-only':(0,True,3),'E-plant-2':(.045,False,2),'F-tight-plant-2':(.045,True,2)}
 def dump(p,x):p.write_text(json.dumps(x,indent=2))
-def newmesh(spec,m):
-    base=ship_faces(spec);ids=classify_hull_faces(spec,base,hull_rings);px=m['profile_x'];pz=m['profile_z']
-    rings=np.asarray(hull_rings(spec))*64;xs,zs=rings[:,0,0],rings[:,0,2];water=spec['draft']*64;faces=[];surface=[]
-    for face,i in zip(base,ids):
-        polys=[face.xyz*64]
-        for cut in px[1:-1]:polys=split(polys,0,cut)
-        polys=split(polys,2,water)
-        for poly in polys:
-            v=poly.copy();x,z=v[:,0],v[:,2];above=z>water;old=np.interp(x,xs,zs);new=np.interp(x,px,pz);v[above,2]=water+(z[above]-water)*(new[above]-water)/(old[above]-water)
-            for k in range(1,len(v)-1):
-                tri=_face(v[0]/64,v[k]/64,v[k+1]/64,'metal','deck' if i==2 else 'hull',outward=face.normals[0]);
-                if tri is not None:faces.append(tri);surface.append(i)
-    dv=np.concatenate([f.xyz*64 for f,i in zip(faces,surface) if i==2]);assert np.max(abs(dv[:,2]-np.interp(dv[:,0],px,pz)))<1e-7
-    return compile_faces(faces),np.asarray(surface,dtype=np.uint16)
+from src.hull_profile import rebuild_deck_profile as newmesh
 def run(n):
     root=OUT/str(n);root.mkdir(exist_ok=True);base=generate(2,'bulker',n,f'collier-g2-{n}-r19',0,0,0);s,idx=hull_input(next(h for h in HULLS if h['id']==base['hull_id']));src=Path(s['_hull_dir']);meta=json.loads((src/'profile.json').read_text());a0,b0,c0,d0=meta['profile_x'][1:-1];by={p['name']:p for p in base['preview_parts']};island=by['bridge-island']['box'];end=by['aft-machinery']['box'][0]-1.25;house=island[1]-island[0];width=base['study_equal_holds'][0][2];height=base['study_equal_holds'][0][3];gap=1.5;audit=json.loads((root/'audit.json').read_text()) if (root/'audit.json').exists() else []
     for lab,(short,tight,count) in CASES.items():

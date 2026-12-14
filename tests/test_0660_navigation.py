@@ -12,7 +12,10 @@ from ui.__main__ import overlay_options
 
 CASES = json.loads((Path(__file__).with_name('fixtures')/'ropax-0660-approved.json').read_text())
 
+from src.house_design.material_profiles import historical_funnel_livery
+
 class ApprovedNavigation(unittest.TestCase):
+    @historical_funnel_livery()
     def test_approved_architectures(self):
         for case in CASES:
             with self.subTest(architecture=case['architecture'], length=case['length']), TemporaryDirectory() as d:

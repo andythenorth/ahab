@@ -81,4 +81,7 @@ def compose(h,seed,index,strength,selection):
     for key in ('component_choices','massing_diagnostics'):
         r.pop(key,None)
     r['house_graph'].update(candidate=r['id'],hull_id=h['id'])
+    r['geometry_source']='house_graph'
+    from .steam_roles import passenger
+    passenger(r['house_graph'])
     return r

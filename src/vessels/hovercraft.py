@@ -245,7 +245,11 @@ def render(r,headings,dest):
   for k,v in zip(names,(a,ca,pr,cg,ve,wi,e,nd,f)):
    layers[k][d]=v;sprites.save(v,dest/f'{d}-{k}.png')
   bb=list(sprites.bounds(f));assert all(x not in (0,128) for x in bb) or (r['L']==128 and d in ('NE','SW') and bb[0]==0 and bb[2]==128),('canvas',r['id'],d,bb)
-  records.append(dict(heading=d,bounds=bb,windows=int(np.count_nonzero(wi)),cargo=int(np.count_nonzero(cg))))
+  diagnostic={}
+  if r.get('_audit_design'):
+   from ..house_design.specialist_evidence import observe
+   diagnostic=observe(f,ids,cm.component_names,windows=wi!=0)
+  records.append(dict(heading=d,bounds=bb,windows=int(np.count_nonzero(wi)),cargo=int(np.count_nonzero(cg)),**diagnostic))
  slots,size=row_layout(r,headings); canv={k:Image.new('P',size,255 if k in ('base','composite','no-windows','no-decals') else 0) for k in names}
  for im in canv.values():im.putpalette(sprites.PAL)
  for d,x,w,h in slots:

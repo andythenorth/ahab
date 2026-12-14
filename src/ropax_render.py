@@ -8,7 +8,7 @@ import json
 import hashlib
 from pathlib import Path
 
-from src.house_design.material_profiles import WHITE_HOUSE
+from src.house_design.material_profiles import WHITE_HOUSE, ROPAX_FUNNEL_RANGE, funnel_ramp
 import numpy as np
 from .house_design.structure_shader import legacy_house_tones
 from PIL import Image
@@ -18,7 +18,7 @@ from .mesh import mesh_load, mesh_save
 from .palette import load_palette
 from .render_variants import mesh
 from .house_design import ropax as geometry, ropax_decals as paint, ropax_surfaces as rays
-from .house_design.resolved import build_resolved_parts
+from .house_design.resolved import build_resolved_parts, recipe_graph_parts
 from .house_design.navigation_lights import plan_pair, paint_pair
 
 
@@ -80,9 +80,9 @@ def house_layers(rec,house,face,plan,bp,heading,scale,deck,roof_mode,lights=None
         if p['house_decals']['role']!='stack':continue
         mask=vis&(ids==j);stack|=mask
         values,cap,_=paint.shader(p,norm,loc,heading,scale,'dark-rim')
-        base[mask]=np.where(cap[mask],2,172)
+        base[mask]=np.where(cap[mask],2,funnel_ramp(tuple(range(170,177)))[2])
         hinted[mask]=values[mask]
-        assert np.all(np.isin(hinted[mask&~cap],range(170,178)))
+        assert np.all(np.isin(hinted[mask&~cap],funnel_ramp(ROPAX_FUNNEL_RANGE)))
         assert np.all(np.isin(hinted[mask&cap],range(1,5)))
     return base,hinted,win,stack
 
@@ -196,8 +196,15 @@ def task(pair):
             assert all(abs(a[4]-b[4])==mod['width']+mod['gap'] and a[3]==b[3] for a,b in zip(groups,groups[1:])),(n,hd,groups)
     records=[];defs={};equipment={};validation={};variant='P-adaptive'
     for rec in recipes:
-        rid=rec['id'];parts=build_resolved_parts(rec['house_graph'])
-        if parts!=rec['preview_parts']:raise ValueError('RoPax graph and recipe disagree')
+        rid=rec['id']
+        if rec.get('geometry_source')=='house_graph':
+            parts=recipe_graph_parts(rec)
+            # All legacy face painters and equipment planners see the same
+            # resolved part list as the mesh. Never read a stale snapshot.
+            rec=dict(rec,preview_parts=parts)
+        else:
+            parts=build_resolved_parts(rec['house_graph'])
+            if parts!=rec['preview_parts']:raise ValueError('RoPax graph and recipe disagree')
         house=mesh(parts,1);opts=rec['ropax_options'];defs[rid+'/'+variant]=parts
         deck='neutral' if rec.get('deck_colour')=='grey' else opts['deck']
         overlay=rec.get('overlays',{'hatches':True,'gear':True,'masts':True})

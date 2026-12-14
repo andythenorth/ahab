@@ -39,10 +39,13 @@ def paint(pixels,visible,normals,world,part):
 
 PRODUCTION_STYLES=('period-regular','period-grouped')
 def set_recipe_style(r,style):
- from .resolved import graph_from_parts
- apply_style(r['preview_parts'],style)
+ from .resolved import graph_from_parts, edit_resolved_decoration
+ if r.get('geometry_source')=='house_graph':
+  edit_resolved_decoration(r,lambda parts:apply_style(parts,style))
+ else:
+  apply_style(r['preview_parts'],style)
+  r['house_graph']=graph_from_parts(r,r['preview_parts'],r['house_graph']['layout'])
  r['window_style']=style
- r['house_graph']=graph_from_parts(r,r['preview_parts'],r['house_graph']['layout'])
  r['house_graph']['decal_style']=r.get('decal_style','grouped-bays')
  return r
 

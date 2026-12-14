@@ -14,11 +14,29 @@ Open <http://127.0.0.1:8765/>.
 
 ## Test
 
-In a development checkout, after installing requirements:
+In a development checkout, after installing runtime requirements:
 
 ```sh
-make test
+./.venv/bin/python -m pip install pytest pytest-xdist
+make test JOBS=8        # routine design + validation controls
+make test-design        # geometry, composition, shader/decal application
+make test-machinery     # shared machinery, pipeline and historical goldens
+make test-checks        # positive and negative validator controls
+make test-all           # all three suites; required for substantial refactoring
 ```
+
+`JOBS=0` runs serially without xdist. Reports and logs are written to
+`runs/regression/`. `make test-parallel` remains a full-suite compatibility command.
+Direct `pytest tests` and `unittest discover -s tests` also run the complete suite.
+See [test policy](design-review/test-policy.md) for required suite selection.
+
+For the targeted cross-platform comparison against hash-verified native samples:
+
+```sh
+./.venv/bin/python -m tools.regression_probe runs/regression-probe
+```
+
+The probe writes an evidence ZIP, not new expected hashes. See [regression diagnostics](design-review/regression-diagnostics.md) for interpretation.
 
 Optional browser tests require Playwright and Chromium:
 

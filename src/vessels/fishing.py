@@ -3,11 +3,11 @@ import copy,json,random
 from dataclasses import replace
 from pathlib import Path
 import numpy as np
-from PIL import Image
-from .. import pixel_hints, sprites, hull_surface_cache
-from ..mesh import combine, mesh_load, mesh_save
+from .. import pixel_hints, hull_surface_cache
+from ..mesh import mesh_load
 from ..paths import APP_ROOT as ROOT
-from ..sheets import ROW
+from ..native_layers import render_layers
+from ..house_design.native_house import geometry_report
 from ..primitives import beam
 from . import fishing_geometry as fg
 # Alternative arrangements authored in native pixel units.
@@ -42,7 +42,11 @@ def build_parts(r):
     gear=[f for f in equipment if f.part!='hold'] if opts.get('gear') else []
     masts=[]
     if opts.get('masts'):
-        a,b,w,h=r['helm'];z=2.2+r['free']+r['house'][3]+h+.75;x=(a+b)/2
+        if r.get('geometry_source')=='house_graph':
+            from ..house_design.resolved import recipe_graph_parts
+            by={p['name']:p for p in recipe_graph_parts(r)};a,b=by['wheelhouse']['box'][:2];z=by['wheelhouse-roof']['box'][5]
+        else:a,b,w,h=r['helm'];z=2.2+r['free']+r['house'][3]+h+.75
+        x=(a+b)/2
         mh=5 if r.get('mast_seed',0)%2==0 else 7
         beam(masts,(x,0,z),(x,0,z+mh),1.0);beam(masts,(x,-2,z+mh-1),(x,2,z+mh-1),.9)
     return body,hold,gear,masts
@@ -50,6 +54,13 @@ def build_parts(r):
 def fit_frozen(r,spec):
     """Interim support fit, not a new accommodation or fishing grammar."""
     r=copy.deepcopy(r);beam_px=spec['beam']*fg.S
+    if r.get('steam_working') and r.get('geometry_source')=='house_graph':
+        from .steam_working import utility_dimensions,trawler_dimensions
+        # The graph was authored after the frozen-hull fit. Never rescale its
+        # geometry or use stale donor dimensions on replay.
+        r.update((utility_dimensions if r['family']=='deck-cargo' else trawler_dimensions)(r))
+        r['B']=beam_px;r['free']=spec['deck_z']*fg.S-2.2
+        return r
     ratio=min(1.,max(.1,(beam_px-2.0)/r['B']))
     for key in ('house','helm'):
         r[key][2]*=ratio
@@ -59,69 +70,47 @@ def fit_frozen(r,spec):
 
 def render(r,headings,dest):
     source_recipe=r
-    dest=Path(dest);dest.mkdir(parents=True,exist_ok=True);root=ROOT/'vocabulary/hulls'/r['hull_id'];base=mesh_load(root/'mesh.npz')
+    root=ROOT/'vocabulary/hulls'/r['hull_id'];base=mesh_load(root/'mesh.npz')
     spec=json.loads((root/'spec.json').read_text());working=bool(spec.get('hull_serial'))
     if working:r=fit_frozen(r,spec)
     if r.get('steam_working'):
         from . import steam_working
-        body,hold,gear,masts=steam_working.build_parts(r);paint=steam_working.paint
-    else:body,hold,gear,masts=build_parts(r);paint=fg.paint
+        body,hold,gear,masts=steam_working.build_parts(r);painter=steam_working.paint
+    else:body,hold,gear,masts=build_parts(r);painter=fg.paint
     if working:
         centre_y=spec['beam']/2
         scales={rec['heading']:rec['scale'] for rec in json.loads((root/'headings.json').read_text())['sprites']}
-        # Fishing parts are centred at y=0; frozen hulls are centred at beam/2.
         shift=np.array([0.,centre_y,0.])
         body,hold,gear,masts=([replace(f,xyz=f.xyz+shift) for f in fs] for fs in (body,hold,gear,masts))
-    meshes=[base]
-    for faces in (body,hold,gear,masts):meshes.append(combine(meshes[-1],faces))
-    names=('base','house','hatches','gear','masts','windows','no-windows','composite');layers={k:{} for k in names};records=[]
     lut=np.arange(256,dtype=np.uint8)
     if r.get('deck_colour')=='grey':
         lut[[105,107,109,110]]=[5,7,9,11]
         if working:lut[[33,34,35,36]]=[5,6,7,8]
     hints=pixel_hints.requested(r)
     cache_key=hull_surface_cache.frozen_key(root,'fishing-frozen' if working else 'fishing',r['L']) if hints or working else None
-    for d in headings:
-        a=lut[np.asarray(Image.open(root/(d+'.png')))];prior=a;parts=[]
-        frozen=None
+    def context(d,a):
+        if not working:return None
+        hits=hull_surface_cache.maps(cache_key,d,lambda: fg.frozen_hits(base,d,r['L'],centre_y,scales[d]))
+        if not np.array_equal(np.isfinite(hits[0]),a!=0):
+            raise ValueError(f'{r["hull_id"]}/{d}: frozen hull raster and ray hits disagree')
+        return dict(hits=hits,scale=scales[d],centre_y=centre_y,count=len(base.component_names),pixels=a)
+    def paint(m,d,surfaces,ctx):
+        data=painter(r,m,d,with_surface_data=surfaces,frozen=ctx)
+        return data if working else (lut[data[0]],*data[1:])
+    def hint(d,ctx,full_data,v,w):
+        if r.get('steam_working'):
+            # Preserve reviewed hull and face finishes.
+            return np.zeros_like(v),{k:np.zeros_like(v) for k in ('roof-marker','fittings')}
         if working:
-            hits=hull_surface_cache.maps(cache_key,d,lambda: fg.frozen_hits(base,d,r['L'],centre_y,scales[d]))
-            if not np.array_equal(np.isfinite(hits[0]),a!=0):
-                raise ValueError(f'{r["hull_id"]}/{d}: frozen hull raster and ray hits disagree')
-            frozen=dict(hits=hits,scale=scales[d],centre_y=centre_y,count=len(base.component_names),pixels=a)
-        for m in meshes[1:]:
-            rendered=paint(r,m,d,with_surface_data=hints and m is meshes[-1],frozen=frozen);p,w=rendered[:2];p=p if working else lut[p];parts.append(np.where(p!=prior,p,0).astype(np.uint8));prior=p
-        v=np.where(w!=0,w,p).astype(np.uint8);re=a.copy()
-        for q in (*parts,w):re=np.where(q!=0,q,re)
-        assert np.array_equal(re,v)
-        for k,q in zip(names,(a,*parts,w,p,v)):layers[k][d]=q;sprites.save(q,dest/f'{d}-{k}.png')
-        if hints:
-            hull_data=(hits[2],hits[1],hits[3],base.component_names) if working else (*hull_surface_cache.maps(cache_key,d,lambda: fg.paint(r,base,d,surface_data=True)[:3]),base.component_names)
-            full_data=rendered[2]
-            if r.get('steam_working'):
-                # The reviewed hull and face shaders already supply the finish.
-                # Generic roof markers and deck fittings would overwrite it.
-                overlay=np.zeros_like(v);details={k:np.zeros_like(v) for k in ('roof-marker','fittings')}
-            else:
-                overlay,details=pixel_hints.special_layers(r,hull_data,full_data,v,w,2.2+r['free'],spec['draft']*fg.S if working else 2.2,d,preserve_hull=working)
-            sprites.save(overlay,dest/f'{d}-pixel-hints.png')
-            sprites.save(pixel_hints.apply_overlay(v,overlay),dest/f'{d}-pixel-hinted.png')
-            for role,layer in details.items():
-                sprites.save(layer,dest/f'{d}-hint-{role}.png')
-        bb=sprites.bounds(v);assert min(bb[:2])>0 and max(bb[2:])<128;records.append(dict(heading=d,bounds=bb,window_pixels=int(np.count_nonzero(w))))
-    full=len(headings)==8;slots=ROW if full else (('SW',10,128,48),('S',150,113,66));size=(900,109) if full else (273,86)
-    rows={k:Image.new('P',size,255 if k in ('base','no-windows','composite') else 0) for k in names}
-    for im in rows.values():im.putpalette(sprites.PAL)
-    for d,x,w,h in slots:
-        l,t,rr,b=sprites.bounds(layers['composite'][d]);assert rr-l<=w and b-t<=h,(r['id'],d,rr-l,b-t,w,h);cx=max(rr-w,min(l,(128-w)//2));cy=max(b-h,min(t,{89:33,66:41,48:46}[h]))
-        for k,im in rows.items():im.paste(sprites.img(layers[k][d]).crop((cx,cy,cx+w,cy+h)),(x,10))
-    re=np.asarray(rows['base']).copy()
-    for k in ('house','hatches','gear','masts','windows'):q=np.asarray(rows[k]);re=np.where(q!=0,q,re)
-    assert np.array_equal(re,np.asarray(rows['composite']))
-    out={}
-    for k,im in rows.items():p=dest/(k+'-row.png');im.save(p,**({'transparency':0} if k not in ('base','no-windows','composite') else {}));out[k]=str(p)
-    mesh_save(meshes[-1],dest/'mesh.npz');(dest/'recipe.json').write_text(json.dumps(source_recipe,indent=2));(dest/'verification.json').write_text(json.dumps(records,indent=2))
-    return dict(rows=out,size=size,records=records,geometry={k:r[k] for k in ('house','helm','stack','gear','work','window_style')})
+            hits=ctx['hits'];hull_data=(hits[2],hits[1],hits[3],base.component_names)
+        else:
+            hull_data=(*hull_surface_cache.maps(cache_key,d,lambda: fg.paint(r,base,d,surface_data=True)[:3]),base.component_names)
+        return pixel_hints.special_layers(r,hull_data,full_data,v,w,2.2+r['free'],spec['draft']*fg.S if working else 2.2,d,preserve_hull=working)
+    return render_layers(recipe=source_recipe,root=root,dest=dest,headings=headings,base=base,
+        groups=[('house',body),('hatches',hold),('gear',gear),('masts',masts)],
+        geometry={**{k:r[k] for k in ('house','helm','stack','gear','work','window_style')}, **geometry_report(r)},
+        paint=paint,lut=lut,context=context,hint=hint if hints else None,audit=bool(r.get('_audit_design')))
+
 
 def task(job):
     rs,headings,folder=job;return [(r,render(r,headings,Path(folder)/r['id'])) for r in rs]

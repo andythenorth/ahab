@@ -29,7 +29,7 @@ Captured from the owner on 12 December 2026. Identifiers are stable; qualifiers 
 | P023 | Weatherdecks outlined with white rails by default, only where edge is a descending wall. Recover detailed RoPax study rules. |
 | P024 | Promenade decks large cutout decals with support posts and decalled doors/windows behind. |
 | P025 | Door decals wherever they fit. |
-| P026 | Distinct funnel palette colours to facilitate manual overpainting. |
+| P026 | Distinct funnel palette colours to facilitate manual overpainting. Owner-approved interim production body livery: bright red indices 180, 181, 182, 184; preserve black caps and neutral bands. The red ramp is reserved for funnels and can be replaced by later post-processing. Do not use waterline 178/179 or navigation-light 183. |
 | P027 | Where house structures abut, relevant white rails collapse to single pixel, not doubled. Recover detailed RoPax study rules. |
 | P028 | Structures white by default; Gen 2 may use brown wheelhouses. |
 | P029 | White structures shaded grey according to lighting map. |

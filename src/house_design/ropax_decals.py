@@ -1,6 +1,6 @@
 """Surface-native RoPax glazing, rail ownership, roof and funnel hint shaders."""
 import math
-from src.house_design.material_profiles import WHITE_HOUSE, DECK_BROWN, DECK_TAN, DECK_NEUTRAL, checkerboard
+from src.house_design.material_profiles import WHITE_HOUSE, DECK_BROWN, DECK_TAN, DECK_NEUTRAL, checkerboard, funnel_ramp
 import numpy as np
 from .structure_shader import legacy_or_view_tones
 from .structure_shader import legacy_house_tones
@@ -225,4 +225,5 @@ def shader(part,norm,loc,hd,scale,style):
   edge=np.max(abs(uv),axis=-1)>.62
   top=np.where(edge,np.where((rad@light)>.0,4,3),1).astype(np.uint8)
  else:top=np.full(z.shape,2 if style=='directional' else 3,np.uint8)
+ body=np.asarray(funnel_ramp(tuple(range(170,177))),np.uint8)[body-170]
  return np.where(roof,top,np.where(cap,black,body)).astype(np.uint8),cap,roof

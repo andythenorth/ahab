@@ -6,7 +6,7 @@ from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image,ImageDraw
 from src.composer import HULLS,generate,hull_input
-from src.house_design.collier_reviewed import _library
+from src.house_design.collier_reviewed import r20_arrangements
 from src.house_design.collier_r23 import FROZEN_MODES
 from src.house_design.collier_g2 import check
 from src.house_design.operations import footprint
@@ -16,7 +16,7 @@ from src import deck_gear
 OUT=Path(sys.argv[1]) if len(sys.argv)>1 else Path('runs/collier-r24')
 def job(h):
  n=h['length_px'];lab=h['collier_layout_variant'];s,idx=hull_input(h);d=OUT/f'{n}-{lab}';d.mkdir(parents=True,exist_ok=True)
- base=generate(2,'bulker',n,h['id'],0,0,0);base['id']='reference';base['house_graph']['candidate']='reference';seen={};total=len(_library(n,lab))*len(FROZEN_MODES[n])
+ base=generate(2,'bulker',n,h['id'],0,0,0);base['id']='reference';base['house_graph']['candidate']='reference';seen={};total=len(r20_arrangements(n,lab))*len(FROZEN_MODES[n])
  for i in range(1000):
   r=generate(2,'bulker',n,h['id'],i//40,i%40,1);key=(r['reviewed_arrangement'],r['r23_mode'])
   if key in seen:continue

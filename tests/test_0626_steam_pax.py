@@ -12,7 +12,7 @@ class SteamPax026(unittest.TestCase):
             for tag in 'GH':
                 h=next(h for h in HULLS if h['id']==f'pax-g2-{n}-white-{tag.lower()}')
                 s,_=hull_input(h)
-                self.assertEqual(h['families'],['pax'])
+                self.assertEqual(set(h['families']), {'pax', 'mail'})
                 base=json.loads((Path(s['_hull_dir'])/'foundation.json').read_text())
                 for mode in ('IJ' if tag=='G' else 'KL'):
                     count=1 if n<=64 or mode in 'IK' else 2

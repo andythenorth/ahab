@@ -160,7 +160,7 @@ def build_parts(r):
     return body,fans,cargo
 
 
-def paint_freight(r,m,direction):
+def paint_freight(r,m,direction,*,audit=None):
     p,ids,vents,windows,loc,ln,light=hs.shade(r,m,direction,hc.scale(direction),paint=REVIEW_PAINT,surface_data=True)
     dec=np.where(windows!=0,windows,vents).astype(np.uint8)
     hint=np.zeros_like(p)
@@ -281,9 +281,10 @@ def paint_freight(r,m,direction):
     hint[dec!=0]=0
     comp=np.where(dec!=0,dec,p).astype(np.uint8)
     final=pixel_hints.apply_overlay(comp,hint)
+    if audit is not None:audit.update(ids=ids,names=m.component_names)
     return p,dec,comp,hint,final
 
-def paint_passenger(r,m,direction):
+def paint_passenger(r,m,direction,*,audit=None):
  p,ids,vents,windows,loc,ln,light=hs.shade(r,m,direction,hc.scale(direction),paint=REVIEW_PAINT,surface_data=True);dec=np.where(windows!=0,windows,vents).astype(np.uint8);hint=np.zeros_like(p);parity=checkerboard(p.shape);sc=hc.scale(direction);x,y,z=loc.transpose(2,0,1)
  # Face-space, role-specific graphics: separate glazing, trim, vents, roof features.
  for i,n in enumerate(m.component_names,1):
@@ -317,7 +318,9 @@ def paint_passenger(r,m,direction):
     win=(windows!=0)&mask;dec[win]=np.where(light[win]>.55,19,17)
     band=side&(z>lo[2]+.25)&(z<lo[2]+min(h*.28,1.3));dec[band]=np.where(light[band]>.55,165,163)
     door=side&(u>span-4)&(u<span-2.2)&(z>lo[2]+.4)&(z<hi[2]-.55);dec[door]=7
- hint[dec!=0]=0;comp=np.where(dec!=0,dec,p).astype(np.uint8);final=pixel_hints.apply_overlay(comp,hint);assert np.array_equal(final,np.where(hint!=0,hint,np.where(dec!=0,dec,p)));return p,dec,comp,hint,final
+ hint[dec!=0]=0;comp=np.where(dec!=0,dec,p).astype(np.uint8);final=pixel_hints.apply_overlay(comp,hint);assert np.array_equal(final,np.where(hint!=0,hint,np.where(dec!=0,dec,p)))
+ if audit is not None:audit.update(ids=ids,names=m.component_names)
+ return p,dec,comp,hint,final
 
 
 def passenger_recipe(hid,seed=None):
@@ -402,7 +405,8 @@ def render(r,headings,dest):
         a=np.asarray(Image.open(ROOT/'vocabulary/hulls'/r['hull_id']/(d+'.png'))).copy()
         b=hs.shade(r,bm,d,hc.scale(d),paint=REVIEW_PAINT,surface_data=True)[0]
         c=hs.shade(r,fm,d,hc.scale(d),paint=REVIEW_PAINT,surface_data=True)[0]
-        e,dec,comp,hint,final=paint(r,cm,d)
+        observed={} if r.get('_audit_design') else None
+        e,dec,comp,hint,final=paint(r,cm,d,audit=observed)
         if cargo:
             _,_,empty,_,empty_hinted=paint(r,fm,d)
         else:empty,empty_hinted=comp,final
@@ -418,7 +422,11 @@ def render(r,headings,dest):
         assert np.array_equal(pixel_hints.apply_overlay(comp,hint),final),'Reviewed hover hint reconstruction'
         for k,v in zip(names,(a,ca,pr,cg,ve,wi,e,nd,comp,dec,hint,final,empty,empty_hinted,cargo_base,cargo_hint)):
             layers[k][d]=v;sprites.save(v,dest/f'{d}-{k}.png')
-        bb=sprites.bounds(final);records.append(dict(heading=d,bounds=list(bb),windows=int(np.count_nonzero(wi)),cargo=int(np.count_nonzero(cg))))
+        diagnostic={}
+        if observed is not None:
+            from ..house_design.specialist_evidence import observe
+            diagnostic=observe(final,observed['ids'],observed['names'])
+        bb=sprites.bounds(final);records.append(dict(heading=d,bounds=list(bb),windows=int(np.count_nonzero(wi)),cargo=int(np.count_nonzero(cg)),**diagnostic))
     slots,size=hc.row_layout(r,headings)
     full={'base','no-decals','no-windows','composite','pixel-hinted','unloaded-composite','unloaded-hinted'}
     canv={k:Image.new('P',size,255 if k in full else 0) for k in names}

@@ -105,5 +105,9 @@ def apply_massing(recipe, hull_spec):
         description=('compact working house','raised helm','deeper house, lower helm')[variant]
     else:
         return
+    if recipe.get('fishing') and recipe.get('geometry_source')=='house_graph':
+        from .native_house import attach
+        from ..vessels.fishing_geometry import author_house
+        attach(recipe,author_house)
     recipe['massing_variant'] = variant
     recipe['label'] += ' / '+description

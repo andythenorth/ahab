@@ -55,3 +55,14 @@ class ComponentGeometry(unittest.TestCase):
         self.assertEqual((DECK_BROWN,DECK_TAN,DECK_NEUTRAL,DECK_BROWN_CONTRAST),((71,72),(109,110),(8,9),(71,73)))
         for shape in ((0,3),(1,1),(5,7),(128,128)):
             np.testing.assert_array_equal(checkerboard(shape),np.indices(shape).sum(0)%2)
+
+    def test_rigid_translation_and_exact_sweep_envelope(self):
+        from src.component_geometry import translate_vertical, sweep_bounds
+        p=dict(name='vent',box=[1,4,2,6,3,7],sweep=[[[1,2,3],[4,2,3],[4,6,3],[1,6,3]],[[2,3,7],[3,3,7],[3,5,7],[2,5,7]]])
+        before=np.array(p['sweep'])
+        translate_vertical(p,-.85)
+        np.testing.assert_array_equal(np.array(p['sweep'])[...,:2],before[...,:2])
+        np.testing.assert_allclose(np.array(p['sweep'])[...,2],before[...,2]-.85)
+        self.assertEqual(p['box'],sweep_bounds(p['sweep']))
+        cylinder=dict(cylinder=[2,3,4,1,5]);translate_vertical(cylinder,2)
+        self.assertEqual(cylinder['cylinder'],[2,3,6,1,5])

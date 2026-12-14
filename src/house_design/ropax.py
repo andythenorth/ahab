@@ -1,7 +1,7 @@
 """Bridge-led Gen 3 RoPax grammar. Coordinates are native sprite geometry units."""
 import math, random, copy, json
 from src.house_design.material_profiles import WHITE_HOUSE, checkerboard
-from ..component_geometry import chamfered_plan
+from ..component_geometry import chamfered_plan, sweep_bounds
 import numpy as np
 from .structure_shader import legacy_house_tones
 from shapely.geometry import Polygon, LineString, box
@@ -11,6 +11,7 @@ from ..mesh import mesh_load
 from ..paths import APP_ROOT
 from ..render_variants import mesh, rect
 from .resolved import graph_from_parts, build_resolved_parts
+from .support_geometry import plan_contact
 Q=math.sqrt(.75)
 
 OPTIONS={80:{'Jura':(.19,6.3,3.5,.47,'forward',.65,.73,.97,2.8,6.7,5.5,False),'Compact':(.22,6.4,3.7,.34,'joined',.66,.74,.98,3.,6.5,5.6,False),'Island':(.28,6.1,3.5,.43,'split',.69,.75,.79,2.8,6.6,5.4,False)},96:{'Liner':(.23,7,4.1,.37,'split',.68,.75,.95,3.2,7.4,7,False),'Forward':(.19,6.8,4.4,.46,'forward',.64,.75,.98,3.1,7.8,7,False),'Inset':(.21,7,4.4,.31,'joined',.55,.75,.99,3.2,8.3,7.2,False)},112:{'Arran-light':(.19,7.8,4.8,.28,'arran',.52,.77,.99,3.4,9.4,9,True),'Long-house':(.19,7.6,4.2,.48,'forward',.67,.76,.97,3.5,8.7,8.5,False),'Island':(.27,7.4,4.8,.40,'split',.64,.76,.85,3.6,9,8,False)},128:{'Arran':(.19,8.4,4.9,.275,'arran',.515,.78,.995,3.5,10,10.5,True),'Long-house':(.17,8.4,4.6,.43,'joined',.67,.78,.98,4.,9.2,9.5,True),'Cargo-lineage':(.25,8.,5.1,.36,'split',.65,.76,.94,3.3,9.8,10,False)}}
@@ -81,8 +82,8 @@ def make(n,branch,c,hm,s,cfg):
  def at(name,z):
   _,_,z0,z1,p,q=surfs[name];t=(z-z0)/(z1-z0);return Polygon(p*(1-t)+q*t)
  for parent,name in edges:
-  bot,roof,z0,z1,*_=surfs[name];support=deck if parent=='hull' else surfs[parent][1];datum=Z if parent=='hull' else surfs[parent][3];ratio=support.intersection(bot).area/bot.area
-  assert ratio>.995,(n,branch,name,parent,ratio);assert abs(z0-datum)<.04;assert max(bot.bounds[2],roof.bounds[2])<reserved,(n,branch,name,'tunnel')
+  bot,roof,z0,z1,*_=surfs[name];support=deck if parent=='hull' else surfs[parent][1];datum=Z if parent=='hull' else surfs[parent][3];contact=plan_contact(support,datum,bot,z0);ratio=contact.coverage
+  assert ratio>.995,(n,branch,name,parent,ratio);assert abs(contact.offset)<.04;assert max(bot.bounds[2],roof.bounds[2])<reserved,(n,branch,name,'tunnel')
   checks.append(dict(part=name,parent=parent,coverage=ratio,datum=datum,base=z0))
  for i,p in enumerate(parts):
   x=p['name'];_,_,z0,z1,*_=surfs[x]
@@ -172,7 +173,7 @@ def funnel_variant(rec,shape):
   else:
    top=c+(base[:,:2]-c)*[.94,.92]+[span[0]*.015,0];roof=np.c_[top,np.full(len(base),base[0,2]+height*.82)]
   assert bound.buffer(1e-7).covers(Polygon(base[:,:2])) and bound.buffer(1e-7).covers(Polygon(roof[:,:2]))
-  p['sweep']=[base.tolist(),roof.tolist()];p['poly']=base[:,:2].tolist();allp=np.r_[base,roof];p['box']=[float(allp[:,0].min()),float(allp[:,0].max()),float(allp[:,1].min()),float(allp[:,1].max()),float(allp[:,2].min()),float(allp[:,2].max())]
+  p['sweep']=[base.tolist(),roof.tolist()];p['poly']=base[:,:2].tolist();allp=np.r_[base,roof];p['box']=sweep_bounds(allp)
  return rec
 
 def make_gear(n,s,cfg,hm,rec,density):
@@ -212,4 +213,5 @@ def compose(hull,seed,index,strength=1,hull_choice='auto',*,branch=None,referenc
     rec.update(id=f'g3-ropax-{n}-{index:04d}',hull_id=hull['id'],family='ropax',hull_selection=hull_choice,seed=seed,ordinal=index,strength=strength,variant='generated',grammar_version=3,architecture=branch,architecture_family='ropax',label=branch,ropax=True,ropax_options=opts,pixel_hints='semantic',deck_colour='warm',overlays=dict(hatches=True,gear=True,masts=True))
     graph['layout'].update(attempt=attempt+1,detail_options=opts)
     rec['house_graph']=graph_from_parts(rec,rec['preview_parts'],graph['layout']);rec['support_checks']=checks
+    rec['geometry_source']='house_graph'
     return rec

@@ -8,8 +8,11 @@ import copy, json, random
 from functools import lru_cache
 from dataclasses import replace
 import numpy as np
+from ..house_design.material_profiles import funnel_ramp
+from ..house_design import native_house
+from ..house_design.cargo_space import edge_reference, resolve_edge
 from ..house_design.structure_shader import working_craft_light, paint_indexed_ramp
-from ..primitives import box, cyl, beam, sweep
+from ..primitives import box, cyl, beam, sweep, beam_sections
 from ..sprites import HEAD
 from ..paths import APP_ROOT as ROOT
 from . import fishing_geometry as fg
@@ -23,8 +26,13 @@ def trawl_equipment(r):
  def rod(f,role,a,b,width):
   tmp=[];beam(tmp,a,b,width);f.extend(replace(x,part=role) for x in tmp)
  for hx,hl in ([(.32,.075)] if L==44 else [(.32,.075)] if L==64 else [(.30,.060),(.37,.045)]):
-  bx(holds,'hold',L*(hx-hl/2),L*(hx+hl/2),min(B*.5,5.8),z-.02,.62*v,front=.25,rear=.25)
- wx=a-2.5*v;dr=1.05;ww=min(B*.43,4.8)
+  lo,hi=L*(hx-hl/2),L*(hx+hl/2)
+  if r.get('geometry_source')=='house_graph':
+   original=r['house_graph']['trawler_reference']['work'];current=r['work']
+   if list(original)!=list(current):
+    f=(current[1]-current[0])/(original[1]-original[0]);lo,hi=(current[0]+(x-original[0])*f for x in (lo,hi))
+  bx(holds,'hold',lo,hi,min(B*.5,5.8),z-.02,.62*v,front=.25,rear=.25)
+ wx=r.get('_trawl_winch_x',a-2.5*v);dr=1.05;ww=min(B*.43,4.8)
  bx(gear,'machine',wx-1.65*v,wx+1.65*v,ww+.4*v,z-.04,.55*v)
  cyl(gear,'drum',(wx,-ww/2,z+dr+.48*v),dr,ww,1)
  for yy in (-ww/2,ww/2-.40*v):cyl(gear,'machine',(wx,yy,z+dr+.48*v),dr+.26*v,.40*v,1)
@@ -54,70 +62,148 @@ def trawl_equipment(r):
   for x in (x0+.24*(x1-x0),x0+.76*(x1-x0)):bx(gear,'machine',x-.45*v,x+.45*v,bw*.82,z-.03,1.4*v,front=.12,rear=.12)
  return body,holds,gear,masts
 
-def trawler_parts(r):
- body,holds,gear,masts=trawl_equipment(r)
- L,B,z=r['L'],r['B'],2.2+r['free'];a,b,w,h=r['house'];p,q,pw,ph=r['helm'];sx,sd,sh=r['stack'];ca,cb,ch=r['case'];ah,al,inset=r['aft_module'];cw=r['case_width'];raised=r['raised_bridge'];front=r['helm_front']
- def bx(role,a,b,w,zz,hh,front=.5,rear=.5):box(body,role,a,b,w,zz,hh,front=front,rear=rear)
- def rounded(role,aa,bb,ww,zz,hh,radius):
-  ang=np.linspace(-np.pi/2,np.pi/2,9);pts=np.c_[aa+radius*(1-np.cos(ang)),ww/2*np.sin(ang)];pts=np.r_[pts,[[bb-.5,ww/2],[bb,ww/2-.5],[bb,-ww/2+.5],[bb-.5,-ww/2]]];sweep(body,role,[np.c_[pts,np.full(len(pts),t)] for t in (zz,zz+hh)])
- def bridgebox(role,aa,bb,ww,zz,hh,rad,rear=.5):
-  if raised and r.get('refined'):rounded(role,aa,bb,ww,zz,hh,rad)
-  else:bx(role,aa,bb,ww,zz,hh,rad,rear)
- bh=4 if raised else h;bx('bridge-base',a,b,w,z-.06,bh+.06,.8,.4)
- if raised:bridgebox('bridge-apron',p-.4,q+.4,pw+.8,z+bh-.06,h-bh+.06,front+.4,.7)
- bridgebox('helm',p,q,pw,z+h-.06,ph+.06,front,.45);bridgebox('roof',p-.32,q+.32,pw+.64,z+h+ph,.55,front+.15,.65)
- bx('casing',ca,cb,cw,z-.06,ch+.06,.45,.85)
+def author_trawler_house(r):
+ L,z=r['L'],2.2+r['free'];a,b,w,h=r['house'];p,q,pw,ph=r['helm'];sx,sd,sh=r['stack'];ca,cb,ch=r['case'];ah,al,inset=r['aft_module'];cw=r['case_width'];raised=r['raised_bridge'];front=r['helm_front']
+ house=native_house.NativeHouse(r,archetype='steam-side-trawler')
+ def bx(identity,paint,parent,role,a,b,w,zz,hh,front=.5,rear=.5):
+  return house.box(identity,paint,parent,role,a,b,w,zz,hh,front=front,rear=rear)
+ def bridgebox(identity,paint,parent,role,aa,bb,ww,zz,hh,rad,rear=.5):
+  if raised and r.get('refined'):
+   ang=np.linspace(-np.pi/2,np.pi/2,9);pts=np.c_[aa+rad*(1-np.cos(ang)),ww/2*np.sin(ang)];pts=np.r_[pts,[[bb-.5,ww/2],[bb,ww/2-.5],[bb,-ww/2+.5],[bb-.5,-ww/2]]]
+   return house.add(identity,paint,parent,role,[np.c_[pts,np.full(len(pts),t)] for t in (zz,zz+hh)])
+  return bx(identity,paint,parent,role,aa,bb,ww,zz,hh,rad,rear)
+ bh=4 if raised else h
+ base=bx('bridge-base','bridge-base','hull','accommodation',a,b,w,z-.06,bh+.06,.8,.4)
+ support='bridge-base'
+ if raised:
+  bridgebox('bridge-apron','bridge-apron',support,'foundation',p-.4,q+.4,pw+.8,z+bh-.06,h-bh+.06,front+.4,.7);support='bridge-apron'
+ bridgebox('wheelhouse','helm',support,'wheelhouse',p,q,pw,z+h-.06,ph+.06,front,.45)
+ bridgebox('wheelhouse-roof','roof','wheelhouse','wheelhouse-roof',p-.32,q+.32,pw+.64,z+h+ph,.55,front+.15,.65)
+ bx('machinery-casing','casing','hull','casing',ca,cb,cw,z-.06,ch+.06,.45,.85)
  if ah and al>0:
-  aw=cw-(1.8 if inset else .4);aa=cb-al;bx('aft-cabin',aa,cb-.15,aw,z+ch-.05,max(.8,ah-ch)+.05,.45,.7);bx('aft-roof',aa-.15,cb-.05,aw+.3,z+max(ah,ch+.8),.32,.5,.7)
- if raised:bridgebox('bridge-platform',p-.55,q+.55,pw+1.4,z+h-.45,.40,front+.4,.65)
+  aw=cw-(1.8 if inset else .4);aa=cb-al
+  bx('aft-cabin','aft-cabin','machinery-casing','accommodation',aa,cb-.15,aw,z+ch-.05,max(.8,ah-ch)+.05,.45,.7)
+  bx('aft-roof','aft-roof','aft-cabin','weather-deck',aa-.15,cb-.05,aw+.3,z+max(ah,ch+.8),.32,.5,.7)
+ if raised:bridgebox('bridge-platform','bridge-platform',support,'weather-deck',p-.55,q+.55,pw+1.4,z+h-.45,.40,front+.4,.65)
  if r.get('refined'):
-  # Roof service details are small independent native modules, not enlarged replicas.
-  if ah and al>=4:
-   bx('aft-skylight',cb-al+1,cb-1,min(3.4,cw*.45),z+max(ah,ch+.8)+.29,.7,.25,.25)
+  if ah and al>=4:bx('aft-skylight','aft-skylight','aft-roof','skylight',cb-al+1,cb-1,min(3.4,cw*.45),z+max(ah,ch+.8)+.29,.7,.25,.25)
   if raised:
-   # Open white deck rails on the outer edges of the bridge roof; not a solid wall.
-   rz=z+h+ph+.55;rail_y=pw/2-.45
+   rz=z+h+ph+.55;rail_y=pw/2-.45;count=0
    def rail(a,b):
-    tmp=[];beam(tmp,a,b,.70);body.extend(replace(f,part='bridge-rail') for f in tmp)
+    nonlocal count
+    count+=1;house.add(f'bridge-rail-{count}','bridge-rail','wheelhouse-roof','rail',beam_sections(a,b,.70))
    for y in (-rail_y,rail_y):
     for xx in (p+front+.6,q-.65):rail((xx,y,rz-.08),(xx,y,rz+1.35))
     rail((p+front+.6,y,rz+1.35),(q-.65,y,rz+1.35))
    rail((q-.65,-rail_y,rz+1.35),(q-.65,rail_y,rz+1.35))
- basez=z+ch;cyl(body,'stack',(sx,0,basez-.06),sd/2,sh+.06);cyl(body,'cap',(sx,0,basez+sh*.75),sd/2+.06,sh*.25+.04)
+ basez=z+ch
+ house.cyl('funnel','stack','machinery-casing','funnel',(sx,0,basez-.06),sd/2,sh+.06)
+ house.cyl('funnel-cap','cap','funnel','exhaust',(sx,0,basez+sh*.75),sd/2+.06,sh*.25+.04)
  if L>=64:
-  for yy in (-cw*.32,cw*.32):
-   x=sx-1.7;zz=basez+3.2;cyl(body,'vent',(x,yy,basez-.04),.48,3.25);tmp=[];beam(tmp,(x,yy,zz),(x-.7,yy,zz),.92);body.extend(replace(f,part='vent') for f in tmp)
- return body,holds,gear,masts
+  for i,yy in enumerate((-cw*.32,cw*.32)):
+   x=sx-1.7;zz=basez+3.2;name=f'vent-{i}'
+   house.cyl(name,'vent','machinery-casing','vent',(x,yy,basez-.04),.48,3.25)
+   house.add(name+'-head','vent',name,'vent',beam_sections((x,yy,zz),(x-.7,yy,zz),.92))
+ native_house.work_reservation(house.graph,base,*r['work'],direction='fore')
+ house.graph['winch_reference']=edge_reference(base,0,a-2.5)
+ # Keep exact reviewed facade/station references (rounded sweeps may have
+ # bounds differing from the nominal dimensions). Edits resolve deltas from
+ # the original physical envelopes, never from recipe preview dimensions.
+ house.graph['trawler_reference']={k:copy.deepcopy(r[k]) for k in ('house','helm','stack','case','aft_module','case_width','work','raised_bridge','refined') if k in r}
+ house.graph['trawler_reference']['boxes']={n['id']:n['part']['box'][:] for n in house.graph['nodes']}
+ return house.graph
+
+
+def trawler_dimensions(r, graph=None, parts=None):
+ if graph is None:graph,parts=native_house.resolve(r,author_trawler_house)
+ ref=graph['trawler_reference'];by={p['name']:p['box'] for p in parts};old=ref['boxes']
+ def delta(name,index):return by[name][index]-old[name][index]
+ def dim(name,i,j):return delta(name,j)-delta(name,i)
+ a,b,w,h=ref['house'];p,q,pw,ph=ref['helm'];sx,sd,sh=ref['stack'];ca,cb,ch=ref['case'];ah,al,inset=ref['aft_module']
+ top=delta('wheelhouse',4)
+ if 'aft-cabin' in by:
+  ah+=delta('aft-cabin',5);al-=delta('aft-cabin',0)-delta('machinery-casing',1)
+ return dict(house=[a+delta('bridge-base',0),b+delta('bridge-base',1),w+dim('bridge-base',2,3),h+top],
+  helm=[p+delta('wheelhouse',0),q+delta('wheelhouse',1),pw+dim('wheelhouse',2,3),ph+dim('wheelhouse',4,5)],
+  stack=[sx+(delta('funnel',0)+delta('funnel',1))/2,sd+dim('funnel',0,1),sh+dim('funnel',4,5)],
+  case=[ca+delta('machinery-casing',0),cb+delta('machinery-casing',1),ch+delta('machinery-casing',5)],
+  case_width=ref['case_width']+dim('machinery-casing',2,3),aft_module=[ah,al,inset],
+  work=list(native_house.resolve_work(graph,parts,r['L'])),_trawl_winch_x=resolve_edge(graph['winch_reference'],parts),
+  raised_bridge=ref['raised_bridge'],refined=ref.get('refined',False),gear=r['study_gear'])
+
+
+def trawler_parts(r):
+ graph,parts=native_house.resolve(r,author_trawler_house)
+ projected={**r,**trawler_dimensions(r,graph,parts)}
+ _,holds,gear,masts=trawl_equipment(projected)
+ return native_house.faces(parts),holds,gear,masts
+
+def author_utility_house(r):
+ """Author the reviewed tender solids after the frozen hull support fit.
+
+ Stable graph identities are independent of the legacy grouped paint names.
+ The low casings and overlapping funnel collar are machinery, not storeys.
+ """
+ L,z=r['L'],2.2+r['free'];layout=r['study_layout'];s=L/80;v=max(.72,min(1.16,s**.48));a,b,w,h=r['house'];p,q,pw,ph=r['helm'];sx,sd,sh=r['stack']
+ house=native_house.NativeHouse(r,archetype='steam-utility-working-house')
+ mode=r.get('study_massing','continuous')
+ main='accommodation';rear=main;stack_support=main
+ if mode=='split':
+  bb=q+1.4*v
+  base=house.box(main,'house','hull','accommodation',a,bb,w,z-.08,h+.08,front=min(1.25,w*.14),rear=.6*v)
+  rear='machinery-casing';house.box(rear,'house','hull','casing',bb-.12,b,w*.79,z-.08,h*.61+.08,front=.55*v,rear=.8*v)
+  stack_support='funnel-foundation';house.box(stack_support,'house',rear,'foundation',sx-sd*.9,sx+sd*.9,min(w*.60,sd*1.6),z+h*.61-.06,h*.39+.06,front=.45*v,rear=.45*v)
+ elif mode=='compact':
+  base=house.box(main,'house','hull','accommodation',a,q+1.5*v,w,z-.08,h+.08,front=.75*v,rear=.45*v)
+  rear='machinery-casing';house.box(rear,'house','hull','casing',q+1.3*v,b,w*.65,z-.08,h*.8+.08,front=.4*v,rear=.7*v)
+  stack_support='funnel-foundation';house.box(stack_support,'house',rear,'foundation',sx-sd*.7,sx+sd*.7,sd*1.25,z+h*.8-.03,h*.2+.03,front=.35*v,rear=.35*v)
+ else:
+  base=house.box(main,'house','hull','accommodation',a,b,w,z-.08,h+.08,front=min(1.25,w*.14),rear=min(1.8,w*.18))
+ house.box('wheelhouse','helm',main,'wheelhouse',p,q,pw,z+h-.06,ph+.06,front=r['helm_front'],rear=.55*v)
+ house.box('wheelhouse-roof','roof','wheelhouse','wheelhouse-roof',p-.35*v,q+.35*v,pw+.65*v,z+h+ph,.65*v,front=r['helm_front'],rear=.65*v)
+ cw=min(w*.64,sd*1.55);ca=max(q+.45*v,sx-sd*.9);cb=min(b-.25,sx+sd*.9)
+ if cb-ca>1.2:house.box('funnel-collar','house',stack_support,'casing',ca,cb,cw,z+h-.05,1.35*v,front=.45*v,rear=.45*v)
+ ang=np.arange(16)*2*np.pi/16;rake=0.
+ def stackseg(name,paint,parent,role,lo,hi,rad):
+  return house.add(name,paint,parent,role,[np.c_[sx+rake*t/sh+rad*np.cos(ang),rad*np.sin(ang),np.full(16,z+h+t)] for t in (lo,hi)])
+ stackseg('funnel','stack',stack_support,'funnel',-.05,sh,sd/2);stackseg('funnel-cap','cap','funnel','exhaust',sh-1.45*v,sh+.05,sd/2+.12)
+ if layout in ('F-b','F-f','U-d','U-f') and b<L*.9:
+  house.box('aft-service-room','house','hull','service',b-.1,min(L*.91,b+5*s),w*.62,z-.04,1.8*v,front=.4,rear=.7)
+ if mode=='shelter':
+  house.box('aft-shelter','house','hull','service',b-.1,min(L*.925,b+4*s),w*.61,z-.04,2.1*v,front=.35,rear=.6)
+ if layout in ('F-d','U-f'):house.box('forward-service-room','house','hull','service',a-3.8*s,a+.12,w*.58,z-.04,1.65*v,front=.55,rear=.3)
+ native_house.work_reservation(house.graph,base,L*.20,a-2.4*v,direction='fore')
+ aft=next(n['part'] for n in house.graph['nodes'] if n['id']==rear)
+ house.graph['stern_mast_reference']=edge_reference(aft,1,b+3*s)
+ return house.graph
+
+
+@lru_cache(maxsize=16)
+def utility_hull_frame(hull_id):
+ """Frozen hull landing datum and beam, in native world-pixel units."""
+ spec=json.loads((ROOT/'vocabulary/hulls'/hull_id/'spec.json').read_text())
+ return spec['beam']*fg.S,spec['deck_z']*fg.S
+
+
+def utility_dimensions(r):
+ """Compatibility geometry summary derived from the edited authoritative graph."""
+ graph,parts=native_house.resolve(r,author_utility_house)
+ by={p['name']:p['box'] for p in parts}
+ a,_,lo,hi,floor,top=by['accommodation']
+ b=by.get('machinery-casing',by['accommodation'])[1]
+ p,q,pl,pr,pz,pt=by['wheelhouse'];fa,fb,_,_,fz,ft=by['funnel']
+ return dict(house=[a,b,hi-lo,top-(floor+.08)],helm=[p,q,pr-pl,pt-pz-.06],
+             stack=[(fa+fb)/2,fb-fa,ft-fz-.05],gear=r['study_gear'],
+             work=list(native_house.resolve_work(graph,parts,r['L'])))
+
 
 def utility_parts(r):
- L,B,z=r['L'],r['B'],2.2+r['free'];g=r['study_gear'];layout=r['study_layout'];s=L/80;v=max(.72,min(1.16,s**.48));a,b,w,h=r['house'];p,q,pw,ph=r['helm'];sx,sd,sh=r['stack'];body=[];holds=[];gear=[];masts=[]
- mode=r.get('study_massing','continuous')
- if mode=='split':
-  # Separate bridge plinth and lower, narrower machinery casing with a visible step.
-  bb=q+1.4*v
-  box(body,'house',a,bb,w,z-.08,h+.08,front=min(1.25,w*.14),rear=.6*v)
-  box(body,'house',bb-.12,b,w*.79,z-.08,h*.61+.08,front=.55*v,rear=.8*v)
-  box(body,'house',sx-sd*.9,sx+sd*.9,min(w*.60,sd*1.6),z+h*.61-.06,h*.39+.06,front=.45*v,rear=.45*v)
- elif mode=='compact':
-  box(body,'house',a,q+1.5*v,w,z-.08,h+.08,front=.75*v,rear=.45*v)
-  box(body,'house',q+1.3*v,b,w*.65,z-.08,h*.8+.08,front=.4*v,rear=.7*v)
-  box(body,'house',sx-sd*.7,sx+sd*.7,sd*1.25,z+h*.8-.03,h*.2+.03,front=.35*v,rear=.35*v)
- else:
-  box(body,'house',a,b,w,z-.08,h+.08,front=min(1.25,w*.14),rear=min(1.8,w*.18))
- box(body,'helm',p,q,pw,z+h-.06,ph+.06,front=r['helm_front'],rear=.55*v)
- box(body,'roof',p-.35*v,q+.35*v,pw+.65*v,z+h+ph,.65*v,front=r['helm_front'],rear=.65*v)
- cw=min(w*.64,sd*1.55);ca=max(q+.45*v,sx-sd*.9);cb=min(b-.25,sx+sd*.9)
- if cb-ca>1.2:box(body,'house',ca,cb,cw,z+h-.05,1.35*v,front=.45*v,rear=.45*v)
- ang=np.arange(16)*2*np.pi/16;rake=0.
- def stackseg(name,lo,hi,rad):
-  sweep(body,name,[np.c_[sx+rake*t/sh+rad*np.cos(ang),rad*np.sin(ang),np.full(16,z+h+t)] for t in (lo,hi)])
- stackseg('stack',-.05,sh,sd/2);stackseg('cap',sh-1.45*v,sh+.05,sd/2+.12)
- if layout in ('F-b','F-f','U-d','U-f') and b<L*.9:
-  box(body,'house',b-.1,min(L*.91,b+5*s),w*.62,z-.04,1.8*v,front=.4,rear=.7)
- if mode=='shelter':
-  box(body,'house',b-.1,min(L*.925,b+4*s),w*.61,z-.04,2.1*v,front=.35,rear=.6)
- if layout in ('F-d','U-f'):box(body,'house',a-3.8*s,a+.12,w*.58,z-.04,1.65*v,front=.55,rear=.3)
- start=L*.20;end=a-2.4*v;span=end-start
+ L,B,z=r['L'],r['B'],2.2+r['free'];g=r['study_gear'];s=L/80;v=max(.72,min(1.16,s**.48))
+ graph,parts=native_house.resolve(r,author_utility_house)
+ if r.get('geometry_source')=='house_graph':
+  B,deck=utility_hull_frame(r['hull_id']);z=2.2+(deck-2.2)
+ body=native_house.faces(parts);holds=[];gear=[];masts=[]
+ start,end=native_house.resolve_work(graph,parts,L);span=end-start
  hx=start+span*.28;hw=min(2.4*v,span*.16)
  box(holds,'hold',hx-hw,hx+hw,B*.32,z-.02,.66*v,front=.35,rear=.35)
  wx=end-2.3*v;dr=1.05*v
@@ -153,7 +239,7 @@ def utility_parts(r):
   else:
    for y,t in [(-yy,top1),(yy,top2)]:boom(x,y,t,start+.12*span,y*.4,9)
  else:raise ValueError(g)
- mx=min(L*.91,b+3*s);rod(masts,(mx,0,z-.04),(mx+.4*v,0,z+(11 if g.startswith('trawl') else 12)*v),1.05*v)
+ mx=min(L*.91,resolve_edge(graph['stern_mast_reference'],parts));rod(masts,(mx,0,z-.04),(mx+.4*v,0,z+(11 if g.startswith('trawl') else 12)*v),1.05*v)
  return body,holds,gear,masts
 
 def trawler_base_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None):
@@ -167,7 +253,7 @@ def trawler_base_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen
  for i,name in enumerate(names,1):
   if i<=frozen['count']:continue
   mask=ids==i
-  if name=='stack':shade(mask,[3,5,7,8] if r['study_finish']=='black' else [35,36,37,38])
+  if name=='stack':shade(mask,funnel_ramp([3,5,7,8] if r['study_finish']=='black' else [35,36,37,38]))
   elif name=='cap':shade(mask,[1,2,3,4])
   elif name=='helm':shade(mask,[73,74,75,76] if r['study_finish']=='timber' else [7,9,11,13])
   elif name=='roof':shade(mask,[5,7,9,10])
@@ -179,6 +265,7 @@ def trawler_base_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen
  return (pix,win,data) if with_surface_data else (pix,win)
 
 def trawler_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None):
+ if r.get('geometry_source')=='house_graph' and '_trawl_winch_x' not in r:r={**r,**trawler_dimensions(r)}
  if surface_data:return trawler_base_paint(r,m,d,surface_data=True,frozen=frozen)
  pix,win,data=trawler_base_paint(r,m,d,with_surface_data=True,frozen=frozen);ids,n,loc,names=data;x,y,z=loc.transpose(2,0,1);zz=2.2+r['free'];ang=np.radians(HEAD[d]);rot=np.array([[np.cos(ang),-np.sin(ang),0],[np.sin(ang),np.cos(ang),0],[0,0,1.]]);ln=n@rot;tone=working_craft_light(n)
  def shade(mask,ramp):
@@ -210,13 +297,18 @@ def utility_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None
  for i,name in enumerate(names,1):
   if i<=frozen['count']:continue
   mask=ids==i
-  if name=='stack':shade(mask,[3,4,5,7] if r['study_finish']=='black' else [62,63,64,65])
+  if name=='stack':shade(mask,funnel_ramp([3,4,5,7] if r['study_finish']=='black' else [62,63,64,65]))
   elif name=='cap':shade(mask,[1,2,3,4])
   elif name=='roof':shade(mask,[71,72,73,74] if r['study_finish']=='buff' else [5,7,9,11])
   elif name=='house':
    # Flat casing roof tone, small side glazing on vertically facing lower-house walls.
-   shade(mask&(ln[...,2]>.8),[7,8,9,10]);aa,bb,ww,hh=r['house']
-   sel=mask&(abs(ln[...,1])>.90)&(abs(ln[...,2])<.15)&(x>aa+1.7)&(x<bb-1.7)&(h>z+hh*.43)&(h<z+hh*.77)&((x-aa-1.7)%4.7<1.25)
+   shade(mask&(ln[...,2]>.8),[7,8,9,10])
+   if r.get('geometry_source')=='house_graph':
+    by={n['id']:n['part']['box'] for n in r['house_graph']['nodes']}
+    aa,_,_,_,floor,top=by['accommodation'];bb=by.get('machinery-casing',by['accommodation'])[1]
+    floor+=.08;hh=top-floor
+   else:aa,bb,ww,hh=r['house'];floor=z
+   sel=mask&(abs(ln[...,1])>.90)&(abs(ln[...,2])<.15)&(x>aa+1.7)&(x<bb-1.7)&(h>floor+hh*.43)&(h<floor+hh*.77)&((x-aa-1.7)%4.7<1.25)
    win[sel]=17
   elif name=='hold':shade(mask,[5,7,8,9])
   elif name=='drum':shade(mask,[3,5,7,9])

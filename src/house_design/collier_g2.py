@@ -1,7 +1,7 @@
 """Seeded Gen 2 collier grammar on the six frozen coastal hulls.
 Geometry domains and equipment rerolls are independent. No cargo derricks.
 """
-from ..component_geometry import hold_sections
+from ..component_geometry import hold_sections, span_stations
 import numpy as np
 import json
 from functools import lru_cache
@@ -45,6 +45,9 @@ def compose(h,seed,index,strength,selection):
     edges=[[names.get(v['on'],v['on']),names.get(v['id'],v['id'])] for v in authored['nodes']]
     r['house_graph']=graph_from_parts(r,r['preview_parts'],dict(support=edges,**r['collier_layout']))
     assert build_resolved_parts(r['house_graph'])==r['preview_parts']
+    r['geometry_source']='house_graph'
+    from .steam_roles import collier
+    collier(r['house_graph'], reviewed=False)
     return r
 
 COL={44: (0, 0, 0, 0, 0, 0), 64: (0.15, 0.15, 0.2, 0.2, 0.15, 0.2), 80: (0.45, 0.35, 0.35, 0.6, 0.35, 0.4), 96: (0.75, 0.55, 0.55, 1.1, 0.55, 0.65), 112: (0.95, 0.7, 0.8, 1.4, 0.75, 0.85), 128: (1.0, 0.75, 0.85, 1.6, 0.8, 0.95)}
@@ -97,10 +100,10 @@ def integrate_foundation(s,r):
     zones=r['collier_layout']['zones']; aftzone=next(q for q in zones if abs(q[0]-(b+.75))<.01)
     limit=max(0.,aftzone[1]-aftzone[0]-(aftzone[2]*5+(aftzone[2]-1)*1.8)); extra=min(extra,max(0.,limit-shoulder))
     if limit<shoulder: raised=False; shoulder=0.
-    newb=b+extra; sample=np.r_[a,xs[(xs>a)&(xs<newb)],newb]; mh=float(np.min(np.interp(sample,xs,width)))/2-.15
+    newb=b+extra; sample=span_stations(xs,a,newb); mh=float(np.min(np.interp(sample,xs,width)))/2-.15
     island['box'][1]=newb; island['box'][2:4]=[max(l,cy-mh),min(rr,cy+mh)]
     if raised:
-        fb=newb+shoulder; knots=np.unique(np.r_[a,xs[(xs>a+1e-6)&(xs<fb-1e-6)],fb]); ww=np.interp(knots,xs,width)/2-.08
+        fb=newb+shoulder; knots=np.unique(span_stations(xs,a,fb,1e-6)); ww=np.interp(knots,xs,width)/2-.08
         height={80:1.,96:1.2,112:1.3,128:1.4}[n]; delta={80:0.,96:1.15,112:1.85,128:1.15}[n]
         base=float(np.min(np.interp(knots,xs,zs)))-.17; zt=float(np.max(np.interp(knots,xs,zs)))+height
         lift=height*.65+delta; f=shell('island-foundation',knots,ww,cy,base,zt+delta); f.update(rail_colour='hull',island_foundation=True,house_decals={'roof':'deck'})
@@ -129,7 +132,7 @@ def holds(s,r):
         ws=[1.] if c==1 else er.choice([[.38,.62],[.5,.5],[.62,.38]]) if c==2 else er.choice([[.28,.36,.36],[.33,.34,.33],[.38,.34,.28]])
         if avail*min(ws)<4.2:ws=[1/c]*c
         for f in ws:
-            e=a+avail*f;sample=np.r_[a,xs[(xs>a)&(xs<e)],e];w=min(B*er.uniform(.83,.90),float(np.min(np.interp(sample,xs,width)))-.8)
+            e=a+avail*f;sample=span_stations(xs,a,e);w=min(B*er.uniform(.83,.90),float(np.min(np.interp(sample,xs,width)))-.8)
             if w>=4.2:out.append((float(a),float(e),float(w),er.uniform(1.35,1.95)))
             a=e+gap
     return out
@@ -141,7 +144,7 @@ def equipment(s,r,parts):
     n=s['length_px'];xs,zs,width=profile(s);cy=s['beam']*SCALE/2;deck=lambda x:float(np.interp(x,xs,zs));opt=r['overlays'];h=[];gear=[];masts=[];R=deck_gear.rect
     if opt.get('hatches'):
         for i,(a,b,w,height) in enumerate(holds(s,r)):
-            t=.85;ds=np.interp(np.r_[a,xs[(xs>a)&(xs<b)],b],xs,zs);bottom=float(ds.min())-.12;floor=float(ds.max())+.10;top=floor+height;y0,y1=cy-w/2,cy+w/2
+            t=.85;ds=np.interp(span_stations(xs,a,b),xs,zs);bottom=float(ds.min())-.12;floor=float(ds.max())+.10;top=floor+height;y0,y1=cy-w/2,cy+w/2
             h.extend(R(f'hold-{i}' if role=='floor' else f'coaming-{i}-{role}',*bounds) for role,bounds in hold_sections(a,b,y0,y1,bottom,floor,top,t))
     mr=rng(f"{r['collier_trial']}:{r.get('mast_seed',0)}",'collier',n,'masts');gr=rng(f"{r['collier_trial']}:{r.get('gear_seed',0)}",'collier',n,'gear');by={p['name']:p for p in parts};fore=r['collier_layout']['fore'];flat=r['collier_layout']['branch']=='flatiron';H=(7+n*.065)*(.65 if flat else 1)*mr.uniform(.90,1.12)
     x=float(fore*mr.uniform(.50,.66));z=deck(x)

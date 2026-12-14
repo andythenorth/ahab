@@ -4,14 +4,16 @@ building hatches and gear: no longitudinal scaling of fittings.
 """
 import copy
 import random
-from ..component_geometry import hold_sections
+from ..component_geometry import span_stations, translate_vertical
 import numpy as np
 from ..hull import hull_rings, SCALE, native_deck_profile
 from ..deck_gear import rect
+from ..house_design.equipment_attachments import attachment, mast_attachment, KEYS
 from ..frozen_freight import load
 from .geometry import parts, proportions, station, wing_variant
 from .joins import modify
 from .stern import stern
+from .cargo_authority import author as author_cargo, hatch_parts
 
 # Deliberately different preferred stations; the outer choices retain broad variation.
 STATIONS={80:(.46,.40,.505,.49),96:(.38,.36,.41,.44),112:(.51,.46,.49,.535),128:(.35,.39,.37,.42)}
@@ -62,7 +64,7 @@ def architecture(r,profile):
     if "after-store" in pp:
         a=pp["after-store"]["box"];d=-.85 if profile==1 else .85;a[5]+=d
         for p in r["preview_parts"]:
-            if p["name"].startswith("bell-vent-") and "box" in p and a[0]<=sum(p["box"][:2])/2<=a[1]:p["box"][4]+=d;p["box"][5]+=d
+            if p["name"].startswith("bell-vent-") and "box" in p and a[0]<=sum(p["box"][:2])/2<=a[1]:translate_vertical(p,d)
         g=r["frozen_freight_gear"]
         for foot in g['gear_solids']:
             if foot['name']!='island-mast-foot':continue
@@ -84,10 +86,10 @@ def cargo(s,r,slot,profile=0):
     g=dict(old,hatches=[],gear_solids=keep,mast_lines=masts,gear_lines=[]);r['frozen_freight_gear']=g
     xs,zs,widths=native_deck_profile(s);cy=s['beam']*SCALE/2
     deck=lambda x:float(np.interp(x,xs,zs))
-    def half(a,b):return float(min(np.interp(np.r_[a,xs[(xs>a)&(xs<b)],b],xs,widths))*.5)
+    def half(a,b):return float(min(np.interp(span_stations(xs,a,b),xs,widths))*.5)
     island=pp['island']['box']; sternpart=pp.get('enclosed-poop',pp.get('aft-promenade-house')); end=sternpart['box'][0]
     banks=[(max(s['raised_end_cuts']['bow']+1.0,pp['bow-service-locker']['box'][1]+.7),island[0]-.8),(island[1]+.8,end-1.0)]
-    holds=[]; cranes=[]; pads=[]
+    holds=[]; cranes=[]; pads=[]; attachments=[]
     # Fixed gear footprint, minimum hatch opening, no fractional count or compression.
     pad=3.0 if n<=96 else 3.5; gap=.45; co=.65
     minspan=MIN_COVER[n]+2*co
@@ -110,12 +112,7 @@ def cargo(s,r,slot,profile=0):
             else:
                 lo,hi=pos+gap,pos+gap+pad;bank_g.append((lo,hi));pos=hi+gap
         for lo,hi in bank_h:
-            j=len(holds); h=half(lo,hi)-.75;z=min(deck(lo),deck(hi))-.12
-            if h<2:raise ValueError('Hatch too narrow')
-            l,rr=cy-h,cy+h; g['hatches'] += [rect(f'cover-{j}' if role=='floor' else f'coaming-{j}-{role[0]}',*bounds,.08 if role=='floor' else .06) for role,bounds in hold_sections(lo,hi,l,rr,z,z+.85,z+1,co)]
-            # Two or three native panel joints, modelled at hatch height.
-            for k,t in enumerate(np.linspace(lo+co,hi-co,4 if hi-lo>=12 else 3)[1:-1]):
-                g['hatches'].append(rect(f'hold-seam-cover-{j}-{k}',t-.30,t+.30,l+co,rr-co,z+.85,z+.96))
+            j=len(holds);g['hatches'] += hatch_parts(s,j,lo,hi)
             holds.append([lo,hi]);
         for lo,hi in bank_g:
             j=len(cranes); x=(lo+hi)/2; h=half(lo,hi)-.6;z=min(deck(lo),deck(hi))-.16
@@ -130,6 +127,7 @@ def cargo(s,r,slot,profile=0):
             tip=.64 if profile==2 else .54
             targets=[(u+v)/2 for u,v in bank_h if abs((u+v)/2-x)<=length/2+pad/2+gap+.01]
             if not targets:raise ValueError('Crane without served hold')
+            starts={key:len(g[key]) for key in KEYS}
             if reefer:
                 off=min(h-1.1,(s['beam']*SCALE)*.25)
                 for sign in (-1,1):
@@ -141,7 +139,23 @@ def cargo(s,r,slot,profile=0):
                 g['gear_solids'] += [rect(f'mast-step-{j}',x-.65,x+.65,cy-.6,cy+.6,top-.12,top+.7,.12),rect(f'winch-{j}',x-.8,x+.8,cy-1.7,cy+1.7,top-.1,top+1.1,.12)]
                 g['mast_lines'] += [[[x,cy,top],[x,cy,top+height],2,65],[[x,cy-1.15,top+height*.8],[x,cy+1.15,top+height*.8],1,65]]
                 for t in targets:g['gear_lines'].append([[x,cy,top+height*.25],[t,cy,top+height*tip],1,65])
+            attachments.append(attachment(name,pl,g,starts))
             cranes.append({'x':x,'height':height,'targets':targets});pads.append([lo,hi])
+    # Existing island and enclosed-poop navigation masts have separate
+    # authored roof supports. Retain the reference foot overlap and line order.
+    for foot_name, owner in (('island-mast-foot','after-store'),
+                             ('stern-mast-foot','enclosed-poop')):
+        if owner not in pp: continue
+        matches=[(i,q) for i,q in enumerate(g['gear_solids']) if q['name']==foot_name]
+        if not matches: continue
+        if len(matches)!=1: raise ValueError('Ambiguous navigation mast foot')
+        i,foot=matches[0]; x=sum(foot['box'][:2])/2
+        lines=[j for j,line in enumerate(g['mast_lines'])
+               if abs(line[0][0]-x)<.08 and abs(line[1][0]-x)<.08]
+        if not lines: raise ValueError('Roof mast without line geometry')
+        attachments.append(mast_attachment(owner,pp[owner],{'gear_solids':[i],'mast_lines':lines}))
+    r['house_graph']['equipment_attachments']=attachments
+    r['house_graph']['freight_cargo']=author_cargo(s,r['preview_parts'],holds,pads,banks,attachments,g,MIN_COVER[n])
     g['role_ramps']=True
     g['hold_ramp']=[3,4,5,5] if reefer else [39,40,40,40]
     r['study_equipment']={'holds':holds,'masts':[],'spans':banks,'pads':pads,'cranes':cranes,'min_cover':MIN_COVER[n]}

@@ -25,14 +25,17 @@ class Finding:
 # or a reviewed exception reference; the caller is responsible for its truth.
 CHECKS = {'P007.axis': 'P007', 'P008.bridge_fit': 'P008',
           'P017.window_clearance': 'P017', 'P017.backing': 'P017', 'P017.backing_clearance': 'P017',
-          'P007.contact_surface': 'P007', 'P007.contact_darkening': 'P007'}
+          'P007.contact_surface': 'P007', 'P007.contact_darkening': 'P007',
+          'P026.chromatic_isolation': 'P026', 'P026.neutral_isolation': 'P026'}
 POLICIES = {'P007.axis': ('owner-approval',),
             'P008.bridge_fit': ('owner-approval', 'reviewed-exception'),
             'P017.window_clearance': ('owner-approval',),
             'P017.backing': ('owner-approval',),
             'P017.backing_clearance': ('owner-approval',),
             'P007.contact_surface': ('owner-approval',),
-            'P007.contact_darkening': ('owner-approval',)}
+            'P007.contact_darkening': ('owner-approval',),
+            'P026.chromatic_isolation': ('owner-approval',),
+            'P026.neutral_isolation': ('owner-approval',)}
 
 
 def _finding(check, status, detail, component='', heading=''):
@@ -182,6 +185,23 @@ def contact_findings(evidence=None, heading=''):
                      f'{invalid} changed pixels outside unprotected visible horizontal structure faces',heading=heading),
             _finding('P007.contact_darkening','warn' if lighter or not darker else 'pass',
                      f'{darker} darkened, {lighter} lightened of {evidence["changed"]} changed contact pixels',heading=heading)]
+
+
+def funnel_palette_findings(summary=None, roles=None):
+    """Cross-heading isolation with optional explicitly painted material regions."""
+    chromatic='P026.chromatic_isolation';neutral='P026.neutral_isolation'
+    if not summary or not summary['funnel']:
+        return [_finding(k,'unchecked','No visible supported funnel ownership evidence') for k in (chromatic,neutral)]
+    shared=summary['shared_chromatic'];grey=summary['shared_neutral']
+    if roles is not None:
+        bad=roles['body_shared'] or roles['body_outside_reserved'] or roles['reserved_outside_funnel']
+        detail=(f"Body outside reserved ramp: {roles['body_outside_reserved']}; shared body: {roles['body_shared']}; "
+                f"reserved outside funnel: {roles['reserved_outside_funnel']}; cap/band overlaps: {roles['cap_shared']}/{roles['band_shared']}")
+        body_finding=_finding(neutral,'fail' if bad else 'pass' if roles['complete'] else 'unchecked',detail)
+    else:
+        body_finding=_finding(neutral,'unchecked',f'Observed shared neutral indices: {grey}; cap/body/band roles not separately identified')
+    return [_finding(chromatic,'fail' if shared else 'pass' if summary['chromatic'] else 'unchecked',
+                     f'Shared chromatic funnel indices across sampled headings: {shared}' if summary['chromatic'] else 'No chromatic funnel pixels'),body_finding]
 
 
 def report(findings, *, validation='warn', suppress=()):

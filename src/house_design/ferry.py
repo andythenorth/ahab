@@ -3,9 +3,11 @@ Geometry operations live in house_design.operations; access policies are ferry-s
 """
 import copy
 import numpy as np
+from ..component_geometry import span_stations
 from . import ferry_anchors as A, ferry_roles as P
 from .operations import transform, footprint, top, bottom, rng
 from .resolved import build_resolved_parts
+from .support_geometry import plan_contact
 from ..hull import SCALE,hull_rings, native_deck_profile
 from ..render_variants import rect
 def build(n,f,seed,label=None,hull=None):
@@ -21,7 +23,7 @@ def build(n,f,seed,label=None,hull=None):
  xs,zs,width=native_deck_profile(s);half=width/2
  if by[root] is None:raise AssertionError()
  if next(q for q in nodes if q['id']==root)['on']=='hull':
-  xx=np.r_[aa,xs[(xs>aa)&(xs<bb)],bb];deck=np.interp(xx,xs,zs);lo=deck.min()-.15;hi=deck.max()+A.D[n][0]+dh
+  xx=span_stations(xs,aa,bb);deck=np.interp(xx,xs,zs);lo=deck.min()-.15;hi=deck.max()+A.D[n][0]+dh
   if root=='side-saloon':ww=min(w*sf,w);ll=rr-2*ww;rrr=rr
   else:ww=min(w*sf,float(np.interp(xx,xs,half).min())-.28);ll=ym-ww;rrr=ym+ww
  else:
@@ -53,7 +55,7 @@ def build(n,f,seed,label=None,hull=None):
     if end-length<a+.6:continue
     pp=rect('aft-annex-'+kind,end-length,end,ym-hw,ym+hw,roof_level-.08,roof_level+height,.45);foot=footprint(pp)
     if fp.covers(foot) and not any(foot.buffer(.8).intersects(o) for o in obstacles):
-     pp.update(ferry_decal=dict(role='saloon' if kind=='saloon' else 'service',roof='warm' if kind=='saloon' else 'grey'),house_decals=dict(study=True,roof='study'));nodes.append(dict(id=pp['name'],on=home,part=pp));annex=kind;break
+     pp.update(ferry_decal=dict(role='saloon' if kind=='saloon' else 'service',roof='warm' if kind=='saloon' else 'grey'),house_decals=dict(study=True,roof='study'));nodes.append(dict(id=pp['name'],on=home,part=pp,semantic_role='saloon' if kind=='saloon' else 'service'));annex=kind;break
  choices.update(split=split,bridge=bridge,exhaust=exhaust,annex_resolved=annex)
  for q in nodes:
   if q['part'].get('ferry_decal',{}).get('role') in ('saloon','bridge'):q['part']['ferry_decal']['glazing']=choices['glazing']
@@ -62,8 +64,8 @@ def build(n,f,seed,label=None,hull=None):
   p=q['part'];fp=footprint(p);assert fp.is_valid and fp.area>0,(q['id'],'polygon')
   if 'cylinder' in p:assert p['cylinder'][3]>=.62
   if q['on']=='hull' or q['id']=='vehicle-roof':continue
-  parent=by[q['on']];coverage=footprint(parent).intersection(fp).area/fp.area
-  assert abs(bottom(p)-top(parent))<.2,(q['id'],'height')
+  parent=by[q['on']];contact=plan_contact(footprint(parent),top(parent),fp,bottom(p));coverage=contact.coverage
+  assert abs(contact.offset)<.2,(q['id'],'height')
   assert coverage>=(.53 if q['id'].startswith('wheelhouse') else .90),(q['id'],'coverage',coverage)
  for key in old:
   if key.startswith('vehicle-') or key=='opposite-rail':assert old[key]==by[key],key
@@ -94,6 +96,31 @@ def compose(h,f,seed,index,strength,selection):
             raise ValueError(f'No valid ferry arrangement: {h["id"]}')
         arrangement='seeded ferry / '+g['layout']['components']['envelope']
     g['candidate']=label
+    # These authored cabin/saloon components are one occupied level by design.
+    # Do not infer levels in casings, vehicle walls, roofs or equipment.
+    for node in g['nodes']:
+        if node['semantic_role'] in ('saloon','wheelhouse'):
+            node['storeys']=[dict(id='occupied-level',z=list(node['part']['box'][4:6]))]
+    r['preview_parts']=build_resolved_parts(g)  # compatibility projection only
+    r['geometry_source']='house_graph'
     r.pop('pixel_hints',None)
     r.update(id=label,hull_id=h['id'],hull_selection=selection,seed=seed,ordinal=index,strength=strength,variant='generated',grammar_version=2,architecture=arrangement,label=arrangement,architecture_family=f,house_graph=g,ferry_house=True,primitive_ids=g['layout'].get('components',{}))
     return r
+
+
+def reroll_glazing(recipe, seed):
+    """Edit the authored graph, and refresh its compatibility projection."""
+    graph=recipe['house_graph']
+    nodes=graph['nodes']
+    current=next((q['part']['ferry_decal'].get('glazing','regular') for q in nodes
+                  if q['part'].get('ferry_decal',{}).get('role') in ('bridge','saloon')),'regular')
+    style=rng(seed,recipe['family'],recipe['length_px'],'glazing').choice(
+        [x for x in ('regular','paired','wide') if x!=current])
+    for node in nodes:
+        spec=node['part'].get('ferry_decal',{})
+        if spec.get('role') in ('bridge','saloon'):
+            spec['glazing']=style
+    graph['layout'].setdefault('components',{})['glazing']=style
+    recipe['preview_parts']=build_resolved_parts(graph)
+    recipe['window_style']=style
+    return recipe

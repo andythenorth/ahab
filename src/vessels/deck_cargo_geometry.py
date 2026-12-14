@@ -2,9 +2,11 @@
 import os
 os.environ['OPENBLAS_NUM_THREADS']='1'
 import numpy as np
+from ..house_design.material_profiles import funnel_ramp
 from ..house_design.structure_shader import working_craft_light, paint_indexed_ramp
 from types import SimpleNamespace
 from .. import primitives
+from ..house_design import native_house
 from ..mesh import trace
 from ..sprites import CAM, HEAD, RIGHT, S, UP, xx, yy
 # Explicit native dimensions. x=0 bow. Main deck elevation above datum.
@@ -81,15 +83,15 @@ def contour(r,end=None):
         width=np.interp(end,p[:,0],p[:,1]);p=np.r_[p[p[:,0]<end],[[end,width]]]
     return np.r_[p*[1,-1],p[::-1]]
 
-def hull(r):
+def hull(r,*,deck_caps=None):
     L,z=r['L'],r['deck'];p=contour(r);f=[];rs=[]
     # Moderately full waterline, upright topsides; no long rakes or swept forecastle.
     for zz,ex,bre in [(0,.985,.87),(1.1,.994,.95),(min(2.4,z-.3),1,1),(z,1,1)]:
         q=p.copy();q[:,0]=L/2+(q[:,0]-L/2)*ex;q[:,1]*=bre;rs.append(np.c_[q,np.full(len(q),zz)])
-    primitives.sweep(f,'hull',rs)
+    primitives.sweep(f,'hull',rs,deck_caps=deck_caps)
     stop=r['fore_end'];height=r['fore_h']
     if stop:
-        q=contour(r,stop);primitives.sweep(f,'hull',[np.c_[q,np.full(len(q),zz)] for zz in (z-.02,z+height)])
+        q=contour(r,stop);primitives.sweep(f,'hull',[np.c_[q,np.full(len(q),zz)] for zz in (z-.02,z+height)],deck_caps=deck_caps)
     # Segmented upright bulwarks, separate lip and inner faces. Aft transom low.
     t=np.diff(np.r_[p,p[:1]],axis=0);t/=np.linalg.norm(t,axis=1)[:,None];n=np.c_[-t[:,1],t[:,0]]
     m=np.array([(n[i-1]+n[i])/max(.2,1+n[i-1]@n[i]) for i in range(len(p))]);m=np.clip(m,-2.5,2.5)
@@ -105,32 +107,38 @@ def hull(r):
             primitives.quad(f,'hull',v(aa,0),v(bb,0),v(bb,H),v(aa,H),[*-n[i],0]);primitives.quad(f,'inner',v(cc,0),v(dd,0),v(dd,H),v(cc,H),[*n[i],0]);primitives.quad(f,'lip',v(aa,H),v(bb,H),v(dd,H),v(cc,H),[0,0,1]);primitives.quad(f,'hull',v(aa,0),v(cc,0),v(cc,H),v(aa,H),[*-t[i],0]);primitives.quad(f,'hull',v(bb,0),v(dd,0),v(dd,H),v(bb,H),[*t[i],0])
     return f
 
-def build(r,skip_base=False):
-    L,B,z=r['L'],r['B'],r['deck'];body=[];gear=[];cargo=[]
-    a,b,w,h=r['house'];p,q,pw,ph=r['helm'];floor=z+r['fore_h'];top=floor+h
-    # House can straddle the raised deck edge: extend lower mass down to working deck.
-    primitives.box(body,'house',a,b,w,z if r['fore_end'] and b>r['fore_end'] else floor,h+(r['fore_h'] if r['fore_end'] and b>r['fore_end'] else 0),front=3.0 if r['form'] in ('integrated','stepped') else 1.3,rear=2.0 if r['form']=='setback' else 1.0)
+def author_house(r):
+    L,B,z=r['L'],r['B'],r['deck'];a,b,w,h=r['house'];p,q,pw,ph=r['helm'];floor=z+r['fore_h'];top=floor+h
+    house=native_house.NativeHouse(r,archetype='deck-cargo-working-house')
+    base=house.box('accommodation','house','hull','accommodation',a,b,w,z if r['fore_end'] and b>r['fore_end'] else floor,h+(r['fore_h'] if r['fore_end'] and b>r['fore_end'] else 0),front=3.0 if r['form'] in ('integrated','stepped') else 1.3,rear=2.0 if r['form']=='setback' else 1.0)
+    support='accommodation'
     if r['upper']:
-        u,v,uw,uh=r['upper'];primitives.box(body,'upper',u,v,uw,top,uh,front=2.5 if r['gen']==4 else 1.2,rear=1.1);top+=uh
-    # Bridge wings integrated in primary wheelhouse volume, overhanging roof.
-    primitives.box(body,'helm',p,q,pw,top,ph,front=3.5 if r['form']=='integrated' else 1.0 if r['form']=='traditional' else 2.0,rear=2.2 if r['form']=='setback' else 1.0)
-    primitives.box(body,'roof',p-.45,q+.45,pw+.8,top+ph,.65,front=3.0 if r['form']=='integrated' else 1.0,rear=1.1)
+        u,v,uw,uh=r['upper'];house.box('upper-accommodation','upper',support,'accommodation',u,v,uw,top,uh,front=2.5 if r['gen']==4 else 1.2,rear=1.1);top+=uh;support='upper-accommodation'
+    house.box('wheelhouse','helm',support,'wheelhouse',p,q,pw,top,ph,front=3.5 if r['form']=='integrated' else 1.0 if r['form']=='traditional' else 2.0,rear=2.2 if r['form']=='setback' else 1.0)
+    house.box('wheelhouse-roof','roof','wheelhouse','wheelhouse-roof',p-.45,q+.45,pw+.8,top+ph,.65,front=3.0 if r['form']=='integrated' else 1.0,rear=1.1)
     if r['form']=='integrated':
-        for y in (-w*.32,w*.32):
-            primitives.box(body,'casing',b-7,b+.4,4.1,floor+h-0.15,3.3,y,front=.7,rear=.6)
+        for side,y in zip(('port','starboard'),(-w*.32,w*.32)):
+            house.box('casing-'+side,'casing','accommodation','casing',b-7,b+.4,4.1,floor+h-0.15,3.3,y,front=.7,rear=.6)
     elif r['form']=='setback':
-        primitives.box(body,'roof',a+1,p-1,w-3,floor+h,.7,front=1,rear=1)
+        house.box('weatherdeck-roof','roof','accommodation','weather-deck',a+1,p-1,w-3,floor+h,.7,front=1,rear=1)
     sx,sd,sh,count=r['stack'];sy=w*.30 if count==2 else 0
-    for y in ([-sy,sy] if count==2 else [0]):
-        # chimney foot on main house aft roof, independent of raised bridge.
-        fz=floor+h
-        if r['upper'] and sx-sd/2<r['upper'][1]:sh_eff=sh+r['upper'][3]
-        else:sh_eff=sh
+    for i,y in enumerate([-sy,sy] if count==2 else [0]):
+        fz=floor+h;sh_eff=sh+r['upper'][3] if r['upper'] and sx-sd/2<r['upper'][1] else sh
+        stack=f'funnel-{i}';cap=f'funnel-cap-{i}'
         if r['gen']==4:
-            primitives.box(body,'stack',sx-sd*.55,sx+sd*.55,sd,fz,sh_eff,y,front=.55,rear=.55);primitives.box(body,'cap',sx-sd*.55,sx+sd*.55,sd+.1,fz+sh_eff-.8,.9,y,front=.5,rear=.5)
+            house.box(stack,'stack','accommodation','funnel',sx-sd*.55,sx+sd*.55,sd,fz,sh_eff,y,front=.55,rear=.55)
+            house.box(cap,'cap',stack,'exhaust',sx-sd*.55,sx+sd*.55,sd+.1,fz+sh_eff-.8,.9,y,front=.5,rear=.5)
         else:
-            primitives.cyl(body,'stack',(sx,y,fz),sd/2,sh_eff);primitives.cyl(body,'cap',(sx,y,fz+sh_eff-.8),sd/2+.12,.95)
-    start=b+3;end=L-4
+            house.cyl(stack,'stack','accommodation','funnel',(sx,y,fz),sd/2,sh_eff)
+            house.cyl(cap,'cap',stack,'exhaust',(sx,y,fz+sh_eff-.8),sd/2+.12,.95)
+    native_house.work_reservation(house.graph,base,b+3,L-4,direction='aft')
+    return house.graph
+
+
+def build(r,skip_base=False):
+    L,B,z=r['L'],r['B'],r['deck'];graph,parts=native_house.resolve(r,author_house)
+    body=native_house.faces(parts);gear=[];cargo=[]
+    start,end=native_house.resolve_work(graph,parts,L)
     if r['profile']=='offshore':
         for y in (-B*.39,B*.39):
             primitives.box(gear,'coaming',start+1,end-3,1.25,z,1.8,y,front=.25,rear=.25)
@@ -183,7 +191,7 @@ def paint(r,m,d,*,surface_data=False,with_surface_data=False):
         return ids,n,loc,m.component_names
     light=working_craft_light(n);pix=np.zeros(ids.shape,np.uint8);win=pix.copy()
     def fill(mask,role,tone=light):
-        paint_indexed_ramp(pix,mask,tone,RAMPS[role])
+        paint_indexed_ramp(pix,mask,tone,funnel_ramp(RAMPS[role]) if role=='stack' else RAMPS[role])
     for i,name in enumerate(m.component_names,1):
         mask=ids==i
         if name=='hull':

@@ -1,5 +1,6 @@
 """R99 semantic finishing: native surface hits, no manual sprite edits."""
 import numpy as np
+from .house_design.material_profiles import funnel_ramp
 from .hull import HEADING_DEGREES
 from .cargo_liner_finish_r84 import apply
 
@@ -84,11 +85,11 @@ def funnel_finish(m,j,base,depth=2,ports='none',divider=False,funnel='original',
    ux=(np.cos(angle)+np.sin(angle))/np.sqrt(2);uy=(np.cos(angle)-np.sin(angle))/np.sqrt(2)
    t=np.clip((n[...,0]*ux+n[...,1]*uy),-1,1)
    # Recolour only existing cap/body pixels; retain band height and original livery family.
-   cap=side&np.isin(base,[2,3,4,5,6,7]);body=side&np.isin(base,[60,61,62,63,64,65,66]);
+   cap=side&np.isin(base,[2,3,4,5,6,7]);body=side&np.isin(base,tuple(range(60,67))+funnel_ramp(tuple(range(60,67))));
    if funnel=='soft':
-    idx=np.digitize(t,[-.72,-.18,.50]);out[body]=np.array([61,63,64,62],np.uint8)[idx[body]];out[cap]=np.array([2,3,4,3],np.uint8)[idx[cap]]
+    idx=np.digitize(t,[-.72,-.18,.50]);out[body]=np.array(funnel_ramp((61,63,64,62)),np.uint8)[idx[body]];out[cap]=np.array([2,3,4,3],np.uint8)[idx[cap]]
    else:
-    idx=np.digitize(t,[-.62,-.05,.55]);out[body]=np.array([60,64,65,61],np.uint8)[idx[body]];out[cap]=np.array([2,4,5,3],np.uint8)[idx[cap]]
+    idx=np.digitize(t,[-.62,-.05,.55]);out[body]=np.array(funnel_ramp((60,64,65,61)),np.uint8)[idx[body]];out[cap]=np.array([2,4,5,3],np.uint8)[idx[cap]]
    out[roof&np.isin(base,[2,3,4,5,6,7])]=3
    audit['funnel_pixels']=int((body|cap|roof).sum())
   if house and name in {'accommodation','wheelhouse','crown-bridge','after-store','after-store-low','aft-casing','aft-promenade-house'}:

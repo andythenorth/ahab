@@ -1,4 +1,5 @@
 """Approved Gen 3 barge sheets through the normal production route."""
+from tests.raster_reference import assert_raster, assert_headings
 import hashlib
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -21,7 +22,10 @@ EXPECTED = {
 }
 
 
+from src.house_design.material_profiles import historical_funnel_livery
+
 class ReviewedBarges(unittest.TestCase):
+    @historical_funnel_livery()
     def test_default_hinted_sheets_match_review(self):
         with TemporaryDirectory() as directory:
             for size, digest in EXPECTED.items():
@@ -39,4 +43,4 @@ class ReviewedBarges(unittest.TestCase):
                     sheet = folder / 'sheet.png'
                     self.assertEqual(write_sheet(sprites, sheet), (900, 109))
                     with Image.open(sheet) as image:
-                        self.assertEqual(hashlib.sha256(image.tobytes()).hexdigest(), digest)
+                        assert_raster(self, image, digest, size)

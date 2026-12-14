@@ -15,20 +15,7 @@ from src.palette import load_palette
 OUT=Path(__file__).resolve().parent
 SIZES=(96,112,128); HEADS=('SW','E')
 CASES=[(f'F{f}A{a}-B{b}I{i}',f,a,b,i) for f,a in ((2,1),(2,2),(3,2)) for b,i in ((21,36),(17,36),(21,43),(17,43),(17,49))]
-def clip(poly,axis,cut,sign):
-    result=[]
-    for a,b in zip(poly,np.roll(poly,-1,axis=0)):
-        da,db=(a[axis]-cut)*sign,(b[axis]-cut)*sign
-        if da>=-1e-12: result.append(a)
-        if da*db<0 and abs(da)>1e-12 and abs(db)>1e-12:
-            p=a+(b-a)*da/(da-db);p[axis]=cut;result.append(p)
-    return np.array(result)
-def split(polys,axis,cut):
-    result=[]
-    for p in polys:
-        if p[:,axis].min()<cut-1e-12 and p[:,axis].max()>cut+1e-12:result.extend([clip(p,axis,cut,1),clip(p,axis,cut,-1)])
-        else:result.append(p)
-    return result
+from src.hull_profile import clip, split, render_profile_hull as render
 def build(spec,base,ids,f,a,b,i,well_delta=0):
     n=spec['length_px'];well=spec["deck_z"]*64+well_delta;water=spec['draft']*64
     r=np.asarray(hull_rings(spec))*64;xs,zs=r[:,0,0],r[:,0,2]
@@ -54,15 +41,6 @@ def build(spec,base,ids,f,a,b,i,well_delta=0):
     dv=np.concatenate([face.xyz*64 for face,id in zip(faces,surface) if id==2]);err=np.max(abs(dv[:,2]-np.interp(dv[:,0],px,pz)))
     assert err<1e-8,err
     return faces,np.array(surface,dtype=np.uint16),dict(profile_x=px,profile_z=pz.tolist(),projected_forecastle=f,projected_aft=a,forward_well_clear_px=knots[2]-knots[1],rectangular_deck_limits=[float(xs[lo]),float(xs[hi])],max_deck_profile_error=float(err),submerged_triangles=submerged,breaks=[knots[:2],knots[2:]])
-def render(s,m,ids,head,scale,breaks):
-    n=s['length_px'];centre=np.array([n/128,s['beam']/2,0.]);cam=np.array([np.sqrt(.75)/np.sqrt(2),-np.sqrt(.75)/np.sqrt(2),.5]);right=np.array([1,1,0])/np.sqrt(2);up=np.cross(cam,right)
-    sx,sy=np.meshgrid((np.arange(W)+.5-W/2)/64,(H/2-np.arange(H)-.5)/64);origins=np.array([centre[0],centre[1],.43])+sx[...,None]*right+sy[...,None]*up+cam*3
-    a=math.radians(HEADING_DEGREES[head]);co,si=math.cos(a),math.sin(a);rot=np.array([[co,-si,0],[si,co,0],[0,0,1.]])
-    vv=m.vertices.copy();vv[:,:,0]=centre[0]+(vv[:,:,0]-centre[0])*scale;nn=m.normals.copy();nn[:,:,0]/=scale;nn/=np.linalg.norm(nn,axis=2,keepdims=True)
-    rm=SimpleNamespace(vertices=(vv-centre)@rot.T+centre,normals=nn@rot.T,materials=m.materials,component_ids=ids)
-    d,normal,_,hit=trace(rm,origins,-cam,affine_grid=True);loc=(origins-np.where(hit!=0,d,0)[...,None]*cam-centre)@rot;loc[...,0]/=scale;loc=(loc+centre)*64
-    pix=paint(hit,normal,loc,s['draft']*64,s['deck_z']*64,generation=2,heading=head,breaks=breaks)
-    im=Image.fromarray(pix,'P');im.putpalette(load_palette());im.info['transparency']=0;return im
 def run(n):
     source=Path(f'vocabulary/hulls/coastal-g2-{n}-v1');s=json.loads((source/'spec.json').read_text());idx=json.loads((source/'headings.json').read_text());scales={h['heading']:h['scale'] for h in idx['sprites']};base=ship_faces(s);ids=classify_hull_faces(s,base,hull_rings)
     for label,f,a,b,i in CASES:

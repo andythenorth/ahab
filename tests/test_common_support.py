@@ -5,6 +5,8 @@ from src.component_geometry import shell, station_plan, span_stations
 from src.house_design.resolved import graph_from_parts, build_resolved_parts
 from src.house_design import passenger
 
+from src.house_design.material_profiles import historical_funnel_livery
+
 class SharedSupport(unittest.TestCase):
     def test_station_order(self):
         xs=np.array([1.,3.,4.,7.]); left=np.array([2.,1.,1.,3.]);right=8-left
@@ -31,6 +33,7 @@ class SharedSupport(unittest.TestCase):
         g['nodes'][0]['part']['box'][0]=1
         self.assertEqual(parts[0]['box'][0],0)
 
+    @historical_funnel_livery()
     def test_legacy_funnel_body_exact(self):
         from src.house_design.structure_shader import legacy_banded_body
         z=np.linspace(-2,12,150).reshape(10,15);shade=np.arange(150).reshape(10,15)%3

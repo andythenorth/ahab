@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from ..component_geometry import box_plan
 import numpy as np
 from ..hull import HEADING_DEGREES
+from .material_profiles import STEAM_BLACK_BODY, STEAM_LIGHT_BAND, funnel_ramp, funnel_band_ramp
 
 
 def heading_axes(heading):
@@ -65,6 +66,12 @@ MATERIALS = {
 }
 
 
+def legacy_stack_tones(normals):
+    """Reviewed four-tone legacy barrel profile in the caller's coordinate frame."""
+    dot=normals[...,0]*.78+normals[...,1]*.47
+    return np.clip(np.floor((dot+1)*1.9),0,3).astype(int)
+
+
 def _round_funnel_faces(visible, normals, heading, thresholds):
     co, si = heading_axes(heading)
     side = visible & (abs(normals[...,2]) < .6)
@@ -73,7 +80,7 @@ def _round_funnel_faces(visible, normals, heading, thresholds):
     return side, top, np.digitize(t, thresholds)
 
 
-def funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FUNNEL):
+def funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FUNNEL, *, roles=None):
     """Shade the body, geometric black cap, and optional livery stripe together.
 
     The caller owns the visibility/equipment mask. No topology or alpha edits.
@@ -83,17 +90,20 @@ def funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FU
     side, top, q = _round_funnel_faces(visible, normals, heading, [-.65,-.15,.55])
     cap = side & (height > z0+h-min(2.6,h*.26))
     body = side & ~cap
-    pixels[body] = np.asarray(material.body)[q[body]]
+    pixels[body] = np.asarray(funnel_ramp(material.body))[q[body]]
     pixels[cap] = np.asarray(material.cap)[q[cap]]
     pixels[top] = material.top
+    if roles is not None:
+        roles[body]=1;roles[cap|top]=2
     if material.stripe is not None:
         lo, hi = material.stripe_limits
         stripe = body & (height > z0+h*lo) & (height < z0+h*hi)
-        pixels[stripe] = np.asarray(material.stripe)[q[stripe]]
+        pixels[stripe] = np.asarray(funnel_band_ramp(material.stripe))[q[stripe]]
+        if roles is not None:roles[stripe]=3
     return side | top
 
 
-def rounded_funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FUNNEL):
+def rounded_funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FUNNEL, *, roles=None):
     """Reviewed R21 H: face-local round barrel and deep black cap."""
     _, _, base, _, h = cylinder
     side, roof, q = _round_funnel_faces(visible, normals, heading, [-.67,-.18,.52])
@@ -101,9 +111,11 @@ def rounded_funnel(pixels, visible, normals, height, cylinder, heading, material
     capdepth = min(2.2,max(1.35,h*.24))
     cap = side & (height > base+h-capdepth)
     body = side & ~cap
-    pixels[body] = np.asarray(barrel)[q[body]]
+    pixels[body] = np.asarray(funnel_ramp(barrel))[q[body]]
     pixels[cap] = np.asarray((1,2,4,3))[q[cap]]
     pixels[roof] = 2
+    if roles is not None:
+        roles[body]=1;roles[cap|roof]=2
     return side | roof
 
 
@@ -116,15 +128,15 @@ def legacy_banded_body(pixels, wall, height, cylinder, shade, body_ramp, stripe_
     """
     _,_,lo,_,h=cylinder
     body=wall&(height<lo+h-min(1.8,h*.23))
-    pixels[body]=np.asarray(body_ramp)[shade[body]]
+    pixels[body]=np.asarray(funnel_ramp(body_ramp))[shade[body]]
     start,end=stripe_limits
     band=body&(height>lo+h*start)&(height<lo+h*end)
-    pixels[band]=np.asarray(stripe_ramp)[shade[band]]
+    pixels[band]=np.asarray(funnel_band_ramp(stripe_ramp))[shade[band]]
 
 
 def legacy_collier_body(pixels, wall, height, part, shade):
-    ramp={'black':(3,4,6),'ochre':(62,63,64),'red':(42,43,44)}[part.get('collier_stack','ochre')]
-    legacy_banded_body(pixels,wall,height,part['cylinder'],shade,ramp,(10,12,13),(.54,.68))
+    ramp={'black':STEAM_BLACK_BODY,'ochre':(62,63,64),'red':(42,43,44)}[part.get('collier_stack','ochre')]
+    legacy_banded_body(pixels,wall,height,part['cylinder'],shade,ramp,STEAM_LIGHT_BAND,(.54,.68))
 
 def vessel_funnel_material(part, banded=False, default='ochre'):
     """Adapter for the older steam stack grammars. Non-funnel cylinders excluded."""

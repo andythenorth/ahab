@@ -199,4 +199,4 @@ def compose_passenger(h, f, seed, index, strength, selection):
         except (AssertionError,ValueError,StopIteration):continue
     else:raise ValueError(f'No supported passenger arrangement for {h["id"]}')
     architecture=f'passenger storeys L{lower+1} U{upper+1}'
-    return dict(id=label,generation=g,family=f,length_px=n,hull_id=h['id'],hull_selection=selection,seed=seed,ordinal=index,strength=strength,variant='generated',grammar_version=2,architecture=architecture,label=architecture,architecture_family=f,house_graph=graph,preview_parts=parts,passenger_house=True,primitive_ids=dict(lower=lower,upper=upper))
+    return dict(geometry_source='house_graph',id=label,generation=g,family=f,length_px=n,hull_id=h['id'],hull_selection=selection,seed=seed,ordinal=index,strength=strength,variant='generated',grammar_version=2,architecture=architecture,label=architecture,architecture_family=f,house_graph=graph,preview_parts=parts,passenger_house=True,primitive_ids=dict(lower=lower,upper=upper))

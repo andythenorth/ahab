@@ -1,0 +1,227 @@
+[
+  {
+    "case": "2-gcv-44-19-0-warm",
+    "headings": {
+      "SE": {
+        "sha256": "4c4910d4aad6f5b04e12646c73520247d5ea810c5f5abd371420ac901079f7a4",
+        "red": 6,
+        "owned": 16
+      },
+      "N": {
+        "sha256": "1bd069a8be8b0e91e1d5314d6d27436dd5ac6aa529ab9640a7a643230787e267",
+        "red": 15,
+        "owned": 25
+      },
+      "NE": {
+        "sha256": "934f0dc022e113dfc459668548ca29b7d18081c90c5aeb25a1945a646039abce",
+        "red": 15,
+        "owned": 25
+      },
+      "E": {
+        "sha256": "bb782f88185ab3495c818c84523c8833f253e0c78a84ba13e7a2159da75033a1",
+        "red": 7,
+        "owned": 16
+      },
+      "NW": {
+        "sha256": "37451ad6b64f5838b6ebb1d09f64c112edfbc5749171159ee9022ee2223ff667",
+        "red": 15,
+        "owned": 27
+      },
+      "S": {
+        "sha256": "cd7f86b0c6108f56f03882c28aee6e29e9427f0792072da32269cfadc51c919a",
+        "red": 7,
+        "owned": 16
+      },
+      "SW": {
+        "sha256": "0703b14ff6c3ccc76718399d04d9da48172795e0bc81f583f97a09e6cce1516e",
+        "red": 15,
+        "owned": 25
+      },
+      "W": {
+        "sha256": "d4ef8aac0299aaef47b1ec406919904b24a77fca4298ea2aa55397c1762b182d",
+        "red": 15,
+        "owned": 25
+      }
+    }
+  },
+  {
+    "case": "2-tanker-80-19-0-warm",
+    "headings": {
+      "SE": {
+        "sha256": "4368c118235c3478a1c59ce7abf35ebf512963c4d3c12115bedcfe1ffc6f7f2f",
+        "red": 16,
+        "owned": 32
+      },
+      "N": {
+        "sha256": "7e642f44e0e0ee82e02c2bbc53e831e533a6b92f9b7a46bf9fd3afcaa4ea0e6b",
+        "red": 18,
+        "owned": 31
+      },
+      "NE": {
+        "sha256": "c7e80deec07becdb00b29a6c54197e6ea1ee0452fb6d0be57698a1614d00a6fe",
+        "red": 16,
+        "owned": 32
+      },
+      "E": {
+        "sha256": "8b49e23368706866c40f3afb4230cb46bc0e82510ca4d2c099827429c8cc0ad2",
+        "red": 16,
+        "owned": 30
+      },
+      "NW": {
+        "sha256": "6fde6d4f7961105da1ecd0249dfbdfdf7ee347a04c24930d1b533913e054ec80",
+        "red": 20,
+        "owned": 32
+      },
+      "S": {
+        "sha256": "bcde16ce94b57c89f5d27a36b99f436a6b98cab0634372bbe807a877591e668c",
+        "red": 16,
+        "owned": 30
+      },
+      "SW": {
+        "sha256": "dfbe4866fbb2600311b39f76fe5b6d8ebcb1bb09d8c47c294ef9a360d2aee8de",
+        "red": 16,
+        "owned": 32
+      },
+      "W": {
+        "sha256": "3657aa68d714cbe80506501a26a265b1097bd90fd71f37d97cda056607e42265",
+        "red": 18,
+        "owned": 31
+      }
+    }
+  },
+  {
+    "case": "3-ropax-80-19-0-warm",
+    "headings": {
+      "NE": {
+        "sha256": "c53365a54a0048fb795e2461c571c254df31606ebae059072f6d94a5930887ec",
+        "red": 15,
+        "owned": 30
+      },
+      "N": {
+        "sha256": "3ea7e24c1122fdf551d6551bff5de273539d942e0a5ce217c38f9d054cbd300b",
+        "red": 6,
+        "owned": 18
+      },
+      "SE": {
+        "sha256": "ff8a22c9c6994645e6030d1c23e263bb7bec3ed9536bb50f7fb95b0cb95767d2",
+        "red": 6,
+        "owned": 22
+      },
+      "E": {
+        "sha256": "64d4b3aebd33c41dd8809387a0858743492dd1873bc4f174bc339d5381a868a9",
+        "red": 4,
+        "owned": 14
+      },
+      "SW": {
+        "sha256": "d1e68cf22d6213d5cbd5013d51e5c63126b083a815367462876e4b46640ebe20",
+        "red": 15,
+        "owned": 30
+      },
+      "S": {
+        "sha256": "dd9cb3947848befc8e07003d8a00da45f17df88ee9d780d15e79d0075fa26602",
+        "red": 4,
+        "owned": 14
+      },
+      "NW": {
+        "sha256": "ffee1483dd2a1cc4f31b85040c2bd9e5131eb8baec5ccb4e43cb0394e3a958b4",
+        "red": 10,
+        "owned": 26
+      },
+      "W": {
+        "sha256": "95086db109d465b0156f253608bb53c175fee589fea4fe28d9354a49ec52c176",
+        "red": 6,
+        "owned": 18
+      }
+    }
+  },
+  {
+    "case": "2-trawler-96-19-0-warm",
+    "headings": {
+      "NE": {
+        "sha256": "5389953548dd2331f2e6825067708c7ad505184c5050b965045c30b675d9e667",
+        "red": 41,
+        "owned": 41
+      },
+      "N": {
+        "sha256": "ceb39654465215f091ce4805e2cace2f3cbea85133520a273cd1763204476441",
+        "red": 33,
+        "owned": 33
+      },
+      "SE": {
+        "sha256": "9f0d5cfbcb3ef6fc353752287a7f5d0b41247a74ecf1bf1b6116d9932674e5e2",
+        "red": 16,
+        "owned": 16
+      },
+      "E": {
+        "sha256": "991f86950bad4e4bfc4b2162b63caea9737a684c78577ab4212017d40feee49f",
+        "red": 10,
+        "owned": 10
+      },
+      "SW": {
+        "sha256": "344066c8a5d0820770bcee363b33bfa57930f5a47d4d67844361ebda643e81d8",
+        "red": 41,
+        "owned": 41
+      },
+      "S": {
+        "sha256": "e02bb9dd55f40a172c444b7a4b2d6050ee5300bc6aa5d6eb13f3012e557d9bf8",
+        "red": 10,
+        "owned": 10
+      },
+      "NW": {
+        "sha256": "28b7cb11cfac2b8590bc3f1ed4313631651e6642c040ba05eec99f7e08c3a03b",
+        "red": 40,
+        "owned": 40
+      },
+      "W": {
+        "sha256": "e17f02230d250f21ad5efa37369712ed3bb7c3839469257b91b5e33e8ac29cd0",
+        "red": 33,
+        "owned": 33
+      }
+    }
+  },
+  {
+    "case": "4-deck-cargo-128-19-0-grey",
+    "headings": {
+      "NE": {
+        "sha256": "6661022d56eff27c97657bd455603329b8f717f9a5b38f6dc30e35a4aa357f7d",
+        "red": 84,
+        "owned": 84
+      },
+      "N": {
+        "sha256": "3916f6c4dcc00cddb67a68398542015b206ee6496b7a709690fd6d256cc088f4",
+        "red": 121,
+        "owned": 121
+      },
+      "SE": {
+        "sha256": "ff776bee8c56361594d347cb7d4e244b15dc5d74a1aebc2e7bb0309682273637",
+        "red": 39,
+        "owned": 39
+      },
+      "E": {
+        "sha256": "af1fe775192217138ecbdfee1fa58f7e26bf1d5c23a8db8822c7cb12146bb475",
+        "red": 78,
+        "owned": 78
+      },
+      "SW": {
+        "sha256": "685b1b7b47bebf27e4e8bb72ebef63253f656b70dc7620171be22b5eb642fae0",
+        "red": 84,
+        "owned": 84
+      },
+      "S": {
+        "sha256": "3f627e169a03d61ed62290d8011982d5df73e31f10d4ae82f5255722429261e2",
+        "red": 77,
+        "owned": 77
+      },
+      "NW": {
+        "sha256": "fdd1ed15a7106adad7692e1acb0c72e2236d8c81244424fed13d7649a31f4f77",
+        "red": 88,
+        "owned": 88
+      },
+      "W": {
+        "sha256": "7553881956cad31ac41fc2bfdb45631bbc686b01293951d756fa9cb0547d82e5",
+        "red": 122,
+        "owned": 122
+      }
+    }
+  }
+]

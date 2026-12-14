@@ -14,6 +14,8 @@ from src.sheets import ORDER, PAIR
 from src.vessels import fishing
 
 
+from src.house_design.material_profiles import historical_funnel_livery
+
 class SteamWorking(unittest.TestCase):
     def test_catalogue_and_seeded_selection(self):
         ranges = {'trawler': (44, 64, 80, 96),
@@ -39,6 +41,7 @@ class SteamWorking(unittest.TestCase):
         self.assertFalse(generate(3,'trawler',80,'auto',19,0).get('steam_working'))
         self.assertFalse(generate(3,'deck-cargo',80,'auto',19,0).get('steam_working'))
 
+    @historical_funnel_livery()
     def test_f083_production_reference_and_layers(self):
         r=generate(2,'trawler',96,'auto',1024,0,strength=0)
         self.assertEqual(r['study_serial'],'F083')

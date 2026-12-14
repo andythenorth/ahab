@@ -84,3 +84,42 @@ def funnel_occlusion_rim(roof, candidates, hits, world, part, parts):
  physical=projected_roof_perimeter(roof,local,world,part)
  if physical is None:return candidates.copy()
  return candidates & (~local | physical)
+
+
+def physical_perimeter_rim(roof, candidates, world, part):
+    """Full projected perimeter policy, with legacy fallback for unsupported roofs."""
+    from .structure_shader import projected_roof_perimeter
+    physical = projected_roof_perimeter(roof, candidates, world, part)
+    return candidates.copy() if physical is None else physical
+
+
+def generic_roofs(parts):
+    """Only roofs with a declared generic checkerboard finish and real plane."""
+    from .decals import ROOF
+    from .support_geometry import end_surface
+    roofs = {}
+    for i, part in enumerate(parts, 1):
+        if part.get('house_decals', {}).get('roof') not in ROOF:
+            continue
+        surface = end_surface(part, roof=True)
+        if surface is not None:
+            roofs[i] = (part['name'], surface.level, surface.plan)
+    return roofs
+
+
+def paint_coplanar_joins(pixels, hits, normals, parts, windows, roofs=None, pairs=None):
+    """Approved generic roof contact rule; preserve external rims and apertures."""
+    from .decals import ROOF
+    if roofs is None:
+        roofs = generic_roofs(parts)
+    if pairs is None:
+        pairs, _ = roof_contacts(roofs, *MODES['coplanar'])
+    if not pairs:
+        return np.zeros_like(windows)
+    rid = np.where((normals[..., 2] > .9) & np.isin(hits, list(roofs)), hits, 0)
+    rail = (rid != 0) & (pixels == 13) & ~windows
+    removed = removal_mask(rid, rail, pairs)
+    for i in roofs:
+        rr, cc = np.where(removed & (rid == i))
+        pixels[rr, cc] = np.asarray(ROOF[parts[i-1]['house_decals']['roof']])[(rr+cc)%2]
+    return removed

@@ -1,4 +1,5 @@
 """Reviewed hoverzellepin generation and optional payload regressions."""
+from tests.raster_reference import assert_raster, assert_headings
 import copy
 import hashlib
 import json
@@ -24,7 +25,7 @@ class ReviewedHover(unittest.TestCase):
                 m=combine(mesh_load(rv.ROOT/'vocabulary/hulls'/r['hull_id']/'mesh.npz'),body+fans)
                 paint=rv.paint_freight if q['family']=='hover-freight' else rv.paint_passenger
                 for d in sprites.HEAD:
-                    self.assertEqual(hashlib.sha256(paint(r,m,d)[4].tobytes()).hexdigest(),q['hashes'][d])
+                    assert_raster(self,paint(r,m,d)[4],q['hashes'][d],[name,d])
 
     def test_procedural_composition(self):
         for h in HULLS:

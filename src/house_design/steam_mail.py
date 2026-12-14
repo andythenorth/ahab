@@ -292,11 +292,17 @@ def eligible_modes(n):
 
 def set_style(r,style):
  if style not in PRODUCTION_STYLES:raise ValueError(style)
- for p in r['preview_parts']:
-  d=p.get('house_decals',{})
-  if d.get('steam_glazing') in PRODUCTION_STYLES:d['steam_glazing']=style
+ def apply(parts):
+  for p in parts:
+   d=p.get('house_decals',{})
+   if d.get('steam_glazing') in PRODUCTION_STYLES:d['steam_glazing']=style
+ if r.get('geometry_source')=='house_graph':
+  from .resolved import edit_resolved_decoration
+  edit_resolved_decoration(r,apply)
+ else:
+  apply(r['preview_parts'])
+  r['house_graph']=graph_from_parts(r,r['preview_parts'],r['house_graph']['layout'])
  r['study_style']=style;r['window_style']=style
- r['house_graph']=graph_from_parts(r,r['preview_parts'],r['house_graph']['layout'])
  r['house_graph']['decal_style']='grouped-bays'
  return r
 
@@ -323,4 +329,9 @@ def compose(h,seed,index,strength,selection):
  else:raise ValueError(f'No supported Gen 2 mail arrangement for {h["id"]}')
  r.update(id=f'g2-mail-{n}-{index:04d}',seed=seed,ordinal=index,strength=strength,hull_selection=selection,variant='generated',steam_mail=True,mail_lineage='passenger-mail',component_seed=component_seed,grammar_version=3,mail_form=mode,window_style=style,primitive_ids=dict(form=mode,foundation=h['foundation']),label=f'{mode} / '+r['architecture'])
  r['house_graph']['candidate']=r['id']
+ r['geometry_source']='house_graph'
+ from .steam_roles import mail
+ mail(r['house_graph'])
+ from .passenger_mail_cargo import author
+ r['house_graph']['passenger_mail_cargo']=author(r)
  return r

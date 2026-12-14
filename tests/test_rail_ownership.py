@@ -54,3 +54,15 @@ class RailOwnership(unittest.TestCase):
         self.assertIsNone(projected_roof_perimeter(roof,rim,world,parts[0]))
         self.assertFalse(physical_roof_edges(roof,rim,world,parts[0]).any())
         np.testing.assert_array_equal(funnel_occlusion_rim(roof,rim,hits,world,parts[0],parts),rim)
+
+    def test_full_perimeter_filters_occlusion_not_physical_edge(self):
+        from src.house_design.rail_ownership import physical_perimeter_rim
+        from src.house_design.aperture_layout import interior4
+        rr,cc=np.indices((9,9));world=np.stack((cc,rr,np.zeros_like(rr)),axis=-1).astype(float)
+        roof=(rr>=1)&(rr<=7)&(cc>=1)&(cc<=7);roof[4,4]=False
+        rim=roof&~interior4(roof)
+        part={'name':'deck','box':[.5,7.5,.5,7.5,-1,0]}
+        filtered=physical_perimeter_rim(roof,rim,world,part)
+        self.assertEqual(int(filtered.sum()),24)
+        self.assertFalse(filtered[4,3]);self.assertTrue(filtered[1,4])
+        thin=roof[:1];self.assertTrue(np.array_equal(physical_perimeter_rim(thin,thin,world[:1],part),thin))

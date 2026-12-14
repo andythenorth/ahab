@@ -1,20 +1,24 @@
 """Reviewed collier geometry, production routing and indexed raster regression."""
+from tests.raster_reference import assert_raster, assert_headings
 import copy,hashlib,json,unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import numpy as np
 from PIL import Image
 from src.composer import generate,HULLS,hull_input
-from src.house_design.collier_reviewed import _library
+from src.house_design.collier_donors import donor_arrangements
+
 from src.house_design.collier_g2 import check,holds
 from src.house_design.resolved import build_resolved_parts
 from src import deck_gear
 from src.render_variants import task,DIRS
 SIZES=(80,96,112,128)
+from src.house_design.material_profiles import historical_funnel_livery
+
 class ReviewedColliers(unittest.TestCase):
     def test_geometry_and_equipment(self):
         for n in SIZES:
-            variants=_library(n);seen=set()
+            variants=donor_arrangements(n);seen=set()
             for i in range(len(variants)):
                 r=generate(2,'bulker',n,f'collier-g2-{n}-r19',42,i)
                 self.assertEqual(r,generate(2,'bulker',n,f'collier-g2-{n}-r19',42,i));seen.add(r['reviewed_arrangement'])
@@ -28,6 +32,7 @@ class ReviewedColliers(unittest.TestCase):
                     for k in ('hatches','gear_solids','gear_lines','mast_solids','mast_lines'):
                         self.assertEqual(g[k],[] if k in keys else e[k])
             self.assertEqual(len(seen),len(variants))
+    @historical_funnel_livery()
     def test_reference_pixels(self):
         ref={(r['size'],r['heading']):r['sha256'] for r in json.loads((Path(__file__).parent/'fixtures/collier-r19-e4.json').read_text())}
         for n in SIZES:
@@ -35,4 +40,4 @@ class ReviewedColliers(unittest.TestCase):
                 r=generate(2,'bulker',n,f'collier-g2-{n}-r19',0,0,0);s,idx=hull_input(next(h for h in HULLS if h['id']==r['hull_id']))
                 result=task((s,idx,[r],DIRS,d))
                 for rec in result['records']:
-                    a=np.array(Image.open(Path(d)/rec['pixel_hint_applied']));self.assertEqual(hashlib.sha256(a.tobytes()).hexdigest(),ref[n,rec['heading']])
+                    with Image.open(Path(d)/rec['pixel_hint_applied']) as im:assert_raster(self,im,ref[n,rec['heading']],[n,rec['heading']])

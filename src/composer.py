@@ -182,13 +182,17 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
   h=options[((index if strength else 0)+phase)%len(options)]
   arrangement_index=index//len(options) if strength else 0
  if h.get('collier_reviewed'):
-  from .house_design import collier_reviewed
-  return collier_reviewed.compose(h,seed,index,strength,hull_choice,arrangement_index)
+  if h.get('collier_layout_variant'):
+   from .house_design.collier_reviewed import compose as compose_collier
+  else:
+   from .house_design.collier_donors import compose as compose_collier
+  return compose_collier(h,seed,index,strength,hull_choice,arrangement_index)
  if h.get('frozen_freight'):
   from .freight_layout.arrangements import select
   _,_,r=select(n,'reefer' if f=='reefer' else 'liner',seed,index if strength else 0,mixed=bool(strength))
   r.update(id=f'g{g}-{f}-{n}-{index:04d}',family=f,hull_id=h['id'],hull_selection=hull_choice,seed=seed,ordinal=index,strength=strength,variant='generated',architecture_family=f,label='R124 / '+str(r['freight_layout']['slot'])+' / '+r['freight_layout']['stern']+' / '+r['freight_layout']['profile'])
   r['house_graph'].update(candidate=r['id'],hull_id=h['id'],family=f)
+  r['geometry_source']='house_graph'
   if g==2 and f in ('packet','reefer'):
    r.setdefault('structure_shader', {})['funnel_contact'] = 'deep-monotone'
   return r
@@ -223,7 +227,7 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
   return collier_g2.compose(h,seed,index,strength,hull_choice)
  if g in (2,3) and f in ('gcv','bulker','packet'):
   from .house_design import freight
-  return freight.compose(h,f,seed,index,strength,hull_choice)
+  return freight.compose(h,f,seed,index,strength,hull_choice,study=(g==3 and f=='packet'))
  if h.get("gen4_cargo"):
   return gen4_cargo.compose(h,seed,index,strength,hull_choice)
  if g==2 and h.get('study_family')=='T136-frozen' and f in ('trawler','deck-cargo'):
@@ -315,5 +319,21 @@ def generate(g,f,n,hull_choice,seed,index,strength=1):
     """Normal generation includes the former optional family rules."""
     recipe=_generate(g,f,n,hull_choice,seed,index,strength)
     from .house_design.family_study import apply_family_grammar
-    apply_family_grammar(recipe)
+    # Gen 3 packet already uses its final reviewed grammar in _generate.
+    # Other families still need their existing post-composition policy.
+    if g==3 and f=='packet':
+        recipe['family_grammar']=True
+    else:
+        apply_family_grammar(recipe)
+    # Author after the family massing rule has selected the final native dimensions.
+    if recipe.get('steam_working'):
+        from .house_design.native_house import attach
+        from .vessels import steam_working, fishing
+        spec=json.loads((ROOT/'vocabulary/hulls'/recipe['hull_id']/'spec.json').read_text())
+        fitted=fishing.fit_frozen(recipe,spec)
+        attach(recipe,lambda _: (steam_working.author_utility_house if f=='deck-cargo' else steam_working.author_trawler_house)(fitted))
+    elif recipe.get('deck_cargo') or (recipe.get('fishing') and g==3):
+        from .house_design.native_house import attach
+        from .vessels import deck_cargo_geometry, fishing_geometry
+        attach(recipe,deck_cargo_geometry.author_house if recipe.get('deck_cargo') else fishing_geometry.author_house)
     return recipe

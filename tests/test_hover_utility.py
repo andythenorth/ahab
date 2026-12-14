@@ -1,4 +1,5 @@
 """Production utility grammar regression against both approved studies."""
+from tests.raster_reference import assert_raster, assert_headings
 import hashlib,json,copy,unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -18,7 +19,7 @@ class ReviewedUtility(unittest.TestCase):
                 r=u.recipe(q['hull_id'].removeprefix('hover-g3-'),q['architecture'],q['seed'])
                 r.update(reviewed_hover=True,overlays={'hatches':False})
                 body,fans,_=hc.build_parts(r);m=combine(mesh_load(u.ROOT/'vocabulary/hulls'/r['hull_id']/'mesh.npz'),body+fans)
-                for d in sprites.HEAD:self.assertEqual(hashlib.sha256(u.paint(r,m,d)[4].tobytes()).hexdigest(),q['hashes'][d])
+                for d in sprites.HEAD:assert_raster(self,u.paint(r,m,d)[4],q['hashes'][d],[name,d])
 
     def test_seeded_generation(self):
         modes=set()

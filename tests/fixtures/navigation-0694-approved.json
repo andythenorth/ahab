@@ -1,0 +1,4362 @@
+[
+ {
+  "case": "3-bulker-112-0",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 81.10000000000007,
+   "z": 20.363543999999994,
+   "locations": {
+    "E": [
+     [
+      65,
+      45,
+      94,
+      [
+       44,
+       46
+      ]
+     ]
+    ],
+    "N": [
+     [
+      79,
+      54,
+      94,
+      [
+       53,
+       55
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      73,
+      38,
+      94,
+      [
+       37,
+       39
+      ]
+     ]
+    ],
+    "S": [
+     [
+      65,
+      82,
+      183,
+      [
+       81,
+       83
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      73,
+      89,
+      183,
+      [
+       88,
+       90
+      ]
+     ]
+    ],
+    "W": [
+     [
+      79,
+      73,
+      183,
+      [
+       72,
+       74
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "928903abeae15989f2d0ed40990732142f938a17b0147ddc31023bc33f02bca3",
+    "after": "928903abeae15989f2d0ed40990732142f938a17b0147ddc31023bc33f02bca3"
+   },
+   "N": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "7e6252db2276a032383396c9d31714e905b3604494b05a243d785c846ee24c53",
+    "after": "ef798a7dc86f62d3e80d61cb06588a90648b9bdc218fe14e41008d5a7dceef39"
+   },
+   "NE": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "1a7f40bebe3c14d1d47d76ac94b8ae9e078ea5fecb3c7987819ba625cae77286",
+    "after": "f185310373d122b07dea95e08e94e8e9ade53be9a9c800af175e84f0c96b8f5f"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "a6bd71f5fc675836dd833e20db7edea91b8fa26660434e186e9c3fb495312368",
+    "after": "3224aa7379fe5be159e26155f2095c6954f69b916ab47ab0eb079f6467a50bb1"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "ac59d422a804dbf9559582853d133c5b27998ea6133b406affae395c733d3b22",
+    "after": "ac59d422a804dbf9559582853d133c5b27998ea6133b406affae395c733d3b22"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "0872845cbb7ada5a7c10ba6980369d88ce18f9dd9d99a57e741692d6491f90e1",
+    "after": "c38e583d8642ffd66434ac0287afebc5655c1a128c0226defdcc29ebe4c61231"
+   },
+   "SW": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "dec4e70aa03cbfd0b1dc55c9b568382829c1a0b48308c150a501e1f89a5352ac",
+    "after": "965f64a655bfb4a44afaad0b16ee40a0f40f7f69577af35b14ca6aaf0aaf25de"
+   },
+   "W": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "eee3fd00ac61331cbbd5f589aec4511e0d95a13519d5e8b84e83cd27b1df8919",
+    "after": "ebda546fc67325edebd13e45013be976a3000aa3474e4cfc13210ea5913e139d"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-112-1",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 80.20000000000003,
+   "z": 20.713543999999995,
+   "locations": {
+    "NE": [
+     [
+      74,
+      39,
+      94,
+      [
+       38,
+       40
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      74,
+      88,
+      183,
+      [
+       87,
+       89
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "01b8ab1c16dd7512e88438d55ce71a258746b6eb8e25f658a996e19bf59e1fd0",
+    "after": "01b8ab1c16dd7512e88438d55ce71a258746b6eb8e25f658a996e19bf59e1fd0"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "1b4fb56f4e8745bdd3612fa98b237269936175898da14f2ff39956e3cbbc6478",
+    "after": "e6a4e90fb73f737041255e77d4685dd42fc6309e995db9588742cf8056d957c3"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "12c8c70be28f909be971fed797fc8ac8f1124fc7621ba2d5a390ab34b779bd5d",
+    "after": "f0db6fffa858024d5749bcac6c696859ed31e89283a40bd343dbbcf31ad49481"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "374d664fdd5367c26fc48241c82c686296bbae3779cb0d2515c2960466124d21",
+    "after": "449ebf64e3b44f71424d1103c1abfdc214844f163780cecb50a69e5e4d8742ac"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "c5ffba8c8076cc01e5d56115461fadef5dc8c6ba618236c65dec77a8f5f138e8",
+    "after": "c5ffba8c8076cc01e5d56115461fadef5dc8c6ba618236c65dec77a8f5f138e8"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "8a2f932ed7b1ccff7200e3527c7894671eae6227ab23947d0a2b6129d439d361",
+    "after": "46c9c65186d59f7f2cc0302585c9a2744eed789b631706ba103ffc0817a8c8b8"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "7a53273f0f1fd92ca6acb08db76aa073844696525f3cb09a3d2f2ea33a7503c6",
+    "after": "88c1e4ee6320b58a43f300551aefbe2b5abe154e2d583f6fd0c7df51e732b3aa"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "230c998229535bd977e9fa8560e73d5be874e680f0c98e35b5faae2798b86f4a",
+    "after": "9cd928c8923dace08e2cfac0fa5574913541f4fc2fd245e691044447703c7e6e"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-112-2",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 81.70000000000007,
+   "z": 20.463543999999995,
+   "locations": {
+    "E": [
+     [
+      65,
+      44,
+      94,
+      [
+       43,
+       45
+      ]
+     ]
+    ],
+    "N": [
+     [
+      80,
+      54,
+      94,
+      [
+       53
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      74,
+      38,
+      94,
+      [
+       37,
+       39
+      ]
+     ]
+    ],
+    "S": [
+     [
+      65,
+      83,
+      183,
+      [
+       82,
+       84
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      74,
+      89,
+      183,
+      [
+       88,
+       90
+      ]
+     ]
+    ],
+    "W": [
+     [
+      80,
+      73,
+      183,
+      [
+       74
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "a3ec7109e9b5406214558c67621c81bfa3e3d420bcfc2204ea5b2f20c29f7f02",
+    "after": "a3ec7109e9b5406214558c67621c81bfa3e3d420bcfc2204ea5b2f20c29f7f02"
+   },
+   "N": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "6a8379604de25a1073a5bb6b13098deca9f12bb20d184aeff4f90d1b1d28ad73",
+    "after": "d135bcebbe5d05bdadb1c93397cdc6da50d97fe36747407e99c5176a8b1d4552"
+   },
+   "NE": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "511ca760d60a655ac2ca4a3026ea26fce7f2986a1a727841fb43bf51cd26aff9",
+    "after": "b51517e561b67720d846b7633bfe1742fd70392dad28c64f2f5bd9e35b698bce"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "51ac71814401901aeda5998eb1f367080cc44e91ce8ee5c30cae4b0e561c715a",
+    "after": "1a1c543fafd53b8a06083708554ad86559598f039a8158ddf7066a9829d265ed"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "4f513d96772d649408f236b41fe9f90106060695b3fe14a03bcb0215034c00ca",
+    "after": "4f513d96772d649408f236b41fe9f90106060695b3fe14a03bcb0215034c00ca"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "f8a34446b066801cdcd23bea1f9af4248c97d09c2a671eab0ae759bcc4c2bb42",
+    "after": "8d21b952773bf2087d968f5f5cc897313e8fc415bdbe73eb1ce7f9e500df27bd"
+   },
+   "SW": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "615d0b11434caa3c8c3713d967b71a06eb5682b8dcb80750177ca0f11813e49b",
+    "after": "e0bc3e1f68b372b106d57c3dad1747f1793dfdd77f03b041266747ffe5952a25"
+   },
+   "W": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "d245fc9f61cd9311f0dcf66a4f2a49fe996af0add423a468f94e6e6906129fbb",
+    "after": "7433f57fb7b6126d212591c54d09e14fbe3a973ca9d0c0a53159390f9bfc01a0"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-128-0",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 95.65000000000008,
+   "z": 21.654079999999997,
+   "locations": {
+    "E": [
+     [
+      63,
+      40,
+      94,
+      [
+       39,
+       41
+      ]
+     ]
+    ],
+    "N": [
+     [
+      81,
+      51,
+      94,
+      [
+       50,
+       52
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      73,
+      32,
+      94,
+      [
+       31,
+       33
+      ]
+     ]
+    ],
+    "S": [
+     [
+      63,
+      87,
+      183,
+      [
+       86,
+       88
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      73,
+      95,
+      183,
+      [
+       94,
+       96
+      ]
+     ]
+    ],
+    "W": [
+     [
+      81,
+      76,
+      183,
+      [
+       75,
+       77
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "657684181b7d24aac94a0297c61aaa3c5394b9d69f235201d26916b4a9422e43",
+    "after": "657684181b7d24aac94a0297c61aaa3c5394b9d69f235201d26916b4a9422e43"
+   },
+   "N": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "03dfa10937415a22baa7d5e2ce07967ff561fa5da866466a22d5147b2e4d024e",
+    "after": "1d5d72b816ce5f2873d99fcdf7624895f4063bceca93c89dc2f95dd479192829"
+   },
+   "NE": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "06f8a56f1fe0a00686b342e2c6cc334fd2817f1e599713560dc5daaacebb6264",
+    "after": "a25c22faffb99e3ff05e9ae3d5f19b40a458503ea0e84bf53e2180ed283aa3d0"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "0aa7871df97e422618461e997d326f2f23768f7a632523c5292a494fa44f4eee",
+    "after": "c9b0de07fd5570b1bc1570fad05bb0be7e3e2cf09b2ed9b8cf5b87dfa395ec13"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "c98a6e5bd8e7c4a09d56bd7ccff4407cc0287709b077d7067ac865e2955f33cb",
+    "after": "c98a6e5bd8e7c4a09d56bd7ccff4407cc0287709b077d7067ac865e2955f33cb"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "d5d7df89908b20faa3e2eb0537765f0a3da1a9a919c0443fbecc09dd5360b01c",
+    "after": "64cf42b6af2e288316be29a45482dbd25b3fce2e64d3344376334d098d7b3103"
+   },
+   "SW": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "99ce586703e622ffb01d66368785b00a2a4192fa4cab1cca113ff224ae64db66",
+    "after": "326cb355291b6f617de551f3e125a321b0b8cece8da656cf84ded233c6cab20f"
+   },
+   "W": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "da56158b0c6ba0633ea5b28b20344bf2d673a4492fcd2278fb3871e8429c8d0a",
+    "after": "9dd88de6bea6080df2082663b95dedf0e25a59f14d2e7805c48f493b8eac8499"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-128-1",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 94.25000000000006,
+   "z": 21.904079999999997,
+   "locations": {
+    "E": [
+     [
+      63,
+      41,
+      94,
+      [
+       40,
+       42
+      ]
+     ]
+    ],
+    "N": [
+     [
+      80,
+      52,
+      94,
+      [
+       51,
+       53
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      73,
+      33,
+      94,
+      [
+       32,
+       34
+      ]
+     ]
+    ],
+    "S": [
+     [
+      63,
+      86,
+      183,
+      [
+       85,
+       87
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      73,
+      94,
+      183,
+      [
+       93,
+       95
+      ]
+     ]
+    ],
+    "W": [
+     [
+      80,
+      75,
+      183,
+      [
+       74,
+       76
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "aee26d6e241cacf1bce44885904f21c873a665042bf769b3f254e25876cd3a52",
+    "after": "aee26d6e241cacf1bce44885904f21c873a665042bf769b3f254e25876cd3a52"
+   },
+   "N": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "91ca5d72259e49f4f76035707b929f1125c700e87032f92ca103beee26d7a5b1",
+    "after": "ac049e54c54a9feb0c30329756166689f40123316675c9b27566f20ed748a6a7"
+   },
+   "NE": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "88018b5e753f5491ca6a4af74b73cde3f48c6b67670cdcdca996283b4c9cae3a",
+    "after": "50355f36a3870065272f39c7b023c4e0e5bd5a482378da58bd62c7ad3fb69443"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "c62c290cfad4c4a61df190dd00f245c7cf8514dcea0641262a2fb2d6e4c24cf7",
+    "after": "e31127d7eb1e508b4ade33b657b9ad96948bf5ece188fdd285fe97fca7dabfd2"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "39d03401c01ae24f346a7d65888e8b3a861d7e3259411ded7447e361ba416b39",
+    "after": "39d03401c01ae24f346a7d65888e8b3a861d7e3259411ded7447e361ba416b39"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "58649262f5523bfe074e675d941753706c5e6acc2615182ce5aa458671a6af50",
+    "after": "3b23170573ca4ac93fc985d5aaed647c12ad9c6aea4f79b7a96b2de05c86d31a"
+   },
+   "SW": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "bb53ba115b3045d02c6e79f5a409d68ad83da89af2c04212ddd82fbf58d06dfd",
+    "after": "bd5465cd1085da8c3aa496b21e1fd12e27abcecdfe7177cd379ff5bb5c552f45"
+   },
+   "W": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "ca06ebc52a78bd4e4ddd5e182ca8a2eae84f752521b070637f3326126a53cb33",
+    "after": "674d341bf11232f3f5a21f9daa112af896e455b3299b84d46b8e075139feeb89"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-128-2",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 92.70000000000005,
+   "z": 22.354079999999996,
+   "locations": {
+    "E": [
+     [
+      63,
+      43,
+      94,
+      [
+       42
+      ]
+     ]
+    ],
+    "N": [
+     [
+      79,
+      52,
+      94,
+      [
+       51,
+       53
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      72,
+      35,
+      94,
+      [
+       34,
+       36
+      ]
+     ]
+    ],
+    "S": [
+     [
+      63,
+      84,
+      183,
+      [
+       85
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      72,
+      92,
+      183,
+      [
+       91,
+       93
+      ]
+     ]
+    ],
+    "W": [
+     [
+      79,
+      75,
+      183,
+      [
+       74,
+       76
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "811ddb7b7061e66af7883ccc92d1700116319dbd74cca69882770325772a0670",
+    "after": "811ddb7b7061e66af7883ccc92d1700116319dbd74cca69882770325772a0670"
+   },
+   "N": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "eb3eeeb44f012cbc74748a83f4286b9821c8b438dcb06665b15553029b4b4e9f",
+    "after": "0141f9b99f15be1f37c1274b4181d71594793a1a6919b7460d4813c9d42a56ee"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "fbf3e5eca1f0bffb31afa5dcd0b31afb94bfe2956b78b93d4c6d68ca58049580",
+    "after": "f10c6a387d43af2b96cbea898197863e04418f144608ffa1670cafea78ea63c5"
+   },
+   "E": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "9944c6026d80517074d5038a3ce681be8fb7a728ee250890c33c885166849444",
+    "after": "9944c6026d80517074d5038a3ce681be8fb7a728ee250890c33c885166849444"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "9a65b31cd84fc675f1feb95f60803ea1f4cd32f4d63cb3a161865a1e1ff4b74b",
+    "after": "9a65b31cd84fc675f1feb95f60803ea1f4cd32f4d63cb3a161865a1e1ff4b74b"
+   },
+   "S": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "f71f9843368d6f5b14a5bdbe84847c6f6084929aa52c2a85d304eaabcae7bd02",
+    "after": "f71f9843368d6f5b14a5bdbe84847c6f6084929aa52c2a85d304eaabcae7bd02"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "4cf41c29d9397e9bf014fcf914bb206538d43f2f43a3c5c18cd7fe510f9ced1d",
+    "after": "e2332441bb01431fa248adbaf99f6630fb70d1727cff04d9ab834686c5345cf5"
+   },
+   "W": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "6e58c25fc784841d53e571f28ca5f56bd854db8752be632fc78da35be6372356",
+    "after": "31c3d6d91b16cadc78075501d384bf5c295395cfaf02dc863e8bf27cfccb55f2"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-44-0",
+  "plan": {
+   "component": "main-saloon",
+   "component_id": 1,
+   "x": 32.09999999999999,
+   "z": 7.700000000000001,
+   "locations": {
+    "E": [
+     [
+      80,
+      55,
+      94,
+      [
+       54,
+       56
+      ]
+     ]
+    ],
+    "N": [
+     [
+      85,
+      62,
+      94,
+      [
+       61,
+       63
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      84,
+      53,
+      94,
+      [
+       52
+      ]
+     ]
+    ],
+    "S": [
+     [
+      80,
+      72,
+      183,
+      [
+       71,
+       73
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      84,
+      75,
+      183,
+      [
+       76
+      ]
+     ]
+    ],
+    "W": [
+     [
+      85,
+      65,
+      183,
+      [
+       64,
+       66
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "21e1911bccbffb56ecbe8287d5ec58e120bc080d2dab54ea3e5e4f1d580b278d",
+    "after": "21e1911bccbffb56ecbe8287d5ec58e120bc080d2dab54ea3e5e4f1d580b278d"
+   },
+   "N": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "e10f6bf80bcbab87539b3974f4dfdc5d2cdfe4dc341f38e96366c49fa33ec737",
+    "after": "860b459b82397dfcade86afb4d8d158ffafc5b82ef0a69aecc7c952f0c5f603c"
+   },
+   "NE": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "38e83807251601aac704f950a52af2cb61c18d64fe0871a4993eaac9a73da52f",
+    "after": "b2ede963d37d007e7309020a8cf13706048baee328627d37d4c8e5344c7d2fa5"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "1d1f7d123c48c9e61bed8e813228cd08765349c1b2e700d58b629b1569e8d7fe",
+    "after": "0cb507ba72948e73d96af3f48a9a23353c5c48bf4ab1d306b1ce088d483e7b79"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "30afae4294d0ad4654c63dca7f886c4d37a386148e6cab8f4ca6251a047a1a95",
+    "after": "30afae4294d0ad4654c63dca7f886c4d37a386148e6cab8f4ca6251a047a1a95"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "7820c7f030ad155123058a22f897c627e28f435b0812863410567c11d889a56d",
+    "after": "c1cdc94611a5732b506f1a7af3ccf58c24773b477e6031427b94257a6337ecc5"
+   },
+   "SW": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "ef4d0c7c87bb6c445d75ad32dede9ca5356ebfeb7676f63b69e39f841216f0b2",
+    "after": "1de3052323ad3c36b9526074bf50fd8eb782b099d3672dadea91fbc225b3683e"
+   },
+   "W": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "6b2b21cc66fabf8d39f26e360d0dc5867346309f8492d02b7e10d21c60864213",
+    "after": "a46a9f1ec26374f86686f7073bc001bc1dccd6dcf985949b70bb478994f9a4eb"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-44-1",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 2,
+   "x": 30.19999999999999,
+   "z": 11.727999999999993,
+   "locations": {
+    "NE": [
+     [
+      81,
+      55,
+      94,
+      [
+       54,
+       56
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      81,
+      72,
+      183,
+      [
+       71,
+       73
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "2444ad1ba65666c9b19c22bdd529b11754e1a9fef12525390f4abc5186428d11",
+    "after": "2444ad1ba65666c9b19c22bdd529b11754e1a9fef12525390f4abc5186428d11"
+   },
+   "N": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "7313a76235be5f9aa2a35764f91a1e8956cb1c058c6e108b7d889744b61700ee",
+    "after": "7313a76235be5f9aa2a35764f91a1e8956cb1c058c6e108b7d889744b61700ee"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "1466d969ad74b50b40b1b926c9f7f46ccd02f8a410ed9287f1c410d996277158",
+    "after": "f8d04f13af2c613724078b7a184b875c407951920491a705e1f7f505e2177f4a"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "2ca1b76d68e75d4cdd9d328d2f5ded6f3cc2700e8bbf7209cab3529232e5bdd5",
+    "after": "60266d298e7d2e6eb883268c4cc90a389b6c4ebd52e103816a227ec6e73b46ee"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "2538a0009c28d4deab0e226fc92141e0eb5e616c514cf25b429ef82a53aed61a",
+    "after": "2538a0009c28d4deab0e226fc92141e0eb5e616c514cf25b429ef82a53aed61a"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "6dc7fe078e4183d1639f06a3bab69e3cedc6b359f7ff3a1e1d7a5e43a070b8c7",
+    "after": "2b704ac1bb68ea196b4e41e51271a7b971660baff2d42993e036ffe29f342f6b"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "cf4cba4ff8a3b5d01a0e9ec0415833fbc0112abf7d606a2b69e5aafd7c33b5c3",
+    "after": "91f0089e124f07634b03943a9e9429b51de2caf0162202cca70c481161ed59fc"
+   },
+   "W": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "63de2f760eaa5d8ae562d1c41b1938d98069e5fcdc25ed7b79f0a24c1369a387",
+    "after": "63de2f760eaa5d8ae562d1c41b1938d98069e5fcdc25ed7b79f0a24c1369a387"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-44-2",
+  "plan": {
+   "component": "main-saloon",
+   "component_id": 1,
+   "x": 29.99999999999999,
+   "z": 7.700000000000001,
+   "locations": {
+    "E": [
+     [
+      81,
+      56,
+      94,
+      [
+       55,
+       57
+      ]
+     ]
+    ],
+    "N": [
+     [
+      83,
+      64,
+      94,
+      [
+       63
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      84,
+      55,
+      94,
+      [
+       56
+      ]
+     ]
+    ],
+    "S": [
+     [
+      81,
+      71,
+      183,
+      [
+       70,
+       72
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      84,
+      73,
+      183,
+      [
+       74
+      ]
+     ]
+    ],
+    "W": [
+     [
+      83,
+      63,
+      183,
+      [
+       64
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "a365d980807628e742dbb35800f87d10980d9455f164558ca02e5c0db4aca2f1",
+    "after": "a365d980807628e742dbb35800f87d10980d9455f164558ca02e5c0db4aca2f1"
+   },
+   "N": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "37cc94a290ad1eaddbfdabd0ac1f8426b5ab3174b4f5b797b8d85f39d443467f",
+    "after": "0010bcdec61f4108d6d68464e938e89ce9be34385daef03ae6bc49c5272740a5"
+   },
+   "NE": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "5384d40aa9b9b396e6937d7a2b3f6d6e6f4767f6ffe45835eaa47f1ca1b7aa86",
+    "after": "e8015107e663b2d9f3c1ea43843c62179df190e941f8d861123ee635e929c741"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "68879fbe6c9e863a76ab6951d33510ef7716b31a256a4ea4d06ad970f3ab071b",
+    "after": "fcec4bc96ec25f230cca1599bbcfe75816c232a15a62ccc33d1aeabb3a30c22a"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "bcd8200b2595cc121c4a48aea3925d70926b1a5277c1baf5ede2a00aef034178",
+    "after": "bcd8200b2595cc121c4a48aea3925d70926b1a5277c1baf5ede2a00aef034178"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "1dd0bdc8c64360983157408d6656da64e3efbe5fe4be7940fbb147cbab00f61c",
+    "after": "1bf74a8e162eedeb7627efc696c43749d7597ccb2656fe90fdcc359a7a0859cf"
+   },
+   "SW": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "242a9e142a9d52a42e4628a7cdeb1bdccdceb26f0186bcc2778a24995eed565b",
+    "after": "26f76a1fd7da8cbec417a44c7d2a21cc43abb3c3727b567e6b6deda8db6d7c0c"
+   },
+   "W": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "6cfa19f4629e786e6a0297c7e149eba771da9b240db7ae721e9e734df5e4f4f3",
+    "after": "32abcbae1cf5867ad0de38c28a3ed57d3be668b61f70bf3fb02e6a66d849ecd9"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-64-0",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 2,
+   "x": 46.150000000000034,
+   "z": 12.811820799999994,
+   "locations": {
+    "N": [
+     [
+      83,
+      61,
+      94,
+      [
+       62
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      81,
+      49,
+      94,
+      [
+       48,
+       50
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      81,
+      78,
+      183,
+      [
+       77,
+       79
+      ]
+     ]
+    ],
+    "W": [
+     [
+      83,
+      66,
+      183,
+      [
+       65
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "aa7c630b74a6d5a875b2b108d79d06fc34db6a577945c05ba4dfe7485a863b8f",
+    "after": "aa7c630b74a6d5a875b2b108d79d06fc34db6a577945c05ba4dfe7485a863b8f"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "16f7cc5f2f71348e9d3c618218ec7b19807a8f802463072deaa1c96973811880",
+    "after": "03ae73cb1edb289fa9351a949cd5765bc3942df21d2884cee0ba31b1add2e895"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "99a0bde79c061af0a0231e5c758cb7ba84e0a85472bca37c62d45a0a927e88b9",
+    "after": "5999f7f7ed2eef057146e002c7c72dcadbf76edc2e9c2184d3e57e12e127ac01"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "c35fab6539c275f1d9ce17ccb5eb7fc7e149fec1d82dd1a542d3d05459f43145",
+    "after": "a94437848ba3736532742f99c2f5c48ad74a97b2521ad0d335b03255e1630e7d"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "5a05eed87526c24c76cec69a8d74305eadb7bba3bc120d8b78fbe8e44ddc3897",
+    "after": "5a05eed87526c24c76cec69a8d74305eadb7bba3bc120d8b78fbe8e44ddc3897"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "b74eb546d119bd4c71b39524e99e9dbba816798f6f15cc6db4eb58ec21139932",
+    "after": "00c800d936d00e315af370a72d89157c7ff76f8437c932f6b97088a0f07de46a"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "b37eacceacb0950d462cecb1a384f8f03d29038d0a9688e583fe30e2e2eed8f1",
+    "after": "459eb12aef03cc37c9d395bece48ff4f46c19366ec79968a27a9f951ee8c3724"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "8ed3f9674be8f36753cf612d5d26f0caa6e5bbda05dbfad73bdef2075a4f7f70",
+    "after": "ac0e20501e3f437f4aa5feacd870107f927960dad5909240e0d7edd4e3c2d582"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-64-1",
+  "plan": {
+   "component": "main-saloon",
+   "component_id": 1,
+   "x": 47.150000000000055,
+   "z": 8.0,
+   "locations": {
+    "E": [
+     [
+      79,
+      52,
+      94,
+      [
+       51,
+       53
+      ]
+     ]
+    ],
+    "N": [
+     [
+      87,
+      60,
+      94,
+      [
+       59
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      84,
+      48,
+      94,
+      [
+       47,
+       49
+      ]
+     ]
+    ],
+    "S": [
+     [
+      79,
+      75,
+      183,
+      [
+       74,
+       76
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      84,
+      79,
+      183,
+      [
+       78,
+       80
+      ]
+     ]
+    ],
+    "W": [
+     [
+      87,
+      67,
+      183,
+      [
+       68
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "f742affc8b90d7ab2fd574a50cc8c6de55c07083c8cfa0b4f0e0f318c135eb07",
+    "after": "f742affc8b90d7ab2fd574a50cc8c6de55c07083c8cfa0b4f0e0f318c135eb07"
+   },
+   "N": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "904e028a101d520e5c14da800e3c3e9fd0f587cd1aae4417ebb3d073fad590c7",
+    "after": "0c0109d36c29f2748634c0a2bcbb6d81667416bf6aa83c16d7c9d309c710baf9"
+   },
+   "NE": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "b1050e650a84e462a70613529169ba26f880cf78f260220b1807f9245c41a5e8",
+    "after": "326a508170858b8e9e50487b9b2c58bb76700c6a996be99fe19460eb19c9a118"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "e0db54f441a03cb0f87e3b93adfbfc045edccf23b1d237840f1862fa1495117e",
+    "after": "17036fd945fbd61fc9da790169b478dd6a106d6ca207d880e0fbce45ec91092a"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "0560b6bf31ef287d05b0aed5871870adfed0e51998b3019e0636cbd687385e26",
+    "after": "0560b6bf31ef287d05b0aed5871870adfed0e51998b3019e0636cbd687385e26"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "209af3457ab82cb25f2b07a4b042cf360b3b35a73b2fc1359719e4118df0ab18",
+    "after": "85f751368a9d5e50190249f0bd60f1d607c6b2d7420712532a253f87e27f6d0c"
+   },
+   "SW": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "e0c865ea4b3a069271d63ef40c135fbeebe7b19f65013eb74ed38f52fbc290fa",
+    "after": "d5c528c1293e7b2d5ad046ba22573b9d17a68e8398929fbd2f8d32df28140d89"
+   },
+   "W": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "9cb22a0c1827e84778dd501a3f27b8db550c013605278fbf6ea4591c700ba6c9",
+    "after": "0a8a29d5dc2bd6e7d06c87a381323eed8fe8f33ee54029f5153f378ccaaadfe0"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-64-2",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 2,
+   "x": 44.000000000000014,
+   "z": 13.361820799999993,
+   "locations": {
+    "N": [
+     [
+      82,
+      61,
+      94,
+      [
+       62
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      80,
+      51,
+      94,
+      [
+       50,
+       52
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      80,
+      76,
+      183,
+      [
+       75,
+       77
+      ]
+     ]
+    ],
+    "W": [
+     [
+      82,
+      66,
+      183,
+      [
+       65
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "35b3c4381400ec2ce26e7882019d5717ec3dda56014181f63a955ddcf880f53d",
+    "after": "35b3c4381400ec2ce26e7882019d5717ec3dda56014181f63a955ddcf880f53d"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "b0d2f87fd773db6bf1670f21c18f6a740549ee35969f5a6aa375b352e597f587",
+    "after": "a3a6bba9b7d734f9a57d70cb21ecda78d7e69f74850709dd6620d20d7c6980ed"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "5de1803a77c619230de4bd4cc585a17749ba505e39f296201366b0f320843f71",
+    "after": "7dbe40df48d7e46171bae19604959c5c0bd084bc8fa6f35f9edff2ab74796742"
+   },
+   "E": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "b6426d6e76216360fda5c96bdaa922472569bd910fb780f13217ad98b8e5af1b",
+    "after": "b6426d6e76216360fda5c96bdaa922472569bd910fb780f13217ad98b8e5af1b"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "58f9e6412abaffebeceeb06611217b5b84ddaf715d32067b3d1cf3a9a4207336",
+    "after": "58f9e6412abaffebeceeb06611217b5b84ddaf715d32067b3d1cf3a9a4207336"
+   },
+   "S": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "bca0b371e9b47d3f0d64920a7e28bbafd442b3ae35a0e525a0f2f5f0e061b981",
+    "after": "bca0b371e9b47d3f0d64920a7e28bbafd442b3ae35a0e525a0f2f5f0e061b981"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "e90b5a1126c3e026652d702cd7ca2c84651e9fb9866234672f19546b783e21c2",
+    "after": "d1495c0c51f461a9df2708e82565e80a7dd3106c8cb2009d7238a5f61c31e21f"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "4f9abd4c37b9cbea59ddd85324beefd3b30352533df0449359081173aa6552f1",
+    "after": "c95392662cf32368bac7dd357f9c4d77e6bfc62bd6ddfae7143301ada83ad449"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-80-0",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 60.800000000000054,
+   "z": 16.711702399999997,
+   "locations": {
+    "NE": [
+     [
+      76,
+      41,
+      94,
+      [
+       40
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      76,
+      86,
+      183,
+      [
+       87
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "d838f3e7354bded520ddc67ae7796fc7f53c461c8435c49eb77d92a710fa128b",
+    "after": "d838f3e7354bded520ddc67ae7796fc7f53c461c8435c49eb77d92a710fa128b"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "5ad4c97c4820049ce56208e8328efde7b26568cbb81129dc749f776d3e302df6",
+    "after": "3e40bc3bced3845987b9dc6c060e535b673b6e6e5bc535c1f5fbb18af8eab964"
+   },
+   "NE": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "375e7c7bbb912a55b852ad912924428caa1d4d4c00958e671631a7919138eb71",
+    "after": "8db1ff5bd8cff04a1e8d1cec719fc01ac702af8cebc210129c360975287b5c16"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "b3d73f3db8294d423b2d08d809cb195747f4c79938cf308eb7e5367cae41ee4d",
+    "after": "29ce352f6e096d0f3644cb1d3153ca890945e42d0fc2d16b2e4a49718efebb06"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "b4b4755fcd98606c8c03b10530f644dcc6073635427c7541604591c697fd82d3",
+    "after": "b4b4755fcd98606c8c03b10530f644dcc6073635427c7541604591c697fd82d3"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "900df35ed6bb68b11bedc280050ac2d8a2cb746e56cbb51bc6c3f5f112025ec6",
+    "after": "fb1465f39a23acb825e0c092d1732f82327e0bbc034492021b6d8e6da8574cd5"
+   },
+   "SW": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "ff96347499678d9ea80e00abfe79affa566bc906ebda4de2b72e1c966f3274f0",
+    "after": "4fe058dc9abbbaaa5bb819e63f366d41a1b63cd575b6c7b1f8e5b2991de8bdd8"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "445f5325726c4f21a845a206514d4028ea755c0e8de7b97f6b29f890e4647be6",
+    "after": "980e23f2f739a721c3818f764588283001d141c4d8be7bd39a342100dfee89f9"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-80-1",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 56.10000000000001,
+   "z": 17.311702399999994,
+   "locations": {
+    "N": [
+     [
+      80,
+      59,
+      94,
+      [
+       58
+      ]
+     ]
+    ],
+    "W": [
+     [
+      80,
+      68,
+      183,
+      [
+       69
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "9ce64b018109d774ab7d9176c31b2070ac577c9de14bbecb725e960b2ed036b9",
+    "after": "9ce64b018109d774ab7d9176c31b2070ac577c9de14bbecb725e960b2ed036b9"
+   },
+   "N": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "4dab9fd0039f364d8488b31f49950f8945d9fb4261de66299d15017276512dcb",
+    "after": "4dab9fd0039f364d8488b31f49950f8945d9fb4261de66299d15017276512dcb"
+   },
+   "NE": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "72406d74f637f0f81b899ea8759bfa37c56be420dfcd0aa1daf3d210394ee64c",
+    "after": "33effe18f056a51bbcb1f4fec0876494c11872851020b1b0447ac60cb289a3d8"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "1fe8349df5cca6be7c16be480803ae9852a1b88a0a1523543ff9fa55d0a9ce72",
+    "after": "6739c65274b798bbf27223eebfea0c7948175b601370eb35768e37ccaa6d938e"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "5cbf3b60b975530b6397f41cb5f398dd71e3c496efd761491bca6d9a9e1a7086",
+    "after": "5cbf3b60b975530b6397f41cb5f398dd71e3c496efd761491bca6d9a9e1a7086"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "7b353617ec184d316d3c3267e2fceb787dd0bfd38152d2a8a8d14fc81dc25fec",
+    "after": "76498a7cec5010e26d1e8bf4e713a1d5a8f8462d6c3188d66c3f35e469c74abe"
+   },
+   "SW": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "9c128892fce5c3ce6ae8c520ecefd57a6493e59096d03cc60e6ad9e665baa1bb",
+    "after": "92636ccf0c962cbeb6678857598eddc7f0086ab75e050c2fde2991bf717e5d75"
+   },
+   "W": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "c87914c3a4404d42db58d77f783af690fe3ec982d9cb2bbef82d11588d33bad4",
+    "after": "c87914c3a4404d42db58d77f783af690fe3ec982d9cb2bbef82d11588d33bad4"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-80-2",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 2,
+   "x": 58.10000000000004,
+   "z": 13.511702399999994,
+   "locations": {
+    "NE": [
+     [
+      80,
+      45,
+      94,
+      [
+       44,
+       46
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      80,
+      82,
+      183,
+      [
+       81,
+       83
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "0808488af9fdc72ad9e162d059f36df25d44871dd03cde68af38e1a2e8b642ce",
+    "after": "0808488af9fdc72ad9e162d059f36df25d44871dd03cde68af38e1a2e8b642ce"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "b5a3c249722add39fb13f4f5d89177c74805a7411b0f96ce2fb58c0fbe7692d7",
+    "after": "7c916c53a75546a593ad88b970cb6876c1b95245ee869846a40e40b7510f04bf"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "932740e521d1ceb2ccb8ab403e8a5fc9f2e6574a6fd9b4ee73cea70a15ea5a02",
+    "after": "fee02d6d00ef1cd4f3ff7246afa5201cbe3d80fe5482ec01291ec72731990925"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "9f2d8e9d730a1a2746c8051806aa8ee627467bfca709db3716ea07ec80cb674d",
+    "after": "4d29459fab8f8acab8a6ddd89a0ad71cde1d9d51b640201db6db9e55545e3f5a"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "9dbf5498fd96ce3bc5207d8d6c8b5f9c490e13ef750daa0d91ee8beba43d1472",
+    "after": "9dbf5498fd96ce3bc5207d8d6c8b5f9c490e13ef750daa0d91ee8beba43d1472"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "ea4d6879eda257a2cccbc8e80ca4c8e0ca0b9515520331eb370e30ce07135d0c",
+    "after": "b9a753d084bb97deef9ca9bc1d93a6a92cb6461a849b9fa9e6f6238e8b6c3782"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "10648fe7e9eecbdae9da8b3c3d62ae7113e3d52bc2f381ea5d20bae2934bd3c5",
+    "after": "67cead2c378e664cd19ee0157f0d8de46f850957bbc5c5d238ca9fb052777fa1"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "85f30744a4c1812eeefaed1bdf16475336b33feb353041acdb1f938042e68431",
+    "after": "196e659556ce01c2b21d905c61be0dbd36beab1abf4e11903b022eeed07925f1"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-96-0",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 71.10000000000004,
+   "z": 19.05852159999999,
+   "locations": {
+    "NE": [
+     [
+      75,
+      40,
+      94,
+      [
+       39,
+       41
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      75,
+      87,
+      183,
+      [
+       86,
+       88
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "a291e842baa613a951af9787905014e8174a1d07ab42a625170d89560451dc8c",
+    "after": "a291e842baa613a951af9787905014e8174a1d07ab42a625170d89560451dc8c"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "a7ee91602dc890114a615798ccc05237cd9128da95dba1bc25ca65b7e7b7ac0d",
+    "after": "b3d4727401f9cbe38597d1fa8a7c6e419c10fabb309e130af002ba253f50cf40"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "511604771e522614b98c288373a103970f8b65291c777a50a3317daab32aee20",
+    "after": "3dffe53770fd315e50250b3f6113c7f45f54dffa18cf32062cf9ae64b0606b0c"
+   },
+   "E": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "c978902ebd6e246a3e9fec7b23f8dcdaa480f42b5ccec4761231e1701b4c9034",
+    "after": "c978902ebd6e246a3e9fec7b23f8dcdaa480f42b5ccec4761231e1701b4c9034"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "9f858d145f45ffc6fbd9ad14825aa7a5b0707c5530239796f73ce7c14b40646e",
+    "after": "9f858d145f45ffc6fbd9ad14825aa7a5b0707c5530239796f73ce7c14b40646e"
+   },
+   "S": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "3d01cc5fb47d48e646c85e1329c2a3cde18e18b8b9ba54c1e1f0b7460875f2a1",
+    "after": "3d01cc5fb47d48e646c85e1329c2a3cde18e18b8b9ba54c1e1f0b7460875f2a1"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "9a702783907d9616187ebfe1556df607ac129b677e27075ac3568d4c479ad153",
+    "after": "783e55f26514a8ca5ace2f6a573c3f43177113deeb81b33ab7bf2107618438a5"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "d6cd95fe1ce02327dabc42e195f4bf4df05d9ef1a0cedc7a55572d2eca27eaa1",
+    "after": "78048e4f83f20d5a9229faefd77b44048ff653368c6551a00424db03272028f9"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-96-1",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 71.45000000000003,
+   "z": 18.508521599999995,
+   "locations": {
+    "E": [
+     [
+      67,
+      46,
+      94,
+      [
+       45
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      75,
+      40,
+      94,
+      [
+       39,
+       41
+      ]
+     ]
+    ],
+    "S": [
+     [
+      67,
+      81,
+      183,
+      [
+       82
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      75,
+      87,
+      183,
+      [
+       86,
+       88
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "f5d834832ee2d45aa780a8e802da349228d2721b203c1aecd7b1889cc3a59dfc",
+    "after": "f5d834832ee2d45aa780a8e802da349228d2721b203c1aecd7b1889cc3a59dfc"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "873641757409d57cdba1231498f893fdbda1716005b73dede21502f28b045845",
+    "after": "93485ba7696a5738923739304bc749bbe432b172180bc0c8519a24882cefde2f"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "51eb90d5a7323e47671da2c595946456f5fc8d71593f45b813b27561ad96fd14",
+    "after": "503960ff92a13b5078f668c52a6debd3f274825f3c6f2d815a69cea5200c57c5"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "5e55dfc811d7f53731b2b5b27d6665aef717bee614ecc56a4a60e27fc2b441be",
+    "after": "3087025677beda42f9107d24033c453b3d84eee7c7c33b573603d53923398904"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "a83b71aac43f49e1a1984945e201685747fcea426c233a7fa80cd03320fc414b",
+    "after": "a83b71aac43f49e1a1984945e201685747fcea426c233a7fa80cd03320fc414b"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "6b76a76d814adfb2ba8aff1ff76b4da2d189b5e680179a67630140b585e46f66",
+    "after": "f1ff88e3219ff00a7f971a1e4312a774a49079cd11ad98f768256cb044420fdb"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "85fcfa7c9f63967bc95f05bc66355695d67b6795da7386a644ae103efd6e927a",
+    "after": "1c5c318c16b2b365324e6d0d38833eadfe109ffd4af3d6aafcd688c9367e352b"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "68cb187d35b1f219bf6dfebd727040bd2383c1352ba26267f637ec122012af85",
+    "after": "630990df1e4fca6a241c24a7f8cac448b88b6acd9a72e18127c6648e6ec31fc3"
+   }
+  }
+ },
+ {
+  "case": "3-bulker-96-2",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 71.65000000000003,
+   "z": 18.808521599999995,
+   "locations": {
+    "E": [
+     [
+      67,
+      45,
+      94,
+      [
+       44
+      ]
+     ]
+    ],
+    "S": [
+     [
+      67,
+      82,
+      183,
+      [
+       83
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "732bab342ef781af97f108c083980bf710d17b048ac341dacfd0013646f4c456",
+    "after": "732bab342ef781af97f108c083980bf710d17b048ac341dacfd0013646f4c456"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "9adf92e95d33d6eebe9416f8edaf35522531ed79d647b1e572b5cb4b3eff112c",
+    "after": "476a2ed54ec9d9d8e0928a54cc39364fefa661e846b4b74421c094631d0bf06f"
+   },
+   "NE": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "916af3c1191f59ce62536bbb9da7f7b32e3879b0b038775c9908dea3ace39731",
+    "after": "6229fc1a8400116d47484c7fb7813a9914bb61110798dbe006bd8351ed223b2d"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "18e10affb39b014135da7d45dadacca3fba18b065a2fb7a2790ea42df0c59fca",
+    "after": "feb091910b33134ef11dea3732f6f237c9cf59a5df8c98735afbf43d10b5018d"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "543c766f2f573bcce4c124bb86052a8038ea837486633ac397edced636f89295",
+    "after": "543c766f2f573bcce4c124bb86052a8038ea837486633ac397edced636f89295"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "30bea2f89b0f7c9d8ab0db232ac636a2293865a1390d58896ab8dc530cb097d5",
+    "after": "912e2d6bc3feaa5bdc915f7ea265167b7d1775c19fca13b932474bbdd3db0713"
+   },
+   "SW": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "f69dac646624d80a8a7e9bf893ddd018186a735e41a75f61b0cf459edd2ab99d",
+    "after": "083d7bc7c8202d5bd03b950446417c79a4d2c9088794b853d14d2b9be24a477e"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "dc6a176da783d8310b06cfc071e655b60760198ee91991cddc6606aa869c655e",
+    "after": "7106df74b7bdcfb0bc4cec4493c2b38c7a3af9357a69ce69849d2c911b6f553d"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-112-0",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 81.10000000000007,
+   "z": 20.363543999999994,
+   "locations": {
+    "E": [
+     [
+      65,
+      45,
+      94,
+      [
+       44,
+       46
+      ]
+     ]
+    ],
+    "N": [
+     [
+      79,
+      54,
+      94,
+      [
+       53,
+       55
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      73,
+      38,
+      94,
+      [
+       37,
+       39
+      ]
+     ]
+    ],
+    "S": [
+     [
+      65,
+      82,
+      183,
+      [
+       81,
+       83
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      73,
+      89,
+      183,
+      [
+       88,
+       90
+      ]
+     ]
+    ],
+    "W": [
+     [
+      79,
+      73,
+      183,
+      [
+       72,
+       74
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "518a8365c9de9ed4813c45cc5a82f53781123d6eaad64798ecda16ebca0a3fac",
+    "after": "518a8365c9de9ed4813c45cc5a82f53781123d6eaad64798ecda16ebca0a3fac"
+   },
+   "N": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "74c448eab6775519565dddf14d3e6838be7c9343de5be6ae240caf0a3fc91db0",
+    "after": "97d25dedb473fb22c76a8b68f828f064257c694205d079b510dde2836fb8057a"
+   },
+   "NE": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "dd9e0dbc91b0a437c6d4837309c6391721f4347cd692690601c324e24a5e56d2",
+    "after": "fbf823c87ebf47d87c8d5dcd0a09a135b208cd8b01d485d3a57685bd63df759f"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "30607954dfa30bad41853d4b77691c720bd92e90aae2d86b3198d0e6c7411c6e",
+    "after": "a8e44310fcc4f31b13ecb1901e178710a46fd720f72a80a1ab0a2f96790dfd59"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "ed8a5ab3169e0bc5f13d5ad4d8c1e440ece56109710bf45be8bc91ac68b844c2",
+    "after": "ed8a5ab3169e0bc5f13d5ad4d8c1e440ece56109710bf45be8bc91ac68b844c2"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "a483df37328e3e7438de9eedc0ef7c8472115f0f62dbfc8fa78d0ad9a0aa120a",
+    "after": "c4cf47dc18f974851d8e89bc67d97bd6d4805a18c91b55bee5ced9f7c7655670"
+   },
+   "SW": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "24c68f87273c582bbda82f6695b3770d090d0b466ec14165d60ffa95be8ff637",
+    "after": "a140082aa75e0d7ef84f6aa9d9c76d5cf708132ce91636a2b618eabf983adb27"
+   },
+   "W": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "d33bf43466bd508a54a589988326e70549cfaed9d24e21267904ffdefb6ea61e",
+    "after": "08fec1836c7f5d415035f15fa25e74ac2292d9a16f61d35ade3bf81ad8e3a01a"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-112-1",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 80.20000000000003,
+   "z": 20.713543999999995,
+   "locations": {
+    "NE": [
+     [
+      74,
+      39,
+      94,
+      [
+       38,
+       40
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      74,
+      88,
+      183,
+      [
+       87,
+       89
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "c061ed08a4e1bc6bab59e0a0219b48bd9473ad481c8bcc88904010ae3c243191",
+    "after": "c061ed08a4e1bc6bab59e0a0219b48bd9473ad481c8bcc88904010ae3c243191"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "5d3ae66f47770f927bd7b57506f19a5e645a3bf75e2779f6901c037506711d55",
+    "after": "11586da728bf7130be0610e07f4c1c18fe0c5bc7bc5846db0dc6f1726c646e55"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "263df224ba6287d982306e0d3ff3d9cd5f6631f413862b2ee37cd603518481fa",
+    "after": "d0fc15c76b63d107973dfe9592c22c31cf2ec96524e017d274bff9fa8d4ed742"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "42fbc9414cf814b9fff2ea89705c3ee9e33c1d031087fab0f99584c7e800135e",
+    "after": "a6ba02c48b66da0e2efac6eec179324b37fe4b2e3f53aee85c41bdf483231ebe"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "a7e511e6c9c207e22ebf067c80277dadf545b1b51815f2ece0e8c10bd554ac65",
+    "after": "a7e511e6c9c207e22ebf067c80277dadf545b1b51815f2ece0e8c10bd554ac65"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "bb022d549020ade7f8c40ced09f11a272fc2a1358afb225da7f565d404e7d59d",
+    "after": "9defd153ec4df13847eef9e7c7c5180dab2fd01f6988d2d402c4c85af35c3282"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "f88b7ea266432e91a18a3a0dd32d80c952c9e468d886a3d8c275a9e7eb089768",
+    "after": "6be4d3c035764c538912210fd2f082c4c6e6993669743a5268187b81e5b05bf6"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "aa1cbc7e24173dbf3abc179a41ed24422973faefe9a1762593e4160ce75c2714",
+    "after": "ee22d3fd6ef17cdba560241a3e05df3e90d90acfe5ccb16ea668b4ca5dd35079"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-112-2",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 81.70000000000007,
+   "z": 20.463543999999995,
+   "locations": {
+    "E": [
+     [
+      65,
+      44,
+      94,
+      [
+       43,
+       45
+      ]
+     ]
+    ],
+    "N": [
+     [
+      80,
+      54,
+      94,
+      [
+       53
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      74,
+      38,
+      94,
+      [
+       37,
+       39
+      ]
+     ]
+    ],
+    "S": [
+     [
+      65,
+      83,
+      183,
+      [
+       82,
+       84
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      74,
+      89,
+      183,
+      [
+       88,
+       90
+      ]
+     ]
+    ],
+    "W": [
+     [
+      80,
+      73,
+      183,
+      [
+       74
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "ef5777e886d9ff0d59407115ddb97dc23e9ace4ee2195099f438eb57b30d87a7",
+    "after": "ef5777e886d9ff0d59407115ddb97dc23e9ace4ee2195099f438eb57b30d87a7"
+   },
+   "N": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "c1687e897fdd98a7b5d4be8f689a2dfabbe7a6e4c64c60f660f73d5a2cadc11c",
+    "after": "d01d5557f897be1cc92e432e793e1acf389c623e9a6e989bded73a00d01c988d"
+   },
+   "NE": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "22f421755b197baf0c41743af176d217a5582be1099b825bce8caad228146ee5",
+    "after": "c98d62832f4da5f51041d0202f02b09dda2572ec5a23b8f5d31b240a0952d9dc"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "d9754ca80bada2abb046328628f2fbd58baf6e1f2fa49905b82a78e469cef667",
+    "after": "be8c8fef09590472ac16d7e3df4f8bad50f2b3b4170b85d3f531525e10d7c897"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "af2bd78bd32347d5a59ae28068072f09ef35c4b8a01a9d4bf91e23d1fa38820f",
+    "after": "af2bd78bd32347d5a59ae28068072f09ef35c4b8a01a9d4bf91e23d1fa38820f"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "7b988125e30e76d3926522e9c5749853caedd94bb601dd7f29d69ecf3fc96344",
+    "after": "fa542b800dd711c04f6225af63259bbbb5a7b9f041508d7bf5d896e28b94d0a7"
+   },
+   "SW": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "f9f23090b48428986e5da12c243ec9c1d46594944048cd5a0ad655d4a2170a45",
+    "after": "72fa026e65dcb4228c760e5efe7fb9ecd5b66232d8db49388c9363a009730afa"
+   },
+   "W": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "70bd20ccad198988e61d240e62ca3eb2e9ec5aad68f132ec4511d2bd80f04e7e",
+    "after": "e79e6bddfaaaf23e5c13b7043acec7e7bac9aa31b90a773906d3dd473aeb6c65"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-128-0",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 95.65000000000008,
+   "z": 21.654079999999997,
+   "locations": {
+    "E": [
+     [
+      63,
+      40,
+      94,
+      [
+       39,
+       41
+      ]
+     ]
+    ],
+    "N": [
+     [
+      81,
+      51,
+      94,
+      [
+       50,
+       52
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      73,
+      32,
+      94,
+      [
+       31,
+       33
+      ]
+     ]
+    ],
+    "S": [
+     [
+      63,
+      87,
+      183,
+      [
+       86,
+       88
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      73,
+      95,
+      183,
+      [
+       94,
+       96
+      ]
+     ]
+    ],
+    "W": [
+     [
+      81,
+      76,
+      183,
+      [
+       75,
+       77
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "076e0c2c3c2b2410933b533ba80de621bd736a65488a71cffcc645c88942096e",
+    "after": "076e0c2c3c2b2410933b533ba80de621bd736a65488a71cffcc645c88942096e"
+   },
+   "N": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "72e7d74ffb73c7358c25399af3f7cb3becf5afca5d949cc7730d9794572eeba3",
+    "after": "f44eb2ac101629237e1e7b94a7d7ece7da54cc99805b9f0acc13625aebd33d98"
+   },
+   "NE": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "fc282ef7953b0d6c8c0048ec69d40e85f3e7b6879b7166fe440643aa031a61b3",
+    "after": "4fee86f30a43aac4da47d88f84cd2809a269f4644d29aefd5f858b5f265dee68"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "045a51163490ac6887696c7273ddbb73aaee71e2fd4c11592c7797df4d346f28",
+    "after": "104c5360d1632047532349e58199d44159258b1b05702d29e84bc2cd7d52069b"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "3c79ac3d5c4438c5829fc131fab439e9ffcf03edbd4cf68b3d7f8bd05230f6ac",
+    "after": "3c79ac3d5c4438c5829fc131fab439e9ffcf03edbd4cf68b3d7f8bd05230f6ac"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "8ad924ae4905ad8d7955cf45594c3ee4dc26ffded0921812c17c4702cfff67d8",
+    "after": "5104fe6cbc57f901433c75297eafd1620133c60efeae3f4fbac5f33641e9e48b"
+   },
+   "SW": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "9499d4e262f2b7708307bdb40983d7185841a66ac64e20a77f18e1b9070e6245",
+    "after": "9ce1ef956a960599bb6feddcbd34a91679a857a7482c16e575d22637077650c3"
+   },
+   "W": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "9243307026a98384f369233cbfad0716257f97c7ee1f7e07b4f2ea8157c8df2f",
+    "after": "399b726d5dae0fe4050b600fa857f01dea42a7d4120bf0dfbd853a8b3c5deee1"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-128-1",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 94.25000000000006,
+   "z": 21.904079999999997,
+   "locations": {
+    "E": [
+     [
+      63,
+      41,
+      94,
+      [
+       40,
+       42
+      ]
+     ]
+    ],
+    "N": [
+     [
+      80,
+      52,
+      94,
+      [
+       51,
+       53
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      73,
+      33,
+      94,
+      [
+       32,
+       34
+      ]
+     ]
+    ],
+    "S": [
+     [
+      63,
+      86,
+      183,
+      [
+       85,
+       87
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      73,
+      94,
+      183,
+      [
+       93,
+       95
+      ]
+     ]
+    ],
+    "W": [
+     [
+      80,
+      75,
+      183,
+      [
+       74,
+       76
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "67f31c8eb732c5ecb487da23aa71dd2b631ba3d4bc1997faf83d980cd65a7e91",
+    "after": "67f31c8eb732c5ecb487da23aa71dd2b631ba3d4bc1997faf83d980cd65a7e91"
+   },
+   "N": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "22baba0e333af39c1b5ea7512dc46f375c5c89a588b6bc1a61a4b7103efc2f7c",
+    "after": "8c55844ddb67758f81e3e44067586ca8dc00aa291adb869a5ea144cb8638753d"
+   },
+   "NE": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "fcb7e8ba936cdca7e94de3b8520893d7b423d76737ae641afadaf19acb11d6cb",
+    "after": "d7e2d4554a748874c406c75de01b9fe8511a0514de6d3dd30a6b41e9e660be30"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "085a0c0bb83326259032c9f34ed344d9f3906bdbd51fce40cb708d90ca0911ca",
+    "after": "3b6b42153028dbcb012586e8ee95826a699865e1be4715eb3cecc5a3991a20d8"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "ff67da0564e697e162256f25eb793cb9ab286e4c6add50473e974da10bd9ab6f",
+    "after": "ff67da0564e697e162256f25eb793cb9ab286e4c6add50473e974da10bd9ab6f"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "dc7dba3bad45786ff583b0edff16e2c4448065e412c95d6b66f53f51da22f656",
+    "after": "2fa01c4daf06c23fd253a42fc64848e11444b7de65b990c3ac519206649a124d"
+   },
+   "SW": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "3d845e06b490a9cf86c3626e3f07e34cf97c146c3f32728daf2d5bbe2444e16e",
+    "after": "45491c2229a731bdffa342b2cda131ab25a04b0eaacde5f240b28684755457bc"
+   },
+   "W": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "246ad3f569ff2c6b5b2cabc78109560a69747f0fe2493f1e487003546055e9cc",
+    "after": "a499927fe8db97fbd4ac0332c1693e81413b50cc1b8d2e74a8fcf8dceee978f7"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-128-2",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 92.70000000000005,
+   "z": 22.354079999999996,
+   "locations": {
+    "E": [
+     [
+      63,
+      43,
+      94,
+      [
+       42
+      ]
+     ]
+    ],
+    "N": [
+     [
+      79,
+      52,
+      94,
+      [
+       51,
+       53
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      72,
+      35,
+      94,
+      [
+       34,
+       36
+      ]
+     ]
+    ],
+    "S": [
+     [
+      63,
+      84,
+      183,
+      [
+       85
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      72,
+      92,
+      183,
+      [
+       91,
+       93
+      ]
+     ]
+    ],
+    "W": [
+     [
+      79,
+      75,
+      183,
+      [
+       74,
+       76
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "35e95fc76b980baa16741e52ec6f3405a2912f60521476521b0e6342aa9698ea",
+    "after": "35e95fc76b980baa16741e52ec6f3405a2912f60521476521b0e6342aa9698ea"
+   },
+   "N": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "bcba98819c142e0e551521e9d000bb7ff0963ce85c1e871af9fc6acd8011edcf",
+    "after": "4276d4cd672e768299ac9e68f2b5ffa84f89ec1c1642bbb2ef4583c8f74fd5b4"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "2e9156ebc706ad150011ed22df903cb22f08f7d1db10f1c277bbd1f2bed0e558",
+    "after": "48886859ab8b7ddcb3554f7f731887ae5da35e465367085af91e1d82e0ee6350"
+   },
+   "E": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "8aee29c68162fe88f79dc0f74413b14e64e8fb3000d6b10c6b973c8b796b8c81",
+    "after": "8aee29c68162fe88f79dc0f74413b14e64e8fb3000d6b10c6b973c8b796b8c81"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "fb57e2ef953f9e048fe265e8d6a8133f44c983f9a6c3481465bad50e61747355",
+    "after": "fb57e2ef953f9e048fe265e8d6a8133f44c983f9a6c3481465bad50e61747355"
+   },
+   "S": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "cdd4ebfe93cf961842215803214f167221f71ebfa34642df20d7d5390cec7093",
+    "after": "cdd4ebfe93cf961842215803214f167221f71ebfa34642df20d7d5390cec7093"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "913adb3c44a98428497a368b924e84cfd194833c5c887e697995cb378f61a7c0",
+    "after": "9048df5b5378d904eaca32c7d54f2ddd362cfb21a8538e819f3c7bb55da1b5df"
+   },
+   "W": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "c05d9fa057de0feff53f8c9acbb78e5c12277b0962a85264b12488779384d4a9",
+    "after": "7eaafa8beae98769f925037994b20977d43e6912696e5812933650be716e33a3"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-44-0",
+  "plan": {
+   "component": "main-saloon",
+   "component_id": 1,
+   "x": 32.09999999999999,
+   "z": 7.700000000000001,
+   "locations": {
+    "E": [
+     [
+      80,
+      55,
+      94,
+      [
+       54,
+       56
+      ]
+     ]
+    ],
+    "N": [
+     [
+      85,
+      62,
+      94,
+      [
+       61,
+       63
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      84,
+      53,
+      94,
+      [
+       52
+      ]
+     ]
+    ],
+    "S": [
+     [
+      80,
+      72,
+      183,
+      [
+       71,
+       73
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      84,
+      75,
+      183,
+      [
+       76
+      ]
+     ]
+    ],
+    "W": [
+     [
+      85,
+      65,
+      183,
+      [
+       64,
+       66
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "05bfafc2edb3737179be7c448936d55dabe01ce7b664cf81bd738e130d93f37c",
+    "after": "05bfafc2edb3737179be7c448936d55dabe01ce7b664cf81bd738e130d93f37c"
+   },
+   "N": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "ac22cd8b89a20c0cce30894a9fe75da23be311d14d546177d47e9ee5c9d4f309",
+    "after": "6ace4e84f36c8154e133d07b9cbf94067d9e51ce6251e519e5b8a34367780cf0"
+   },
+   "NE": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "5a69c7f65fe4e42681bac1594d80fb450eaa69485dd296c8ce557037b8754efd",
+    "after": "12b220742629d00b4235cec712c3e8afbf343538e521997dd19648fa40797169"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "158751c338a71e0dbcda4b2f05873db72adb9e911c964585fe43a24125f3832f",
+    "after": "55590d9a06be444d39e6e1a9fcfa22974733eeca7effd6c5188da2637ade6092"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "bb7d01f9d47e02fb320b176c9b27c389503e4e30d8c6be4814d6315c83f68009",
+    "after": "bb7d01f9d47e02fb320b176c9b27c389503e4e30d8c6be4814d6315c83f68009"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "afb716dc0ddb0504929fa7d3c4a168584b98f84f276f3edc366bc3624690b798",
+    "after": "4d3e4e98f20fa0e2f61d6dadd4c6ac4b94d4838a9747f2d3179251a9d09b206f"
+   },
+   "SW": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "d70689582ab8226c0fd0c9006a1f2604bf4c8e49180004b73e816690ef7445b8",
+    "after": "8c5891096c79a16448f968af00cb7375053528f78f9601963c65ba4548d63898"
+   },
+   "W": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "fcf0e85e64df4f3356365321ddf3053a7dac3a29cf4bc880b340017e0bdc9c03",
+    "after": "93111df7dbcfee841cc087f3a7b8b79fdbe9eca7fb9aabb90b6f8096a844b751"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-44-1",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 2,
+   "x": 30.19999999999999,
+   "z": 11.727999999999993,
+   "locations": {
+    "NE": [
+     [
+      81,
+      55,
+      94,
+      [
+       54,
+       56
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      81,
+      72,
+      183,
+      [
+       71,
+       73
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "07d3d9ad14aa9ceac0afe4a15e5e3302862eb9d1dcccb5488aff33a05b725276",
+    "after": "07d3d9ad14aa9ceac0afe4a15e5e3302862eb9d1dcccb5488aff33a05b725276"
+   },
+   "N": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "bf7003b3e0626737e8c1e2209e6aa4e40ec3c2107ead86656861e5c54163f9d6",
+    "after": "bf7003b3e0626737e8c1e2209e6aa4e40ec3c2107ead86656861e5c54163f9d6"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "31616d76d9e30e7bd2d7b993a9671772454e722e7ebba6a5c82711c696753b19",
+    "after": "5d9c6e98f7d98483da0cfd3727a3ac1837c7be41995959f6f8a1f1af4c680b99"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "fc18cd8afdaeeebc79e5c8f1f46c927ab5430fe9442b15cebabff2076dcad614",
+    "after": "1d4ccd05707752020015e1c8c83ef2c6b5c5af4fae23b589d7a721224c1ecc08"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "1aedf626d58490e255e8b913a591c165cd6068f8ade7a34b9ee4719608410724",
+    "after": "1aedf626d58490e255e8b913a591c165cd6068f8ade7a34b9ee4719608410724"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "9feaac1931d78984ca23c8ad6b8748e1988a9fbdb33aaa6b55ff85eae964088b",
+    "after": "a1098a7b64e63dafb33062dcbed11a8734e6e528c79f9ec41727b9a462b9d62f"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "c0b437588c9b37f084f856ac441daa588447733db79af980bcd8873ee6455db5",
+    "after": "fb7eca38d885219264a877fb0a7e7a705f15f8500ec801e8f7368d14e4c8a6e9"
+   },
+   "W": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "d32fc05da46e4dd96d2d0acd0877174643a0102c6037845eb3b9b025b54eb6b0",
+    "after": "d32fc05da46e4dd96d2d0acd0877174643a0102c6037845eb3b9b025b54eb6b0"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-44-2",
+  "plan": {
+   "component": "main-saloon",
+   "component_id": 1,
+   "x": 29.99999999999999,
+   "z": 7.700000000000001,
+   "locations": {
+    "E": [
+     [
+      81,
+      56,
+      94,
+      [
+       55,
+       57
+      ]
+     ]
+    ],
+    "N": [
+     [
+      83,
+      64,
+      94,
+      [
+       63
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      84,
+      55,
+      94,
+      [
+       56
+      ]
+     ]
+    ],
+    "S": [
+     [
+      81,
+      71,
+      183,
+      [
+       70,
+       72
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      84,
+      73,
+      183,
+      [
+       74
+      ]
+     ]
+    ],
+    "W": [
+     [
+      83,
+      63,
+      183,
+      [
+       64
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "44b832e8b045b1d74d44e23afed4eebe1be034e9e48969236860faba27795001",
+    "after": "44b832e8b045b1d74d44e23afed4eebe1be034e9e48969236860faba27795001"
+   },
+   "N": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "48dfd6acca69add31badbb0f3fdfec60773f16b044558b00aee93ade379d311b",
+    "after": "2569f68667ac6a64ac358954169785d17b58ae83811a5a84e328e4ffaa2138c5"
+   },
+   "NE": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "37a127816c79f30f1e92204f53a53455bf84d8dcab98fc3dcfc51570367491cf",
+    "after": "87c9a717102912e109004d891b186c96e4b2e1ebda1caa89f3543a1c765c293a"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "c857041c05cfa120d81b436725bef9f4be36b5f86bc4b7eed39b818db1c5f58c",
+    "after": "2c7514f355acfaf8d3ec348311855e961945f7d22d49f74e504fc883318c8f12"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "db7fb7bd345baa2d0c2a0cdbc8396cbf8ff6789aafff8728e6643c4fbe4af9c5",
+    "after": "db7fb7bd345baa2d0c2a0cdbc8396cbf8ff6789aafff8728e6643c4fbe4af9c5"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "9bd28fd8370bbbc1d389fe53153cb3e125b02e48810a4c2f43ae382f5bec9a85",
+    "after": "34891005d587cfc3f8a1a0afbbd6af0bc9e392441d0688029a50878b7d500be3"
+   },
+   "SW": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "1a2603bcf6ca5950bdc8124b637eab23c4c46bdfb2100684cf35e4ef33ae55e0",
+    "after": "3628faec84b5e97ea289ebe524379960494f82bfad926b3ea22a82b55ea7ea8f"
+   },
+   "W": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "fad7337e723041b88a918d0214b915840737715ea4c8a4cd06aaf16d9f4ce843",
+    "after": "1f01a41c1b9a4b43dff94913e8d0153808135767106d6ae2bec01ea2de3813f6"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-64-0",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 2,
+   "x": 46.150000000000034,
+   "z": 12.811820799999994,
+   "locations": {
+    "N": [
+     [
+      83,
+      61,
+      94,
+      [
+       62
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      81,
+      49,
+      94,
+      [
+       48,
+       50
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      81,
+      78,
+      183,
+      [
+       77,
+       79
+      ]
+     ]
+    ],
+    "W": [
+     [
+      83,
+      66,
+      183,
+      [
+       65
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "2023d5edead2e980e47dfd021b94b765d38389035bcf1aed981522bbea2d58c1",
+    "after": "2023d5edead2e980e47dfd021b94b765d38389035bcf1aed981522bbea2d58c1"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "f5024999ede6762e7261f99787350704087b285a5c5331cc39dffd6cec1f91c7",
+    "after": "b0cad17ca6626a27a3d50f38da19372e501bf7d473363e0f5886769fbe08d3d0"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "4a411eaf77268cddd9d484db6dc32031444600099a272f238a563d1227efeabe",
+    "after": "1f90a9f704977910dcd05d56e863cea40959c0183d2fff91024d4175b5762414"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "3bb293f86052197564e5c02fd89ede8a1a05297107e03b5ec232a64c2f28cc19",
+    "after": "2243859830caa81877f53101af2d803e6d337aeebf081d8bf80a673bbd74b643"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "8457fed5786a16fbc4b90eaec277a398e26e08f2a07ae1fcfca288e4af1e881b",
+    "after": "8457fed5786a16fbc4b90eaec277a398e26e08f2a07ae1fcfca288e4af1e881b"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "7b32130450c7748fc5534553785e1d1c489c7142603306a88f2d568efa50c446",
+    "after": "e8004117966502f2cd515454b807e24ee589d521645558e550ae5d7c072cab2c"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "99a06cc723d488dda9202633dfbbb4bb33adc70e4f481b21aeabd00850de2d29",
+    "after": "2b209a84b29ba880a7c1129d341f5933eff4892a8cfc3236dc7172d361b862a2"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "b49083e238ab8119feb6d3a1560228e47457ff97f0e3bd62f66dc76c7e62486d",
+    "after": "217ae487f96a3bc2a7c18bfb623b7686f2aead7b97d4d4256de35159dc226ebc"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-64-1",
+  "plan": {
+   "component": "main-saloon",
+   "component_id": 1,
+   "x": 47.150000000000055,
+   "z": 8.0,
+   "locations": {
+    "E": [
+     [
+      79,
+      52,
+      94,
+      [
+       51,
+       53
+      ]
+     ]
+    ],
+    "N": [
+     [
+      87,
+      60,
+      94,
+      [
+       59
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      84,
+      48,
+      94,
+      [
+       47,
+       49
+      ]
+     ]
+    ],
+    "S": [
+     [
+      79,
+      75,
+      183,
+      [
+       74,
+       76
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      84,
+      79,
+      183,
+      [
+       78,
+       80
+      ]
+     ]
+    ],
+    "W": [
+     [
+      87,
+      67,
+      183,
+      [
+       68
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "f6cbb9769f89f6bbe38b36529eb00e5541ba32ecec68cc034e10c72320ef0f5b",
+    "after": "f6cbb9769f89f6bbe38b36529eb00e5541ba32ecec68cc034e10c72320ef0f5b"
+   },
+   "N": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "0a41f9dd11e423d2bb8770c37853cf8a9e273554662188c7d203c020863116f4",
+    "after": "925e9ccb42a57a0414d63b8e006527a3e53391d2fda4dd56e0a22e6f00850055"
+   },
+   "NE": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "2b27e5a6c65a34b7908bb2a093c5f35646758d1fb24702aad825bca866850600",
+    "after": "014c7dd98c29ca0feff7e0897f4805e7eb666eab4f575f5eadce5d883d0bbdc0"
+   },
+   "E": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "946a1685519398f518457468be6ff224cd6b9e93f3572a5adf9bb21158a08ce8",
+    "after": "7dc3949a59d5a55d36936c2b894a97c9ef87c191e4c155dc6fb8e7f71d8b8b0c"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "2ac73e49f4b12ccbe467b033d7c669bdb559f6dc84b81558611170d2fdf923ff",
+    "after": "2ac73e49f4b12ccbe467b033d7c669bdb559f6dc84b81558611170d2fdf923ff"
+   },
+   "S": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "7fb3e4aa11a477589c308e159a42d6716b4a5cbafd04a2e0d1888357823583f8",
+    "after": "7d26959f859f6969fbc1172f3d4bf065b7f32a35e215d265064cb1bc2f1f8dc6"
+   },
+   "SW": {
+    "changed": 5,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "f867cec7c69a631932680169730167480d860b419ded387709044bd7469bf6ce",
+    "after": "49d4c095e0e4248250a79235d9b7d1657fb9d60f06892f7dc843d80a2542c1ed"
+   },
+   "W": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "41a2f4fc968149ef63721956478be43a0b9024e0b44adad09d6720deaf41a601",
+    "after": "cc835c2288eb8764ce03ddbd4fcedb2d0f77837062dbf939ecbe8b1dbd522d44"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-64-2",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 2,
+   "x": 44.000000000000014,
+   "z": 13.361820799999993,
+   "locations": {
+    "N": [
+     [
+      82,
+      61,
+      94,
+      [
+       62
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      80,
+      51,
+      94,
+      [
+       50,
+       52
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      80,
+      76,
+      183,
+      [
+       75,
+       77
+      ]
+     ]
+    ],
+    "W": [
+     [
+      82,
+      66,
+      183,
+      [
+       65
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "6110fe4fdbc6a235d7ce576b82ade5911d2945c0a4a7e068405bf640bfe85c5d",
+    "after": "6110fe4fdbc6a235d7ce576b82ade5911d2945c0a4a7e068405bf640bfe85c5d"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "ac00dde2024506c622d14149dde0a03a63404a00732963e88ce6de423d6bd7b4",
+    "after": "b8060584ba9dd5cee6b84b4a5612c4d3c8a3a6445946510252706d6d0783c965"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "9e4bd451003a5621d30fb3dd333c4db1a1c1efdad0e60598f7d6666c2b8f8398",
+    "after": "19d7330ec061cb920074cf887a0fb6c757ce8e1d5c6646c27270efb71469b46b"
+   },
+   "E": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "2b785dcc0ff833e2b94505b28d04c60f2e4d28a5a70bb8a7e57c317f7d830ff4",
+    "after": "2b785dcc0ff833e2b94505b28d04c60f2e4d28a5a70bb8a7e57c317f7d830ff4"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "c282d03c6255e95cf0c11822b8bbe83be1486c7db1a639de251acced8f90c6db",
+    "after": "c282d03c6255e95cf0c11822b8bbe83be1486c7db1a639de251acced8f90c6db"
+   },
+   "S": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "9c0e012661c0684d8c688aea893e2e1c9a70d50a0b997ff6aae3cf69894944e5",
+    "after": "9c0e012661c0684d8c688aea893e2e1c9a70d50a0b997ff6aae3cf69894944e5"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "b78a6732141cb68e4cee9b984fe3c20dc610a0047f7f15fb900f08f7e9a1c7d0",
+    "after": "ca4c8a7c106837130308eb7d3b3abc52dbf7480fc15d60d9b40d325bbe7e5c2e"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "45ee815743ceb462071d18da61b8cbb3af93470447308e2f5b0921eca40e26f6",
+    "after": "0b72c891143b5bb128fbe75c0fa2d74078f2ab702b693a2eb138b7a088c32787"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-80-0",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 60.800000000000054,
+   "z": 16.711702399999997,
+   "locations": {
+    "NE": [
+     [
+      76,
+      41,
+      94,
+      [
+       40
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      76,
+      86,
+      183,
+      [
+       87
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "e17e8208dbc916fcf042aa958b883919aee4db27082a8562dd7112bd9e7651e6",
+    "after": "e17e8208dbc916fcf042aa958b883919aee4db27082a8562dd7112bd9e7651e6"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "041098bce8c789bca4f63e902ef7fa6a3ed325673967d2f7c58230fc22634a26",
+    "after": "809ac20aaca4bd9950a3901fd58ba467958fe9c8c056654798cfb153b3f318e4"
+   },
+   "NE": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "e22fe2512fd7c91925faec36d27f3fdc9cbe121adb94ad0e41d3c380045c35b4",
+    "after": "9047de38b27cf68619fc969b211d8bc4fe12286c79401059307459e5bec49a51"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "05a3a37dda3141cde2465712442d787abc4da8e6a459c3a1ff2080c2d62ffc01",
+    "after": "0a19bf395f0817bd5031cafeb1cce027ead854a2ac80cd2172fcdb69402a458f"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "09f072a946a2664573ff79081cb3ef531f45ccce6615ffa42684274a62398b43",
+    "after": "09f072a946a2664573ff79081cb3ef531f45ccce6615ffa42684274a62398b43"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "cfffc9b56f8693ba07d86e218398cdb62a0f484a208b179050169dc5e46b61af",
+    "after": "425eff16a3cc01f06fa78298ee3da6e4e25b66362fa77f6a560e9beee2cb2ae4"
+   },
+   "SW": {
+    "changed": 4,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "d5b2b04304ebf37bbeacc185960692a4d53ead2e0e67516ae590d852be93ffc2",
+    "after": "f02aaf399c21826f94e2c8a9bffe984634d737760625a5785d4ffe03c6ffdd4e"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "86eabb94850451869a25329dfc16c4d2398d5e32e86c22e3b4397cd018eca541",
+    "after": "725981871d12b4a03402bb6f6caf50f60e9a3a563fdb9f7cccfa3b8a1608af8c"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-80-1",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 56.10000000000001,
+   "z": 17.311702399999994,
+   "locations": {
+    "N": [
+     [
+      80,
+      59,
+      94,
+      [
+       58
+      ]
+     ]
+    ],
+    "W": [
+     [
+      80,
+      68,
+      183,
+      [
+       69
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "a16425b68b9c1dd82dc8df10f00962b3a8ce538ca76d492ea013849c66cd5258",
+    "after": "a16425b68b9c1dd82dc8df10f00962b3a8ce538ca76d492ea013849c66cd5258"
+   },
+   "N": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "c74e530edb45117124483ccfd2cf364f44d66a06af33df27e79aac4e4e7c1b69",
+    "after": "c74e530edb45117124483ccfd2cf364f44d66a06af33df27e79aac4e4e7c1b69"
+   },
+   "NE": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "11daf671119df829eebb9ab7b35dc032c5edbc10caf6374536cbd457f27f99d0",
+    "after": "5b7881821e491873b084cadd6c37c5929bebb016d8d273a1e3199b2b9fd6da85"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "d5a5844565ded54364622caf8ca5a14c33067f225dde8df48d94abbca598f435",
+    "after": "48367e7f6ff7010e7be067844944c7e110890a8f579b3e7f9bcab2312bfb1842"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "e13a032b1b07f27eb710c2e901a8c476936e2ec1649ce2d931af652ae9755328",
+    "after": "e13a032b1b07f27eb710c2e901a8c476936e2ec1649ce2d931af652ae9755328"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "ab0aebfb22f9cb0994d89e115ec0a9d2cd14f9e259ef189a07f12cd8f60b0779",
+    "after": "f505710218786c896e30ff294ff21317cb62a077e8e4d33ea4e188bdeaf460c1"
+   },
+   "SW": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "ee0218f36e46d0a499f6ced37280bbab933fc9253291dd26d28683538198fe1a",
+    "after": "6096e3586211ea8de4c0755105bb44dd0fc0b5fa970eeebb7a192216fafec345"
+   },
+   "W": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "71d49dd1feb57cffe6dedc4f89ab4bafd83cae068fdd208aeeb490d9bcb24c42",
+    "after": "71d49dd1feb57cffe6dedc4f89ab4bafd83cae068fdd208aeeb490d9bcb24c42"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-80-2",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 2,
+   "x": 58.10000000000004,
+   "z": 13.511702399999994,
+   "locations": {
+    "NE": [
+     [
+      80,
+      45,
+      94,
+      [
+       44,
+       46
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      80,
+      82,
+      183,
+      [
+       81,
+       83
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "4b83d57a2c1e6f83232ff254bd86f9c46fe4ea4e83182387a5e4ff5a3fb512b4",
+    "after": "4b83d57a2c1e6f83232ff254bd86f9c46fe4ea4e83182387a5e4ff5a3fb512b4"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "18b8f0ac53ac277ecc52e93721e95701362d2e7e5d6dfc281a3989493cfdf070",
+    "after": "4d970ab84ed21973ffee140f02301a5facc291dc67fc30fc2f6ab7c39a504dfd"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "cefe7a28f3e06147f980e6cbf3deaadeace334be28422d80ce161bd5e9a4b65e",
+    "after": "81b8f4b4ffe632b67bb4ab1bd3dc2f2c1a825e232f79e63f9f1bc570daec003c"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "ec561f5ada69d4029d42538e8e97853831b1805a7c6740c1fbcb283d66daff76",
+    "after": "3aa878eabb5c41bdbf34e980d270132cf902c2752cfe795b60062fa92383816c"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "f89f246a2914ebe9cacac769aaf5d4b8841c7c9a7bb338a4450e14c108b0d2ad",
+    "after": "f89f246a2914ebe9cacac769aaf5d4b8841c7c9a7bb338a4450e14c108b0d2ad"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "d59cc9f7fced0ca8ede59ca0a2d803cd284da243158296d13d57c8b5d49da018",
+    "after": "9e7c3996eceb3301db39e154a2a5369b9d07e7b713a4d1ff340b554dd7a1827b"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "bf571bf4343810101a3ed4182cff7037f6dc97652c1d85c499cfc5f76382f6a6",
+    "after": "78df344ef670f3902ae39a5a65a89919431f1854c257e26845c2c221e4defcdc"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "5d3b964358ce616c8b0f4566019628acfdb500500ce3b01ecc1ebb81d9e83005",
+    "after": "9071ca65c8248bd69556470d8f4096cffd3baecc36afa98b468d33b3d83d9120"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-96-0",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 71.10000000000004,
+   "z": 19.05852159999999,
+   "locations": {
+    "NE": [
+     [
+      75,
+      40,
+      94,
+      [
+       39,
+       41
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      75,
+      87,
+      183,
+      [
+       86,
+       88
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "24d9d0fee9a2834839b9ff246bbecd2b23f87537e8d319552de9676eff047b34",
+    "after": "24d9d0fee9a2834839b9ff246bbecd2b23f87537e8d319552de9676eff047b34"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "948190817311d6caea21b20f90de71819222692d051c1c940e5def61257d6b3e",
+    "after": "d1c99291940b750994c2a000eb55873af10f4dffa139add3f26a611e370a31a1"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "0faf97119da408f2e811eac53aceb7e20b501929dc0e5a14f31cb646e58c0b60",
+    "after": "16170ca6d94162e41bbacaff316ab65185a8d8bfca91ef5be3377db9ca4027c2"
+   },
+   "E": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "049a2c0fea40aa4c57bfa1807e0f6ab1ca5f8b8fac3f1c74c319fbc1938a4733",
+    "after": "049a2c0fea40aa4c57bfa1807e0f6ab1ca5f8b8fac3f1c74c319fbc1938a4733"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "578957e787537b89d8ba83b01361ebd840b9fad4f45adbf0ad782b984302cd4c",
+    "after": "578957e787537b89d8ba83b01361ebd840b9fad4f45adbf0ad782b984302cd4c"
+   },
+   "S": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "3694dfb52fdd3623ef404d40ac87bb668cbe10be4d18d121d6d3c38dde72f1cd",
+    "after": "3694dfb52fdd3623ef404d40ac87bb668cbe10be4d18d121d6d3c38dde72f1cd"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "80e92fbcec83dffb4ef8d5ad7a09d494ab380b1e4ba02413f2cfd8381417d45e",
+    "after": "90b7d0b9947ebf8045409aa700bd48360e99d61ef70c0a5d3b7c2f312f9e54de"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "6e84b83b501f7a19b3eb68b3d434e559d318caa6fad8faffe23014ae659d651b",
+    "after": "9bcfeb5d49c37578120b744c9cbc66829d0a9ed97afb423ce30afc44c9231ce7"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-96-1",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 71.45000000000003,
+   "z": 18.508521599999995,
+   "locations": {
+    "E": [
+     [
+      67,
+      46,
+      94,
+      [
+       45
+      ]
+     ]
+    ],
+    "NE": [
+     [
+      75,
+      40,
+      94,
+      [
+       39,
+       41
+      ]
+     ]
+    ],
+    "S": [
+     [
+      67,
+      81,
+      183,
+      [
+       82
+      ]
+     ]
+    ],
+    "SW": [
+     [
+      75,
+      87,
+      183,
+      [
+       86,
+       88
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "17a622421f29d49c244b92ba61e63897f241e4e68b6ccd5d0e69d3a00b36de16",
+    "after": "17a622421f29d49c244b92ba61e63897f241e4e68b6ccd5d0e69d3a00b36de16"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "2833b9c43123a015dde8ff8afedab91fec24c92f3c043ae9c4ab01d6d042bc71",
+    "after": "e19e55a09edbc5794df3ee25cbbc072bc3f95c530d64f07f886531a0492653ab"
+   },
+   "NE": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "8e8dc6301a059ceb17df97b5d313f97d676c2a992564fb09d3cb6ad5970a3e89",
+    "after": "528652bef65a4cc410305360b718337cc43b0f4fab53f78fe7ec5aee8aea1ee2"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "7d996db28cfb259c85dfbdc62b5c164d0df9aa679a9c2ea628c87815405d58c3",
+    "after": "43eea5b9f0bca324a22f93ba4f081b1da5697710924765b8195fa60c0c14403c"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "c81398a586eaa4c187d54b3529b3c817514a9325a2556816064afefbfbee2c07",
+    "after": "c81398a586eaa4c187d54b3529b3c817514a9325a2556816064afefbfbee2c07"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "664be1afa66ea8c3131dc307f78e1534d5ae07d3b4155d8525f3045f2ae6eb23",
+    "after": "2d9de45d7b21b6f7320ad55a68c4da5083f1ec1b3508c6ad3f651991a66faf7d"
+   },
+   "SW": {
+    "changed": 3,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "e9a24983c86cb9a472d1d2d207906389211b51e3c0b12d4f4377ac7a1895edb1",
+    "after": "9f1fdc1cb4355bb3294f34b187ce626436b0ee37df397fb75c3044018b8af152"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "abbc720f97292577841f43525f72e81900b174b1f9a3a7b629234f99c4bf6958",
+    "after": "947a52e845d56b9f305c6f668dbee1e108a001eadc96407208ed832c3275ff78"
+   }
+  }
+ },
+ {
+  "case": "3-tanker-96-2",
+  "plan": {
+   "component": "wheelhouse",
+   "component_id": 3,
+   "x": 71.65000000000003,
+   "z": 18.808521599999995,
+   "locations": {
+    "E": [
+     [
+      67,
+      45,
+      94,
+      [
+       44
+      ]
+     ]
+    ],
+    "S": [
+     [
+      67,
+      82,
+      183,
+      [
+       83
+      ]
+     ]
+    ]
+   }
+  },
+  "headings": {
+   "SE": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "d94a0804d6f82efe2655291c2d5af873ad8c826ac724fe736ff6975e2396e2b7",
+    "after": "d94a0804d6f82efe2655291c2d5af873ad8c826ac724fe736ff6975e2396e2b7"
+   },
+   "N": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "b3b5889b975f12a002617d825d7543afb30cefb72be4ef8c6a697ee1274fb52a",
+    "after": "02a5d5a877a1b7a7dee96ebd85269007ccbe61d999b8a8b1ec44647888d01ca6"
+   },
+   "NE": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "5363b00bbd603502ad930206057211261a8253269f565fdce10527cbac1d7823",
+    "after": "50c034ab3919d7e99315a21a8f7a4e8e19f8dd51c5c6afaaa0094acfd9bba29d"
+   },
+   "E": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     94
+    ],
+    "before": "c0f0d10753225a37051b15dbcd22cde856305b00c71ff03236bae590ca698562",
+    "after": "dfdb7608cec2c077b4d89237af6d0b9bf3faa3ae8d8a9f5181bbc22ffba3aa3b"
+   },
+   "NW": {
+    "changed": 0,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "8fb36c73c6bcc5b5962106e9487100d4e7ea38ce20cc5e7949d750faafc4a88c",
+    "after": "8fb36c73c6bcc5b5962106e9487100d4e7ea38ce20cc5e7949d750faafc4a88c"
+   },
+   "S": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [
+     183
+    ],
+    "before": "c000e5b73a5f5ef2d2aa4fef598021fabce6124a0a875688d42b01676b87b7a8",
+    "after": "d0f422560255f785ae3f3edce481f3ab40c10c3cfe0934f4859c6061418e011c"
+   },
+   "SW": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "5bd15f041958d6219c2a4898d31cd59eee9eeb5e764ca89a97b9a9ceaa37aaee",
+    "after": "60efd113358626f56f11a18d0534e6c62052603272912c248ebe45ac4d895175"
+   },
+   "W": {
+    "changed": 2,
+    "removed_glazing": 0,
+    "visible": [],
+    "before": "0a570aab764eec8c69c16f44b9ecdf55be793aea01c5263ef3922f246c2afc48",
+    "after": "6a7d169371ab0f6780c74ec16075cb572a2ce709a22dc384343cef35aa7e4070"
+   }
+  }
+ }
+]

@@ -5,9 +5,10 @@ import json,math
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
 from types import SimpleNamespace
-from .component_geometry import box_rings, coaming_walls
+from .component_geometry import box_rings, coaming_walls, span_stations
 import numpy as np
-from .house_design.structure_shader import legacy_or_view_tones
+from .house_design.structure_shader import legacy_or_view_tones, legacy_stack_tones
+from .house_design.material_profiles import LEGACY_FUNNEL_RED, LEGACY_FUNNEL_OCHRE, LEGACY_FUNNEL_GENERIC, LEGACY_FUNNEL_CAP, funnel_ramp
 from PIL import Image
 from .hull import hull_rings, ship_faces, HEADING_DEGREES,W,H,SCALE
 from .mesh import compile_faces,sweep_rings,trace,mesh_save
@@ -22,7 +23,7 @@ from .paths import APP_ROOT as ROOT
 BASE=ROOT/'baseline'; OUT=ROOT/'renders'
 CLASSES=['gcv','bulker','packet','tanker']; DIRS=['NE','N','SE','E','SW','S','NW','W']
 VARIANTS=['A-box','B-stepped','C-faceted','D-band','E-panes','F-octagon','G-compressed','H-circle','I-slim','J-placement','K-refined','L-tall-bridge','M-muted','N-pixel-centred','O-flatiron','P-adaptive','Q-small-stack']
-HOUSE=np.array([5,8,11,13],np.uint8); FUNNEL=np.array([155,157,159,160],np.uint8); CAP=np.array([2,4,7],np.uint8); WIN=np.array([16,17],np.uint8)
+HOUSE=np.array([5,8,11,13],np.uint8); FUNNEL=np.array(LEGACY_FUNNEL_GENERIC,np.uint8); CAP=np.array(LEGACY_FUNNEL_CAP,np.uint8); WIN=np.array([16,17],np.uint8)
 def rect(name,a,b,c,d,e,f,ch=0,window=False):return dict(name=name,box=[a,b,c,d,e,f],ch=ch,window=window)
 def vehicle_parts(a,b,yc,width,z,height,plan):
  """Simple mesh aperture, not painted door: two walls and a roof, plus
@@ -39,10 +40,13 @@ def coaming_parts(a,b,yc,width,z,h,wall=1.5):
  return [rect('cargo-coaming-'+role,*bounds) for role,bounds in coaming_walls(a,b,y0,y1,z,z+h,wall)]
 def design(s,r):
  if r.get('barge_reviewed'):return barge_reviewed.parts(r)
+ if r.get('geometry_source')=='house_graph':
+  from .house_design.resolved import recipe_graph_parts
+  return recipe_graph_parts(r)
  if 'preview_parts' in r:return r['preview_parts']
  n=s['length_px']; B=s['beam']*SCALE; yc=B/2; rs=np.asarray(hull_rings(s))*SCALE;xs=rs[:,0,0];zs=rs[:,0,2]; widths=abs(rs[:,-1,1]-rs[:,0,1]);parts=[];ch=r['chamfer_px']
  def box(name,a,b,w,z,h,window=False,facet=None,tapered=False):
-  a*=n;b*=n;xx=np.r_[a,xs[(xs>a)&(xs<b)],b];deck=np.interp(xx,xs,zs);ww=np.interp(xx,xs,widths);width=min(B*w,min(ww)*.94)
+  a*=n;b*=n;xx=span_stations(xs,a,b);deck=np.interp(xx,xs,zs);ww=np.interp(xx,xs,widths);width=min(B*w,min(ww)*.94)
   if z is None:z=float(min(deck))-.25;h=float(max(deck))+h-z
   if b-a<1 or h<=0:raise ValueError((r['id'],name,width,b-a,h))
   if tapered:
@@ -74,7 +78,7 @@ def design(s,r):
   return z+h
  a,b,w,h=r['main']
  if r.get('vehicle_plan'):
-  xx=np.r_[a*n,xs[(xs>a*n)&(xs<b*n)],b*n];deck=np.interp(xx,xs,zs);width=min(B*w,min(np.interp(xx,xs,widths))*.94);z=float(min(deck))-.12;main=float(max(deck))+h
+  xx=span_stations(xs,a*n,b*n);deck=np.interp(xx,xs,zs);width=min(B*w,min(np.interp(xx,xs,widths))*.94);z=float(min(deck))-.12;main=float(max(deck))+h
   parts.extend(vehicle_parts(a*n,b*n,yc,width,z,main-z,r['vehicle_plan']))
  else:main=box('vehicle-deck' if r['vehicle'] else 'main-saloon',a,b,w,None,h,'vehicle' if r['vehicle'] else r.get('main_windows','saloon'),tapered=r.get('stern_reach',False))
  upper=main; upper_span=None
@@ -83,7 +87,7 @@ def design(s,r):
  if r.get('vehicle_top'):
   ta,tb,tw,th=r['vehicle_top'];box('central-upper-deckhouse',ta,tb,tw,upper-.12,th,'saloon',.6)
  if r.get('coaming') and 'overlays' not in r:
-  ca,cb,cw,chh,cwall=r['coaming'];xx=np.r_[ca*n,xs[(xs>ca*n)&(xs<cb*n)],cb*n];deck=np.interp(xx,xs,zs);width=min(B*cw,min(np.interp(xx,xs,widths))*.92);z=float(min(deck))-.12
+  ca,cb,cw,chh,cwall=r['coaming'];xx=span_stations(xs,ca*n,cb*n);deck=np.interp(xx,xs,zs);width=min(B*cw,min(np.interp(xx,xs,widths))*.92);z=float(min(deck))-.12
   parts.extend(coaming_parts(ca*n,cb*n,yc,width,z,float(max(deck))+chh-z,cwall))
  base=upper if upper_span else main;bridge_roof=None
  for j,(ba,bb,bh) in enumerate(r.get('bridges',[r['bridge']])):
@@ -115,6 +119,8 @@ def mesh(parts,scale):
 def task(pair):
  """Render recipes sharing a frozen hull, including independent raised-end choices."""
  s,idx,recipes,headings,out=pair
+ if any('hull_profile' in r.get('house_graph',{}) for r in recipes):
+  return _profile_task(pair)
  if s.get("_frozen_freight_hull") or not any('raised_ends' in r for r in recipes):
   return _task(pair)
  from .raised_ends import with_raised_ends, normalize_ends
@@ -139,6 +145,40 @@ def task(pair):
    merged['deck_equipment'].update(result['deck_equipment'])
  merged['hull']={k:v for k,v in s.items() if not k.startswith('_') and k not in ('raised_ends','new_hull')}
  merged['hulls_by_recipe']=hulls
+ (Path(out)/f'g{s["generation"]}-{s["length_px"]}.json').write_text(json.dumps(merged,indent=2))
+ return merged
+
+def _profile_task(pair):
+ """Group explicit graph-owned derived hulls without changing ordinary recipes."""
+ import hashlib
+ from .hull_profile import resolve_profile_attachment,materialise_profile
+ s,idx,recipes,headings,out=pair
+ if not s.get('_collier_reviewed_hull') or any(r.get('raised_ends') for r in recipes):
+  raise ValueError('Derived hull batches require reviewed collier hulls without raised-end overrides')
+ if len({r['id'] for r in recipes})!=len(recipes):
+  raise ValueError('Derived hull render requires unique recipe IDs')
+ base=json.loads((Path(s['_hull_dir'])/'profile.json').read_text());groups={}
+ for r in recipes:
+  profile,q=resolve_profile_attachment(s,r,base)
+  key=json.dumps(profile,sort_keys=True)
+  groups.setdefault(key,[]).append(q)
+ merged=None;hulls={}
+ for key,rs in groups.items():
+  profile=json.loads(key);ss=s;relative=None
+  if profile is not None:
+   token=hashlib.sha256(key.encode()).hexdigest()[:24];relative=Path('derived-hulls')/token
+   ss=materialise_profile(s,idx,profile,Path(out)/relative)
+  from .house_design.collier_reviewed import validate_derived_profile
+  for r in rs:
+   if r.get('house_graph',{}).get('hull_profile') is not None:
+    validate_derived_profile(ss,r,design(ss,r))
+  result=_task((ss,idx,rs,headings,out))
+  for r in rs:
+   hulls[r['id']]=dict(spec=result['hull'],profile=profile,derived_asset_dir=relative.as_posix() if relative else None)
+  if merged is None:merged=result
+  else:
+   merged['records'].extend(result['records']);merged['geometry'].update(result['geometry']);merged['deck_equipment'].update(result['deck_equipment'])
+ merged['hull']={k:v for k,v in s.items() if not k.startswith('_')};merged['hulls_by_recipe']=hulls
  (Path(out)/f'g{s["generation"]}-{s["length_px"]}.json').write_text(json.dumps(merged,indent=2))
  return merged
 
@@ -169,6 +209,12 @@ def _task(pair):
   return hint_mesh
  jobs=[(r['id'],'P-adaptive') for r in recipes];defs={(r['id'],'P-adaptive'):design(s,r) for r in recipes};records=[]; recipe_map={r['id']:r for r in recipes};gear_defs={(c,v):deck_gear.make(s,recipe_map[c],defs[c,v]) for c,v in jobs if 'overlays' in recipe_map[c] and not recipe_map[c].get('barge_reviewed')}
  for c,v in jobs:
+  r=recipe_map[c]
+  if r.get('tanker_g2') and r.get('house_graph',{}).get('tank_deck_reservation'):
+   from .house_design.tanker_g2 import station_coordinates
+   # Render-local projection: the recipe's reviewed reference is immutable.
+   recipe_map[c]=dict(r,tanker_stations=station_coordinates(s,r,defs[c,v]))
+ for c,v in jobs:
   if recipe_map[c].get('structure_shader',{}).get('funnel_contact')=='plinth':
    from .house_design.structure_shader import study_stack_foundations
    defs[c,v]=study_stack_foundations(defs[c,v])
@@ -178,9 +224,8 @@ def _task(pair):
    folder=OUT/'house-geometry'/c;folder.mkdir(parents=True,exist_ok=True)
    mesh_save(mesh(defs[c,v],1),folder/'house-mesh.npz')
    (folder/'graph.json').write_text(json.dumps(recipe_map[c]['house_graph'],indent=2))
- for rec in idx['sprites']:
-  heading=rec['heading'];
-  if heading not in headings:continue
+ def projection(rec):
+  heading=rec['heading']
   scale=rec['scale'];a=math.radians(HEADING_DEGREES[heading]);co,si=math.cos(a),math.sin(a);rot=np.array([[co,-si,0],[si,co,0],[0,0,1.]])
   def trans(m,ps=None,k=0):
    vv=m.vertices.copy();vv[:,:,0]=centre[0]+(vv[:,:,0]-centre[0])*scale;nn=m.normals.copy();nn[:,:,0]/=scale;nn/=np.linalg.norm(nn,axis=2,keepdims=True);vv=(vv-centre)@rot.T+centre
@@ -192,11 +237,50 @@ def _task(pair):
      q=(pt-origins[0,0])@right*SCALE;phase=.5 if k==13 or round(2*r)%2==0 else 0.;delta=(round(q-phase)+phase-q)/SCALE*right
      vv[m.component_ids==ii+1]+=delta
    return SimpleNamespace(vertices=vv,normals=nn@rot.T,materials=m.materials,component_ids=m.component_ids)
+  return scale,rot,trans
+ from .house_design import conventional_navigation as nav_policy
+ nav_plans={};nav_traces={};nav_gear={};nav_hulls={};rail_contacts={}
+ for c,v in jobs:
+  recipe=recipe_map[c];ps=defs[c,v]
+  if not nav_policy.applies(recipe) or recipe.get('_navigation_study_plan'):continue
+  faces={};unoccluded={};landings={};k=VARIANTS.index(v)
+  # The parts and gear definitions are immutable for this planning pass.
+  # Reuse triangle compilation for headings with the same physical scale;
+  # only fixed-diameter cylinders depend on that scale. Keep source lists
+  # alive and scope the cache to one recipe (no cross-recipe state).
+  compiled={}
+  def planning_mesh(parts,scale):
+   key=(id(parts),scale if any('cylinder' in p and p['fixed'] for p in parts if 'sweep' not in p and 'box' not in p) else 1.)
+   if key not in compiled:compiled[key]=(parts,mesh(parts,scale))
+   return compiled[key][1]
+  for rec in idx['sprites']:
+   heading=rec['heading'];scale,rot,trans=projection(rec)
+   def base_maps():
+    hd,hn,_,_=trace(trans(hull),origins,-cam,affine_grid=True)
+    return hd,hn
+   if heading not in nav_hulls:nav_hulls[heading]=hull_surface_cache.maps(cache_key,heading+'-base',base_maps)
+   hd,hn=nav_hulls[heading]
+   bd,bn,_,ids=trace(trans(planning_mesh(ps,scale),ps,k),origins,-cam,affine_grid=True)
+   visible=np.isfinite(bd) if recipe.get('isolated_preview') else bd<hd-1e-8
+   loc=(origins-np.where(visible,bd,0)[...,None]*cam-centre)@rot;loc[...,0]/=scale;loc=(loc+centre)*SCALE
+   faces[heading]=(ids,bn@rot,loc,visible)
+   landings[heading]=np.isfinite(hd)&(hn[...,2]>.85)&~visible
+   unoccluded[heading]=visible
+   if (c,v) in gear_defs:
+    layers=deck_gear.draw(gear_defs[c,v],np.zeros_like(ids,dtype=np.uint8),np.minimum(hd,bd),trans,lambda m:trace(m,origins,-cam,affine_grid=True),planning_mesh,scale,origins,cam,right,up,centre,rot)
+    unoccluded[heading]=visible&~np.logical_or.reduce([q!=0 for q in layers])
+    if heading in headings:nav_gear[c,v,heading]=layers
+   if heading in headings:nav_traces[c,v,heading]=(bd,bn,ids)
+  nav_plans[c,v]=nav_policy.plan(recipe,ps,faces,unoccluded,landings)
+ for rec in idx['sprites']:
+  heading=rec['heading']
+  if heading not in headings:continue
+  scale,rot,trans=projection(rec)
   orig=np.asarray(render_candidates(s,heading,scale)['H-bulwark-lip']).copy() if s.get('new_hull') else np.asarray(Image.open(Path(s['_hull_dir'])/Path(rec['file']).name if '_hull_dir' in s else BASE/rec['file'])).copy()
   def base_maps():
    hd,hn,_,_=trace(trans(hull),origins,-cam,affine_grid=True)
    return hd,hn
-  hd,hn=hull_surface_cache.maps(cache_key,heading+'-base',base_maps)
+  hd,hn=nav_hulls[heading] if heading in nav_hulls else hull_surface_cache.maps(cache_key,heading+'-base',base_maps)
   assert np.array_equal(np.isfinite(hd),orig!=0)
   if hint_requested:
    def semantic_maps():
@@ -211,10 +295,13 @@ def _task(pair):
    if freight_hull:hint_surface_ids=np.where(raw_hull_surface_ids==6,2,raw_hull_surface_ids)
    if not np.array_equal(hint_surface_ids!=0,orig!=0):raise ValueError(f'{heading}: semantic surface map differs from hull silhouette')
   for c,v in jobs:
-   k=VARIANTS.index(v);recipe=recipe_map[c];ps=defs[c,v];bd,bn,_,ids=trace(trans(mesh(ps,scale),ps,k),origins,-cam,affine_grid=True);base_pixels=np.zeros_like(orig) if recipe.get('isolated_preview') else orig.copy();
+   k=VARIANTS.index(v);recipe=recipe_map[c];ps=defs[c,v];navigation=nav_plans.get((c,v))
+   if (c,v,heading) in nav_traces:bd,bn,ids=nav_traces.pop((c,v,heading))
+   else:bd,bn,_,ids=trace(trans(mesh(ps,scale),ps,k),origins,-cam,affine_grid=True)
+   base_pixels=np.zeros_like(orig) if recipe.get('isolated_preview') else orig.copy();
    if recipe.get('deck_colour')=='warm':
     for old,new in deck_gear.DECK.items():base_pixels[(orig==old)&(hn[...,2]>.65)]=new
-   def shade_structure(bd,bn,ids,ps):
+   def shade_structure(bd,bn,ids,ps,audit=None):
     visible=np.isfinite(bd) if recipe.get('isolated_preview') else bd<hd-1e-8;safe=np.where(visible,bd,0);loc=(origins-safe[...,None]*cam-centre)@rot;loc[...,0]/=scale;loc=(loc+centre)*SCALE
     pixels=base_pixels.copy();shade=np.where(bn[...,2]>.9,3,legacy_or_view_tones(bn)).astype(int);pixels[visible]=(np.array([5,8,11,13],np.uint8) if k>=12 else HOUSE)[shade[visible]];wc=fc=fw=tc=0;funnel_widths=[];windows=np.zeros_like(visible);funnel_mask=np.zeros_like(visible)
     for i,p in enumerate(ps):
@@ -259,7 +346,9 @@ def _task(pair):
        pt=np.array([x/SCALE,y/SCALE,(z+h)/SCALE]);pt[0]=centre[0]+(pt[0]-centre[0])*scale;pt=(pt-centre)@rot.T+centre;q=(pt-origins[0,0])@right*SCALE;phase=.5 if k==13 or round(2*r)%2==0 else 0.;delta=((round(q-phase)+phase-q)*right)@rot;delta[0]/=scale;x+=delta[0];y+=delta[1]
       if p['smooth']:
        xx=(loc[...,0]-x)*scale;yy=loc[...,1]-y;rx=r*(1 if p['fixed'] else scale);rad=np.stack((xx/(rx*rx),yy/(r*r),np.zeros_like(xx)),axis=-1)@rot.T;rad/=np.maximum(np.linalg.norm(rad,axis=-1,keepdims=True),1e-12);norm=np.where(roof[...,None],bn,rad)
-      dot=norm[...,0]*.78+norm[...,1]*.47;fs=np.clip(np.floor((dot+1)*1.9),0,3).astype(int);pixels[mask]=(np.array([40,42,43,44],np.uint8) if recipe.get("ferry_house") else np.array([62,63,64,65],np.uint8) if p.get("steam_funnel") else FUNNEL)[fs[mask]];cap=mask&((loc[...,2]>z+h-min(1.8,h*.23))|roof);pixels[cap]=CAP[np.where(roof[cap],0,np.clip(fs[cap]//2,0,1)+1)];funnel_mask|=mask;fc=int(mask.sum());tc=int((mask&roof).sum());fw=int(np.ptp(np.where(mask)[1])+1);funnel_widths.append(fw)
+      fs=legacy_stack_tones(norm);ramp=LEGACY_FUNNEL_RED if recipe.get("ferry_house") else LEGACY_FUNNEL_OCHRE if p.get("steam_funnel") else LEGACY_FUNNEL_GENERIC;pixels[mask]=np.asarray(funnel_ramp(ramp) if p.get("name", "").startswith("funnel") else ramp,np.uint8)[fs[mask]];cap=mask&((loc[...,2]>z+h-min(1.8,h*.23))|roof);pixels[cap]=CAP[np.where(roof[cap],0,np.clip(fs[cap]//2,0,1)+1)];funnel_mask|=mask;fc=int(mask.sum());tc=int((mask&roof).sum());fw=int(np.ptp(np.where(mask)[1])+1);funnel_widths.append(fw)
+      if audit is not None and p['name'].startswith('funnel'):
+       audit['funnel_roles'][mask&~cap]=1;audit['funnel_roles'][cap]=2
     unpainted=None
     if any(p.get('house_decals') for p in ps):
      unpainted=pixels.copy()
@@ -276,6 +365,14 @@ def _task(pair):
      elif recipe.get("gcv_g2"):
       from .house_design.gcv_g2_decals import paint_faces as painter
      visible_ids = np.where(visible, ids, 0)
+     if audit is not None:
+      # Custom paint can replace the legacy regions. Do not infer regions
+      # from colours or from unchanged pixels; the final shared shader can
+      # establish its own evidence below.
+      if painter is not paint_faces or recipe.get('barge_reviewed'):
+       audit['funnel_roles'][:]=0
+      else:
+       audit['funnel_roles'][np.isin(ids,[i for i,p in enumerate(ps,1) if p.get('house_decals') and 'cylinder' in p])]=0
      if recipe.get('barge_reviewed'):
       fore_roof = None
       fore = next((part for part in ps if part['name']=='fore-crew-cabin'), None)
@@ -291,12 +388,28 @@ def _task(pair):
      else:
       shader=recipe.get('structure_shader',{})
       shader_kw={}
+      if painter is paint_faces and navigation is not None:shader_kw['navigation']=navigation
+      if audit is not None and painter is paint_faces and not any(p.get('ferry_decal') or p.get('window')=='vehicle' for p in ps):
+       audit['generic_facades']=True;shader_kw['audit']=audit
+      if recipe.get('ferry_house') and recipe.get('geometry_source')=='house_graph':
+       from .house_design.resolved import authored_storey_intervals
+       shader_kw['storeys_by_part']=authored_storey_intervals(recipe)
       if shader.get('walls') and any(recipe.get(k) for k in ('collier_g2','tanker_g2','gcv_g2')):shader_kw['lighting_heading']=heading
       if shader.get('roof_edges') and recipe.get('tanker_g2'):shader_kw['physical_roof_edges']=True
       if shader.get('funnel_rail_clearance') and not recipe.get('frozen_freight'):shader_kw['funnel_rail_clearance']=shader['funnel_rail_clearance']
+      if painter is paint_faces and shader.get('physical_funnel_rails'):shader_kw['physical_funnel_rails']=True
+      if painter is paint_faces and shader.get('physical_roof_perimeters'):shader_kw['physical_roof_perimeters']=True
       painted = painter(pixels, visible_ids, bn@rot, loc, ps, landing,
                         grouped_family=recipe['family'] if recipe.get('decal_style')=='grouped-bays' else None,
                         deck_colour=recipe.get('deck_colour','warm'),**shader_kw)
+     if painter is paint_faces and not recipe.get('barge_reviewed'):
+      from .house_design.rail_ownership import generic_roofs,roof_contacts,MODES,paint_coplanar_joins
+      # Geometry stays immutable across headings; bare layer lists may differ.
+      key=id(ps)
+      if key not in rail_contacts:
+       roofs=generic_roofs(ps);pairs,_=roof_contacts(roofs,*MODES['coplanar']);rail_contacts[key]=(ps,roofs,pairs)
+      _,roofs,pairs=rail_contacts[key]
+      if pairs:paint_coplanar_joins(pixels,visible_ids,bn@rot,ps,painted,roofs,pairs)
      windows |= painted
      wc += int(painted.sum())
      if (recipe.get('collier_g2') or recipe.get('tanker_g2')) and recipe.get('foundation_join') and not recipe.get('isolated_preview'):
@@ -307,12 +420,27 @@ def _task(pair):
      for i,p in enumerate(ps,1):
       if p['name'].startswith('funnel') and 'cylinder' in p:
        painter_funnel=rounded_funnel if p.get("funnel_finish")=="r21-h" else shade_funnel
-       painter_funnel(pixels,visible&(ids==i),bn@rot,loc[...,2],p['cylinder'],heading,vessel_funnel_material(p,recipe['structure_shader']['funnel']=='banded', 'red' if recipe.get('ferry_house') else 'ochre' if p.get('steam_funnel') else 'generic'))
+       if audit is not None:audit['funnel_roles'][ids==i]=0
+       painter_funnel(pixels,visible&(ids==i),bn@rot,loc[...,2],p['cylinder'],heading,vessel_funnel_material(p,recipe['structure_shader']['funnel']=='banded', 'red' if recipe.get('ferry_house') else 'ochre' if p.get('steam_funnel') else 'generic'),roles=audit['funnel_roles'] if audit is not None else None)
+    if navigation or recipe.get('_navigation_study_plan'):
+     from .house_design.navigation_lights import paint_pair
+     plan=navigation or recipe['_navigation_study_plan'];owner=next((i for i,p in enumerate(ps,1) if p['name']==plan['component']),None)
+     if owner is not None:
+      placed=paint_pair(pixels,(ids,bn@rot,loc,visible),dict(plan,component_id=owner),heading)
+      if audit is not None:audit['lights']=[(*q,plan['component']) for q in placed]
     assert np.array_equal(pixels[~visible],base_pixels[~visible]);assert np.all(pixels[visible]!=0)
     return pixels,visible,windows,funnel_mask,wc,fc,fw,tc,funnel_widths,unpainted
-   pixels,visible,windows,funnel_mask,wc,fc,fw,tc,funnel_widths,unpainted=shade_structure(bd,bn,ids,ps)
+   design_audit=dict(funnel_roles=np.zeros_like(ids,dtype=np.uint8),doors=np.zeros_like(ids,dtype=bool),lights=[],generic_facades=False) if recipe.get('_audit_design') else None
+   if design_audit is not None:design_audit['suppress_generic_lights']=bool(recipe.get('_navigation_study_plan'))
+   pixels,visible,windows,funnel_mask,wc,fc,fw,tc,funnel_widths,unpainted=shade_structure(bd,bn,ids,ps,design_audit)
    assert visible.any()
+   aperture_evidence=None
+   if recipe.get('_audit_design') and recipe.get('generation')==2:
+    from .house_design.aperture_evidence import inspect_aperture_mask
+    safe=np.where(visible,bd,0);local=(origins-safe[...,None]*cam-centre)@rot;local[...,0]/=scale;local=(local+centre)*SCALE
+    aperture_evidence=inspect_aperture_mask(recipe,ps,np.where(visible,ids,0),bn@rot,local,windows)
    dest=OUT/'sprites'/f'g{s["generation"]}'/v;dest.mkdir(parents=True,exist_ok=True);name=f'{c}-{n}-{heading}.png';im=Image.fromarray(pixels,mode='P');im.putpalette(pal);im.save(dest/name,transparency=0);records.append(dict(size=n,cls=c,variant=v,heading=heading,file=f'sprites/g{s["generation"]}/{v}/{name}',window_pixels=wc,funnel_pixels=fc,funnel_top_pixels=tc,funnel_screen_width=fw,funnel_widths=funnel_widths,structure_pixels=int(visible.sum())))
+   if aperture_evidence is not None:records[-1]['design_apertures']=aperture_evidence
    layerdir=OUT/'layers'/f'g{s["generation"]}'/v/name.removesuffix('.png');layerdir.mkdir(parents=True,exist_ok=True)
    def save_layer(name,mask,source):
     data=np.where(mask,source,0).astype(np.uint8);im=Image.fromarray(data,mode='P');im.putpalette(pal);im.save(layerdir/name,transparency=0);return data
@@ -330,13 +458,14 @@ def _task(pair):
     draw_gear=deck_gear.draw
     if recipe.get('frozen_freight'):
      from .freight_finish import draw as draw_gear
-    ha,ge,ma=draw_gear(gear_defs[c,v],pixels,np.minimum(hd,bd),trans,tr,mesh,scale,origins,cam,right,up,centre,rot)
+    ha,ge,ma=nav_gear.pop((c,v,heading)) if (c,v,heading) in nav_gear else draw_gear(gear_defs[c,v],pixels,np.minimum(hd,bd),trans,tr,mesh,scale,origins,cam,right,up,centre,rot)
     bare=base_pixels.copy()
     houselist=[p for p in ps if 'cylinder' not in p]
     if houselist:
      if funnel_mask.any():
       nd,nn,_,ni=trace(trans(mesh(houselist,scale),houselist,k),origins,-cam,affine_grid=True)
-      bare,*_=shade_structure(nd,nn,ni,houselist)
+      bare_audit=dict(funnel_roles=np.zeros_like(ni,dtype=np.uint8),doors=np.zeros_like(ni,dtype=bool),lights=[],generic_facades=False,suppress_generic_lights=True) if recipe.get('_navigation_study_plan') else None
+      bare,*_=shade_structure(nd,nn,ni,houselist,bare_audit)
      else:bare=pixels.copy()
     if unpainted is not None:
      bare=np.where(funnel_mask,bare,pixels)
@@ -443,6 +572,28 @@ def _task(pair):
      detail_paths[role]=str((layerdir/filename).relative_to(OUT))
     hinted_path=dest/'pixel-hints'/name;hinted_path.parent.mkdir(parents=True,exist_ok=True);hinted_im=Image.fromarray(hinted,'P');hinted_im.putpalette(pal);hinted_im.save(hinted_path,transparency=0)
     records[-1].update(pixel_hint_overlay=str(overlay_path.relative_to(OUT)),pixel_hint_applied=str(hinted_path.relative_to(OUT)),pixel_hint_details=detail_paths,pixel_hint_pixels=int(np.count_nonzero(texture)),pixel_hints_included=recipe.get('pixel_hints')=='semantic')
+   if design_audit is not None:
+    from .house_design.palette_ownership import role_evidence
+    from .design_quality import navigation_evidence
+    final=hinted if pixel_hints.requested(recipe) else final_pixels
+    unoccluded=visible&~((ha!=0)|(ge!=0)|(ma!=0)) if (c,v) in gear_defs else visible
+    owned=unoccluded&np.isin(ids,[i for i,p in enumerate(ps,1) if p['name'].startswith('funnel') and 'cylinder' in p])
+    roles=design_audit['funnel_roles']
+    if recipe.get('frozen_freight'):roles[:]=0 # later specialist finish owns the result
+    records[-1]['design_funnel_roles']=role_evidence(final,owned,roles)
+    if design_audit['generic_facades']:
+     apertures=(windows|design_audit['doors'])&unoccluded
+     local_normals=bn@rot
+     records[-1]['design_facades']=dict(window_pixels=int((windows&unoccluded).sum()),door_frame_pixels=int((design_audit['doors']&unoccluded).sum()),nonwall_apertures=int((apertures&(abs(local_normals[...,2])>=.25)).sum()),door_window_overlap=int((windows&design_audit['doors']&unoccluded).sum()))
+     lights=design_audit['lights']
+     nav=navigation_evidence(final,unoccluded,apertures,[q[:4] for q in lights])
+     for item,q in zip(nav,lights):item['component']=q[4]
+     records[-1]['design_generic_navigation']=nav
+     if navigation is not None:records[-1]['design_navigation_plan']=navigation
+     if recipe.get('_audit_nav_study'):
+      safe=np.where(visible,bd,0);local=(origins-safe[...,None]*cam-centre)@rot;local[...,0]/=scale;local=(local+centre)*SCALE
+      np.savez_compressed(layerdir/'navigation-study.npz',hits=ids,normals=local_normals,world=local,visible=unoccluded,blocked=apertures)
+
 
  result=dict(deck_equipment={f'{c}/{v}':p for (c,v),p in gear_defs.items()},generation=s['generation'],hull={k:v for k,v in s.items() if not k.startswith('_')},length=n,geometry={f'{c}/{v}':p for (c,v),p in defs.items()},records=records);(OUT/f'g{s["generation"]}-{n}.json').write_text(json.dumps(result,indent=2));print(n,'complete',len(records),flush=True);return result
 

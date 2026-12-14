@@ -1,0 +1,434 @@
+[
+  {
+    "family": "packet",
+    "length": 112,
+    "profile": "broad-low",
+    "seed": 19,
+    "ordinal": 8,
+    "hull": "freight-g2-112-r99",
+    "hashes": {
+      "NE": "87c9345bd66a78eb3233d3effb7c95450fa586ad3235967b14bfbc679d3da291",
+      "N": "ed71bc75d2dc3c3d420dd2b72d09d610d620f58549d12f393989c5fb3e7c3414",
+      "SE": "11bea9a4e4fb4242888b4e5009add0f2ccd49259de3be2a68e955e8419fc124c",
+      "E": "c97d2b29f4ef23adb5f2669a846df66b71aa36ddf0d1ed72f8a4cae7c48907e2",
+      "SW": "fa7a7435104336c8eeb36318f824dd3100bcc0c910fae732371b00ff79bc36ee",
+      "S": "89282457922cec64d69f6eade56afd5198d5ac4664e6519770aab621ad552fc2",
+      "NW": "87a95f41b35040c8be0e7123c33e30d4b880bafd508cca5c5b1557835264af2c",
+      "W": "b5dcbc0e606e41dcad14d5a756fa7164e673d62c7494875002033f702b7fa463"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 112,
+    "profile": "reference",
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-112-r99",
+    "hashes": {
+      "NE": "82dc27bf21198bb2971af121d9e3ba1c47d16f1d25764d862857cbc4cbd22345",
+      "N": "8704402b8dc059de28e88822a283e4b96574c8bec401e6eabf00638869a2be0d",
+      "SE": "f578af3096c722289f802462de3b5826d47272fe4b1131a03314041bf7d80357",
+      "E": "d796d69d8711129f5771f1352e044de578cfe033c6a3d21b1f0eafd735a59578",
+      "SW": "b05df652f6969ff21aabd93d330066c3cdf598456cbcc14d60aeedda8d9c43d6",
+      "S": "ede5bb147d17f8f799414e80bbc352e415d9f056ffea2dc2b68d22a3750d3b31",
+      "NW": "e468b84cf0acecc899785cf0d9abf863ded6c37f8ee940feedf84347b36eb4b3",
+      "W": "fd8c947d8185883f4d2906dee98b2601830c3826b0f624609d88f9a4e264f015"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 112,
+    "profile": "stepped-high",
+    "seed": 19,
+    "ordinal": 16,
+    "hull": "freight-g2-112-r99",
+    "hashes": {
+      "NE": "19ace60f6d74965f16666867ceddb883ceab71654e59a7220d827602c421ef6a",
+      "N": "50a80059b709fd0d25798e848131673819a4113f20e2e0a3fa8611c58e6a5056",
+      "SE": "b1f5d3a713bea55ae69340eaaf6c8296fad01315a69c0506200446f4d5ed9e73",
+      "E": "b96a109b01ceca936c4bc103e469aedd7ed7af8042020ed17c81cfb69edb0de8",
+      "SW": "967dfa3bd716c70f72c2eb1f3a8dc424428868037cc851bff6e0fe39d1d652bf",
+      "S": "083e85e14fea0b02dfe020c1c11ed655ef2121752ab977cdd0284366d1400e70",
+      "NW": "a3cf89a876272a08a39bf3e21f521e2bac3e4973acba402b2c1b04b622b6f847",
+      "W": "58153dd1c1cb558fec690425788f0eb96bcf4eebe21e94fc66de9bccb1b934e5"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 128,
+    "profile": "broad-low",
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-128-r99",
+    "hashes": {
+      "NE": "7abcc3e59e29bb0ea1086ef228d6748d5ce5516087fc4b1053701dd84350a361",
+      "N": "2a1962326a750abf766dac8fc1e91ccca88360895f631eaf817777c0393d0185",
+      "SE": "98d049b1308106a4a899df804708f619375c4ef6772b31652117a81043d520be",
+      "E": "ac684e477e80fd0e93e6fa43c616a631d8ac4c785ecd4e81b04094f833d57363",
+      "SW": "7f68b52f45a7675641a457692d765e75007f4df6131f9c3b862847427cc21ae4",
+      "S": "95e666c20d1b22beaf7857e7055a1c5a5961dfe0b320daeac126f8129a74ce93",
+      "NW": "59e05e86c8e8c1cd06bec059896997751bc04b93ff705b315f9e8a614396715d",
+      "W": "56596a47197f9c01a09337aff0f47a1ea8c83732f8f8c47aa2242f3d85d3de87"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 128,
+    "profile": "reference",
+    "seed": 19,
+    "ordinal": 16,
+    "hull": "freight-g2-128-r99",
+    "hashes": {
+      "NE": "4465560f74b3c38c9cfe717385982591addffdab5b7a589b62111779423ffe35",
+      "N": "7809ae4709edfe9570084b3e655d8d6343ce7b7fab93b590fdb6d30179021213",
+      "SE": "b6a10e32282300bb6b34962ef4277981b7ce90ba034c1641ec67d7c96f66079c",
+      "E": "55018c85531120e5ddcc4ff5c3decc1f091fab2c573174098cf85e8773b2f415",
+      "SW": "52921fca92af123e568c99c9b3879b3fa6b9dbbdf7cd852b0a0eef59b08a1a9c",
+      "S": "120d61a6aef492648de0baa579efd032347537c7fe8efe948fdeb24257990253",
+      "NW": "d8f7db333893024d314db77fbc5e3dda229bd7edf2174a0ca8dd4e6a86d7675d",
+      "W": "45815b681bd24a9b6b84753ad6852736100bd6c05a0d0135935680570fc4fa44"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 128,
+    "profile": "stepped-high",
+    "seed": 19,
+    "ordinal": 8,
+    "hull": "freight-g2-128-r99",
+    "hashes": {
+      "NE": "e8d2518ce8dc337c7e9b1b911b49afe4e4fcbba17962f3ba086acda1f3a1ef4e",
+      "N": "85d91ebaa14e26f8f57245d755be672b6a9ed7103b4b02567f13091de729a8f7",
+      "SE": "9f7bcbfefc34ed5e36d8cad1bf0dc134b9ae4602a396068912a7228a7b38ed07",
+      "E": "532603de4a91ee406108d7bc8540cee6ed6f050ee9939af06cbd7eb164ab1031",
+      "SW": "f1418968177d3687a9078a933bdaa619adbee0affcc5ecffc96ac35d2af42fc7",
+      "S": "c6f543a72872cb04412c4f8a9af66c20b386853aafc49dca66f9dc50379611da",
+      "NW": "63c90fb3042e4b460eadcf68089fac511055b44f2bc785002847842f80b66c42",
+      "W": "773f659cf551a4e3420810c16bb5bd7021fda04ffe0137351ca03f5e2062edd1"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 80,
+    "profile": "broad-low",
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-80-r99",
+    "hashes": {
+      "NE": "809b093696b0aa035db6233c09af8ff91edbcb36dd1b2a50908563cbb8148c77",
+      "N": "b4ca83b84c7ad4df4ca0cd9f138a5d9990640858230cf67e229d9c1b929702ae",
+      "SE": "dc8366a9065da387c7acec009a6f2b71ab75619bbba40fd250953ae89c710a03",
+      "E": "852248e3d59097202c5e62abfd48e3eb593e2239ae44c6ecae71912c4c400ab6",
+      "SW": "a0a7697b51bb340d34901d3117cd8aeb832a060b423407b3d91729b8a24b1405",
+      "S": "02759084ee732d9b95d9aa0947e00342ec48a60166ce97f6da529ccff72f3e44",
+      "NW": "b41f09b163bc5df5711242651edf9312cc62a7afefb8304f00d1e1fc07cc6791",
+      "W": "2ecec859471d2f40b305279f3a5473d705de9ccc6b28c38071493631812107ce"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 80,
+    "profile": "reference",
+    "seed": 19,
+    "ordinal": 16,
+    "hull": "freight-g2-80-r99",
+    "hashes": {
+      "NE": "ae48253d5419ff6f098520efe4450aed48b8be2296b0cbc9a658cb5c3c65bcdf",
+      "N": "3e57b0b834ef6fe4245b7aaf6c65e065f3ddfc6b4fa12e4470c6f3c1eab1bcd4",
+      "SE": "3edfa3f1daf0f9c60f6ca508d9d5cb24da6cb2cc9bef441004557dd3b6e2414b",
+      "E": "556f31015fcc151a64bdcd983dae802b48add8268719aa2a1f7a22c4b2ce5f99",
+      "SW": "7609d753a53aa641b68af02d5d0b86eed94b6633d2c6e271648e4a4fb582567c",
+      "S": "fab06afe316a3ac59f219284b7de3328e178786b6ef733f85784a0b455902938",
+      "NW": "9a02ca5f41f3929035232dff5c87ec88a9232215357c688ba68d58ba2313866d",
+      "W": "e164dd33f32a010ffb3d59c0689e49b9e8a9f350a8efa469953235a204c02c6c"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 80,
+    "profile": "stepped-high",
+    "seed": 19,
+    "ordinal": 8,
+    "hull": "freight-g2-80-r99",
+    "hashes": {
+      "NE": "b816217da4fb72659f3ac72cc24709000d7aac0a21a9e21ba4d9cc030736cfa0",
+      "N": "e43c5632cc7a16d871b822548cfeec9acd22bc0807544aa5cb507fef593d09bc",
+      "SE": "33a8763a425935ced7b279f480cab6c26222cb903aacef82b6ae055b6017f7d8",
+      "E": "399b0dd772b96e38b2b4ed7aa9277d27aee893b953db60a1e7acc0ae860def68",
+      "SW": "0beca4b0e20777628660be760e7663a5aa22e9c1c8a0f2e677b4b1c60076d04c",
+      "S": "b6ecaeeb63de862df37bd764c408ecb68071fd233935435abe330b214ddc0e99",
+      "NW": "f29c5ac02a37f3e345082a78af45240700e9da5e25f8ff6ca82533354e74c152",
+      "W": "f712b2846454a3dab5dff964c06aa94810699a2911a03e2c56a8de32d32b225a"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 96,
+    "profile": "broad-low",
+    "seed": 19,
+    "ordinal": 16,
+    "hull": "freight-g2-96-r99",
+    "hashes": {
+      "NE": "7b89d51c88fc06514545d96778b1e0314e89aa8fc68bb9bb2d4f425c38fa223b",
+      "N": "d3f41a237330abc6da6863620831364ace304030459de4788c7963baa1c82343",
+      "SE": "3e4def9e53e689e86a04528b7a90383bd7fa967fcbd52e4eb00ef05e4c34fbf8",
+      "E": "4eadf2bd5e0c06f434af34b2174209cf11e76492dafdd2e794ffb7d5f21fe39d",
+      "SW": "8106cc695a69768ec5fc3bd4cc6b22741ed15e14c9bdec33cf7d2b5e558c2409",
+      "S": "36e1ca5121a6a359b113daef9a711950ba05d9d7106d8b48be6fc7864d27fceb",
+      "NW": "65d54d6749cf0cc9a9c8964301c136cc3c88f62399127f38a3b7fd15734828a5",
+      "W": "403b69217e611206e28122274db1e181b6cac10f230598bde42f5fc5367cc25e"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 96,
+    "profile": "reference",
+    "seed": 19,
+    "ordinal": 8,
+    "hull": "freight-g2-96-r99",
+    "hashes": {
+      "NE": "5a313551e2a2b91d200aadd653b4dc48aa112e9b86338ab04eef0fee76e1e34f",
+      "N": "2fb7c9dbba9ca5ccae2428af0608962d9b809ac72fe125f0f2ab3d605dbfd952",
+      "SE": "fd23da4252d5cbf455d53733c50645f2d3be0ca2f0c49c6ac271e0b37f8d129a",
+      "E": "f0e8299ba0562fff2104f470ee5921dfc70853b974e4c093a2e46c90d0acd766",
+      "SW": "ed1382e0a1b408eb9d25f5a88cf4f61ca25c1a07767cfc48d0465317bc37f44b",
+      "S": "80b4146f6bb4304149800cc28e95e5e022078e82cf6c1c03a13f27c0eecfff3b",
+      "NW": "a5ab7690ec91c9344c0e7ab3598e07389ceedfd3c997f70de8e0be4bd2bfb3da",
+      "W": "af9d2388fe1ecab6b692ca15cfdea0df9df41fdce4f2484b1b9847a3b5f6878a"
+    }
+  },
+  {
+    "family": "packet",
+    "length": 96,
+    "profile": "stepped-high",
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-96-r99",
+    "hashes": {
+      "NE": "f7e81084693d1b104f8fbeb4041d901430b0a26f188a3fc0be0bfe1117126b67",
+      "N": "867eea8516f47ca08359d6044e9ac81aab04d5594f772fca4702d349680dab5a",
+      "SE": "a7eefc02345f5f253635b8b4ffb71d1ce141671b54143925f51c6821ae7aabee",
+      "E": "83646260228e2550336b64d9e5376f79f59e09c8bf060d43e90e8189fd630184",
+      "SW": "6587551632985a23b35738ec434e1d69a6788c9e25477977faa89bbaedd3d801",
+      "S": "97e88fd02d2694e34b7453d9fd81e1995b740c8514e0c198f4ab6970eeab8334",
+      "NW": "4232f6f44ae043ed0e2f619762c72ccf6ddf8becf7efbebf90d4de30b8d9545e",
+      "W": "e1b62367c342038491c221a5055785e1fd8837ec1fbecd8641b6c1724d4c273f"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 112,
+    "profile": "broad-low",
+    "seed": 19,
+    "ordinal": 8,
+    "hull": "freight-g2-112-r99",
+    "hashes": {
+      "NE": "02c4ded9ab58bbf6da51bb706f693ab51225c3837065caad04476617575b65ec",
+      "N": "5d277785773a9ffff08a89ce44856cfe6873c6dea66173d15d25f516539a2698",
+      "SE": "6e3391495755cb2d4f70b40ae7cc04639ac06f8709834ce1db87bbfcc0909651",
+      "E": "7ba4a12f35d4265704fc7bb75ef28a5ecbb9f8952965ed44b1bb154d76536d40",
+      "SW": "5b64fa0dcba55fbabc19f19320239f7ffc54e9c6c53f50a6d3ab3334930d05c8",
+      "S": "0b7f919b100416318a077d331ad3f5db5754fcb1ea3a673620b8ae2283694f15",
+      "NW": "72f7ce583554050388ca0739b1548f96e2c942d88a9d85998ded00c9e252ec18",
+      "W": "ddd48a1acea8e38d6e69cd984a3e774e5f4a1aa995bb16f2026cb2d76e3bdf4b"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 112,
+    "profile": "reference",
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-112-r99",
+    "hashes": {
+      "NE": "0ac4d1c275f2dd64f870113220bafee1cbf09bc038385dac2d71b9d3d4930095",
+      "N": "e2f37857ff12ac9b6fc3957344c5edee45ab8844559bb8488d59a2955a32737d",
+      "SE": "f6a086361b85518c4b07135ca99a22df889657195ee62d087e43d72ba8e87c83",
+      "E": "cde4088ab80b198ed548eec1125e970cc28dd4d3e62a6b835991a07808eb1779",
+      "SW": "a20fa4e4b4b7062f46bfb3405709d07df427eec65e5f0a2af07855babc0775fd",
+      "S": "43471e62cbfba592b9a27792ec4587fa5e0aa600fa8b3fd865fd5aa50c1cf950",
+      "NW": "e7d7813df22f4ef54a90020902dff8659f5196aec1c85a32273b891fc394def7",
+      "W": "bbed749961791791d44cd34365d7464099c2b5647f317aadc56c1ab643e9e306"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 112,
+    "profile": "stepped-high",
+    "seed": 19,
+    "ordinal": 16,
+    "hull": "freight-g2-112-r99",
+    "hashes": {
+      "NE": "75a3447b075fe2388b9c04e57880dbbbe088da503a0a575ce7d8e428a834b607",
+      "N": "b4436c3e230cd500d9f53776481d624999c8bf52c7689c912fd7408d24c1d564",
+      "SE": "5fe4e76f629cb0b6b8a8d8f86ba767ccb32518ae01a984bfdf4fad525facc72a",
+      "E": "a05ea19e6d3e3afcbf6687928bba6937f6c4ca19aea85069fc181ea57becb1cb",
+      "SW": "5068eae5808066875f10502ccc9ff20eff01ecfbadf6ea51a187a5c66c40a38d",
+      "S": "b065a6b743d5315d5b3229251e4d7016371b7b98f2425436c944073c098f3edd",
+      "NW": "715fdc04fd20a2c6b8e5cccb0fd0729c3c2688befa35703ca8d85ea7637de1d8",
+      "W": "907ee860409fbc4ae504e719fb5436edec8d261dae5a521e88736a6b56d7b953"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 128,
+    "profile": "broad-low",
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-128-r99",
+    "hashes": {
+      "NE": "b0e7cca06554d57d14e982d515a4a2f3e6bbf8046a127cebd75b9273f1e0b0f4",
+      "N": "f6ede555eb9553797cf53ccdc14a98b72d33affa9212d1f6162c087da646bc63",
+      "SE": "e8802e5d16a2e96e91076cbd3b77e23c85a3ea5c29d7d24e6edf1573baf467bf",
+      "E": "ce18cae2fb6007505200111d842a16b2a360e89ef60510e6cead793f80a2ed6d",
+      "SW": "0b8d9021d6e13598f1462f7bbc92b042f40f922566c85c4c6abf8cb23d094120",
+      "S": "f21d22741035753ae523eb90583117edac86f3f9088d7ad0d7680aba89b6a895",
+      "NW": "dc1d27dd126260df6c682ad98c12cf0dd4523cf761ff678cbd561ad64e8577f4",
+      "W": "6232865ba9a71ce2e727b0bcbb910a8d68cc39d006f8103323201a27e3ba7184"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 128,
+    "profile": "reference",
+    "seed": 19,
+    "ordinal": 16,
+    "hull": "freight-g2-128-r99",
+    "hashes": {
+      "NE": "bcaa6ba25c60ee9f3c723b7a7b3baa19b49dd8d4ec1761e771e866f67b1ca4ff",
+      "N": "5206ceb12ed533318af9e2deebe315d78e6f5b7ef638f844df0cbb069b57b0f2",
+      "SE": "44698967a848b333082fe6812672829fb8e162d64a1b6473e0bee9149e1c85af",
+      "E": "c922b1cb13244517aeb9f641831f89148fe1c941d3f889cf31fa0bee5c6e12b3",
+      "SW": "f599d3ad06fc7a91c3c70214369348ea3df4e68df7149a493a9de6804cd5d6fa",
+      "S": "19a428fa03f62ca5f7d9f6c3a4f30de881a785fcb5ee39d5fcdf5e0674b5d119",
+      "NW": "04db40cc092dffc90dea0d11a16dec35ebaca875370b30e6cc746db800b180c2",
+      "W": "b2546249e9f5a93e65e1f6bc0042110d413d481e8c295cc8e2d5b9fe11bd9cda"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 128,
+    "profile": "stepped-high",
+    "seed": 19,
+    "ordinal": 8,
+    "hull": "freight-g2-128-r99",
+    "hashes": {
+      "NE": "4903d106a3d65d480f9ba658aa3b5352923461ecb9ea5beb77bf34104d9afa01",
+      "N": "ec8522795836c99eb4ee0a6722450895718fd5269eb9ced265a8f767503d89bd",
+      "SE": "32d8412d14a66f9f295641cedb36784fab5eca5f7c4c83fe7fa7901e14caa8fe",
+      "E": "3ae992f49a7169ba0ad52b420191e26119eb318deb0335575c23e9d6f70ea68d",
+      "SW": "45fea2c9841be9e35857ee34d803d5915057583b93215fa787a93ffa0573b6a0",
+      "S": "fce45a09f3136a78c55ee6cf033683b5a0f23d1c3e4a378c0aec3021fdcf24bd",
+      "NW": "9277b0804dcd985a4781daa0437b587c0c1233a3f9c37f8f656022770f3fd475",
+      "W": "c00261ed72c0578d40ac710a3990c04c336a1a9c25823f6492b84b7936e42d8a"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 80,
+    "profile": "broad-low",
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-80-r99",
+    "hashes": {
+      "NE": "a82bb173ff7b93859c9f08e56c95b50d5402d4cfb300f1411440189473abce08",
+      "N": "5e90fb6a327302499f1d54142030fa54b2fe4428462447e5a5178ac9bc767f4b",
+      "SE": "95d5727bee77c2c4647180de1838d54635f0fa77f737c8636811a7e5971e43bc",
+      "E": "e33add76f57f069e2f1b7c6531faf3cd2a77e114923f0fe32771bfa531724362",
+      "SW": "55a3731d69096d03821fe7f66a1486a39e53768cec5e62188696b4181aa463ec",
+      "S": "84cb93bb45a7ba0b7c37fec83bdc8ada61a235d41def16c5634824cc19b653fe",
+      "NW": "e9681e07bd2c62245d4b89d56a30f35de775ac46193d08a2207f9af7809abdf4",
+      "W": "7fc46f86f3e58c979b275c5cf728b34ac5bc95bdbc1fa9d479681951c165e957"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 80,
+    "profile": "reference",
+    "seed": 19,
+    "ordinal": 16,
+    "hull": "freight-g2-80-r99",
+    "hashes": {
+      "NE": "9718da08a6714329e87408a2c867dc8f5d0a0b825bf465fd40fe67845bdffdc3",
+      "N": "5866259e45700ff955ff79c08cce5b3d024edb49ecf74bf63791a2f0ac27d2e7",
+      "SE": "e148ea19a90bdb541b97fa9f6e50b9cb22ce0a7ff31fe4ee61be3c44f74ec258",
+      "E": "a72b1a7b3d227f5a124a0af61a1a08ff0da0bf0951638d8e24094a729a16b25d",
+      "SW": "cd56bc9d559cb0927ef2179d2b0c0ad59404d92445acd89d85bd36ab906a30e9",
+      "S": "0deccaf0f831f6cc6190ecfb2f1d7a4da46e5be4c3dc9f2f88fd380846ac7bf4",
+      "NW": "9401fae99f6abc25a00dc8f4e98e42e5bd4f691cbcb6567c6cfae27d1ec1e9ed",
+      "W": "77a796b0e22c6e652327bf4ff993cd7a9685dfb69bf091536e399404e4ec5b9c"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 80,
+    "profile": "stepped-high",
+    "seed": 19,
+    "ordinal": 8,
+    "hull": "freight-g2-80-r99",
+    "hashes": {
+      "NE": "c5c53d0155bdeb5173c7540275e1eb3407a63727bdab7e4cf9bba68332538916",
+      "N": "37d1d88ce3d4b655c52226dc16f62db2c9e4bb42a63ee5b610429f392d8992c5",
+      "SE": "177ba2317c4ada389334d9a036db40e179bf9748fc282bf08ef715eea6752b6d",
+      "E": "4347172073e40a071f4ffc47827ca42f6f3b4867806149f42247091fc024f37b",
+      "SW": "9108bcceb6d76234e5c1081797d1a3f398e6bbd2832a28ac752068c606d97df7",
+      "S": "845e674cee98d3e5d26692ffea240c57a960e52d2cc753820bc87efc53562505",
+      "NW": "9eb7033cf54bf738c4ced81933399a445d33b60434ae719a9f543ab37ce93e1b",
+      "W": "591da825c0fa6f814cad6b036529f10c3729ecc9006ca3d1dd4659c5bf66f21c"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 96,
+    "profile": "broad-low",
+    "seed": 19,
+    "ordinal": 16,
+    "hull": "freight-g2-96-r99",
+    "hashes": {
+      "NE": "84c8817883d45ef7e7ab215dd17ba2281e8a2cfdf3319be540405580ff0fa24a",
+      "N": "6f8a06e97b47b0e1cb58928219dad004d5e34149ffb6772d332c0a9bffa26aa2",
+      "SE": "5b458ab86fac2b8732f688a83a04ca9f2a1936178319eef63ac70dabea50eecc",
+      "E": "78fc4a1fdc8fd89199ca9459a5621941215672eb289e14b3583da1962cc15ef5",
+      "SW": "2a2812014541fc34a167a7a53248e10248894eab16c69c49a83244b428855221",
+      "S": "5140165b1d633c282d943eb716354525636a8db1c3bff1999e1d1498f75315d7",
+      "NW": "b332b60dca10e12473f62040ce9d231db685d9b0a2bc2232ec9b559db82ccf1b",
+      "W": "86c7fdc5555fdc2c702e004cf788c4f598ecfaff7ddd9502e646e4c7e7db1cdb"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 96,
+    "profile": "reference",
+    "seed": 19,
+    "ordinal": 8,
+    "hull": "freight-g2-96-r99",
+    "hashes": {
+      "NE": "a71547338ada34e7063b1823aa5540026f5c8f98d894b33c85d6e676b2392cf2",
+      "N": "b222a2c845de80283562c2738578cbc83652c41bbd3b267f16928349f24aef23",
+      "SE": "77e913eaee8dacdb2933766eb1723c0d1aba9905c4e44da94d83680b83a53729",
+      "E": "9f1e4d694ccbac43e1ebbe09ad544f79e07cbb3e50d27cbb454a88c9cddb1e8d",
+      "SW": "75ab9d8f2388221cdbca51482c9907aaa7b347cae12fe25a4c28db98d56ccf5b",
+      "S": "ec4a091a30bda0173dd3fe554d652d3744be986b5e828886c27828f6816b1435",
+      "NW": "2b7975940ded7678651ac5571f4abe8911cc615ba68232bf17c1570e13677052",
+      "W": "c5bad0c23b96888e4d4fffeededfcc609a812d8de87f079c2f67cdcfd4556bb4"
+    }
+  },
+  {
+    "family": "reefer",
+    "length": 96,
+    "profile": "stepped-high",
+    "seed": 19,
+    "ordinal": 0,
+    "hull": "freight-g2-96-r99",
+    "hashes": {
+      "NE": "797d29f625a2094e6d7b9eb393c60ef6fdbfd8c750ca7f7c27991cba53e16fe0",
+      "N": "61232baa5a9d1b9d9a8ba4d21dd50d13fdbb76cb47bf40bbf102ec061ba49eec",
+      "SE": "d451825e9f7f024e8b33ac3f3fd19f2c2b4e858a6c10c0ad69e85e25f3019627",
+      "E": "10938f566fee6fcb328696a5fb8350af26780b66d04e0b2f3a23c640eb1ac4dd",
+      "SW": "3c8d79e117ab956d93f8b82caed1631c1f082cf801dc02a91124c66d9e688ddd",
+      "S": "1dfbedc37e57b527116e12326954f5734762243316128bb470975289f89afac2",
+      "NW": "ade78f33c239fbc901dccce7ea8a5a064895e217fd2bf6445259d4290f64f2a2",
+      "W": "c7a7fd5e9a4302e4e2a26d642590f86d3d878e7620f89b33dae88632d8bd36f1"
+    }
+  }
+]

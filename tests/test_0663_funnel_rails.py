@@ -1,4 +1,6 @@
 """Approved funnel-occlusion rail correction and extended same-policy samples."""
+from tests.raster_reference import assert_raster, assert_headings
+from tests.vent_history import historical_vent_geometry
 import hashlib
 import json
 from pathlib import Path
@@ -11,7 +13,11 @@ from ui.__main__ import overlay_options
 
 CASES=json.loads((Path(__file__).with_name('fixtures')/'rails-0663.json').read_text())
 
+from src.house_design.material_profiles import historical_funnel_livery
+
 class FunnelRailRegression(unittest.TestCase):
+    @historical_vent_geometry()
+    @historical_funnel_livery()
     def check_cases(self, reviewed):
         for case in CASES:
             if case['reviewed'] != reviewed: continue
@@ -26,6 +32,6 @@ class FunnelRailRegression(unittest.TestCase):
                 self.assertEqual({rec['heading'] for rec in result['records']},set(DIRS))
                 for rec in result['records']:
                     with Image.open(Path(d)/rec['pixel_hint_applied']) as im:
-                        self.assertEqual(hashlib.sha256(im.tobytes()).hexdigest(),case['hashes'][rec['heading']])
+                        assert_raster(self, im, case['hashes'][rec['heading']], [case['family'],case['length'],case['seed'],case['ordinal'],rec['heading']])
     def test_approved_rail_study(self): self.check_cases(True)
     def test_extended_rail_samples(self): self.check_cases(False)

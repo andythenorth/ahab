@@ -2,6 +2,222 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.8.03-development — Modular testing by engineering purpose
+
+Separate routine design/grammar verification, shared machinery and golden raster regressions, and validator positive/negative controls. Explicit method-level suite memberships preserve historical test IDs and all original assertions. Add Makefile entry points and fail-closed inventory checks; routine `make test` runs design and validator controls. Substantial refactoring requires `make test-all`. No hull, renderer, grammar, historical fixture or expected hash changes. See [test policy](design-review/test-policy.md).
+
+## 0.8.02-development — Remove unreachable hull asset
+
+Remove `steam-working-g2-128-t148` (T148), the sole catalogue entry with no family assignment and no generation route, together with its mesh, specification, heading data, indexed rasters and vocabulary preview. Preserve historical study records and all 203 explicitly selectable hulls. No changes to compatible hull pools, hull generation algorithms or raster expectations. The previous development archive retains T148 for historical recovery.
+
+## 0.8.01-development — Opt-in hull and architecture design harness study
+
+Based on the Mac-verified 0.7.13 consolidation baseline, including its Studio label correction. No changes to production generation, rendering or frozen assets. Add five bounded study presets, shared centred-native deck landing queries and rectangular/tapered placement, actual native raster sweeps and reproducible manifests. All 18 positive study cases rendered at eight headings with and without a neutral structure; eight focused contract tests passed. A deliberately stepped footprint is rejected rather than fitted. This is not generalised production hull adaptation or aesthetic approval. See [hull study harness](design-review/hull-study-harness.md).
+
+## 0.7.13-development — Native raster baseline maintenance complete; full verification pending
+
+Supplemental Mac capture completed: 40 funnel rasters and five subtests, all non-reference semantic assertions passed. All 34 overlapping records reproduce the first capture exactly; six missing headings are now present. Three additional raster hash discrepancies and one case-specific red/owned count change (39/39 to 36/36, Gen 4 deck-cargo 128, SE) are accepted in the exact Mac environment profile. Across both archives, 5,882 unique raster records, 5,023 historical matches and 859 differences; 855 Mac-specific exact expectations and four independently recovered pre-consolidation ferry expectations. Every unique record passes normal comparator replay. Four targeted comparator and livery invariant methods pass on Linux; full normal regression on both platforms remains outstanding. No production or historical fixture modifications. See [regression maintenance](design-review/regression-test-maintenance.md).
+
+## 0.7.13-development — Native raster baseline candidate (supplemental capture required)
+
+The owner-approved spot-checked 0.7.10 visual baseline is the basis for bounded test maintenance, not a certification of every historical image. Authenticate all 5,876 Mac evidence records: 5,020 match their historical hash, 856 differ. Four passenger ferry images are independently reproduced from 0.6.86; the other 852 differing records receive exact case- and environment-bound reference hashes, dimensions, indexed palette and transparency checks. No production or historical fixture changes. One interrupted funnel livery case needs six additional images and measurement evidence; all other capture methods exited successfully. Capture now records historical red/owned counts alongside native images while continuing to enforce every livery ownership, silhouette and colour invariant. The original counts remain enforced in normal mode until new evidence is accepted. Linux full verification is incomplete. See [regression maintenance](design-review/regression-test-maintenance.md).
+
+## 0.7.13-development — Native raster evidence capture candidate
+
+Owner verified the step 2 graph and seed tests on macOS (120 subtests). Add a test-only, explicit evidence capture mode for the 28 affected or directly related native raster methods. Capture every case/heading/layer rather than stopping at the first mismatching hash; retain all ordinary non-raster assertions. Normal mode still enforces the original historical hashes exactly. No alternate expectations accepted yet, no production changes. A full Mac evidence batch is required before completing step 3.
+
+## 0.7.12-development — Regression maintenance step 2: ferry graphs
+
+Retain the exact original graph hashes for the 24 RoRo and double-ended ferry cases. Replace the active comparison for the 12 passenger graphs, already failing before consolidation, with full graph payloads independently recovered from the original 0.6.86 handover. All 36 current graphs equal those references exactly (excluding candidate IDs); authored roles and storeys are now compared too. Earlier passenger hashes remain unchanged for provenance; their original payloads have not been recovered. No tolerance, production geometry, rendering or raster test change. See [test maintenance](design-review/regression-test-maintenance.md).
+
+## 0.7.11-development — Regression maintenance step 1: exported meshes
+
+Restore all 37 independent 0.6.94 working-craft mesh references against retained buffer hashes. Compare finite vertices and normals with 1e-12 absolute tolerance, preserving exact buffer structure and discrete values. Separate native raster checks from mesh checks so raster failures cannot hide geometry failures. Incorporate the owner-verified frozen freight vertex test patch. No production rendering, vocabulary or historical expected hash changes. Raster and ferry graph failures remain for subsequent steps. See [test maintenance](design-review/regression-test-maintenance.md).
+
+## 0.7.10-development — Final consolidation review candidate
+
+Compose the approved Gen 3 packet grammar directly rather than generating and discarding a preliminary house. The existing external family-study helper remains compatible. 270 full sampled recipes and 12 native image/layer hashes match 0.7.09 exactly; composition calls halve for that sample. Add a targeted one-composition regression. Complete the source-backed [final consolidation review](design-review/final-consolidation-review.md); recommend closing consolidation at 0.8.00 after owner release review. No frozen vocabulary, renderer, design-rule or historical fixture changes.
+
+## 0.7.09-development — Verified numerical comparison corrections
+
+Mac probe: 17 of 25 sampled native rasters exact; 39 changed pixels across eight samples, no changes to occupied masks. All 192 R124 geometry records agree in discrete structure; 62 differ only by roundoff (maximum 7.11e-15). The native deck reconstruction for the 44px Gulf deck-cargo hull fails due to a maximum vertex delta of 6.94e-18. Permit a 1e-12 absolute tolerance for ordered vertex comparison in the offline provenance auditor, with discrete buffers and existing normal tolerance unchanged. Compare R124 against retained raw historical payloads with exact structure and 1e-12 float tolerance. Add negative controls. No production geometry, rendering, asset or raster fixture changes. Other strict cross-platform raster and mesh fixtures remain diagnostic failures pending evidence; no blanket exemption. See [regression diagnostics](design-review/regression-diagnostics.md).
+
+## 0.7.08-development — Targeted regression diagnostics
+
+Add optional parallel pytest/xdist Makefile target with persistent logs and durations. Compare frozen freight unit normals with a tight absolute numerical tolerance while retaining exact discrete/vertex assertions. Add a cross-platform diagnostic probe using historical-hash-verified native raster and geometry payloads. Identify pre-existing passenger-ferry graph hash failures on both platforms; do not replace expected hashes. No renderer, procedural geometry, frozen vocabulary or deck provenance rule changes. See [regression diagnostics](design-review/regression-diagnostics.md).
+
+## 0.7.07-development — Passenger-mail cargo references
+
+Author F/G/I/J passenger-mail cargo groups on the resolved graph. The fore hold is hull-relative, and the central bay on divided-house forms follows the aft edge of the forward accommodation. Retain the reviewed dimensions, reach and native gear painter; reject infeasible edits instead of changing the silhouette. Historical recipes without declarations retain their original equipment. Twenty-four reference geometry/equipment records across all six lengths match 0.7.02. No new visual grammar.
+
+## 0.7.06-development — Runtime regression and smoke coverage
+
+Keep the packaged Studio version test tied to the packaged changelog. Check native roof ownership rather than requiring a duplicate legacy hint on explicitly finished Gen 2 roofs. Retain the overlay replay assertion. Add optional live browser regression against the packaged runtime.
+
+## 0.7.05-development — Geared-mail cargo references
+
+M11–M22 reviewed hold, winch, cargo mast pair and boom groups acquire explicit longitudinal anchors. Structure-adjacent stations follow the named lower-house or forecastle edge; hull-fixed groups retain their original coordinates. Preserve the reviewed hold shape and relative reach, adjusting seating to the hull profile. Reject infeasible plan edits instead of silently compressing cargo. Not a general clearance or reach solver. All 68 reference geometry/equipment records match 0.7.02.
+
+## 0.7.04-development — Steam hull surface evidence
+
+For T136/T140 hulls lacking labelled deck planes, measure the upper hull component at a 0.5px footprint sampling grid. Do not classify arbitrary upward faces as deck, or treat intersection evidence as full support certification. Preserve unchecked support status. No mesh changes.
+
+## 0.7.03-development — R124 cargo and boom references
+
+Resolve hatch spans from explicit graph boundary anchors. Crane foot and roots follow the resolved plinth; boom tips target the served hold. Retain reference geometry and legacy replay, refuse infeasible edits rather than clipping cargo. All 192 reference geometry/equipment records and 32 native indexed image hashes match 0.7.02. No frozen vocabulary changes.
+
+## 0.7.02-development — Independent roof mast plan anchors
+
+Extend the existing fixed equipment attachment contract with explicit roof-centre plan references for independent Gen 2 geared-mail signal masts and R124 liner/reefer island and enclosed-poop navigation masts. Preserve every reference coordinate on unchanged geometry and keep legacy vertical-only attachments valid. Cargo-serving boom groups remain vertical-only; their targets must be resolved through a cargo reservation, not rigidly translated with a crane foot. Reject duplicate/ambiguous attachment owners and malformed plan references. No new clearance certification or production geometry/livery changes.
+
+## 0.7.01-development — Modern working-craft deck cap evidence
+
+The original fishing and deck-cargo hull builders expose their explicitly authored top deck caps to the offline support audit. Reconstruct against exact ordered vertices, materials, component IDs/names and normals within four double-precision machine epsilons (historic arithmetic roundoff). Do not classify arbitrary upward faces, flatten ramps, or use the modern source to infer deck surfaces on steam donor hulls. Twenty frozen modern hull assets match; the 159-combination architecture audit adds 17 hull attachments with evidence across 16 combinations (six full flush footprints and eleven multiple-elevation cases). Complete hull support remains unchecked. No frozen assets, geometry, materials or rendering changes.
+
+## 0.7.00-development — Approved generic coplanar rail joins
+
+Activate the owner-approved coplanar roof contact rule only in the generic native painter. Preserve external edges, corners, apertures, silhouette, geometry and all existing family-specific rail policies. The subpixel profile remains offline. Cache the physical roof contact evidence per immutable part list within a render, including distinct bare-layer lists. The earlier study is replayable only as an offline comparator.
+
+## 0.6.99-development — Navigation planning reuse
+
+Retain canonical eight-heading planning and the approved light-pair ranking and visibility checks. In the conventional navigation prepass compile each immutable house/equipment mesh once per relevant physical scale, scoped to one candidate. Reuse the actual painter's aperture evidence across candidate searches with identical reserve choices. No persistent candidate cache, changed ranking, new appearance, or reduced heading coverage. Approved GCV/mail/bulker/tanker raster and plan fixtures pass. The independent four-worker full-length GCV benchmark shows mixed wall-time results: cold 4 variants/length 9.92 to 8.81 seconds, warm 4 variants 4.75 to 5.17, warm 8 variants 6.15 to 5.48. Exact benchmark preview hashes. These single paired measurements are not a universal performance guarantee.
+
+## 0.6.98-development — Gen 2 steam trawler graph authority
+
+The production T136 side-trawler arrangements now author the existing resolved native house graph after frozen-hull fitting. Preserve rounded raised bridges, apron/platform, cabin, casing, separate funnel/cap, vents and individual rail segments in original triangle and painter order. Facade coordinates and the winch resolve graph-owned reference offsets; hold spans follow the forward reserve while hull-fixed gallows and rigging remain hull-relative. The four explicitly selected older non-T136 hulls retain the legacy path. No general collision solver or physical support certification. The 41-case native comparison preserves 4,264 indexed images and 205 mesh buffers against 0.6.97; the historical F083 fixture remains unchanged.
+
+## 0.6.97-development — Gen 2 utility graph authority
+
+Gen 2 deck-cargo steam workboats now author resolved native swept solids after the frozen-hull fit. Split and compact accommodation, separate machinery casings, funnel foundations and collars, wheelhouse and service enclosures retain their existing grouped painter identities. Explicit graph edge references drive the fore working span and the stern mast (subject to its existing hull-fixed limit). Glazing reads resolved wheelhouse and lower-house dimensions; exported compatibility dimensions are now projected from the graph. Legacy recipes still author their original dimensions. Frozen meshes and donor selection are unchanged. Gen 2 trawlers are not migrated in this increment. The 42-case baseline comparison preserves all 4,368 indexed image hashes and 210 mesh buffers. The retained support audit distinguishes the centred native frame from the stored off-centre frozen hull; the sampled 80px hull lacks labelled deck planes and complete physical support remains unchecked. No new aesthetic grammar or support certification.
+
+## 0.6.96-development — Working-craft house authority
+
+Modern deck cargo and Gen 3 fishing use the existing resolved-house graph with native swept primitive sections, unique solid identities and explicit support roles. Existing grouped painter identities remain intact. Work-deck reservations follow the accommodation edge; fishing roof mast and glazing use the resolved wheelhouse. Native envelope and working-span export supplement the compatibility dimensions. Older recipes retain native authoring; Gen 2 steam working geometry is not yet graph-backed. The shared support audit measures the native graph's own coordinate frame and labelled deck planes only. This is not a new aesthetic grammar. Restore the generic composer for explicit legacy hulls by avoiding a local collier import shadowing its name. All 81 comparison cases preserve every indexed image and mesh buffer against 0.6.95.
+
+## 0.6.95-development — Shared working-craft native layers
+
+Use one native mesh-stage compositor for deck cargo, fishing and steam working craft. Family geometry, frozen projection, glazing and hint policies remain explicit callbacks. Consolidate cumulative mesh assembly, indexed difference layers, replay assertions, row export, mesh export and actual owner observations. Preserve the deck cargo empty variant and all previous layer names. The 81-case comparison against 0.6.94 checks all 8,424 indexed PNG arrays/palettes/transparency and 590 mesh-buffer hashes, plus recipes, geometry and diagnostics. Hovercraft remain a separate renderer. This is a pipeline consolidation, not yet an authoritative house graph migration.
+
+## 0.6.94-development — Approved Gen 3 navigation and Gen 4 helm distribution
+
+Extend the shared Gen 3 GCV light policy to bulker and tanker. Prefer a backed aperture-safe wheelhouse pair, with the existing accommodation fallback. Activate the approved clearance-aware Gen 4 helm interval where original final stations collapse, retaining the reference funnel, aft envelope, support topology and minimum cargo reserve. Strength-zero remains the original reference; numeric historical funnel targets retain their existing fixture replay. The 0.6.83 tests replay their original station proposal, not new expected hashes. No frozen asset edits. Verify 108 independent study geometry records, the retained S/SW raster targets and the 36-case navigation comparison.
+
+## 0.6.93-development — Specialist native ownership diagnostics
+
+Add an opt-in final-depth ownership adapter for fishing, steam working, deck cargo and hovercraft. Use the actual final shader owner IDs, separating explicit stack and cap geometry. For fishing and deck cargo, observe authoritative glazing masks only on paths without mixed service decals. Reviewed hovercraft final aperture typing, light clearance, structural backing and physical support remain unchecked. Common native and design-quality audit tools consume specialist evidence. No geometry, paint, palette or asset changes.
+
+## 0.6.92-development — Gen 3 GCV and mail navigation
+
+Activate the owner-approved face-native GCV light pair. Prefer the wheelhouse; if it cannot carry a symmetric backed pair, use an eligible white accommodation wall without altering glazing. Mail reserves at most one physical cabin bay nearest the aft wheelhouse edge on the middle saloon; preserve the remaining cadence and aft service door. Retain a compliant unreserved saloon placement if the bay is too small or would reduce coverage. Plan from all canonical headings and actual equipment occlusion, even for partial previews. Reuse ray hits and gear layers for requested headings within the batch. Bulker and tanker remain unchanged pending review. Historical 0.6.73/74 hashes use test-only replay of the previous navigation painter. No mesh, equipment or frozen asset edits.
+
+## 0.6.91-development — Native material and aperture ownership diagnostics
+
+Record explicitly painted funnel body, cap and band regions in the shared radial/rounded and unmodified legacy cylinder paths, excluding final equipment occlusion. Custom and later freight finishing paths without complete evidence remain unclassified. P026 reports known body/reservation defects separately from allowed cap/band overlap. Capture generic facade door/frame masks and emitted running-light/backing positions, including final visibility, alongside the painter's protected glazing mask. Gen 3 generic navigation evidence feeds the existing quality checks. This is not complete specialist door or navigation coverage or a new placement policy. No native raster changes.
+
+## 0.6.90-development — Provenance-backed hull support evidence
+
+Extend offline deck-plane evidence to checksummed R19/R20 surface labels, derived profile labels and exactly reconstructed triangle buffers. A differing triangle order, vertex, normal or material leaves provenance unchecked. Record full/partial flush footprints, vertical offsets and separate elevations; do not infer deliberate penetration, overhang or structural adequacy from those observations. Existing lateral and multi-parent evidence remains separate. No hull or renderer policy changes.
+
+## 0.6.89-development — Authored Gen 2 steam architecture roles
+
+Declare functional roles on Gen 2 bulker, passenger and mail construction graphs. Record occupied single-level envelopes where the reviewed design identifies a cabin or saloon; keep machinery, casing, rail, glazing-bearing wall skins and other non-occupied structures distinct. Lower sheer-following profiles retain their original floor authority. Small collier island occupancy and ambiguous end enclosures are not inferred. Legacy R19 recipes retain their original declarations. An optional conventional-render diagnostic records protected-detail mask hits relative to the authored envelope and local floor profile; it does not assert typed door/window separation. No geometry or finishing changes.
+
+## 0.6.88-development — Isolated collier donors and allocation inputs
+
+Route superseded R19 hulls through a named explicit donor composer. R20 generation uses only R20 arrangement data; selection mechanics are shared. Keep donor assets, checksums, explicit selection, stored recipe replay and the R20 freeze tool. Partition authored holds directly before linked allocation; construct the editable bank reservation only for the final stations. The fixed-bank resolver remains necessary for graph edits and historical recipes. No geometry or finish change, and no historical placement switch.
+
+## 0.6.87-development — Linked Gen 2 collier allocation
+
+Activate the approved R20 linked hold and bridge-island allocation across seven layouts. Choose mast intent before solving the cargo run; reserve working strips and move the complete island support subtree with the hull transition. Preserve frozen hulls, R19 donors, seeded arrangement selection, finishes and small sizes. Historical placements replay from independent fixtures, not a runtime switch. Studio manifests identify the derived asset per candidate; no persistent hull cache. Exact targets are retained as compact geometry and indexed raster hashes.
+
+## 0.6.86-development — Collier vocabulary consolidation
+
+Store reviewed parts once per arrangement and build independent previews from the graph. Freeze R21 dimensions in R20 definitions. Keep only the three production mast modes. Remove unused r23_trim metadata. Historical experimental modes are no longer accepted by production equipment generation. R19 remains an explicit donor and regression path. Balanced placement is still offline.
+
+## 0.6.85-development — Architectural support evidence
+
+Extend the offline audit to parametric graphs, classified deck evidence, reviewed barge boom attachment and scoped Gen 2 role projections. Exercise mixed derived and base profile export through the Studio HTTP endpoint. No production recipe, rendering or hull policy change.
+
+## 0.6.84-development — Linked cargo runs and explicit derived hull profiles
+
+Share the fixed-bank capacity calculation and the complete longitudinal run solver in `house_design.cargo_space`. The latter allocates equal-length holds and structural separators jointly. Promote the reviewed R20 above-water deck profile clipping, reconstruction and indexed hull painter to `hull_profile.py`; retained R20 tools delegate to the same implementation. Explicit R20 graph recipes may attach the aft notch transition to the bridge island forward edge. The conventional renderer groups by resolved profile, retains the frozen base on a zero displacement, materialises derived assets into the render output for export and validates the collier's existing assembly and hold constraints. Normal generated recipes do not opt in; the balanced mast-clearance allocation remains a separate review study. No frozen hull edits, general Boolean CSG, arbitrary manual-paint transfer or persistent derived mesh cache.
+
+## 0.6.83-development — Larger Gen 4 funnel clearance and collier cargo banks
+
+Activate the owner-approved 0.6.82 three-native-unit clearance for Gen 4 GCV/bulker funnels of diameter at least 2.5 units, retaining two units for smaller funnels. Trim the forward edge of the lower accommodation only as far as its upper support and pre-setback reference permit; this recovers the additional cargo loss relative to the two-unit arrangement. Historical two-unit raster fixtures remain independent through test-only policy selection. Reviewed R20 colliers now resolve equal-length cargo hold banks from the bridge island and machinery edges; associated cargo mast placement follows the resolved hold gap or machinery strip. Exact reference dimensions and positions are preserved. No bridge station, hull or unrelated finish changes.
+
+## 0.6.82-development — Approved Gen 4 funnel clearance
+
+Integrate the reviewed 0.6.81 two-native-unit physical aft funnel setback in Gen 4 conventional GCV and bulker. Shared longitudinal clearance planning uses the cylinder diameter rather than the bounding span edge. Preserve the existing bridge span clearance, funnel dimensions and aft support limits; when necessary, reserve a forward helm position and extend its support fronts. Graph-owned cargo allocation follows the lower house. Preserve the historical fixture hashes via test-only replay of the old placement; add the approved native raster fixture. Larger funnel clearance and lower-house shortening remain separate review studies. No other family, hull, palette or shader policy changes.
+
+## 0.6.81-development — Approved Gen 4 grey weatherdecks
+
+Activate the reviewed 0.6.80 grey weatherdeck material on base and upper Gen 4 GCV/bulker accommodation; retain the original wheelhouse roof declaration. Reuse the common physical projected perimeter method and darken-only funnel contact shader. The full perimeter filter is explicitly scoped to these recipes and retains the existing legacy fallback for projections with insufficient evidence. Other families retain their reviewed policies. Brown remains available in the shared material vocabulary. No changes to vessel massing, funnel position or cargo allocation. Preserve historical Gen 4 raster hashes via test-only replay of the prior finish; add new approved indexed raster fixtures. The separate funnel setback study is not activated.
+
+## 0.6.80-development — Gen 4 helm composition and tanker deck ownership
+
+Activate the owner-approved 0.6.79 Gen 4 helm-anchor variants in mixed GCV and bulker generation. Keep the existing anchor/extended/tall arrangement cycle and add an independent bounded reference/forward/aft cycle; all nine combinations occur over nine consecutive ordinals. Reserve the helm longitudinally before emitting support nodes; retain the bridge length, setback, aft limit, funnel dimensions/position and fixed cargo margins. The old strength-zero arrangement is unchanged. The distribution and ±max(1, round(LOA × 0.022, 1)) native-unit ranges are provisional and intended for later vessel-specific design studies. Keep the actual resolved cargo envelope as the legacy compatibility snapshot. Gen 2 tankers now author their longitudinal deck boundaries as named graph edge references; both mast planning and fitting decal coordinates use the current edges, preserving the exact reviewed station records at the reference geometry. A render-local projection feeds the existing painter. Legacy unmarked recipes preserve fixed coordinates. No new shader or livery policy. Arbitrary reattachment, collision solving and longitudinal swept-mesh edits are not supplied by this migration.
+
+## 0.6.79-development — Graph-driven forward cargo reservations
+
+Gen 4 GCV and bulker hatch envelopes and Gen 2 GCV hold allocation now consume an authored forward cargo reservation on the house graph. The hull-fixed start and aft limit are preserved; the aft cargo boundary follows the supporting accommodation's forward edge, preserving the reference clearance and respecting the fixed hull limit. Gen 4 panel count and split policy are graph-owned, with the legacy cargo envelope retained for older consumers. Gen 2 hold length ratios, working gaps and mast/boom locations are remapped together only when the reserve changes. Independent overlay switches and existing reroll streams remain intact. Invalid reserve geometry is rejected, not silently clipped or suppressed. The unchanged reference geometry retains its exact equipment coordinates and raster output. This is a narrow longitudinal reservation, not a general hold collision, arbitrary graph-transform or boom-reach solver. No new massing policy is activated.
+
+## 0.6.78-development — Graph-owned roof equipment
+
+Geared-mail bridge signal masts and R124 liner/reefer crane assemblies and roof-mounted navigation masts now resolve fixed equipment through graph-owned vertical roof anchors. Preserve exact reference coordinates, line order, independent overlay switches and legacy recipes. No new massing or finishing policy. This contract supports vertical roof changes only; longitudinal reservations, boom reach and clearance after arbitrary graph edits remain separate design work.
+
+## 0.6.77-development — Reviewed inland assemblies and graph-owned fittings
+
+The twelve reviewed Gen 2/3 inland barge arrangements now use resolved graph geometry in production. Author actual supports for split bridge plinths, cabin-mounted exhausts, wheelhouse roofs, flagstaffs, access lockers and the 44px geared foremast. The boom is an explicit sweep-only attached component; preserve its original mesh representation and vertex order. Declare occupied storeys for the living/crew cabins and helm, not the roof, plinth or equipment. Each graph-owned optional component retains its original independent hatch, gear or mast visibility group; hidden components remain valid graph members. Legacy unmarked barge recipes retain their original path. No massing, shader or palette change, and no modifications to checksummed hull assets. Extend rigid translation to envelope-free sweeps; lateral attachment does not imply planar support evidence.
+
+## 0.6.76-development — Remaining graph-backed production geometry
+
+Gen 4 GCV and bulker, legacy passenger-derived mail and small Gen 2 packet recipes now use authoritative house graphs. Gen 4 bridge wings are authored as explicit symmetric fractional hull-beam bounds in the parametric graph. The compiler first resolves the existing supported core, keeps its chamfer and longitudinal span, and extends only the lateral outline; the old post-compiler mutation is removed. The bounds must contain the supported core and lie within the overall hull beam. This is the existing reviewed overhang policy, not a universal bridge-wing design rule. All legacy recipes without the authority declaration retain their former rendering paths. No change to massing, palette, shaders, equipment policies or frozen hulls. Tests exercise absent/stale preview snapshots, JSON round-trip, physical wing limits, graph-only raster response and mast attachment.
+
+## 0.6.75-development — Resolved freight, steam passenger and RoPax graph authority
+
+Gen 2 R124 liner and reefer recipes, both Gen 2 steam mail lineages, Gen 2 steam passenger recipes and Gen 3 RoPax now explicitly resolve their existing architectural graphs in production. RoPax projects authoritative parts into one private render-local recipe view for its legacy paint, rail and equipment consumers, rather than requiring an external preview snapshot. Legacy unmarked recipes retain the old path. Steam passenger and mail glazing rerolls edit graph-owned part decoration atomically, preserving support declarations and other node metadata and refreshing the derived compatibility snapshot. Existing geometry, equipment, dimensions and procedural appearance are unchanged. R124 and geared-packet equipment still uses separately authored fixed placement records; graph edits do not imply automatic equipment reattachment.
+
+## 0.6.74-development — Physical rails, grounded motor funnels and steam freight graph authority
+
+Activate the approved Gen 3 conventional freight physical funnel-occlusion rail filter and darken-only contact treatment (GCV, bulker, tanker and forward-house packet). Preserve the separate historical helm and livery reference hashes through scoped test-only replay; add the approved finishing raster fixture. Reviewed Gen 2 GCV, collier and tanker composers now make their existing resolved graphs authoritative for mesh generation. Generic mast attachment uses the same semantic role-to-renderer-name mapping for parametric and resolved authoritative graphs. Maintain reviewed dimensions, order, material choices, and compatibility snapshots; no further massing changes. Existing cargo reservations and family-specific arrangement algorithms remain in place.
+
+## 0.6.73-development — Wheelhouse-led Gen 3 motor freight
+
+Activate the owner-approved 0.6.72 longitudinal helm anchor distribution for mixed Gen 3 GCV, bulker and tanker recipes. Reserve the helm before emitting the supporting graph, retain the reviewed bridge length, upper setback, aft limit, widths, heights and stack size; constrain infeasible anchors to the available longitudinal interval. The reference-strength arrangement and separate forward-house packet grammar are unchanged. Cargo equipment resolves against the new free span. Add approved native raster fixtures and keep historical livery fixtures on their original massing via test-only replay. The P023 rail correction and P007 contact-shadow experiment are reviewed separately and are not active in this release.
+
+## 0.6.72-development — Production storey finishing and parametric freight authority
+
+The Gen 3 ferry painter now consumes authored occupied-level intervals for its saloon windows, doors and wheelhouse glazing. One full-envelope interval reproduces the existing single-storey layout; multiple authored intervals independently place apertures with the same reviewed cadence. Roof shading remains a physical component operation. The passenger-ferry navigation mast resolves its roof from the authored wheelhouse role instead of a part-name prefix; existing centreline mast geometry is preserved. Gen 3 GCV, bulker, tanker and packet recipes opt into the existing `house_graph` authority contract with explicit `kind=parametric-house`, resolving their already-authored support graph against the selected frozen hull. Studio compatibility snapshots are still derived. This activates the existing parametric compiler in actual rendering rather than replacing reviewed freight dimensions. No production massing changes. The independent longitudinal helm-anchor trial is an external review study, not a production option.
+
+## 0.6.71-development — Production ferry graph authority
+
+Gen 3 passenger, RoRo and bidirectional ferries now explicitly select `geometry_source=house_graph`. The conventional renderer validates and resolves the graph, rather than consuming its duplicate preview snapshot. Studio refreshes the snapshot on job submission for backward-compatible exports; old recipes retain their original rendering path. Author semantic roles at ferry component construction, propagate them through subdivision and new attachments, and declare one occupied native-height interval for each reviewed single-level saloon and wheelhouse after seeded envelope variation. Do not infer storeys for walls, equipment, visors or service casings. The RoRo anchor stage reserves its longitudinal helm before constructing support masses and uses that reservation for the reviewed covered-ferry funnel position; seeded envelope variation is still family-specific. Share the actual Studio glazing reroll implementation. Add native raster tests proving that the graph, not the snapshot, controls rendering. No new massing dimensions, shader or decal rules; no changes to historical fixture expectations.
+
+## 0.6.70-development — Semantic roles and rigid shared assemblies
+
+Introduce a common architectural role reader that normalises existing authored role labels and selected legacy component identifiers. Gen 3 ferry split and bridge variation use the reader, retaining existing seeded policies and geometry. Optional canonical `semantic_role` and ordered native-height `storeys` declarations are validated by resolved graph construction; no invented storey counts or automatic conversion of legacy graphs. Add atomic rigid vertical translation of multiple primary attachment roots, including shared roofs, explicit sweeps and authored storey intervals. Reject partial shared-support movement, invalid sweep envelopes and known absolute-coordinate decal metadata. The operation is deliberately not a general scaling or hull-clearance solver. Extend the architecture audit with explicit role provenance and unchecked storey information.
+
+## 0.6.69-development — Explicit multi-parent support relations
+
+Keep version 1 resolved graphs and ordered mesh geometry, adding optional `also_on` structural support IDs beside the existing primary `on` attachment. Validate missing/duplicate/cyclic edges across both relation types; do not infer declarations from overlaps. Covered Gen 3 RoRo and bidirectional ferry roofs explicitly declare their second side wall and (RoRo) forward bulkhead. Measure the coplanar union of declared supports separately from candidate support evidence. Guard legacy subtree transforms against partial multi-parent movement and unsupported swept geometry before mutation; preserve original mesh order. Correct obsolete Gen 2 passenger-only hull family assertion to require both passenger and mail. Historical ferry graph fixture hashes remain authoritative for all original fields; separately assert the additional support metadata. No new massing or rendering policy.
+
+## 0.6.68-development — Approved bell-vent seating and physical support evidence
+
+Activate the owner-approved 0.6.67 swept bell-vent correction for Gen 2 R124 cargo liners and reefers. Move sweep vertices and box metadata together with the after-store roof; the intended native overlap remains 0.08. Preserve the original reference-height variants, equipment and frozen hull assets. Add 24 current-production approval fixtures; the earlier rail, contact and reserved-livery snapshots retain test-only historical vent replay. Share rigid vertical reattachment with ferry roof subdivision and swept envelope extraction with freight station remapping and RoPax stack shaping. Extend the offline architecture audit to horizontal extremal facets of longitudinal sweeps, coplanar candidate support unions, labelled hull deck planes and sweep-envelope consistency. These are diagnostic observations, not universal design acceptance limits or inferred support graph edges.
+
+## 0.6.67-development — Native support-surface evidence and catalogue baseline
+
+Share longitudinal station slicing across seven conventional geometry and equipment modules without changing station ordering, tolerances or per-family placement. Share planar contact measurements in the Gen 3 ferry and RoPax builders, retaining reviewed coverage and vertical tolerances. Add sweep-aware native end-face support evidence and an offline architecture audit, without applying a universal support threshold or changing generated parts. Add an exact catalogue audit comparison command. At seed 19/ordinal 0 all 159 recipe records and 1,272 final indexed rasters match the prior release. An independent two-variant geometry sweep matches 318 recipes and 232 conventional compiled meshes. The support audit exposes stale swept bell-vent geometry when the R124 after-store height varies; correction remains review-only.
+
+## 0.6.66-development — Reserved red funnel livery
+
+Activate the owner-approved interim bright red funnel body ramp (180, 181, 182, 184) at material selection in conventional, freight, RoPax and specialised working-craft painters. Preserve black caps and neutral bands; chromatic bands use darker red tones. Retain the historic non-funnel cylinder treatment, including small barge exhausts. Do not recolour the completed sprite or change palette bytes, hull geometry, contact shadows, equipment or navigation lights. Add a catalogue-wide native ownership audit and retain scoped historical livery replay for existing approved reference fixtures. The reserved ramp excludes waterline indices 178/179 and navigation light 183. Neutral funnel materials are not reserved.
+
+## 0.6.65-development — Funnel material profiles and palette ownership evidence
+
+Consolidate existing legacy funnel tone selection and named material ramps without changing their indices or caller geometry. Add an offline cross-heading P026 diagnostic based on final indexed sprites and explicit component ownership, excluding equipment overlays. Shared chromatic indices are failures; neutral body/band/cap evidence remains unchecked because those roles are not independently identified. Add a separate reproducible palette study tool; no experimental recolouring is activated in production. Existing approved outputs remain authoritative. No validation suppression.
+
 ## 0.6.64-development — Approved freight contact shading and common support queries
 
 Activate the owner-approved 0.6.63 darken-only funnel contact study in reviewed Gen 2 tankers, cargo liners and reefers. Retain the earlier rail correction, reviewed GCV and collier contact policies, and all component geometry. Preserve historical rail-only fixture replay and add native indexed raster/palette reference hashes for the twenty approved cases. Share native hull station/deck/beam extraction across nine conventional modules and the existing plan-containment/vertical-contact predicate across four house grammars, without changing caller tolerances or selection policies. These support checks remain conventional plan-based approximations, not general swept-roof support verification. Isolate comparator-owned Studio process groups on POSIX and terminate their workers during cleanup; retain parent-only fallback on other platforms.

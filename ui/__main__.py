@@ -48,6 +48,10 @@ def add_hint_sheets(item, recipe, folder, hinted, overlays, details, *, layout=N
   item['production_images']=item['pixel_hints']['hinted_files']
 
 def start_job(recipes,headings,export=False):
+ # Authoritative graph recipes retain a derived snapshot for legacy UI/export clients.
+ from src.house_design.resolved import recipe_graph_parts
+ for r in recipes:
+  if r.get('geometry_source')=='house_graph':r['preview_parts']=recipe_graph_parts(r)
  jid=uuid.uuid4().hex[:16]; folder=RUNS/jid;folder.mkdir();write_json(folder/'recipes.json',recipes)
  state={'id':jid,'status':'running','total':len(recipes),'done':0,'items':[],'headings':headings,'error':None};JOBS[jid]=state
  def run():
@@ -93,6 +97,10 @@ def start_job(recipes,headings,export=False):
      dims=write_sheet(base_paths,sheet,layout=layout)
      public_recipe={k:v for k,v in r.items() if not k.startswith('_render_')}
      item=dict(recipe=public_recipe,images=paths,sheet='/runs/'+sheet.relative_to(RUNS).as_posix(),sheet_size=dims,geometry=result['geometry'][r['id']+'/P-adaptive'])
+     asset=result.get('hulls_by_recipe',{}).get(r['id'])
+     if asset is not None and 'derived_asset_dir' in asset:
+      relative=asset['derived_asset_dir']
+      item['hull_asset']=dict(frozen_id=r['hull_id'],profile=asset['profile'],derived_asset_dir=(dest/relative).relative_to(folder).as_posix() if relative else None)
      if 'overlays' in r and not r.get('barge_reviewed'):
       rows=write_layer_sheets([x for x in result['records'] if x['cls']==r['id']],dest,dest/'overlay-rows'/r['id'],layout=layout);item['layer_sheets']={k:'/runs/'+v.relative_to(RUNS).as_posix() for k,v in rows.items()};item['equipment_geometry']=result['deck_equipment'][r['id']+'/P-adaptive'];item['sheet']=item['layer_sheets']['composite']
      if hint_records:
@@ -255,15 +263,8 @@ class Handler(BaseHTTPRequestHandler):
      from src.house_design.steam_glazing import reroll
      reroll(r,int(q['seed']));return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
     if layer=='windows' and r.get('ferry_house'):
-     from src.house_design.operations import rng
-     from src.house_design.resolved import build_resolved_parts
-     graph=r['house_graph'];parts=graph['nodes'];current=next((q['part']['ferry_decal'].get('glazing','regular') for q in parts if q['part'].get('ferry_decal',{}).get('role') in ('bridge','saloon')),'regular')
-     style=rng(int(q['seed']),r['family'],r['length_px'],'glazing').choice([x for x in ('regular','paired','wide') if x!=current])
-     for node in parts:
-      spec=node['part'].get('ferry_decal',{})
-      if spec.get('role') in ('bridge','saloon'):spec['glazing']=style
-     graph['layout'].setdefault('components',{})['glazing']=style
-     r['preview_parts']=build_resolved_parts(graph);r['window_style']=style
+     from src.house_design.ferry import reroll_glazing
+     reroll_glazing(r,int(q['seed']))
      return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
     if layer=='windows' and r.get('fishing'):
      import random

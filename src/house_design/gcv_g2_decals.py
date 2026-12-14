@@ -1,5 +1,5 @@
 """Face-local Gen 2 GCV decal grammar; native visibility and palette indices."""
-from src.house_design.material_profiles import WHITE_HOUSE, OCHRE_WHEELHOUSE, DECK_BROWN, DECK_TAN
+from src.house_design.material_profiles import WHITE_HOUSE, OCHRE_WHEELHOUSE, DECK_BROWN, DECK_TAN, STEAM_BLACK_BODY, STEAM_LIGHT_BAND, STEAM_BUFF_BODY, STEAM_RED_BAND
 import numpy as np
 from .structure_shader import legacy_or_view_tones, legacy_banded_body
 from . import steam_glazing as sg
@@ -24,7 +24,7 @@ def hybrid_paint(pixels,hits,normals,world,parts,landing,**kw):
  for i,p in enumerate(parts,1):
   v=hits==i;roof=v&(normals[...,2]>.9);wall=v&~roof
   if p.get('stack_finish'):
-   black=p['stack_finish']=='black';legacy_banded_body(pixels,wall,z,p['cylinder'],shade,(3,4,6) if black else (107,109,111),(10,12,13) if black else (40,41,43),(.58,.71))
+   black=p['stack_finish']=='black';legacy_banded_body(pixels,wall,z,p['cylinder'],shade,STEAM_BLACK_BODY if black else STEAM_BUFF_BODY,STEAM_LIGHT_BAND if black else STEAM_RED_BAND,(.58,.71))
   elif p['name']=='wheelhouse':
    pixels[roof]=42;pixels[wall&~windows]=np.asarray(WHITE_HOUSE)[shade[wall&~windows]]
   elif p['name'] in ('accommodation','aft-casing'):
