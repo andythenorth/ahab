@@ -1,9 +1,12 @@
 """Reviewed Gen 2 collier face-local finish, extracted from R3–R16.
 All decals use ray-hit ownership. No study workspace dependencies.
 """
+from .navigation_lights import housed_centres, paint_lamp
+from ..composition.decals import paint_access as stamp_access
 import itertools
 from src.house_design.material_profiles import HOUSE_FINISHES
 import numpy as np
+from ..composition.decals import paint_window, paint_projected_rectangle, paint_glazing as shade_glazing
 from .aperture_layout import clearance8
 from .. import pixel_hints as PH
 from .. import pixel_hints as ph
@@ -60,20 +63,20 @@ def paint_bridge(pixels,hits,normals,world,parts,landing,**kw):
                         if score>best[0]:best=(score,placed)
                     for row,col,w,h in best[1]:
                         assert safe[row:row+h,col:col+w].all()
-                        pixels[row:row+h,col:col+w]=17 if isbridge else 16
-                        if h==2:pixels[row+1,col:col+w]=16
+                        paint_window(pixels,row,col,w,h,face=safe,normals=normals,heading=kw.get("decal_heading"))
                         win[row:row+h,col:col+w]=True
     # R107-style lights: actual wing or lower-house side wall, never bridge glazing.
+    if kw.get('navigation') is not None:return win
     blocked=clearance8(win)
     for sign in (-1,1):
         order=(('bridge-wing-port' if sign<0 else 'bridge-wing-starboard'),)
         for name in order:
             if name not in names:continue
             i,p=names[name];a,b,l,r,z0,z1=p['box'];targetx=a+1.2;targetz=(z0+z1)/2 if name=='bridge-wing' else z1-.75
-            avail=(hits==i)&(normals[...,1]*sign>.83)&(abs(normals[...,2])<.25)&~blocked&(x>a+.45)&(x<b-.5)&(abs(x-targetx)<1.9)&(abs(z-targetz)<.85)
+            owner=(hits==i)&(normals[...,1]*sign>.83)&(abs(normals[...,2])<.25)&~blocked; avail=housed_centres(owner)&(x>a+.45)&(x<b-.5)&(abs(x-targetx)<2.9)&(abs(z-targetz)<.85)
             if not avail.any():continue
             cost=(x-targetx)**2+2*(z-targetz)**2;row,col=np.unravel_index(np.where(avail,cost,np.inf).argmin(),cost.shape)
-            pixels[row,col]=183 if sign<0 else 94;win[row,col]=True;break
+            win|=paint_lamp(pixels,int(row),int(col),183 if sign<0 else 94,owner);break
     return win
 
 def paint_access(pix,hits,norm,world,parts,landing,**kw):
@@ -87,7 +90,7 @@ def paint_access(pix,hits,norm,world,parts,landing,**kw):
    # Recessed wall doors/portholes, only on the physical accommodation wall.
    access=wall&(abs(x-(a+(b-a)*.72))<.8)&(z>z0+.12)&(z<z1-.55)
    port=wall&(abs(x-(a+(b-a)*.30))<.65)&(abs(z-(z0+z1)*.5)<.65)
-   pix[access]=70;pix[port]=16;w[access|port]=True
+   stamp_access(pix,access);shade_glazing(pix,port,norm,heading=kw.get("decal_heading"));w[access|port]=True
   if not p.get('r9_door'):continue
   # World-local roof edge and centre tones, no checkerboard or painted wall band.
   edge=np.minimum.reduce([x-a,b-x,y-l,u-y]); far=(y>(l+u)/2); ramp=(5,7,8) if p['r9_roof']=='grey' else (40,42,43)
@@ -98,7 +101,7 @@ def paint_access(pix,hits,norm,world,parts,landing,**kw):
    safe=face&PH._shift(face,0,1)&PH._shift(face,0,-1)&~w
    sel=safe&(abs(x-(a+(b-a)*p.get('r9_door_fraction',.83)))<.80)&(z>=z0+.12)&(z<z0+3.5)&(z<z1-.65)
    glass=w&v&np.isin(pix,[16,17,18,19]);sel &= ~PH._near4(glass)
-   pix[sel]=70;w[sel]=True
+   stamp_access(pix,sel);w[sel]=True
  return w
 
 def paint_compact(pix,hits,norm,world,parts,landing,**kw):
@@ -111,8 +114,7 @@ def paint_compact(pix,hits,norm,world,parts,landing,**kw):
    if axis==1:occupied|=face&(abs(x-(a+(b-a)*cab.get('r9_door_fraction',.83)))<1.2)&(z<z0+3.8)
    occupied|=PH._near4(occupied)
    for rr,cc,ww,hh,_ in panes(face,coord,z,lo,hi,z0+.65,z1-.35,True,occupied,refined=True):
-    pix[rr:rr+hh,cc:cc+ww]=17
-    if hh==2:pix[rr+1,cc:cc+ww]=16
+    paint_window(pix,rr,cc,ww,hh,face=face,normals=norm,heading=kw.get("decal_heading"))
     w[rr:rr+hh,cc:cc+ww]=True
  stair=[(i,p) for i,p in enumerate(parts,1) if p.get('r11_stair')]
  if stair:
@@ -121,7 +123,7 @@ def paint_compact(pix,hits,norm,world,parts,landing,**kw):
   t=np.clip((z-floor)/rise,0,1);target=stop+(start-stop)*t;dist=y-target
   rail=face&(z>=floor-.02)&(z<=top+.04)&(abs(dist)<.65);tread=face&(z>=floor-.02)&(z<=top+.04)&(dist>=.65)&(dist<1.55)
   pix[tread]=7;pix[rail]=14;w[rail|tread]=True
-  support=face&~rail&~tread&~PH._near4(rail|tread);door=support&(abs(y-13.1)<.82)&(z>=floor+.15)&(z<min(floor+3.25,top-.65));pix[door]=70;w[door]=True
+  support=face&~rail&~tread&~PH._near4(rail|tread);door=support&(abs(y-13.1)<.82)&(z>=floor+.15)&(z<min(floor+3.25,top-.65));stamp_access(pix,door);w[door]=True
  return w
 
 def paint_glazing(pix,hits,norm,world,parts,landing,**kw):
@@ -137,24 +139,24 @@ def paint_glazing(pix,hits,norm,world,parts,landing,**kw):
    left,right=l+1.75,u-1.75;count=2;lower=z0+(z1-z0)*.40;upper=z1-.85;bar=1.35
   glass=face&(y>=left)&(y<=right)&(z>=lower)&(z<=upper)
   for k in range(1,count):glass &= abs(y-(left+(right-left)*k/count))>bar/2
-  pix[glass]=np.where(z[glass]>(lower+upper)/2,17,16);w[glass]=True
+  shade_glazing(pix,glass,norm,heading=kw.get("decal_heading"),highlight=z>(lower+upper)/2);w[glass]=True
  if cab.get('r12_side'):
   # A single world-height glazing band with reserved access bay; no staggered individual targets.
   doorx=a+(b-a)*cab.get('r9_door_fraction',.83)
   for sign in (-1,1):
-   face=wall&(norm[...,1]*sign>.85);door=face&w&(pix==70);old=face&w&np.isin(pix,[16,17,18,19]);pix[old]=np.array([9,12,14])[tone[old]];w[old]=False
+   face=wall&(norm[...,1]*sign>.85);door=face&w&np.isin(pix,[70,71]);old=face&w&np.isin(pix,[16,17,18,19]);pix[old]=np.array([9,12,14])[tone[old]];w[old]=False
    lower=z1-2.65;upper=z1-.65;safe=face&(z>=lower)&(z<=upper)&(x>=a+.60)&(x<=b-.60)&(abs(x-doorx)>1.15)&~door&~PH._near4(door)
    # Split the forward span in two only where the door lies aft; central door separates the two bays.
    if cab.get('r9_door_fraction',.83)>.7:
     mid=(a+.60+doorx-1.15)/2;safe &= abs(x-mid)>.48
-   pix[safe]=np.where(z[safe]>(lower+upper)/2,17,16);w[safe]=True
+   shade_glazing(pix,safe,norm,heading=kw.get("decal_heading"),highlight=z>(lower+upper)/2);w[safe]=True
  # Symmetric rear-wall access. Both flights rise outward to the side decks.
  stair=[(i,p) for i,p in enumerate(parts,1) if 'r12_stair' in p]
  end,floor,zt,_,_=stair[0][1]['r12_stair'];rise=zt-floor;face=np.isin(hits,[i for i,p in stair])&(norm[...,0]>.85)&(abs(norm[...,2])<.25)&(abs(x-end)<.08)
  t=np.clip((z-floor)/rise,0,1);target=1.85+rise*.866*t;dist=abs(y-cy)-target
  rail=face&(z>=floor-.02)&(z<=zt+.04)&(abs(dist)<.60);tread=face&(z>=floor-.02)&(z<=zt+.04)&(dist>=.60)&(dist<1.45)
  pix[tread]=7;pix[rail]=14;w[rail|tread]=True
- door=face&~rail&~tread&~PH._near4(rail|tread)&(abs(y-cy)<.82)&(z>=floor+.15)&(z<min(floor+3.25,zt-.65));pix[door]=70;w[door]=True
+ door=face&~rail&~tread&~PH._near4(rail|tread)&(abs(y-cy)<.82)&(z>=floor+.15)&(z<min(floor+3.25,zt-.65));stamp_access(pix,door);w[door]=True
  return w
 
 def paint_glazing_no_stair(pix,hits,norm,world,parts,landing,**kw):
@@ -170,17 +172,17 @@ def paint_glazing_no_stair(pix,hits,norm,world,parts,landing,**kw):
    left,right=l+1.75,u-1.75;count=2;lower=z0+(z1-z0)*.40;upper=z1-.85;bar=1.35
   glass=face&(y>=left)&(y<=right)&(z>=lower)&(z<=upper)
   for k in range(1,count):glass &= abs(y-(left+(right-left)*k/count))>bar/2
-  pix[glass]=np.where(z[glass]>(lower+upper)/2,17,16);w[glass]=True
+  shade_glazing(pix,glass,norm,heading=kw.get("decal_heading"),highlight=z>(lower+upper)/2);w[glass]=True
  if cab.get('r12_side'):
   # A single world-height glazing band with reserved access bay; no staggered individual targets.
   doorx=a+(b-a)*cab.get('r9_door_fraction',.83)
   for sign in (-1,1):
-   face=wall&(norm[...,1]*sign>.85);door=face&w&(pix==70);old=face&w&np.isin(pix,[16,17,18,19]);pix[old]=np.array([9,12,14])[tone[old]];w[old]=False
+   face=wall&(norm[...,1]*sign>.85);door=face&w&np.isin(pix,[70,71]);old=face&w&np.isin(pix,[16,17,18,19]);pix[old]=np.array([9,12,14])[tone[old]];w[old]=False
    lower=z1-2.65;upper=z1-.65;safe=face&(z>=lower)&(z<=upper)&(x>=a+.60)&(x<=b-.60)&(abs(x-doorx)>1.15)&~door&~PH._near4(door)
    # Split the forward span in two only where the door lies aft; central door separates the two bays.
    if cab.get('r9_door_fraction',.83)>.7:
     mid=(a+.60+doorx-1.15)/2;safe &= abs(x-mid)>.48
-   pix[safe]=np.where(z[safe]>(lower+upper)/2,17,16);w[safe]=True
+   shade_glazing(pix,safe,norm,heading=kw.get("decal_heading"),highlight=z>(lower+upper)/2);w[safe]=True
 
  return w
 
@@ -195,9 +197,9 @@ def paint_architecture(pix,hits,norm,world,parts,landing,**kw):
    face=wall&(norm[...,ax]*sign>.83);coord=y if ax==0 else x;low,high=(l,u) if ax==0 else (a,b);safe=face&(coord>low+.65)&(coord<high-.65)
    if high-low>3:
     for t in (low+high)/2+(np.arange(max(1,int((high-low-1.3)/3.7)))-(max(1,int((high-low-1.3)/3.7))-1)/2)*3.7:
-     ok=safe&(abs(coord-t)<.65)&(abs(z-(z0+z1)/2)<.70);pix[ok]=16;w[ok]=True
+     ok=safe&(abs(coord-t)<.65)&(abs(z-(z0+z1)/2)<.70);shade_glazing(pix,ok,norm,heading=kw.get("decal_heading"));w[ok]=True
    if p['name']=='service-stack-lower' and ax==0 and sign==1:
-    door=safe&(abs(y-(l+u)/2)<.85)&(z>z0+.05)&(z<min(z0+3.4,z1-.5));pix[door]=70;w[door]=True
+    door=safe&(abs(y-(l+u)/2)<.85)&(z>z0+.05)&(z<min(z0+3.4,z1-.5));stamp_access(pix,door);w[door]=True
  stairs=[(i,p) for i,p in enumerate(parts,1) if p.get('r13_stair')]
  if stairs:
   box=stairs[0][1]['r13_stair'];a,b,l,u,z0,z1=box
@@ -257,15 +259,14 @@ def paint_timber(pix,hits,norm,world,parts,landing,**kw):
  w=paint_architecture(pix,hits,norm,world,parts,landing,**kw);cab=next(p for p in parts if p['name']=='wheelhouse');mode=cab.get('r15_finish');count=cab.get('r15_front')
  if not mode:return w
  x,y,z=world.transpose(2,0,1);tone=legacy_or_view_tones(norm,kw.get('lighting_heading'));a,b,l,u,z0,z1=cab['box'];v=hits==parts.index(cab)+1;wall=v&(abs(norm[...,2])<.25);roof=v&(norm[...,2]>.88)
- ramp=HOUSE_FINISHES[mode];glass=wall&w&np.isin(pix,[16,17,18,19]);door=wall&w&(pix==70);body=wall&~glass&~door;pix[body]=np.array(ramp)[tone[body]]
+ ramp=HOUSE_FINISHES[mode];glass=wall&w&np.isin(pix,[16,17,18,19]);door=wall&w&np.isin(pix,[70,71]);body=wall&~glass&~door;pix[body]=np.array(ramp)[tone[body]]
  if mode!='white':
   edge=np.minimum.reduce([x-a,b-x,y-l,u-y]);rr=(105,107,109) if mode=='ochre' else (107,109,111);pix[roof]=rr[1];pix[roof&(y>(l+u)/2)]=rr[2];pix[roof&(edge<.85)]=rr[0]
  if count:
   face=wall&(norm[...,0]<-.85);pix[face]=np.array(ramp)[tone[face]];w[face]=False
   pp=front_panes(face,y,z,cab['box'],count)
   for row,col,ww,hh in pp:
-   pix[row:row+hh,col:col+ww]=17
-   if hh==2:pix[row+1,col:col+ww]=16
+   paint_projected_rectangle(pix,row,col,ww,hh,face=face,normals=norm,heading=kw.get("decal_heading"))
    w[row:row+hh,col:col+ww]=True
  return w
 
@@ -303,8 +304,7 @@ def paint_wide(pix,hits,norm,world,parts,landing,**kw):
  ramp=HOUSE_FINISHES[mode];face=wall&(norm[...,0]<-.85);pix[face]=np.array(ramp)[tone[face]];w[face]=False
  pp=broad(face,y,z,cab['box'],cab['r15_front'])
  for row,col,ww,hh in pp:
-  pix[row:row+hh,col:col+ww]=17
-  if hh==2:pix[row+1,col:col+ww]=16
+  paint_projected_rectangle(pix,row,col,ww,hh,face=face,normals=norm,heading=kw.get("decal_heading"))
   w[row:row+hh,col:col+ww]=True
  edge=np.minimum.reduce([x-a,b-x,y-l,u-y]);rr=(5,7,8) if 'grey' in lab else (40,42,43);pix[roof]=rr[1];pix[roof&(y>(l+u)/2)]=rr[2];pix[roof&(edge<.85)]=rr[0]
  return w
@@ -333,13 +333,12 @@ def _paint_faces_r22(pix,hits,norm,world,parts,landing,**kw):
  cab=next(p for p in parts if p['name']=='wheelhouse');mode=cab.get('r16_refine');micro=cab.get('r16_micro');
  w=(paint_access if micro=='wing' else legacy if micro else paint_wide)(pix,hits,norm,world,parts,landing,**kw)
  if not mode:return w
- x,y,z=world.transpose(2,0,1);a,b,l,u,z0,z1=cab['box'];v=hits==parts.index(cab)+1;wall=v&(abs(norm[...,2])<.25);roof=v&(norm[...,2]>.88);tone=legacy_or_view_tones(norm,kw.get('lighting_heading'));ramp=np.array(HOUSE_FINISHES[cab['r15_finish']]);door=wall&w&(pix==70);glass=wall&w&np.isin(pix,[16,17,18,19]);pix[wall&~glass&~door]=ramp[tone[wall&~glass&~door]]
+ x,y,z=world.transpose(2,0,1);a,b,l,u,z0,z1=cab['box'];v=hits==parts.index(cab)+1;wall=v&(abs(norm[...,2])<.25);roof=v&(norm[...,2]>.88);tone=legacy_or_view_tones(norm,kw.get('lighting_heading'));ramp=np.array(HOUSE_FINISHES[cab['r15_finish']]);door=wall&w&np.isin(pix,[70,71]);glass=wall&w&np.isin(pix,[16,17,18,19]);pix[wall&~glass&~door]=ramp[tone[wall&~glass&~door]]
  edge=np.minimum.reduce([x-a,b-x,y-l,u-y]);rr=(5,7,8) if cab.get('r9_roof')=='grey' else (40,42,43);pix[roof]=rr[1];pix[roof&(y>(l+u)/2)]=rr[2];pix[roof&(edge<.85)]=rr[0]
  for sign in (-1,1):
   face=wall&(norm[...,0]*sign>.85);pix[face]=ramp[tone[face]];w[face]=False
   for row,col,ww,hh in shallow(face,y,z,cab['box'],cab['r15_front'] if sign<0 else 2):
-   pix[row:row+hh,col:col+ww]=17
-   if hh==2:pix[row+1,col:col+ww]=16
+   paint_projected_rectangle(pix,row,col,ww,hh,face=face,normals=norm,heading=kw.get("decal_heading"))
    w[row:row+hh,col:col+ww]=True
  if mode=='barge' or micro:
   for sign in (-1,1):
@@ -348,8 +347,7 @@ def _paint_faces_r22(pix,hits,norm,world,parts,landing,**kw):
     safe=face&PH._shift(face,0,-1)&PH._shift(face,0,1)&(abs(x-(a+(b-a)*.79))<.9)&(z>z0+.10)&(z<z1-.65);pix[safe]=70;w[safe]=True;door|=safe
    occ=w.copy()|PH._near4(door)
    for row,col,ww,hh,_ in panes(face,x,z,a,b,z0+.28,z1-.3,True,occ,refined=True):
-    pix[row:row+hh,col:col+ww]=17
-    if hh==2:pix[row+1,col:col+ww]=16
+    paint_projected_rectangle(pix,row,col,ww,hh,face=face,normals=norm,heading=kw.get("decal_heading"))
     w[row:row+hh,col:col+ww]=True
  return w
 
@@ -362,4 +360,53 @@ def paint_faces(pix,hits,norm,world,parts,landing,**kw):
  paint(pix,hits,norm,world,parts,kw.get("lighting_heading"))
  from .collier_r26 import paint as paint_r26
  paint_r26(pix,hits,norm,world,parts,w,kw.get("lighting_heading"))
+ if kw.get('navigation') is None:paint_lower_navigation(pix,hits,norm,world,parts,w)
+ roof,rim=paint_open_bridge_deck(pix,hits,norm,world,parts,w,kw.get("lighting_heading"))
+ if kw.get('navigation') is not None and 'capture_protected' in kw['navigation']:
+  kw['navigation']['capture_protected'][:]=w|rim
  return w
+
+
+def paint_lower_navigation(pix,hits,norm,world,parts,windows):
+    """Wingless composition uses the lower storey, never wheelhouse glazing."""
+    if any(p['name'].startswith('bridge-wing-') for p in parts):return {}
+    for i,p in enumerate(parts,1):
+        if p['name']!='bridge-island' or p.get('light_mount')!='lower-house':continue
+        from .navigation_lights import running_lights
+        result=running_lights(p,i,
+            (hits,norm,world,hits!=0),pix,windows,mount='upper-storey')
+        for placement in result.values():
+            windows[tuple(placement['light'])]=True
+            for back in placement.get('backings',[]):windows[tuple(back)]=True
+        return result
+    return {}
+
+
+def paint_open_bridge_deck(pix,hits,norm,world,parts,windows,heading=None):
+    """Finish the storey's visible deck, not the intrinsic wheelhouse.
+
+    New experimental recipes opt in; old saved graphs retain their original paint.
+    On winged bridges only the unpanelled aft span receives this finish.
+    Real rail hits remain untouched, and apertures/stairs/lights are protected.
+    """
+    from ..composition import materials, bridge_wings
+    from .rail_ownership import exposed_deck_wall_rim
+    for i,p in enumerate(parts,1):
+        if p['name']!='bridge-island' or not p.get('open_bridge_deck'):continue
+        roof=(hits==i)&(norm[...,2]>.88)&~windows
+        wings=[q for q in parts if q['name'].startswith('bridge-wing-')]
+        if wings:
+            roof &= world[...,0]>=max(q['box'][1] for q in wings)-1e-8
+        # Fore panels retain their historical names, but are solid wing walls.
+        rails=[(j,q) for j,q in enumerate(parts,1) if q['name'].startswith('deck-rail-')
+               and q['box'][5]<=p['box'][5]+bridge_wings.OPEN_RAIL_HEIGHT+1e-8]
+        materials.get('deck.brown' if p.get('r3')=='brown' else 'deck.neutral').apply(pix,roof)
+        rim=exposed_deck_wall_rim(hits,norm,world,i,p,rails,windows)
+        tones=legacy_or_view_tones(norm,heading)
+        ramp=materials.get("house.white").palette
+        pix[rim]=np.asarray([ramp[0],ramp[-1],ramp[-1]])[tones[rim]]
+        for j,q in rails:
+            rail=(hits==j)&~windows
+            pix[rail]=np.asarray([ramp[0],ramp[-1],ramp[-1]])[tones[rail]]
+        return roof,rim
+    return np.zeros_like(windows),np.zeros_like(windows)

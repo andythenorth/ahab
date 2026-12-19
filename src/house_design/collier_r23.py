@@ -1,5 +1,4 @@
 """Production collier roof finish and mast arrangements."""
-import numpy as np
 from shapely.geometry import box
 from .operations import footprint,top,bottom
 from ..deck_gear import rect
@@ -10,6 +9,12 @@ MODES = {
     'T-charcoal': ('tonal-grey', True),
 }
 FROZEN_MODES={80:("P-roof-mast",),96:("P-roof-mast","Q-combined","T-charcoal"),112:("Q-combined","T-charcoal"),128:("Q-combined","T-charcoal")}
+
+
+def roof_mast_height(n, mode):
+    """Existing collier selection policy, distinct from reusable mast geometry."""
+    return ({80:7.5,96:9.5,112:11.8,128:13.0} if mode in ('Q-combined','T-charcoal') else {80:5.4,96:6.7,112:8.2,128:9.5})[n]
+
 
 def prepare(r, mode, n):
     colour, cargo = MODES[mode]
@@ -22,26 +27,22 @@ def prepare(r, mode, n):
 
 
 def add_equipment(r,parts,deck,cy,spec):
- colour,cargo=MODES[r['r23_mode']];n=r['r23_size'];roof=max((p for p in parts if p['name'] in ('wheelhouse','crown-bridge')),key=top);a,b,l,u,_,z=roof['box'];x=a+(b-a)*.55;y=(l+u)/2;poly=footprint(roof)
+ colour,cargo=MODES[r['r23_mode']];n=r['r23_size'];roof=max((p for p in parts if p['name'] in ('wheelhouse','crown-bridge')),key=top)
  def solid(target,name,x,y,z,dx,dy,h,role):
   p=rect(name,x-dx/2,x+dx/2,y-dy/2,y+dy/2,z-.035,z+h);p['r23_role']=role;target.append(p)
- def mast(prefix,x,y,z,h,roof_mount=False):
-  if roof_mount:assert poly.buffer(-.18).covers(box(x-.85,y-.85,x+.85,y+.85))
+ def mast(prefix,x,y,z,h):
   if r['overlays'].get('gear'):solid(spec['gear_solids'],prefix+'-foot',x,y,z,1.7,1.7,.58,'foot')
-  if roof_mount:
-   # Direct Gen 3-style solid mast assembly, no projected strokes.
-   solid(spec['mast_solids'],prefix+'-shaft',x,y,z+.54,1.26,1.26,h-.54,'solid-shaft')
-   solid(spec['mast_solids'],prefix+'-crossbar',x,y,z+h-1.65,1.32,3.6,1.02,'crossbar')
-   solid(spec['mast_solids'],prefix+'-head',x,y,z+h-.48,1.34,1.34,.75,'head')
-   return
   solid(spec['mast_solids'],prefix+'-shaft',x,y,z+.54,1.18,1.18,h*.55,'shaft')
   cross=.7
   spec['mast_lines'].extend([([x,y,z+h*.54],[x,y,z+h],1,65),([x,y-cross,z+h*.78],[x,y+cross,z+h*.78],1,5),([x,y,z+h-.65],[x,y,z+h],1,67)])
- if r['overlays'].get('masts'):
-  h=({80:7.5,96:9.5,112:11.8,128:13.0} if r['r23_mode'] in ('Q-combined','T-charcoal') else {80:5.4,96:6.7,112:8.2,128:9.5})[n];mast('r23-bridge-mast',x,y,z,h,True)
- if r['overlays'].get('gear'):
-  for name,xx,yy,dx,dy,h,role in [('compass',a+(b-a)*.23,y,1.25,1.25,1.45,'head'),('vent-port',a+(b-a)*.79,y-(u-l)*.23,1.3,1.3,1.0,'vent'),('vent-starboard',a+(b-a)*.79,y+(u-l)*.23,1.3,1.3,1.0,'vent')]:
-   if poly.buffer(-.2).covers(box(xx-dx/2,yy-dy/2,xx+dx/2,yy+dy/2)):solid(spec['gear_solids'],'r23-'+name,xx,yy,z,dx,dy,h,role)
+ from ..composition.roof_fittings import roof_equipment
+ height=roof_mast_height(n,r['r23_mode'])
+ if 'reference_wheelhouse' in roof:
+  from ..composition.reference_wheelhouse import selected
+  eq=selected(roof).equipment(roof,gear=bool(r['overlays'].get('gear')),masts=bool(r['overlays'].get('masts')))
+ else:
+  eq=roof_equipment(roof,height=height,gear=bool(r['overlays'].get('gear')),masts=bool(r['overlays'].get('masts')))
+ for layer in ('gear_solids','mast_solids'):spec[layer].extend(eq[layer])
  if cargo and r['overlays'].get('masts'):
   xx=r['r23_cargo_x'];zz=deck(xx);h=r['r18']['mast_height']*.89
   for aa,bb,_,_ in r['study_equal_holds']:assert xx+.85<aa or xx-.85>bb
@@ -51,16 +52,13 @@ def add_equipment(r,parts,deck,cy,spec):
  return spec
 
 def roof_paint(pix,hits,norm,world,parts):
- from ..pixel_hints import _shift
+ from ..composition import roof_shader
  for i,p in enumerate(parts,1):
   mode=p.get('r23_roof')
   if not mode:continue
-  roof=(hits==i)&(norm[...,2]>.88);yy,xx=np.indices(hits.shape);par=(xx+yy)%2
-  far=roof&~_shift(roof,-1,0);near=roof&~_shift(roof,1,0)&~far;middle=roof&~(far|near)
-  grey=mode=='grey' or 'grey' in p.get('r15_id','') or p.get('r9_roof')=='grey';dark,mid,lit=(5,7,9) if grey else (40,42,44)
-  if mode.startswith('tonal-'):
-   grey=mode=='tonal-grey' or 'grey' in p.get('r15_id','');dark,mid,lit=(4,6,8) if grey else (40,42,44)
-   # Restrained highlights and shadowed perimeter. No continuous checkerboard.
-   x,y,z=world.transpose(2,0,1);a,b,l,u,_,_=p['box'];edge=np.minimum.reduce([x-a,b-x,y-l,u-y]);tone=np.where((xx+2*yy)%5==0,1,0);pix[roof]=mid+tone[roof];pix[far]=dark+1;pix[near]=lit;pix[roof&(edge<.50)]=dark+1
+  roof=(hits==i)&(norm[...,2]>.88)
+  if 'reference_wheelhouse' in p:
+   from ..composition.reference_wheelhouse import selected
+   selected(p).paint_roof(pix,roof,world,p)
   else:
-   pix[far]=dark+par[far];pix[middle]=mid+par[middle];pix[near]=lit+par[near]
+   roof_shader.paint(pix,roof,world,p['box'])

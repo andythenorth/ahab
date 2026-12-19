@@ -2,6 +2,7 @@
 Six bounded topologies, shared footprint/support/clearance builder. Native sprite-space units.
 Doors are closed face decals; ramps are fixed stowed proxies; optional low deck-cargo proxy retained.
 """
+from src.composition.decals import paint_glazing, paint_access
 import json, random
 from src.house_design.material_profiles import checkerboard
 import numpy as np
@@ -123,15 +124,15 @@ def paint(r,m,d,style=2,*,audit=None):
    if glazing=='small-panes':win&=np.where(front,((uy-.55)%2.8<1.8),((u-.65)%2.8<1.8))
    elif glazing=='wraparound':
     win=face&((front&(uy>.55)&(uy<width-.55))|(side&(u<span*.73)&(u>.65)))&(z>hi[2]-min(3.4,h-.55))&(z<hi[2]-.65)
-   dec[win]=np.where(light[win]>.55,17,128)
+   paint_glazing(dec,win,ln,heading=d)
    if span>=5:dec[side&(u>span-2.3)&(u<span-.65)&(z>lo[2]+.4)&(z<hi[2]-.75)]=7
   elif machine:dec[side&(u>1)&(u<span-1)&(z>lo[2]+.5)&(z<hi[2]-.5)]=5
   else:
-   win=side&(u>1)&(u<min(span*.58,span-3))&((u-1)%4.4<2.4)&(z>hi[2]-2.6)&(z<hi[2]-.8);dec[win]=np.where(light[win]>.55,19,17);dec[side&(u>span-3.4)&(u<span-1)&(z>lo[2]+.45)&(z<hi[2]-.6)]=7
+   win=side&(u>1)&(u<min(span*.58,span-3))&((u-1)%4.4<2.4)&(z>hi[2]-2.6)&(z<hi[2]-.8);paint_glazing(dec,win,ln,heading=d);paint_access(dec,side&(u>span-3.4)&(u<span-1)&(z>lo[2]+.45)&(z<hi[2]-.6),legacy_low=7)
    if style==2 and span>=13:
     dec[side&(u>span*.60)&(u<span-4.2)&(z>lo[2]+.8)&(z<hi[2]-1)]=5;dec[flat&(edge>1.3)&(u>span*.60)&(u<span-1.5)]=8
   if style==2:
-   band=side&(z>lo[2]+.18)&(z<lo[2]+.95)&(dec==0);dec[band]=np.where(light[band]>.55,165,163)
+   band=side&(z>lo[2]+.18)&(z<lo[2]+.95)&(dec==0);dec[band]=np.where(light[band]>.55,184,182)
   if n=='cabin-crew':
    for door in r.get('doors',[]):
     if door['face']=='bow':face=mask&(ln[...,0]<-.85)&(abs(ln[...,2])<.15);q=y-door['center'];half=door['width']/2

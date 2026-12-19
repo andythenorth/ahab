@@ -95,11 +95,11 @@ def physical_perimeter_rim(roof, candidates, world, part):
 
 def generic_roofs(parts):
     """Only roofs with a declared generic checkerboard finish and real plane."""
-    from .decals import ROOF
+    from ..composition.materials import ROOF_MATERIALS
     from .support_geometry import end_surface
     roofs = {}
     for i, part in enumerate(parts, 1):
-        if part.get('house_decals', {}).get('roof') not in ROOF:
+        if part.get('house_decals', {}).get('roof') not in ROOF_MATERIALS:
             continue
         surface = end_surface(part, roof=True)
         if surface is not None:
@@ -109,7 +109,7 @@ def generic_roofs(parts):
 
 def paint_coplanar_joins(pixels, hits, normals, parts, windows, roofs=None, pairs=None):
     """Approved generic roof contact rule; preserve external rims and apertures."""
-    from .decals import ROOF
+    from ..composition.materials import ROOF_MATERIALS, get as material
     if roofs is None:
         roofs = generic_roofs(parts)
     if pairs is None:
@@ -120,6 +120,41 @@ def paint_coplanar_joins(pixels, hits, normals, parts, windows, roofs=None, pair
     rail = (rid != 0) & (pixels == 13) & ~windows
     removed = removal_mask(rid, rail, pairs)
     for i in roofs:
-        rr, cc = np.where(removed & (rid == i))
-        pixels[rr, cc] = np.asarray(ROOF[parts[i-1]['house_decals']['roof']])[(rr+cc)%2]
+        owned = removed & (rid == i)
+        rr, cc = np.where(owned)
+        material(ROOF_MATERIALS[parts[i-1]['house_decals']['roof']]).apply(pixels,owned,parity=(rr+cc)%2)
     return removed
+
+
+def exposed_deck_wall_rim(hits, normals, world, part_id, part, rails, blocked):
+    """One-pixel rim on the descending wall below a visible railed deck.
+
+    A subpixel rail can miss the native sampling grid. In that case the
+    storey's topmost visible wall pixel can convey the rail/edge highlight.
+    Require real roof adjacency, a physical rail footprint, and wall ownership;
+    never consume a deck pixel or duplicate a sampled physical rail.
+    ``rails`` is a sequence of (visible ID, geometry) for the deck's rails.
+    """
+    from .aperture_layout import clearance8
+    own=hits==part_id
+    roof=own&(normals[...,2]>.88)
+    wall=own&(abs(normals[...,2])<.25)
+    x,y,z=world.transpose(2,0,1)
+    a,b,l,u,_,top=part['box']
+    # Top visible wall sample must directly border the actual deck above.
+    edge=wall&~shift(wall,-1,0)&shift(roof,-1,0)&~blocked
+    edge &= (z<=top+1e-8)&(z>=top-1.5)
+    spans=np.zeros_like(edge)
+    for _, rail in rails:
+        ra,rb,rl,ru,_,_=rail['box']
+        if rb-ra>=ru-rl:
+            # Longitudinal rail on the port or starboard perimeter.
+            sign=-1 if (rl+ru)<(l+u) else 1
+            spans |= (normals[...,1]*sign>.83)&(x>=ra-1e-8)&(x<=rb+1e-8)
+        else:
+            # Transverse rail on the forward or aft perimeter, never an
+            # internal cabin contact. Use its physical station for the sign.
+            sign=-1 if (ra+rb)<(a+b) else 1
+            spans |= (normals[...,0]*sign>.83)&(y>=rl-1e-8)&(y<=ru+1e-8)
+    sampled=np.isin(hits,[i for i,_ in rails])
+    return edge & spans & ~clearance8(sampled)

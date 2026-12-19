@@ -1,0 +1,3795 @@
+{
+  "recipes": {
+    "reviewed_exact": 120,
+    "off_only_rear_rails": 120,
+    "on_only_rear_rails": 120
+  },
+  "raster_comparisons": [
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "SE",
+      "changed": 4,
+      "palette_equal": true,
+      "before": {
+        "pixels": "1baa128fc4cbb6a8f329d967a6518daf75b0ec7fbc98327ca4e8de59cafe0895",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "ece3693cd66c2f70d2c9d9ddebbdecf1a51e8570b247378b0228a41cfe2614b9",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "N",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "aea3e1da2ef8ace19c325658ccad6e190401e101d7018575ac8a966006989d5c",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "76a15b4d4bf346c7dd14062c33e7a4464b9819c14e472baae511b2761575ac85",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "NE",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "1c3486ff44d89b0a247e47ce383e50a0e5611ddf709efddb3a1a4f89ed9b587a",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "7034b82c4d6259cc709796eb997c38fd100131baca8b0d311a32d5442f74cb91",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "E",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "019fc0623d41ead887e05ea30137de7e2f55c9362731c2e1055b42b15e13646d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "019fc0623d41ead887e05ea30137de7e2f55c9362731c2e1055b42b15e13646d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "NW",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "1c02443710704ea5fd24313055c5f20a6a19db79097175c17556a314035287c8",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "1c02443710704ea5fd24313055c5f20a6a19db79097175c17556a314035287c8",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "S",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "6ab72bc6d5bdf3916090a4b064e08da68deda4b108094c90ab11f5ce9be2f059",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "6ab72bc6d5bdf3916090a4b064e08da68deda4b108094c90ab11f5ce9be2f059",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "SW",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "7858da14db593fee950f0117b396a50cad745dcbff4b385e5d18f7a436cdf0f2",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "a22c50e298b58a878f9a9eeb3fa0ae61d07641f20d08cc0f14413c5f27dea3d6",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "W",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "1b23203322f88058b2e5ba35c53aa59bc7e2d2f5327e8160f16b9c997f929856",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "7502cee900bf6dcf0279de64b98e86a255f3cead490a6786e45baf41857b7300",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "SE",
+      "changed": 4,
+      "palette_equal": true,
+      "before": {
+        "pixels": "32ff4347d9ecf8e460be1c8c6c44446f2573e42a5b6a703a22229c35f42295f8",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "0fae37ef979bee2a1c989b007bea7f4b7e6476804cd0f3f1e56771a6b348eea5",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "N",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "15dce615117707226db5533061ad78bb4c897dee515847bd3eed7dcf19dbcab6",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "8c0a4e44e7a76583bb6ed7fd4944bae7f73abd4e26392c9b356d22e411baeb94",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "NE",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "48a5c2836187a26f3bf98d15539b30f1ff28fb9aa96ea290b0308affcb86345f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "a016c8d3270ef8678a4bafe358861faeb5ecd4a742d58de28d8ac09ef07dbb57",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "E",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "4c87c59050aa85cd67aa57c3db6231a0fbe57205c4bf6831391a1b77f9f1e0bd",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "4c87c59050aa85cd67aa57c3db6231a0fbe57205c4bf6831391a1b77f9f1e0bd",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "NW",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "f59f79ef961ee368219b9fcc084378c0e3698540322a921e045086ba2324e174",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "f59f79ef961ee368219b9fcc084378c0e3698540322a921e045086ba2324e174",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "S",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "31b34ad18b0c32333eb63010d02cbf73172226aa93d6f3c41989f8f15631e896",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "31b34ad18b0c32333eb63010d02cbf73172226aa93d6f3c41989f8f15631e896",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "SW",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "3e032ad2d6b5726c41732bbbc1e702845065e4252a0dfacaa63884730458f7a8",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "2004060c248cfa252d8987aa5be8273456b2faab05006a2fdb4b716d37b167ed",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "W",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "8172121fe3acccac29608653dea86d532eeb7b181d4edabfc9a9ab1e65bf9fd1",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "ea16984581e1e436039da0bc59ba2b200660fc3dc89aa32c9c957c01e2fe2649",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "SE",
+      "changed": 4,
+      "palette_equal": true,
+      "before": {
+        "pixels": "e2f62d746a8bb344ec73d50133d857ebda1da318444461c703add69d15937ce7",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "036d0a80230b714e6443f09f988e239583a06af7041e63a99c71f99e1a71c69b",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "N",
+      "changed": 2,
+      "palette_equal": true,
+      "before": {
+        "pixels": "449fac4924a75ced9391878dd5d43f4973dd97985d577a4bd354839cceccdc5b",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "649c3b915f2f8bb7d23e8c4af733820aede1d82e6954f2234ae50abc8eec785c",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "NE",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "56db4033ade6de49cc395c099b367e402d96c3c457ff4127bb0d08cbea936b68",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "56db4033ade6de49cc395c099b367e402d96c3c457ff4127bb0d08cbea936b68",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "E",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "1e27b28d8f5f8729b618d0eb1eae2f54c1e8dbe70b0d549a041ab5aa1d9dc0e7",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "22f1bf55d7acd64431f3a20438654c2c0775348a584ba28db2b86dbacc626ebb",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "NW",
+      "changed": 4,
+      "palette_equal": true,
+      "before": {
+        "pixels": "4a0e79e5a09bcbd5bd0431f5831990e262677e843a86f0205e3deb803c40d001",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "795385c863ba2f152879ba7a1cd11def2ac7228963a4385b84021670b8ec1caf",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "S",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "288f371d31ad37cba7637c8e92dc9036bacb05c33d76f9e148de385b41bcb9b0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "bee36131582e5880410b49e78c3add43d907595ce9d161e078578424bf54a83f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "SW",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "f0097d3e27c355d8b0038ce9a3a05093b9aad41f38ff87478cb27a98e57f4b98",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "f0097d3e27c355d8b0038ce9a3a05093b9aad41f38ff87478cb27a98e57f4b98",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "W",
+      "changed": 2,
+      "palette_equal": true,
+      "before": {
+        "pixels": "2c6d69204a5227782b506b7713de5bb56383e769e17e0fd586a107ce839d3f58",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "7ab1bc98c5b0d122565ccaff8f1ffeb73d044b7b54fc96627228024c7041a4ab",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "SE",
+      "changed": 4,
+      "palette_equal": true,
+      "before": {
+        "pixels": "20de791550dabc5b4f2f6bcf102fdca1b2bbf6d06a639996773bccf1f2bf6f2e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "72413e5c55e4c40d6a2bb925943cd38b0bc20ab865a5063184a9bdf689d813ee",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "N",
+      "changed": 2,
+      "palette_equal": true,
+      "before": {
+        "pixels": "0e74c89c3e0673281f5798ab7411cd9fe8a8502fa4c05204bb9751f8c2f5b712",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "697e4bc297710dcd5f842d34877dde1b259a7b91f8a45b2294db925c3a5ccace",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "NE",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "9d25711e3670d82af8e25835dffe58e238d64da8de3c76dde85deaa84fe34878",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "9d25711e3670d82af8e25835dffe58e238d64da8de3c76dde85deaa84fe34878",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "E",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "259ce595f3c8eccac7458fb3c5d28c0a6607f55834e06dce8bc2c96daf2f6037",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "775e4bc4a57f3d1cdea75de2fc0c63d87f67fb00b24cb02539255e093c529864",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "NW",
+      "changed": 4,
+      "palette_equal": true,
+      "before": {
+        "pixels": "b5d64f0e5316335401170f48d7b26e3dca3681ac9403cb4296a6d8cc049d867b",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "f4551560e1adc38b2630bd37ba98660c9c13f03979d4bfe75de84b0808757644",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "S",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "64c96ed838c88fb6f425e2e1dafd91d656345be0e0f04ca391869072328481a4",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "b6b3e3837210bd0551ed0d606a6e9f86aab67c6e083085d35e74f61031a3ca26",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "SW",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "1f1ca99e25b55162ed3c690c9920e01f3662aceae62b72f22a1f1fa872dcb264",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "1f1ca99e25b55162ed3c690c9920e01f3662aceae62b72f22a1f1fa872dcb264",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "W",
+      "changed": 2,
+      "palette_equal": true,
+      "before": {
+        "pixels": "44aa61781bbf8c8abfdd3fdeb32a478c391a28c740fd651966553b174351246e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "97efa3720d85eb805a6e4deb9212dc346e1aeb75c0f00795f0be541a9042d2f6",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "SE",
+      "changed": 4,
+      "palette_equal": true,
+      "before": {
+        "pixels": "fcc9ab96e2643cb781ab541cc2da6d73a3e5bfe722ab01408a202e02eb75a817",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "e55b3c018aaa0883d458ff5bbac60a1a2796a1a54743e8d1e0fd1500df3cb416",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "N",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "a78bedfbe1a60146aa61e87c9d61ca1a4476801e8b1bb97eef0db47d50e70d85",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "51e4c4f310052338edd46f9ca395d92e7be92e69416885c8f43df6b696645278",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "NE",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "82a42fa7abc68041fb4db05cbad39b08719697827231d1e463c6db8ddbf7d5c8",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "82a42fa7abc68041fb4db05cbad39b08719697827231d1e463c6db8ddbf7d5c8",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "E",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "b485b1928eab6e37fb53b77dd4fb649d54b2e181be82186edaac7928b8d76883",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "b5ae7ba8f9d8ea749dbbc8c3c6007af077fd1fde4a02adb04de5e3cdd83cc406",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "NW",
+      "changed": 4,
+      "palette_equal": true,
+      "before": {
+        "pixels": "f1c1a9a3c25fee19aea24094eeb2ab8af67048407b5117a3e6c32391eace7eaa",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "cfbd98ee20cb4cf4f7bee3278e0a7b5ff7921c4c0264ea89e0340fab86d0ea2b",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "S",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "eddeddbc84f5a5ca7dc843b50e347d67df95cede630c8c16ecf0f954d8c41655",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "d37cf81820d4a177d0c24fc7d8163e897e873c3752d95bbb9887b003a3efd4db",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "SW",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "a293dbed56b484e8cecc2b40bece18618fc7b2aa6bc46bf32c8c1c585ebde02c",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "a293dbed56b484e8cecc2b40bece18618fc7b2aa6bc46bf32c8c1c585ebde02c",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "W",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "4a9be0197edb9006e32e0ac2cb4895ada27c958eeefc4d68ceeb31480bf0e793",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "99a63ba30d1854d7e70648f987974a426084880355dceaf2caca9c912b1768ba",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "SE",
+      "changed": 4,
+      "palette_equal": true,
+      "before": {
+        "pixels": "770e1f81fba0bfa0ff6070fe40ca48348d8543f84b88d930544cde0ab55155c0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "1c50d38dbfcf38b986fd312817aba4f5e09e96b2f6a542cdc949efdae0c8e9e7",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "N",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "d1e1bd6e067b11e2cec13e44f5a5ef591fd783684e0f010ce85763627fb1ee92",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "f8ee7901e74596ec3eace40e9e3ce255eee78b25614b6ca28606d23deb1ddf74",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "NE",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "78af1b533838519b5f6b79f74c683925141b72c8bbd7e3aa6925dd887d7f9b02",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "78af1b533838519b5f6b79f74c683925141b72c8bbd7e3aa6925dd887d7f9b02",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "E",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "62c9113987c7edc0eb378e0fc33e1dc342238be906dee919ea55f259ce0a1bbd",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "a28bc8fa2e3a013d27b057c173574d49674ea6758a5e8527fd6d62617a952c5e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "NW",
+      "changed": 4,
+      "palette_equal": true,
+      "before": {
+        "pixels": "a148e980b435be8cd91578bcfedd2c0523a7fb1a9b83a318ad6abe145e85bf3c",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "821d74e1caafcefc29b43c40936e53c041384ffdff9dae22e62bf9f1ed885610",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "S",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "2e55c269c1f26ee762c96c173828dc1ced2e8a1f524945944e5866586b500433",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "f74fddef38206d9ce0944de6c743ae9c25145264cb43357be5774ca1cfdf4e35",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "SW",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "7131df34e1fdf6e644a4f25b8bee6e9be04c31321ae7689fa0e04a30dcab90d5",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "7131df34e1fdf6e644a4f25b8bee6e9be04c31321ae7689fa0e04a30dcab90d5",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "W",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "98328f274bf43d4a65e1765cb6875d5e535ba2e0b68c60fd64a503be7d497b5f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "edb8e9b71468d154446fdd0a72058e0cd724bf3f06b84db625a4de9b5bf43316",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "SE",
+      "changed": 6,
+      "palette_equal": true,
+      "before": {
+        "pixels": "7b4adff8e8a7fe2f48a01df0c0d7551c428f13346774c602985e9795398269c7",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "8e3a85b92ff9ed00f99ef8eb1508cc926e6bbdedb5aef7d2d1e43db93264f448",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "N",
+      "changed": 2,
+      "palette_equal": true,
+      "before": {
+        "pixels": "eaac6b75f9b5002e85610cb57131b1c4c8c5ae77dfeaa610243ac3f992b0b574",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "0d05e65e15d64bc1dd620dbbb03a27acb0d318b894838a4a3b80c0eafc38ff19",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "NE",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "763580dd3fc8b3e99c76526eeff0aeb5ddd550d8a66c477e23a7999e6337a4d1",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "763580dd3fc8b3e99c76526eeff0aeb5ddd550d8a66c477e23a7999e6337a4d1",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "E",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "2a97a90ce92180895d54e4f239aa5a88e92be899df04065daf57ad0a9a2153b0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "8a0018ba9130b200e6a088fe68743c0a7a32b1ace9c2719d70c39a6aa001b917",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "NW",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "aea5ab9d8adf04e18f41ec99605d42fb4b2739a7219ee7dd9bda44dac0acdf0c",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "aea5ab9d8adf04e18f41ec99605d42fb4b2739a7219ee7dd9bda44dac0acdf0c",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "S",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "8d1cf7c2ebff25934b5b9d693f78dcb1610abda0cef93d79b20d1ea060ab9a53",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "4b04ad950accbcd21fe2bfc9878237c5bdd31da9eda551db552ef6a560383a3e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "SW",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "4f05b191f88051b6d57d483ac4d9733ef13467528896e89b5fb16044236c119d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "4f05b191f88051b6d57d483ac4d9733ef13467528896e89b5fb16044236c119d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "W",
+      "changed": 2,
+      "palette_equal": true,
+      "before": {
+        "pixels": "a4284e2f85a9109f42ff5e6d2f203eb8b91c43aeef497753a0e5226086ee945f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "49fca238615796877a9f755a3a4a07c03fe84ea99730aca7d0fa460dc0b6c778",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "SE",
+      "changed": 6,
+      "palette_equal": true,
+      "before": {
+        "pixels": "cd7bc80a31f19697e9eb1b1b954ba3253e9b1dab164012a38cbd07ffbb5c5edc",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "a75c54faa7af0a96bb615d6cfceebb5fe05be0dd62be6bd41b5c75d819b7431a",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "N",
+      "changed": 2,
+      "palette_equal": true,
+      "before": {
+        "pixels": "3755752ecd606a6aa333200b79a11e34d779bc29059b2800a4e2e709752b753a",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "5a4ae610eab92ba9581bb3e86601cc93cd0d3c515417cff25980a6b6dceb0719",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "NE",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "b5d98d92f8add4a5b8496fcebeecf96f30ed805e08de1490e132a0f26c12dc47",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "b5d98d92f8add4a5b8496fcebeecf96f30ed805e08de1490e132a0f26c12dc47",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "E",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "8227c7761982f914abeac80c28d1e193b35363ef45b29623deb9c02c57c0521e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "after": {
+        "pixels": "639edcf8e4c09b92c8e89932f2857ba62ef0f906b5d38c28f9b1c80487eed897",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "NW",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "d7450423b2d768ce8d8c803a2fb276317c45518df788bfbcf70c63a135c34fc0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "d7450423b2d768ce8d8c803a2fb276317c45518df788bfbcf70c63a135c34fc0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "S",
+      "changed": 1,
+      "palette_equal": true,
+      "before": {
+        "pixels": "0650fc9e8226444eba25696d7674422d1f6e5a9ea26f56f67b48ad1fef3ce542",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "45710a8dfce0eb5db147680b56c5c46c8d90c925b9edbf864c64dfe51ba7e61b",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "SW",
+      "changed": 0,
+      "palette_equal": true,
+      "before": {
+        "pixels": "fccbcaf5b54ae1dc76b299ee0f961bd640dfa45c2314cbc177279efb94ba8466",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "fccbcaf5b54ae1dc76b299ee0f961bd640dfa45c2314cbc177279efb94ba8466",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "W",
+      "changed": 2,
+      "palette_equal": true,
+      "before": {
+        "pixels": "29ea9e5cd07449487c86e89fe067aca7b8100503661e5d7356d47fde3aa5b896",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "after": {
+        "pixels": "a96c2018a6d1377efceb579b9bc98419b8ac964c24a76c09fdd3f673bbe4c936",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    }
+  ],
+  "audit": [
+    {
+      "length": 80,
+      "mode": "on",
+      "findings": {
+        "validation": "warn",
+        "findings": [
+          {
+            "precept": "P007",
+            "check": "P007.axis",
+            "status": "pass",
+            "detail": "Vertical cylinder extrusion",
+            "component": "funnel-stack",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P008",
+            "check": "P008.bridge_fit",
+            "status": "unchecked",
+            "detail": "No supported aperture plan",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.window_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "2 darkened, 0 lightened of 2 changed contact pixels",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.chromatic_isolation",
+            "status": "pass",
+            "detail": "Shared chromatic funnel indices across sampled headings: []",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.neutral_isolation",
+            "status": "pass",
+            "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [2, 3, 4]/[]",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          }
+        ],
+        "implemented_checks": {
+          "P007.axis": "P007",
+          "P008.bridge_fit": "P008",
+          "P017.window_clearance": "P017",
+          "P017.backing": "P017",
+          "P017.backing_clearance": "P017",
+          "P007.contact_surface": "P007",
+          "P007.contact_darkening": "P007",
+          "P026.chromatic_isolation": "P026",
+          "P026.neutral_isolation": "P026"
+        },
+        "suppression_policy": {
+          "P007.axis": [
+            "owner-approval"
+          ],
+          "P008.bridge_fit": [
+            "owner-approval",
+            "reviewed-exception"
+          ],
+          "P017.window_clearance": [
+            "owner-approval"
+          ],
+          "P017.backing": [
+            "owner-approval"
+          ],
+          "P017.backing_clearance": [
+            "owner-approval"
+          ],
+          "P007.contact_surface": [
+            "owner-approval"
+          ],
+          "P007.contact_darkening": [
+            "owner-approval"
+          ],
+          "P026.chromatic_isolation": [
+            "owner-approval"
+          ],
+          "P026.neutral_isolation": [
+            "owner-approval"
+          ]
+        },
+        "unchecked_precepts": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005",
+          "P006",
+          "P009",
+          "P010",
+          "P011",
+          "P012",
+          "P013",
+          "P014",
+          "P015",
+          "P016",
+          "P018",
+          "P019",
+          "P020",
+          "P021",
+          "P022",
+          "P023",
+          "P024",
+          "P025",
+          "P027",
+          "P028",
+          "P029",
+          "P030",
+          "P031",
+          "P032",
+          "P033",
+          "P034",
+          "P035"
+        ],
+        "partial_precepts": [
+          "P007",
+          "P008",
+          "P017",
+          "P026"
+        ],
+        "suppressions": [],
+        "blocked": false
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "findings": {
+        "validation": "warn",
+        "findings": [
+          {
+            "precept": "P007",
+            "check": "P007.axis",
+            "status": "pass",
+            "detail": "Vertical cylinder extrusion",
+            "component": "funnel-stack",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P008",
+            "check": "P008.bridge_fit",
+            "status": "unchecked",
+            "detail": "No supported aperture plan",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.window_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "2 darkened, 0 lightened of 2 changed contact pixels",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.chromatic_isolation",
+            "status": "pass",
+            "detail": "Shared chromatic funnel indices across sampled headings: []",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.neutral_isolation",
+            "status": "pass",
+            "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [1, 2, 3, 4]/[]",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          }
+        ],
+        "implemented_checks": {
+          "P007.axis": "P007",
+          "P008.bridge_fit": "P008",
+          "P017.window_clearance": "P017",
+          "P017.backing": "P017",
+          "P017.backing_clearance": "P017",
+          "P007.contact_surface": "P007",
+          "P007.contact_darkening": "P007",
+          "P026.chromatic_isolation": "P026",
+          "P026.neutral_isolation": "P026"
+        },
+        "suppression_policy": {
+          "P007.axis": [
+            "owner-approval"
+          ],
+          "P008.bridge_fit": [
+            "owner-approval",
+            "reviewed-exception"
+          ],
+          "P017.window_clearance": [
+            "owner-approval"
+          ],
+          "P017.backing": [
+            "owner-approval"
+          ],
+          "P017.backing_clearance": [
+            "owner-approval"
+          ],
+          "P007.contact_surface": [
+            "owner-approval"
+          ],
+          "P007.contact_darkening": [
+            "owner-approval"
+          ],
+          "P026.chromatic_isolation": [
+            "owner-approval"
+          ],
+          "P026.neutral_isolation": [
+            "owner-approval"
+          ]
+        },
+        "unchecked_precepts": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005",
+          "P006",
+          "P009",
+          "P010",
+          "P011",
+          "P012",
+          "P013",
+          "P014",
+          "P015",
+          "P016",
+          "P018",
+          "P019",
+          "P020",
+          "P021",
+          "P022",
+          "P023",
+          "P024",
+          "P025",
+          "P027",
+          "P028",
+          "P029",
+          "P030",
+          "P031",
+          "P032",
+          "P033",
+          "P034",
+          "P035"
+        ],
+        "partial_precepts": [
+          "P007",
+          "P008",
+          "P017",
+          "P026"
+        ],
+        "suppressions": [],
+        "blocked": false
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "findings": {
+        "validation": "warn",
+        "findings": [
+          {
+            "precept": "P007",
+            "check": "P007.axis",
+            "status": "pass",
+            "detail": "Vertical cylinder extrusion",
+            "component": "funnel-stack",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P008",
+            "check": "P008.bridge_fit",
+            "status": "unchecked",
+            "detail": "No supported aperture plan",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.window_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "5 darkened, 0 lightened of 5 changed contact pixels",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "5 darkened, 0 lightened of 5 changed contact pixels",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.chromatic_isolation",
+            "status": "pass",
+            "detail": "Shared chromatic funnel indices across sampled headings: []",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.neutral_isolation",
+            "status": "pass",
+            "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [2, 3, 4]/[]",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          }
+        ],
+        "implemented_checks": {
+          "P007.axis": "P007",
+          "P008.bridge_fit": "P008",
+          "P017.window_clearance": "P017",
+          "P017.backing": "P017",
+          "P017.backing_clearance": "P017",
+          "P007.contact_surface": "P007",
+          "P007.contact_darkening": "P007",
+          "P026.chromatic_isolation": "P026",
+          "P026.neutral_isolation": "P026"
+        },
+        "suppression_policy": {
+          "P007.axis": [
+            "owner-approval"
+          ],
+          "P008.bridge_fit": [
+            "owner-approval",
+            "reviewed-exception"
+          ],
+          "P017.window_clearance": [
+            "owner-approval"
+          ],
+          "P017.backing": [
+            "owner-approval"
+          ],
+          "P017.backing_clearance": [
+            "owner-approval"
+          ],
+          "P007.contact_surface": [
+            "owner-approval"
+          ],
+          "P007.contact_darkening": [
+            "owner-approval"
+          ],
+          "P026.chromatic_isolation": [
+            "owner-approval"
+          ],
+          "P026.neutral_isolation": [
+            "owner-approval"
+          ]
+        },
+        "unchecked_precepts": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005",
+          "P006",
+          "P009",
+          "P010",
+          "P011",
+          "P012",
+          "P013",
+          "P014",
+          "P015",
+          "P016",
+          "P018",
+          "P019",
+          "P020",
+          "P021",
+          "P022",
+          "P023",
+          "P024",
+          "P025",
+          "P027",
+          "P028",
+          "P029",
+          "P030",
+          "P031",
+          "P032",
+          "P033",
+          "P034",
+          "P035"
+        ],
+        "partial_precepts": [
+          "P007",
+          "P008",
+          "P017",
+          "P026"
+        ],
+        "suppressions": [],
+        "blocked": false
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "findings": {
+        "validation": "warn",
+        "findings": [
+          {
+            "precept": "P007",
+            "check": "P007.axis",
+            "status": "pass",
+            "detail": "Vertical cylinder extrusion",
+            "component": "funnel-stack",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P008",
+            "check": "P008.bridge_fit",
+            "status": "unchecked",
+            "detail": "No supported aperture plan",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.window_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "5 darkened, 0 lightened of 5 changed contact pixels",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "5 darkened, 0 lightened of 5 changed contact pixels",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.chromatic_isolation",
+            "status": "pass",
+            "detail": "Shared chromatic funnel indices across sampled headings: []",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.neutral_isolation",
+            "status": "pass",
+            "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [1, 2, 3, 4]/[]",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          }
+        ],
+        "implemented_checks": {
+          "P007.axis": "P007",
+          "P008.bridge_fit": "P008",
+          "P017.window_clearance": "P017",
+          "P017.backing": "P017",
+          "P017.backing_clearance": "P017",
+          "P007.contact_surface": "P007",
+          "P007.contact_darkening": "P007",
+          "P026.chromatic_isolation": "P026",
+          "P026.neutral_isolation": "P026"
+        },
+        "suppression_policy": {
+          "P007.axis": [
+            "owner-approval"
+          ],
+          "P008.bridge_fit": [
+            "owner-approval",
+            "reviewed-exception"
+          ],
+          "P017.window_clearance": [
+            "owner-approval"
+          ],
+          "P017.backing": [
+            "owner-approval"
+          ],
+          "P017.backing_clearance": [
+            "owner-approval"
+          ],
+          "P007.contact_surface": [
+            "owner-approval"
+          ],
+          "P007.contact_darkening": [
+            "owner-approval"
+          ],
+          "P026.chromatic_isolation": [
+            "owner-approval"
+          ],
+          "P026.neutral_isolation": [
+            "owner-approval"
+          ]
+        },
+        "unchecked_precepts": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005",
+          "P006",
+          "P009",
+          "P010",
+          "P011",
+          "P012",
+          "P013",
+          "P014",
+          "P015",
+          "P016",
+          "P018",
+          "P019",
+          "P020",
+          "P021",
+          "P022",
+          "P023",
+          "P024",
+          "P025",
+          "P027",
+          "P028",
+          "P029",
+          "P030",
+          "P031",
+          "P032",
+          "P033",
+          "P034",
+          "P035"
+        ],
+        "partial_precepts": [
+          "P007",
+          "P008",
+          "P017",
+          "P026"
+        ],
+        "suppressions": [],
+        "blocked": false
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "findings": {
+        "validation": "warn",
+        "findings": [
+          {
+            "precept": "P007",
+            "check": "P007.axis",
+            "status": "pass",
+            "detail": "Vertical cylinder extrusion",
+            "component": "funnel-stack",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P008",
+            "check": "P008.bridge_fit",
+            "status": "unchecked",
+            "detail": "No supported aperture plan",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.window_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.chromatic_isolation",
+            "status": "pass",
+            "detail": "Shared chromatic funnel indices across sampled headings: []",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.neutral_isolation",
+            "status": "pass",
+            "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [2, 3, 4]/[]",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          }
+        ],
+        "implemented_checks": {
+          "P007.axis": "P007",
+          "P008.bridge_fit": "P008",
+          "P017.window_clearance": "P017",
+          "P017.backing": "P017",
+          "P017.backing_clearance": "P017",
+          "P007.contact_surface": "P007",
+          "P007.contact_darkening": "P007",
+          "P026.chromatic_isolation": "P026",
+          "P026.neutral_isolation": "P026"
+        },
+        "suppression_policy": {
+          "P007.axis": [
+            "owner-approval"
+          ],
+          "P008.bridge_fit": [
+            "owner-approval",
+            "reviewed-exception"
+          ],
+          "P017.window_clearance": [
+            "owner-approval"
+          ],
+          "P017.backing": [
+            "owner-approval"
+          ],
+          "P017.backing_clearance": [
+            "owner-approval"
+          ],
+          "P007.contact_surface": [
+            "owner-approval"
+          ],
+          "P007.contact_darkening": [
+            "owner-approval"
+          ],
+          "P026.chromatic_isolation": [
+            "owner-approval"
+          ],
+          "P026.neutral_isolation": [
+            "owner-approval"
+          ]
+        },
+        "unchecked_precepts": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005",
+          "P006",
+          "P009",
+          "P010",
+          "P011",
+          "P012",
+          "P013",
+          "P014",
+          "P015",
+          "P016",
+          "P018",
+          "P019",
+          "P020",
+          "P021",
+          "P022",
+          "P023",
+          "P024",
+          "P025",
+          "P027",
+          "P028",
+          "P029",
+          "P030",
+          "P031",
+          "P032",
+          "P033",
+          "P034",
+          "P035"
+        ],
+        "partial_precepts": [
+          "P007",
+          "P008",
+          "P017",
+          "P026"
+        ],
+        "suppressions": [],
+        "blocked": false
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "findings": {
+        "validation": "warn",
+        "findings": [
+          {
+            "precept": "P007",
+            "check": "P007.axis",
+            "status": "pass",
+            "detail": "Vertical cylinder extrusion",
+            "component": "funnel-stack",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P008",
+            "check": "P008.bridge_fit",
+            "status": "unchecked",
+            "detail": "No supported aperture plan",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.window_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.chromatic_isolation",
+            "status": "pass",
+            "detail": "Shared chromatic funnel indices across sampled headings: []",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.neutral_isolation",
+            "status": "pass",
+            "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [1, 2, 3, 4]/[]",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          }
+        ],
+        "implemented_checks": {
+          "P007.axis": "P007",
+          "P008.bridge_fit": "P008",
+          "P017.window_clearance": "P017",
+          "P017.backing": "P017",
+          "P017.backing_clearance": "P017",
+          "P007.contact_surface": "P007",
+          "P007.contact_darkening": "P007",
+          "P026.chromatic_isolation": "P026",
+          "P026.neutral_isolation": "P026"
+        },
+        "suppression_policy": {
+          "P007.axis": [
+            "owner-approval"
+          ],
+          "P008.bridge_fit": [
+            "owner-approval",
+            "reviewed-exception"
+          ],
+          "P017.window_clearance": [
+            "owner-approval"
+          ],
+          "P017.backing": [
+            "owner-approval"
+          ],
+          "P017.backing_clearance": [
+            "owner-approval"
+          ],
+          "P007.contact_surface": [
+            "owner-approval"
+          ],
+          "P007.contact_darkening": [
+            "owner-approval"
+          ],
+          "P026.chromatic_isolation": [
+            "owner-approval"
+          ],
+          "P026.neutral_isolation": [
+            "owner-approval"
+          ]
+        },
+        "unchecked_precepts": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005",
+          "P006",
+          "P009",
+          "P010",
+          "P011",
+          "P012",
+          "P013",
+          "P014",
+          "P015",
+          "P016",
+          "P018",
+          "P019",
+          "P020",
+          "P021",
+          "P022",
+          "P023",
+          "P024",
+          "P025",
+          "P027",
+          "P028",
+          "P029",
+          "P030",
+          "P031",
+          "P032",
+          "P033",
+          "P034",
+          "P035"
+        ],
+        "partial_precepts": [
+          "P007",
+          "P008",
+          "P017",
+          "P026"
+        ],
+        "suppressions": [],
+        "blocked": false
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "findings": {
+        "validation": "warn",
+        "findings": [
+          {
+            "precept": "P007",
+            "check": "P007.axis",
+            "status": "pass",
+            "detail": "Vertical cylinder extrusion",
+            "component": "funnel-stack",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P008",
+            "check": "P008.bridge_fit",
+            "status": "unchecked",
+            "detail": "No supported aperture plan",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.window_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "7 darkened, 0 lightened of 7 changed contact pixels",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "7 darkened, 0 lightened of 7 changed contact pixels",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.chromatic_isolation",
+            "status": "pass",
+            "detail": "Shared chromatic funnel indices across sampled headings: []",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.neutral_isolation",
+            "status": "pass",
+            "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [1, 2, 3, 4]/[]",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          }
+        ],
+        "implemented_checks": {
+          "P007.axis": "P007",
+          "P008.bridge_fit": "P008",
+          "P017.window_clearance": "P017",
+          "P017.backing": "P017",
+          "P017.backing_clearance": "P017",
+          "P007.contact_surface": "P007",
+          "P007.contact_darkening": "P007",
+          "P026.chromatic_isolation": "P026",
+          "P026.neutral_isolation": "P026"
+        },
+        "suppression_policy": {
+          "P007.axis": [
+            "owner-approval"
+          ],
+          "P008.bridge_fit": [
+            "owner-approval",
+            "reviewed-exception"
+          ],
+          "P017.window_clearance": [
+            "owner-approval"
+          ],
+          "P017.backing": [
+            "owner-approval"
+          ],
+          "P017.backing_clearance": [
+            "owner-approval"
+          ],
+          "P007.contact_surface": [
+            "owner-approval"
+          ],
+          "P007.contact_darkening": [
+            "owner-approval"
+          ],
+          "P026.chromatic_isolation": [
+            "owner-approval"
+          ],
+          "P026.neutral_isolation": [
+            "owner-approval"
+          ]
+        },
+        "unchecked_precepts": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005",
+          "P006",
+          "P009",
+          "P010",
+          "P011",
+          "P012",
+          "P013",
+          "P014",
+          "P015",
+          "P016",
+          "P018",
+          "P019",
+          "P020",
+          "P021",
+          "P022",
+          "P023",
+          "P024",
+          "P025",
+          "P027",
+          "P028",
+          "P029",
+          "P030",
+          "P031",
+          "P032",
+          "P033",
+          "P034",
+          "P035"
+        ],
+        "partial_precepts": [
+          "P007",
+          "P008",
+          "P017",
+          "P026"
+        ],
+        "suppressions": [],
+        "blocked": false
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "findings": {
+        "validation": "warn",
+        "findings": [
+          {
+            "precept": "P007",
+            "check": "P007.axis",
+            "status": "pass",
+            "detail": "Vertical cylinder extrusion",
+            "component": "funnel-stack",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P008",
+            "check": "P008.bridge_fit",
+            "status": "unchecked",
+            "detail": "No supported aperture plan",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.window_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P017",
+            "check": "P017.backing_clearance",
+            "status": "unchecked",
+            "detail": "No visible light with explicit evidence",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "SE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "N",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "7 darkened, 0 lightened of 7 changed contact pixels",
+            "component": "",
+            "heading": "NE",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "E",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "NW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+            "component": "",
+            "heading": "S",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "7 darkened, 0 lightened of 7 changed contact pixels",
+            "component": "",
+            "heading": "SW",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_surface",
+            "status": "pass",
+            "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P007",
+            "check": "P007.contact_darkening",
+            "status": "pass",
+            "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+            "component": "",
+            "heading": "W",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.chromatic_isolation",
+            "status": "pass",
+            "detail": "Shared chromatic funnel indices across sampled headings: []",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          },
+          {
+            "precept": "P026",
+            "check": "P026.neutral_isolation",
+            "status": "pass",
+            "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [1, 2, 3, 4]/[]",
+            "component": "",
+            "heading": "",
+            "reason": "",
+            "reference": ""
+          }
+        ],
+        "implemented_checks": {
+          "P007.axis": "P007",
+          "P008.bridge_fit": "P008",
+          "P017.window_clearance": "P017",
+          "P017.backing": "P017",
+          "P017.backing_clearance": "P017",
+          "P007.contact_surface": "P007",
+          "P007.contact_darkening": "P007",
+          "P026.chromatic_isolation": "P026",
+          "P026.neutral_isolation": "P026"
+        },
+        "suppression_policy": {
+          "P007.axis": [
+            "owner-approval"
+          ],
+          "P008.bridge_fit": [
+            "owner-approval",
+            "reviewed-exception"
+          ],
+          "P017.window_clearance": [
+            "owner-approval"
+          ],
+          "P017.backing": [
+            "owner-approval"
+          ],
+          "P017.backing_clearance": [
+            "owner-approval"
+          ],
+          "P007.contact_surface": [
+            "owner-approval"
+          ],
+          "P007.contact_darkening": [
+            "owner-approval"
+          ],
+          "P026.chromatic_isolation": [
+            "owner-approval"
+          ],
+          "P026.neutral_isolation": [
+            "owner-approval"
+          ]
+        },
+        "unchecked_precepts": [
+          "P001",
+          "P002",
+          "P003",
+          "P004",
+          "P005",
+          "P006",
+          "P009",
+          "P010",
+          "P011",
+          "P012",
+          "P013",
+          "P014",
+          "P015",
+          "P016",
+          "P018",
+          "P019",
+          "P020",
+          "P021",
+          "P022",
+          "P023",
+          "P024",
+          "P025",
+          "P027",
+          "P028",
+          "P029",
+          "P030",
+          "P031",
+          "P032",
+          "P033",
+          "P034",
+          "P035"
+        ],
+        "partial_precepts": [
+          "P007",
+          "P008",
+          "P017",
+          "P026"
+        ],
+        "suppressions": [],
+        "blocked": false
+      }
+    }
+  ]
+}

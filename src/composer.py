@@ -148,7 +148,7 @@ def small_ferry_limit(r,n,f):
  r['height_limit_px']=cap
  return r
 
-def _generate(g,f,n,hull_choice,seed,index,strength=1):
+def _generate(g,f,n,hull_choice,seed,index,strength=1, *, wing_policy="reviewed"):
  options=compatible(g,f,n)
  if hull_choice=='auto':options=[h for h in options if h.get('auto_eligible',True)]
  elif hull_choice.startswith('archetype:'):options=[h for h in options if h.get('archetype')==hull_choice.split(':',1)[1] and not h.get('superseded_by') and not h['id'].endswith('-notch')]
@@ -184,6 +184,7 @@ def _generate(g,f,n,hull_choice,seed,index,strength=1):
  if h.get('collier_reviewed'):
   if h.get('collier_layout_variant'):
    from .house_design.collier_reviewed import compose as compose_collier
+   return compose_collier(h,seed,index,strength,hull_choice,arrangement_index,wing_policy=wing_policy)
   else:
    from .house_design.collier_donors import compose as compose_collier
   return compose_collier(h,seed,index,strength,hull_choice,arrangement_index)
@@ -315,9 +316,9 @@ def compose_vehicle(g,f,n,rng,layout):
  return dict(vehicle_top=top,label=layout['name']+' / '+br['style'],architecture=layout['name'],main=[a/n,b/n,main['width'],main['height']],upper=upper,bridge=bridges[0],bridges=bridges,stacks=[[x/n,st,fp['diameter'],fp['height']] for x in xs],extra=None,vehicle=True,vehicle_plan=f,open_vehicle=False,stern_reach=False,window_pitch=rng.choice([3,4,5]),window_style='panes',chamfer_px=0,main_windows=False,primitive_ids=chosen,bridge_width=br['width'],wing_width=br['wing_width'],wing_height=br['wing_height'],bridge_chamfer=br['chamfer'],upper_chamfer=up['chamfer'] if up else 0,casing_chamfer=0)
 
 
-def generate(g,f,n,hull_choice,seed,index,strength=1):
+def generate(g,f,n,hull_choice,seed,index,strength=1, *, wing_policy="reviewed"):
     """Normal generation includes the former optional family rules."""
-    recipe=_generate(g,f,n,hull_choice,seed,index,strength)
+    recipe=_generate(g,f,n,hull_choice,seed,index,strength,wing_policy=wing_policy)
     from .house_design.family_study import apply_family_grammar
     # Gen 3 packet already uses its final reviewed grammar in _generate.
     # Other families still need their existing post-composition policy.
@@ -336,4 +337,5 @@ def generate(g,f,n,hull_choice,seed,index,strength=1):
         from .house_design.native_house import attach
         from .vessels import deck_cargo_geometry, fishing_geometry
         attach(recipe,deck_cargo_geometry.author_house if recipe.get('deck_cargo') else fishing_geometry.author_house)
+    recipe["funnel_material"] = "funnel.painted-steel"
     return recipe

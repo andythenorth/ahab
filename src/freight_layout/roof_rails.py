@@ -24,7 +24,7 @@ def rails(m,r,parts,b):
     for i in eligible:
         p=parts[i-1];top=roof_sweep(p)[-1];assert np.ptp(top[:,2])<1e-6
         roofs[i]=(p['name'],float(top[0,2]),Polygon(top[:,:2]))
-    palette=np.array([7,8] if r['r89_kind']=='reefer' else [42,43],np.uint8);deck=np.array([5,6] if r['r89_kind']=='reefer' else [41,42],np.uint8)
+    palette=np.array([7,8] if r['r89_kind']=='reefer' else [42,43],np.uint8);deck=np.array([5,6] if r['r89_kind']=='reefer' else [71,72],np.uint8)
     flat=b.copy();flat[field&safe]=palette[par[field&safe]];strict=flat.copy();strict[rim&safe]=13
     pairs,_=roof_contacts(roofs,*MODES['subpixel'])
     removed=removal_mask(np.where(field&safe,ids,0),rim&safe,pairs)

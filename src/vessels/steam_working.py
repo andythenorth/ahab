@@ -4,6 +4,7 @@ Production adaptation of F061–F085 and U014–U025: native geometry,
 face-local shading and seeded selection of bounded arrangements. No study
 monkeypatches; all coordinates are world-pixel units, bow x=0, centre y=0.
 """
+from src.composition.decals import paint_glazing, paint_access, paint_recess
 import copy, json, random
 from functools import lru_cache
 from dataclasses import replace
@@ -163,9 +164,9 @@ def author_utility_house(r):
  house.box('wheelhouse-roof','roof','wheelhouse','wheelhouse-roof',p-.35*v,q+.35*v,pw+.65*v,z+h+ph,.65*v,front=r['helm_front'],rear=.65*v)
  cw=min(w*.64,sd*1.55);ca=max(q+.45*v,sx-sd*.9);cb=min(b-.25,sx+sd*.9)
  if cb-ca>1.2:house.box('funnel-collar','house',stack_support,'casing',ca,cb,cw,z+h-.05,1.35*v,front=.45*v,rear=.45*v)
- ang=np.arange(16)*2*np.pi/16;rake=0.
+ from ..composition.funnel_meshes import steam_segment_sections
  def stackseg(name,paint,parent,role,lo,hi,rad):
-  return house.add(name,paint,parent,role,[np.c_[sx+rake*t/sh+rad*np.cos(ang),rad*np.sin(ang),np.full(16,z+h+t)] for t in (lo,hi)])
+  return house.add(name,paint,parent,role,steam_segment_sections(sx,z+h,lo,hi,rad))
  stackseg('funnel','stack',stack_support,'funnel',-.05,sh,sd/2);stackseg('funnel-cap','cap','funnel','exhaust',sh-1.45*v,sh+.05,sd/2+.12)
  if layout in ('F-b','F-f','U-d','U-f') and b<L*.9:
   house.box('aft-service-room','house','hull','service',b-.1,min(L*.91,b+5*s),w*.62,z-.04,1.8*v,front=.4,rear=.7)
@@ -278,11 +279,11 @@ def trawler_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None
    # Timber glazing strip over an ivory lower bridge face, following the actual mesh.
    zh=zz+r['house'][3]+r['helm'][3];shade(mask&(z<zh-2.65),[7,9,11,13])
   if name=='casing':
-   shade(mask,[72,73,74,75]);shade(mask&(ln[...,2]>.85),[5,7,9,10]);sel=mask&(abs(ln[...,1])>.9)&(x>ca+1.3)&(x<cb-1.3)&(abs(z-(zz+ch-1.15))<.55)&(((x-ca-1.3)%4.4)<1.1)&(ch>=2.4);win[sel]=17
+   shade(mask,[72,73,74,75]);shade(mask&(ln[...,2]>.85),[5,7,9,10]);sel=mask&(abs(ln[...,1])>.9)&(x>ca+1.3)&(x<cb-1.3)&(abs(z-(zz+ch-1.15))<.55)&(((x-ca-1.3)%4.4)<1.1)&(ch>=2.4);paint_glazing(win,sel,ln,heading=d)
   elif name=='aft-cabin':
-   sel=mask&(abs(ln[...,1])>.9)&(x>cb-al+1)&(x<cb-1)&(abs(z-(zz+max(ah,ch+.8)-.8))<.52)&(((x-(cb-al)-1)%3.4)<1);win[sel]=17
+   sel=mask&(abs(ln[...,1])>.9)&(x>cb-al+1)&(x<cb-1)&(abs(z-(zz+max(ah,ch+.8)-.8))<.52)&(((x-(cb-al)-1)%3.4)<1);paint_glazing(win,sel,ln,heading=d)
   elif name=='bridge-base':
-   a,b,_,_=r['house'];sel=mask&(abs(ln[...,1])>.9)&(x>a+1)&(x<b-1)&(abs(z-(zz+2.55))<.55)&(((x-a-1)%3.8)<1.1);win[sel]=17
+   a,b,_,_=r['house'];sel=mask&(abs(ln[...,1])>.9)&(x>a+1)&(x<b-1)&(abs(z-(zz+2.55))<.55)&(((x-a-1)%3.8)<1.1);paint_glazing(win,sel,ln,heading=d)
  return (pix,win,data) if with_surface_data else (pix,win)
 
 def utility_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None):
@@ -309,7 +310,7 @@ def utility_paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None
     floor+=.08;hh=top-floor
    else:aa,bb,ww,hh=r['house'];floor=z
    sel=mask&(abs(ln[...,1])>.90)&(abs(ln[...,2])<.15)&(x>aa+1.7)&(x<bb-1.7)&(h>floor+hh*.43)&(h<floor+hh*.77)&((x-aa-1.7)%4.7<1.25)
-   win[sel]=17
+   paint_glazing(win,sel,ln,heading=d)
   elif name=='hold':shade(mask,[5,7,8,9])
   elif name=='drum':shade(mask,[3,5,7,9])
   elif name=='gear':shade(mask&(h<z+2.2),[4,6,8,9])

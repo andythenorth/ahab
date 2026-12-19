@@ -2,8 +2,10 @@
 Ported from the validated study chain, retaining semantic face selection and
 native indexed colours. No archived sprite input or study runtime dependencies.
 """
-from src.house_design.material_profiles import WHITE_HOUSE, DECK_TAN, LEGACY_FUNNEL_OCHRE, funnel_ramp
+from src.house_design.material_profiles import DECK_TAN, LEGACY_FUNNEL_OCHRE, funnel_ramp
 import numpy as np
+from .composition.materials import get as material
+from .composition.decals import paint_window, paint_glazing
 from .house_design.aperture_layout import interior4
 from .house_design.companionways import staircase
 from .house_design.structure_shader import legacy_or_view_tones, legacy_stack_tones
@@ -32,7 +34,9 @@ def paint_recovery(pixels,hits,normals,world,parts,landing,**kw):
    rim=roof&((x<a+.6)|(x>b-.6)|(y<l+.55)|(y>r-.55));pixels[rim]=11
    # One painted pale strip, not a new mesh or a pax saloon.
    if name in ('accommodation','aft-casing'):
-    band=wall&(z>z1-.82);pixels[band]=np.array(WHITE_HOUSE if p.get('dense') else [9,11,13])[shade[band]]
+    band=wall&(z>z1-.82)
+    if p.get('dense'):material('house.white').apply(pixels,band,normals=normals)
+    else:pixels[band]=np.array([9,11,13])[shade[band]]
     for sign in (-1,1):
      face=wall&(normals[...,1]*sign>.83);safe=interior4(face)&(x>a+.85)&(x<b-.85)&(z<z1-.95)
      pitch=4.0 if p.get('workhorse') else 3.3;dots=safe&(abs(z-(z0+z1)*.5)<.65)&(abs((x-a-1.8+pitch/2)%pitch-pitch/2)<.55);
@@ -78,7 +82,7 @@ def paint_shoulder(pixels,hits,normals,world,parts,landing,**kw):
  for i,p in enumerate(parts,1):
   if not p.get('working_shoulder'):continue
   a,b,l,rr,z0,z1=p['box'];v=hits==i;wall=v&(abs(normals[...,2])<.2);roof=v&(normals[...,2]>.9);w[v]=False
-  pixels[wall]=np.array([8,10,12])[shade[wall]];pixels[wall&(z>z1-.65)]=np.array(WHITE_HOUSE)[shade[wall&(z>z1-.65)]]
+  pixels[wall]=np.array([8,10,12])[shade[wall]];material("house.white").apply(pixels,wall&(z>z1-.65),normals=normals)
   # Pale perimeter, dark warm deck field. Retain window pixels only in safe wall interior.
   pixels[roof]=13;inside=roof&(x>a+.65)&(x<b-.65)&(y>l+.65)&(y<rr-.65);pixels[inside]=108+(xx[inside]+yy[inside])%2
   for sign in [-1,1]:
@@ -107,7 +111,7 @@ def paint_details(pixels,hits,normals,world,parts,landing,**kw):
      face=wall&(normals[...,ax]*sign>.83);safe=interior4(face);band=safe&(abs(z-(z0+z1)/2)<.9);cols=np.flatnonzero(band.any(axis=0));
      if len(cols):
       for c in cols[::2]:
-       rows=np.flatnonzero(band[:,c]);j=min(rows,key=lambda j:abs(z[j,c]-(z0+z1)/2));pixels[j,c]=17;w[j,c]=True
+       rows=np.flatnonzero(band[:,c]);j=min(rows,key=lambda j:abs(z[j,c]-(z0+z1)/2));paint_window(pixels,int(j),int(c),1,1,face=band,normals=normals,heading=kw.get("decal_heading"));w[j,c]=True
  return w
 
 
@@ -141,7 +145,7 @@ def rose_weather_decks(pixels, hits, normals, parts):
     return rose_apply(pixels, mask)
 
 
-DECK_RAMP = {70:40,71:41,72:42,73:43,106:40,108:41,109:42,110:43}
+DECK_RAMP = {70:70,71:71,72:72,73:73,106:70,108:71,109:72,110:73}
 
 def paint_rose(pixels,hits,normals,world,parts,landing,**kw):
     w=paint_details(pixels,hits,normals,world,parts,landing,**kw)
@@ -160,7 +164,7 @@ def paint_crown(pixels,hits,normals,world,parts,landing,**kw):
     for sign in (-1,1):
      face=wall&(normals[...,ax]*sign>.83);band=interior4(face)&(abs(z-(z0+z1)/2)<.85)
      for c in np.flatnonzero(band.any(axis=0))[::2]:
-      rows=np.flatnonzero(band[:,c]);j=min(rows,key=lambda j:abs(z[j,c]-(z0+z1)/2));pixels[j,c]=17;w[j,c]=True
+      rows=np.flatnonzero(band[:,c]);j=min(rows,key=lambda j:abs(z[j,c]-(z0+z1)/2));paint_window(pixels,int(j),int(c),1,1,face=band,normals=normals,heading=kw.get("decal_heading"));w[j,c]=True
   if not p.get('study_detail'):continue
   if p['name']=='island':
    q=next(q for q in parts if q['name']=='accommodation');end=min(b-.6,q['box'][1]+2.7);edge=z1-np.clip(x-(end-3.2),0,3.2)*.8;panel=side&(x>a+.55)&(x<end)&(z<edge+.08)&(z>z0+.45)&~w;pixels[panel]=np.array([8,10,13])[shade[panel]];dots=interior4(panel)&(abs(z-(z0+z1)/2)<.65)&(abs((x-a-2.2+1.6)%3.2-1.6)<.48);pixels[dots]=3;w|=dots
@@ -304,13 +308,13 @@ def paint_faces(pixels,hits,normals,world,parts,landing,**kw):
        cost=(-len(cols),abs((cols[0]+cols[-1]+1)/2-(cc.min()+cc.max())/2),abs(float(z[row:row+2,col:col+2].mean())-(z0+z1)/2))
        if best is None or cost<best[0]:best=(cost,row,cols)
       _,row,cols=best
-      for col in cols:pixels[row,col:col+2]=17;pixels[row+1,col:col+2]=16;w[row:row+2,col:col+2]=True
+      for col in cols:paint_window(pixels,int(row),int(col),2,2,face=safe,normals=normals,heading=kw.get("decal_heading"));w[row:row+2,col:col+2]=True
       continue
     # Foreshortened faces: same physical 2-unit pane, 3-unit pitch,
     # clipped to a true face interior. Never stretch a pane to fill a face.
     from src.house_design.steam_glazing import row as pane_row
     sel=safe&pane_row(u,lo,hi,3.,2.,.8)&(abs(z-(z0+z1)/2)<1.15)
-    pixels[sel]=np.where(z[sel]>(z0+z1)/2,17,16);w[sel]=True
+    paint_glazing(pixels,sel,normals,heading=kw.get("decal_heading"),highlight=z>(z0+z1)/2);w[sel]=True
  return w
 
 
@@ -376,7 +380,7 @@ def fittings_wall(recipe,paint,ids,loc,normals,eligible,centre_y,deck_z):
  zone=((x>recipe['r65_toe']+.15)&(x<recipe['fillet_study']['toe_x']))|(x>recipe['r65_island_end'])
  side=(ids==1)&eligible&zone
  out[side&np.isin(out,[10,11,12,13,14])]=0
- far=(ids==2)&eligible&zone&np.isin(paint,[141,142]);out[far]=41
+ far=(ids==2)&eligible&zone&np.isin(paint,[141,142]);out[far]=71
  lip=side&PH._near4(ids==2)&(paint>=136)&(paint<=142);out[lip]=140
  return out
 
@@ -435,7 +439,7 @@ def fittings_aft(recipe,paint,ids,loc,normals,eligible,centre_y,deck_z):
 def fittings(recipe,paint,ids,loc,normals,eligible,centre_y,deck_z):
     out=fittings_aft(recipe,paint,ids,loc,normals,eligible,centre_y,deck_z)
     out[np.isin(out,[139,140,141,142])&np.isin(ids,[1,2])]=0
-    out[(ids==2)&(out==41)]=0
+    out[(ids==2)&(out==71)]=0
     return out
 
 
@@ -445,7 +449,7 @@ def surface_rails(hinted,recipe,parts,hits,world,heading,hids,eligible,hatches,g
     if far_mask is not None:
         # At the exact physical rail location only, a coaming border may
         # serve as the shared contact pixel. Never recolour hatch panels.
-        contact=far_mask & (hatches==43) & (hinted==hatches) & ~gear_mast & (hits==0) & (PH._shift(hatches,-1,0)==0)
+        contact=far_mask & (hatches==73) & (hinted==hatches) & ~gear_mast & (hits==0) & (PH._shift(hatches,-1,0)==0)
         out[contact]=139
     if abs(side)<1e-6:return out
     for i,p in enumerate(parts,1):
@@ -470,7 +474,7 @@ def draw_legacy(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,
 
 def draw(spec,*args):
  if not spec.get('rose_texture'):return draw_legacy(spec,*args)
- ha,ge,ma=DG.draw(spec,*args);yy,xx=np.indices(ha.shape);topmask=ha==45;safe=topmask&~PH._near4(~topmask);ha[safe]=44+(xx[safe]+yy[safe])%2
+ ha,ge,ma=DG.draw(spec,*args);yy,xx=np.indices(ha.shape);topmask=ha==75;safe=topmask&~PH._near4(~topmask);ha[safe]=74+(xx[safe]+yy[safe])%2
  return ha,ge,ma
 
 

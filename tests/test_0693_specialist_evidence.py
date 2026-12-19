@@ -14,11 +14,27 @@ from ui.__main__ import overlay_options
 
 class SpecialistEvidence(unittest.TestCase):
     def test_geometry_ownership_not_palette_inference(self):
-        pixels=np.array([[180,180,8,0]],np.uint8);ids=np.array([[1,2,3,0]])
+        # The same reserved index on a stack and on a hull is a leak, not
+        # evidence that both pixels are owned by the funnel.
+        pixels=np.array([[162,162,8,0]],np.uint8);ids=np.array([[1,2,3,0]])
         r=observe(pixels,ids,['stack','hull','cap'],funnel=True)
         summary=combine_roles([r['design_funnel_roles']])
-        self.assertEqual(summary['body_shared'],[180]);self.assertEqual(summary['reserved_outside_funnel'],[180])
+        self.assertEqual(summary['body_shared'],[162])
+        self.assertEqual(summary['reserved_outside_funnel'],[162])
+        self.assertEqual(summary['body_outside_reserved'],[])
+        self.assertEqual(summary['counts']['body'],{162:1})
+        self.assertEqual(summary['counts']['cap'],{8:1})
+        self.assertEqual(summary['counts']['other'],{162:1})
         self.assertEqual(r['design_specialist']['aperture_status'],'unchecked')
+        # 180 is no longer a funnel-reserved index. Actual ownership is
+        # unchanged when the hull pixel uses a non-reserved colour.
+        pixels[0,1]=180
+        clean=combine_roles([observe(pixels,ids,['stack','hull','cap'],funnel=True)['design_funnel_roles']])
+        self.assertEqual(clean['counts']['body'],{162:1})
+        self.assertEqual(clean['counts']['other'],{180:1})
+        self.assertEqual(clean['body_shared'],[])
+        self.assertEqual(clean['reserved_outside_funnel'],[])
+        self.assertTrue(clean['complete'])
 
     def test_native_controls(self):
         fixture=Path(__file__).parent/'fixtures/specialist-0693.json'

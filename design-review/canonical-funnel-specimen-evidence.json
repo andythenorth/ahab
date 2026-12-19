@@ -1,0 +1,1154 @@
+[
+  {
+    "label": "3x5 plain",
+    "heading": "N",
+    "variants": {
+      "r124": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "3x5 plain",
+    "heading": "NE",
+    "variants": {
+      "r124": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "3x5 plain",
+    "heading": "E",
+    "variants": {
+      "r124": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "3x5 plain",
+    "heading": "SE",
+    "variants": {
+      "r124": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "3x5 plain",
+    "heading": "S",
+    "variants": {
+      "r124": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "3x5 plain",
+    "heading": "SW",
+    "variants": {
+      "r124": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "3x5 plain",
+    "heading": "W",
+    "variants": {
+      "r124": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "3x5 plain",
+    "heading": "NW",
+    "variants": {
+      "r124": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "58a9ab039c130d0ca586abc42bee5680bbd121f4c32af9d66b7d734c9e6e3ac8",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "3x5 banded",
+    "heading": "N",
+    "variants": {
+      "r124": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      }
+    }
+  },
+  {
+    "label": "3x5 banded",
+    "heading": "NE",
+    "variants": {
+      "r124": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      }
+    }
+  },
+  {
+    "label": "3x5 banded",
+    "heading": "E",
+    "variants": {
+      "r124": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      }
+    }
+  },
+  {
+    "label": "3x5 banded",
+    "heading": "SE",
+    "variants": {
+      "r124": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      }
+    }
+  },
+  {
+    "label": "3x5 banded",
+    "heading": "S",
+    "variants": {
+      "r124": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      }
+    }
+  },
+  {
+    "label": "3x5 banded",
+    "heading": "SW",
+    "variants": {
+      "r124": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      }
+    }
+  },
+  {
+    "label": "3x5 banded",
+    "heading": "W",
+    "variants": {
+      "r124": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      }
+    }
+  },
+  {
+    "label": "3x5 banded",
+    "heading": "NW",
+    "variants": {
+      "r124": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      },
+      "r21": {
+        "hash": "128dd40d5c43a54ba4471b3b23a8a70c25bbd17ecc74ea7f48577c3184d9816c",
+        "body": 12,
+        "cap": 8,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "83e5f89b05122a8a1f68c475b5a9c636235867523a966557b11b07b19aa64ded",
+        "body": 8,
+        "cap": 8,
+        "band": 4
+      }
+    }
+  },
+  {
+    "label": "5x10 plain",
+    "heading": "N",
+    "variants": {
+      "r124": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "5x10 plain",
+    "heading": "NE",
+    "variants": {
+      "r124": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "5x10 plain",
+    "heading": "E",
+    "variants": {
+      "r124": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "5x10 plain",
+    "heading": "SE",
+    "variants": {
+      "r124": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "5x10 plain",
+    "heading": "S",
+    "variants": {
+      "r124": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "5x10 plain",
+    "heading": "SW",
+    "variants": {
+      "r124": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "5x10 plain",
+    "heading": "W",
+    "variants": {
+      "r124": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "5x10 plain",
+    "heading": "NW",
+    "variants": {
+      "r124": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "18499a51046b578cf600b726e4b75231629ee2b7a0317a7c4f7f1de6c93435b6",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "5x10 banded",
+    "heading": "N",
+    "variants": {
+      "r124": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      }
+    }
+  },
+  {
+    "label": "5x10 banded",
+    "heading": "NE",
+    "variants": {
+      "r124": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      }
+    }
+  },
+  {
+    "label": "5x10 banded",
+    "heading": "E",
+    "variants": {
+      "r124": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      }
+    }
+  },
+  {
+    "label": "5x10 banded",
+    "heading": "SE",
+    "variants": {
+      "r124": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      }
+    }
+  },
+  {
+    "label": "5x10 banded",
+    "heading": "S",
+    "variants": {
+      "r124": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      }
+    }
+  },
+  {
+    "label": "5x10 banded",
+    "heading": "SW",
+    "variants": {
+      "r124": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      }
+    }
+  },
+  {
+    "label": "5x10 banded",
+    "heading": "W",
+    "variants": {
+      "r124": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      }
+    }
+  },
+  {
+    "label": "5x10 banded",
+    "heading": "NW",
+    "variants": {
+      "r124": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      },
+      "r21": {
+        "hash": "7bb300d657fbad2fa42eb73d0061fa0fbcfd76c57b305a5a40fcdf76c30832d0",
+        "body": 38,
+        "cap": 22,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "3cdda762406fe2594c609d347fdf8d2b11daa0f2d4b8d843280f172e02531cb0",
+        "body": 28,
+        "cap": 22,
+        "band": 10
+      }
+    }
+  },
+  {
+    "label": "7x13 plain",
+    "heading": "N",
+    "variants": {
+      "r124": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "7x13 plain",
+    "heading": "NE",
+    "variants": {
+      "r124": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "7x13 plain",
+    "heading": "E",
+    "variants": {
+      "r124": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "7x13 plain",
+    "heading": "SE",
+    "variants": {
+      "r124": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "7x13 plain",
+    "heading": "S",
+    "variants": {
+      "r124": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "7x13 plain",
+    "heading": "SW",
+    "variants": {
+      "r124": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "7x13 plain",
+    "heading": "W",
+    "variants": {
+      "r124": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "7x13 plain",
+    "heading": "NW",
+    "variants": {
+      "r124": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "04c2c8f978f376b479db5692bcdb324a2e89bf1faf04d17f1342b010d2bafb06",
+        "body": 72,
+        "cap": 36,
+        "band": 0
+      }
+    }
+  },
+  {
+    "label": "7x13 banded",
+    "heading": "N",
+    "variants": {
+      "r124": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      }
+    }
+  },
+  {
+    "label": "7x13 banded",
+    "heading": "NE",
+    "variants": {
+      "r124": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      }
+    }
+  },
+  {
+    "label": "7x13 banded",
+    "heading": "E",
+    "variants": {
+      "r124": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      }
+    }
+  },
+  {
+    "label": "7x13 banded",
+    "heading": "SE",
+    "variants": {
+      "r124": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      }
+    }
+  },
+  {
+    "label": "7x13 banded",
+    "heading": "S",
+    "variants": {
+      "r124": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      }
+    }
+  },
+  {
+    "label": "7x13 banded",
+    "heading": "SW",
+    "variants": {
+      "r124": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      }
+    }
+  },
+  {
+    "label": "7x13 banded",
+    "heading": "W",
+    "variants": {
+      "r124": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      }
+    }
+  },
+  {
+    "label": "7x13 banded",
+    "heading": "NW",
+    "variants": {
+      "r124": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      },
+      "r21": {
+        "hash": "4cb13700b871f0714ba2bbdfcd23645e2e3b9c81806cc0a620a57abf59dae497",
+        "body": 76,
+        "cap": 32,
+        "band": 0
+      },
+      "canonical": {
+        "hash": "8949ce1ce06bda7342325044903db096acc8e4b04d09c72a375a650093af3cc3",
+        "body": 60,
+        "cap": 36,
+        "band": 12
+      }
+    }
+  }
+]

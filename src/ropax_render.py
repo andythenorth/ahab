@@ -46,12 +46,15 @@ def bridge_windows(face,i,plan):
     return mask
 
 
+from .house_design.material_profiles import recipe_funnel_policy
+
+@recipe_funnel_policy
 def house_layers(rec,house,face,plan,bp,heading,scale,deck,roof_mode,lights=None,audit=None):
     """Return base and semantic house paint, both on the same visible hits."""
     ids,norm,loc,vis=face
     apertures=np.zeros_like(vis) if audit is not None else None
-    base,_=paint.paint(rec,house,face,plan,deck,False,'wide',roof_mode,apertures)
-    hinted,_=paint.paint(rec,house,face,plan,deck,True,'wide',roof_mode)
+    base,_=paint.paint(rec,house,face,plan,deck,False,'wide',roof_mode,apertures,heading=heading)
+    hinted,_=paint.paint(rec,house,face,plan,deck,True,'wide',roof_mode,heading=heading)
     hinted,_,_,_=paint.shared_rails(hinted,base,ids,norm,vis,house,rec,'subpixel')
     i=list(house.component_names).index('wheelhouse')+1
     by={p['name']:p for p in rec['preview_parts']};bridge=by['wheelhouse']
@@ -64,7 +67,8 @@ def house_layers(rec,house,face,plan,bp,heading,scale,deck,roof_mode,lights=None
         apertures[walls]=False;apertures|=win
     for hp in (base,hinted):
         hp[walls]=white[walls]
-        hp[win]=np.where(loc[...,2][win]>bridge['box'][5]-1.65,18,16)
+        from .composition.decals import paint_glazing
+        paint_glazing(hp,win,norm,heading=heading,highlight=loc[...,2]>bridge['box'][5]-1.65)
         placed=paint_pair(hp,face,lights,heading)
     if audit is not None:
         audit.update(apertures=apertures,locations=placed)
@@ -73,7 +77,10 @@ def house_layers(rec,house,face,plan,bp,heading,scale,deck,roof_mode,lights=None
     # Keep the unoutlined checkerboard used for shared-rail ownership above,
     # then restore the actual base independently.
     all_roofs=vis&(norm[...,2]>.88)
-    base[all_roofs]=9
+    from .composition.materials import get
+    get("deck.neutral").apply(base,all_roofs)
+    for hp in (base,hinted):
+        get("roof.wheelhouse-tonal").apply(hp,roof,world=loc,bounds=bridge["box"])
     stack=np.zeros_like(vis)
     for j,name in enumerate(house.component_names,1):
         p=by[name]
@@ -106,7 +113,7 @@ def plan_navigation(rec,house,parts,bp_part,bp,bi,faces,ds,val,deck,opts):
         for hd,face in faces.items():
             ids,norm,loc,vis=face
             ap=np.zeros_like(vis)
-            paint.paint(rec,house,face,pl,deck,False,'wide',opts['roof'],ap)
+            paint.paint(rec,house,face,pl,deck,False,'wide',opts['roof'],ap,heading=hd)
             ap[ids==bi]=False;ap|=bridge_windows(face,bi,bp)
             for mod in (val['minor'],val['major']):
                 for aperture in rays.module_mask(ds[hd],mod['start'],mod['width'],mod['gap'],mod['count'],mod['z0'],mod['z1']):

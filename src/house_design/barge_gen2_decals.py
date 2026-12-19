@@ -1,13 +1,14 @@
 """Face-local timber, hold ribs and access fittings for Gen 2 barges."""
 import copy
-from src.house_design.material_profiles import DECK_BROWN
+from ..composition import materials
+from . import steam_mail, steam_glazing
 import numpy as np
 
 from . import barge_reviewed
 from .surface_geometry import distpoly
 
-def period_structure(pixels, ids, normals, local, parts, *, fore_roof=None):
-    windows = barge_reviewed.paint(pixels, ids, normals, local, parts, fore_roof=fore_roof)
+def period_structure(pixels, ids, normals, local, parts, *, fore_roof=None,heading=None):
+    windows = barge_reviewed.paint(pixels, ids, normals, local, parts, fore_roof=fore_roof,heading=heading)
     z = local[...,2]
     for number, part in enumerate(parts, 1):
         face = ids == number
@@ -18,9 +19,8 @@ def period_structure(pixels, ids, normals, local, parts, *, fore_roof=None):
                 # Green destination indices are disjoint from the red source ramp.
                 pixels[face & (pixels==old)] = new
         if name in ('aft-living-cabin', 'wheelhouse', 'fore-crew-cabin'):
-            # Dark varnished frames, muted blue-grey glass, timber door.
+            # Keep the canonical glass and separate timber door finish.
             sash = face & windows
-            pixels[sash] = np.where(pixels[sash]<=131,129,130)
             vertical = face & (abs(normals[...,2])<.2)
             pixels[vertical & (pixels==53)] = 109
             if name == 'wheelhouse':
@@ -35,9 +35,8 @@ def period_structure(pixels, ids, normals, local, parts, *, fore_roof=None):
                 a,b,l,r,_,_ = part['box']
                 x,y,_ = local.transpose(2,0,1)
                 rim_distance = np.minimum.reduce((x-a,b-x,y-l,r-y))
-                yy,xx = np.indices(ids.shape)
                 deck = roof & (rim_distance>=1.0)
-                pixels[deck] = np.array(DECK_BROWN)[(xx[deck]+yy[deck])%2]
+                materials.get("deck.brown").apply(pixels, deck)
         elif name == 'exhaust':
             pixels[face] = np.where(normals[...,2][face]>.85, 2,
                                     np.where(normals[...,0][face]<0, 4, 5))
@@ -46,16 +45,15 @@ def period_structure(pixels, ids, normals, local, parts, *, fore_roof=None):
             pixels[timber] = 110
     return windows
 
-def paint(pixels, ids, normals, local, parts, *, fore_roof=None):
-    from . import steam_mail
-
+def paint(pixels, ids, normals, local, parts, *, fore_roof=None,heading=None):
     illumination = pixels.copy()
     timber = illumination.copy()
-    windows = period_structure(pixels,ids,normals,local,parts,fore_roof=fore_roof)
+    windows = period_structure(pixels,ids,normals,local,parts,fore_roof=fore_roof,heading=heading)
     bridge = ids==2
     part = copy.deepcopy(parts[1])
     part['house_decals'] = {'facade':'wheelhouse','steam_glazing':'C1'}
-    mail_panes = steam_mail.paint(timber,bridge,normals,local,part)
+    steam_mail.finish(timber,bridge,normals,local,part)
+    mail_panes = steam_glazing.paint(timber, part=part, visible=bridge, normals=normals, world=local,heading=heading)
     timber[mail_panes] = np.where(illumination[mail_panes]<8,105,
                                  np.where(illumination[mail_panes]<11,108,110))
     pixels[bridge & ~windows] = timber[bridge & ~windows]

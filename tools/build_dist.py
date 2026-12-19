@@ -14,6 +14,7 @@ def runtime_files(root):
         root/'vocabulary/hulls/catalog.json',
         *(root/'vocabulary'/name for name in (
             'primitives.json', 'grammars.json', 'fishing.json', 'hovercraft.json', 'deck-cargo.json', 'steam-working.json',
+            'composition-baseline.json', 'production-components.json',
         )),
         *root.joinpath('src').rglob('*.py'),
         *root.joinpath('vocabulary/gcv-g2').rglob('*.json'),
@@ -22,6 +23,8 @@ def runtime_files(root):
         *root.joinpath('ui').glob('*.py'),
         *root.joinpath('ui').glob('*.html'),
         *root.joinpath('equipment-previews').glob('*.png'),
+        *root.joinpath('composition-previews').glob('*.png'),
+        root/'composition-previews/manifest.json', root/'composition.md',
         *root.joinpath('primitive-previews').glob('*.png'),
         *root.joinpath('review/v03/hulls').glob('*.png'),
         root/'review/v054/fishing-1x.png',

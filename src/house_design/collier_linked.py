@@ -18,11 +18,17 @@ def clearance(requested, measured):
     return measured if abs(requested-measured) <= 1e-10 else requested
 
 
-def allocate(h, r, cargo_mast):
-    data = (APP_ROOT/'vocabulary/hulls'/h['id']/'profile.json').read_bytes()
-    if hashlib.sha256(data).hexdigest() != h['sha256']['profile.json']:
-        raise ValueError('Frozen hull profile checksum mismatch: '+h['id'])
-    meta = json.loads(data)
+def frozen_hull_record(h, filename):
+    """Read a checksum-verified environmental record, not graph geometry."""
+    data = (APP_ROOT/'vocabulary/hulls'/h['id']/filename).read_bytes()
+    if hashlib.sha256(data).hexdigest() != h['sha256'][filename]:
+        raise ValueError('Frozen hull record checksum mismatch: '+h['id']+'/'+filename)
+    return json.loads(data)
+
+
+def allocate(h, r, cargo_mast, *, meta=None):
+    if meta is None:
+        meta = frozen_hull_record(h, 'profile.json')
     graph = r['house_graph']
     parts = build_resolved_parts(graph)
     old = r['study_equal_holds']

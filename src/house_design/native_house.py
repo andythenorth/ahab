@@ -27,10 +27,14 @@ class NativeHouse:
         return part
 
     def box(self, identity, paint, parent, role, *args, **kwargs):
-        return self.add(identity,paint,parent,role,primitives.box_sections(*args,**kwargs))
+        from ..composition.funnel_meshes import native_chamfer_sections
+        factory = native_chamfer_sections if role in ("funnel", "exhaust") else primitives.box_sections
+        return self.add(identity,paint,parent,role,factory(*args,**kwargs))
 
     def cyl(self, identity, paint, parent, role, *args, **kwargs):
-        return self.add(identity,paint,parent,role,primitives.cylinder_sections(*args,**kwargs))
+        from ..composition.funnel_meshes import native_round_sections
+        factory = native_round_sections if role in ("funnel", "exhaust") else primitives.cylinder_sections
+        return self.add(identity,paint,parent,role,factory(*args,**kwargs))
 
 
 def checked_parts(graph):

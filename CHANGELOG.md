@@ -2,6 +2,110 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.8.23-development-candidate — Test contract repair
+
+- Align specialist and role evidence controls with the reserved funnel range
+  162–169. Verify real ownership, obsolete body colours, permissible shared
+  neutral cap/band colours, and leakage of a reserved index outside the funnel.
+- Update literal house/deck palette contracts for existing material aliases;
+  preserve checkerboard phase and assert the roof/funnel reservations.
+- Check ferry storey glazing against the dedicated 16–19 range and the actual
+  window mask, with an unpainted, unoccupied gap.
+- Account for independently owned, unprotected low-rail hits in both the
+  synthetic and native bridge-wing finishing tests. Protect neighbouring
+  components, tall wing panels, apertures and navigation lights; retain the
+  exact rim, transverse orientation and historical opt-in controls.
+- Test-only release: no production code, assets, historical raster goldens,
+  library approval baseline, or suite classifications changed.
+- Validation: `make test JOBS=8` 207 passed; `make test-checks JOBS=4` 63 passed;
+  affected specialist/role/component/ferry/bridge tests including native bridge
+  deck rendering 15 passed. Full machinery/historical raster suite not rerun.
+
+## 0.8.22-development-candidate — Production funnel library consumption
+
+- Resolve conventional cylinders, native working-craft round/chamfered bodies and caps, and RoPax swept/oval variants through named library instances with explicit native fit parameters.
+- Keep existing support, material, shape selection and seeded dimensions; no forced nominal-size quantisation. Round, chamfered, swept and oval families are consumed; rounded rectangle remains a specimen.
+- 960 generated cases checked, 288 native final views pixel-identical with 0.8.21; no visual deferrals. See [production consumption evidence](design-review/funnel-consumption.md).
+
+## 0.8.21-development-candidate — Funnel mesh vocabulary
+
+- Extract common round, native working-craft and tapered geometry construction without changing existing production dimensions.
+- Add five experimental funnel mesh definitions with discrete size and crown presets, and a single-solid instance/singleton authoring resolver.
+- Regenerate the mesh catalogue. Preserve historical fixtures and approval baseline. New shapes are not yet automatically selected by production grammars.
+- 28 recipe hashes and 12 native views match 0.8.20; one existing material-ramp test failure remains. See `design-review/funnel-mesh-consolidation.md`.
+
+## 0.8.20-development-candidate — Decal coverage and complete light housings
+
+- Add solid 2×2 and 2×3 access-door stencils; retain narrow solid doors and the existing panelled arrangement. Exact ordinary projected access/vent footprints reuse the atlas.
+- Use fixed black–light–black house/wing sidelights (183/94), or single pixels on existing mast mounts. No partial housing; all-heading merchant selection and mast fallback retained. Inland mast lights use the common indices.
+- Bring working craft, fishing vessels and hovercraft into common glazing. Promote exact projected native panes to atlas stencils without resizing irregular or larger physical apertures. No new randomness or graph/schema migration.
+- Retain larger/specialist projected cutouts and equipment geometry. See the coverage notes and genuine all-family render comparison in design-review.
+- The stricter light policy may reject previously visible wall lights. Targeted tests pass; historical raster and full-suite approval remains outstanding.
+
+## 0.8.19-development-candidate — Fixed decal atlas
+
+Replace eleven mixed decal/whole-façade definitions with twelve fixed native stencils, including four rectangular window sizes. Shared directional purple glazing across migrated families; native placement constraints and reusable deterministic attraction/clearance/repetition separate from the selected stencil. Existing physical projected bays, support graphs, seeds and lighting-independent arrangements retained. Mail material finishing separated; navigation pair planning retained. Rebuild the Studio atlas. See [decal atlas migration](design-review/decal-atlas.md); historical goldens and approval baseline unchanged.
+
+## 0.8.18-development-candidate — Palette ownership experiment
+
+Reserve 40–47 for house roofs, trial 162–165 within the 162–169 funnel reservation, retain port light 183 and declare the existing purple hull shader (136–142) as a seventh material. Migrate known conflicting paint roles at their source layers. See [palette reservation review](design-review/palette-reservations.md).
+
+## 0.8.17-development-candidate — Six canonical materials
+
+Collapse the material registry from eleven to six definitions. Ochre becomes timber; timber deck variants share one ramp; neutral deck serves conventional flat roofs; wheelhouse roof uses fixed reserved indices 162–165. Move hover trim off that ramp. Deduplicate R26 finish presets to eleven, trial wall-derived rail contrast and directional glazing. Rebuild catalogue with actual native renders. Historical raster fixture files and library approval baseline are not updated. See [material consolidation](design-review/material-consolidation.md).
+
+## 0.8.16-development-candidate — Unconditional production funnel material
+
+Remove the production funnel policy switch; retain explicit low-level fixture replay pending regression migration.
+
+## 0.8.15-development-candidate — Single funnel material
+
+Replace the ten production colour-named funnel definitions with `funnel.painted-steel`. New Studio recipes use the common R124 conventional cylinder shader and a single reserved body palette; preserve existing cap/band intent and geometry-specific lighting for swept and working-craft funnels. Retain legacy lookup and unmarked graph replay; no palette byte, hull, fixture or approval-baseline changes. See [canonical funnel review](design-review/canonical-funnel.md).
+
+## 0.8.14-development-candidate — Material shader inventory and adoption
+
+Route existing exact conventional roof, rail restoration, GCV, early collier and selected freight material treatments through the canonical library. Record current funnel equivalence and roof palette ownership conflicts using controlled Ahab specimens. No new definitions, palette reservations or approval changes. See [material library review](design-review/material-library-review.md).
+
+## 0.8.13-development-candidate — Paired merchant navigation lights
+
+New R26 wing experiments select one symmetric physical pair from actual native face ownership and finished aperture masks. Prefer wing panels, then the upper supporting wall, then the remaining supporting wall, then an existing eligible solid roof T-mast. Require six lateral headings and broadside backing for walls; oblique backing is optional. No LOA threshold, geometry edits or new library identifiers. Failed placement is reported in Studio and render records; old recipes retain the local painter. See [paired navigation study](design-review/merchant-navigation.md).
+
+## 0.8.12-development-candidate — Complete bridge deck perimeter
+
+Add the two beamwise aft rail returns to newly generated experimental R26 bridges, with or without wings. Existing front rails/solid panels remain unchanged. The rails end at the wheelhouse footprint and share the existing open rail section. Extend deck rim ownership to rear-facing walls. Retain reviewed replay and previously saved geometry. See [transverse bridge rails](design-review/bridge-deck-transverse-rails.md).
+
+## 0.8.11-development-candidate — Expose deck aft of bridge wings
+
+Use the same thin ordinary safety rails with wings on and off; on winged bridges the exposed deck aft of the solid walls receives the shared deck material and owned edge treatment. Retain solid panels, support geometry and old graph replay. See [aft bridge deck study](design-review/bridge-deck-aft-exposure.md).
+
+## 0.8.10-development-candidate — Exposed wingless bridge deck
+
+Replace the wingless solid low rail with a thin subpixel proxy. Preserve the supporting-storey envelope and reviewed wing-on geometry; paint the visible bridge deck using the shared deck material and consolidate the rail highlight onto the descending wall where no physical rail is sampled. New off recipes opt in; historical graph replay is unchanged. See [deck exposure study](design-review/bridge-deck-exposure.md).
+
+## 0.8.09-development-candidate — Boolean bridge wings
+
+Replace the three experimental wing choices with a boolean. Wing walls reach the existing supporting-storey edges; the off configuration uses low deck rails. Do not vary deck beam, wheelhouse geometry or stairs to select wings. Studio samples on/off; the default reviewed replay remains exact. Document Ahab terminology and the component/composition API in `composition.md`. No new library identifiers or approval-baseline changes.
+
+## 0.8.08-development-candidate — Seeded merchant bridge wings
+
+Extract the reviewed wing/rail geometry as `wing.merchant-panelled`. Studio generation and rerolls sample broad, compatible narrow, or no-wing options independently of the existing wheelhouse and cargo arrangements. Lower-storey deck ownership and conditional navigation-light mounting are retained; wingless lights use the shared local running-light decal. Historical broad replay remains the default low-level API policy. See [bridge-wing study](design-review/bridge-wings.md). New visual presets remain experimental.
+
+## 0.8.07-development-candidate — Wheelhouse-first collier assembly
+
+Resolve the existing R26 wheelhouse against the frozen hull environment before deriving its lower storey and deck-edge geometry. Retain physical support edges and native part order; use existing linked cargo allocation to settle longitudinal placement. No new vocabulary, visual policy or hull geometry. See [wheelhouse-first collier proof](design-review/collier-topdown.md).
+
+## 0.8.06-development-candidate — R26 modular wheelhouse and global navigation
+
+Activate the experimental R26 wheelhouse assembly on reviewed collier graphs, backed by independent material, decal and mesh libraries. Retain six existing enclosure geometries and 18 inherited configurations, historical mounting endpoints and finish rules. Add a Meshes catalogue, real native previews, mesh expansion warnings and common sticky global Studio navigation. No baseline approval or new palette reservation. See [delivery verification](design-review/r26-reference-delivery.md).
+
+## 0.8.05-development-candidate — Existing composition treatment adoption
+
+Use existing material and steam-mail decal definitions in barge, reviewed collier and RoPax finishing paths. Preserve existing palette, lighting, masks, geometry and paint order. No library additions or baseline updates. Record proposed finished wheelhouse and mast extraction scopes at the owner approval gate; no speculative components registered. See [migration review](design-review/composition-migration-gate.md).
+
+## 0.8.04-development-candidate — Composition vocabulary recovery
+
+Rebased exclusively on supplied 0.8.03. Add executable material/decal/component registries, isolated demonstration specimens, cross-linked Studio catalogues, reproducible native previews and advisory expansion detection. Extract current GCV and mail wheelhouse exemplars from authoritative graphs and share existing GCV glazing, deck painting, steam glazing and collier solid roof-mast operations. Preserve graph, hull, rendering core, livery ownership, test suites and historical raster fixtures. Candidate pending full verification; see [composition vocabulary](composition.md).
+
 ## 0.8.03-development — Modular testing by engineering purpose
 
 Separate routine design/grammar verification, shared machinery and golden raster regressions, and validator positive/negative controls. Explicit method-level suite memberships preserve historical test IDs and all original assertions. Add Makefile entry points and fail-closed inventory checks; routine `make test` runs design and validator controls. Substantial refactoring requires `make test-all`. No hull, renderer, grammar, historical fixture or expected hash changes. See [test policy](design-review/test-policy.md).

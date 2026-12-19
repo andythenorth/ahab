@@ -1,0 +1,48 @@
+{
+  "base": "0.8.14-material-review",
+  "candidate": "0.8.15-development-candidate",
+  "routine": {
+    "command": "make test JOBS=0",
+    "status": "incomplete at packaging",
+    "passed_reported": 179,
+    "selected": 202,
+    "failures_reported": 0
+  },
+  "focused": {
+    "passed": 13,
+    "deselected": 3,
+    "command": "python -m pytest tests/test_composition.py tests/test_role_evidence.py tests/test_funnel_livery.py -k 'not production_rasters and not component_finishing_and_laboratory and not components_extracted_from_authoritative_graph' -q"
+  },
+  "historical": {
+    "command": "python -m pytest -q tests/test_collier_r26.py tests/test_0663_funnel_rails.py tests/test_0664_contact.py",
+    "status": "incomplete at packaging",
+    "progress": "..."
+  },
+  "studio": {
+    "generate": "canonical marker verified",
+    "reroll": "canonical marker verified",
+    "materials_api": "HTTP success"
+  },
+  "library_check": "exit success; advisory warnings retained",
+  "catalogue": {
+    "definitions": 41,
+    "materials": 11,
+    "reference_pngs": 172,
+    "vessel_examples": 8
+  },
+  "raster": {
+    "specimens_matching_R124": 48,
+    "specimens_compared": 48,
+    "vessel_views": 128,
+    "changed": 87,
+    "identical": 41,
+    "changed_pixels": 1199,
+    "ownership_failures": 0
+  },
+  "limitations": [
+    "Full machinery suite and parallel performance not verified",
+    "Roof reservation deferred",
+    "Historical checks not signed off",
+    "No live browser interaction tested"
+  ]
+}

@@ -1,0 +1,1003 @@
+{
+  "headings": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "comparison": {
+    "funnel.ochre": {
+      "N": {
+        "current": "1c3240bb41ec248e475d32e3f2dcb38141bc583b4c82b883377402720ecb74a1",
+        "historical": "ebe14d18525463314c720094fdb850572cef7638d9ef6659596efd5e941f7e92",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NE": {
+        "current": "1c3240bb41ec248e475d32e3f2dcb38141bc583b4c82b883377402720ecb74a1",
+        "historical": "ebe14d18525463314c720094fdb850572cef7638d9ef6659596efd5e941f7e92",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "E": {
+        "current": "1c3240bb41ec248e475d32e3f2dcb38141bc583b4c82b883377402720ecb74a1",
+        "historical": "ebe14d18525463314c720094fdb850572cef7638d9ef6659596efd5e941f7e92",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SE": {
+        "current": "1c3240bb41ec248e475d32e3f2dcb38141bc583b4c82b883377402720ecb74a1",
+        "historical": "ebe14d18525463314c720094fdb850572cef7638d9ef6659596efd5e941f7e92",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "S": {
+        "current": "1c3240bb41ec248e475d32e3f2dcb38141bc583b4c82b883377402720ecb74a1",
+        "historical": "ebe14d18525463314c720094fdb850572cef7638d9ef6659596efd5e941f7e92",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SW": {
+        "current": "1c3240bb41ec248e475d32e3f2dcb38141bc583b4c82b883377402720ecb74a1",
+        "historical": "ebe14d18525463314c720094fdb850572cef7638d9ef6659596efd5e941f7e92",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "W": {
+        "current": "1c3240bb41ec248e475d32e3f2dcb38141bc583b4c82b883377402720ecb74a1",
+        "historical": "ebe14d18525463314c720094fdb850572cef7638d9ef6659596efd5e941f7e92",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NW": {
+        "current": "1c3240bb41ec248e475d32e3f2dcb38141bc583b4c82b883377402720ecb74a1",
+        "historical": "ebe14d18525463314c720094fdb850572cef7638d9ef6659596efd5e941f7e92",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      }
+    },
+    "funnel-rounded.ochre": {
+      "N": {
+        "current": "daecc59763066780c70601a3a632cb74dbe09e1cbe81a92ffed10ccf041ad0ad",
+        "historical": "f2f917c4447c1aa759fd607799113d0e1410a93abb96c5625eece9655ed7f779",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NE": {
+        "current": "daecc59763066780c70601a3a632cb74dbe09e1cbe81a92ffed10ccf041ad0ad",
+        "historical": "f2f917c4447c1aa759fd607799113d0e1410a93abb96c5625eece9655ed7f779",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "E": {
+        "current": "daecc59763066780c70601a3a632cb74dbe09e1cbe81a92ffed10ccf041ad0ad",
+        "historical": "f2f917c4447c1aa759fd607799113d0e1410a93abb96c5625eece9655ed7f779",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SE": {
+        "current": "daecc59763066780c70601a3a632cb74dbe09e1cbe81a92ffed10ccf041ad0ad",
+        "historical": "f2f917c4447c1aa759fd607799113d0e1410a93abb96c5625eece9655ed7f779",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "S": {
+        "current": "daecc59763066780c70601a3a632cb74dbe09e1cbe81a92ffed10ccf041ad0ad",
+        "historical": "f2f917c4447c1aa759fd607799113d0e1410a93abb96c5625eece9655ed7f779",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SW": {
+        "current": "daecc59763066780c70601a3a632cb74dbe09e1cbe81a92ffed10ccf041ad0ad",
+        "historical": "f2f917c4447c1aa759fd607799113d0e1410a93abb96c5625eece9655ed7f779",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "W": {
+        "current": "daecc59763066780c70601a3a632cb74dbe09e1cbe81a92ffed10ccf041ad0ad",
+        "historical": "f2f917c4447c1aa759fd607799113d0e1410a93abb96c5625eece9655ed7f779",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NW": {
+        "current": "daecc59763066780c70601a3a632cb74dbe09e1cbe81a92ffed10ccf041ad0ad",
+        "historical": "f2f917c4447c1aa759fd607799113d0e1410a93abb96c5625eece9655ed7f779",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      }
+    },
+    "funnel.black": {
+      "N": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "7e5e141b68577b792cc5fa8932570d1459b5f3e5fbc900cd4c9b8babdf482a7c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "NE": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "7e5e141b68577b792cc5fa8932570d1459b5f3e5fbc900cd4c9b8babdf482a7c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "E": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "7e5e141b68577b792cc5fa8932570d1459b5f3e5fbc900cd4c9b8babdf482a7c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "SE": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "7e5e141b68577b792cc5fa8932570d1459b5f3e5fbc900cd4c9b8babdf482a7c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "S": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "7e5e141b68577b792cc5fa8932570d1459b5f3e5fbc900cd4c9b8babdf482a7c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "SW": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "7e5e141b68577b792cc5fa8932570d1459b5f3e5fbc900cd4c9b8babdf482a7c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "W": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "7e5e141b68577b792cc5fa8932570d1459b5f3e5fbc900cd4c9b8babdf482a7c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "NW": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "7e5e141b68577b792cc5fa8932570d1459b5f3e5fbc900cd4c9b8babdf482a7c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      }
+    },
+    "funnel-rounded.black": {
+      "N": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "30c3252bf1483e84bda00161f5770df75e93353ca28fa62939b427e8534bc6c8",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NE": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "30c3252bf1483e84bda00161f5770df75e93353ca28fa62939b427e8534bc6c8",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "E": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "30c3252bf1483e84bda00161f5770df75e93353ca28fa62939b427e8534bc6c8",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SE": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "30c3252bf1483e84bda00161f5770df75e93353ca28fa62939b427e8534bc6c8",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "S": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "30c3252bf1483e84bda00161f5770df75e93353ca28fa62939b427e8534bc6c8",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SW": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "30c3252bf1483e84bda00161f5770df75e93353ca28fa62939b427e8534bc6c8",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "W": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "30c3252bf1483e84bda00161f5770df75e93353ca28fa62939b427e8534bc6c8",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NW": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "30c3252bf1483e84bda00161f5770df75e93353ca28fa62939b427e8534bc6c8",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      }
+    },
+    "funnel.red": {
+      "N": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "a4531a64867218ba2b7f859ac3ab8e527941200d6aa7e0c67bef8094531944a0",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "NE": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "a4531a64867218ba2b7f859ac3ab8e527941200d6aa7e0c67bef8094531944a0",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "E": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "a4531a64867218ba2b7f859ac3ab8e527941200d6aa7e0c67bef8094531944a0",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "SE": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "a4531a64867218ba2b7f859ac3ab8e527941200d6aa7e0c67bef8094531944a0",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "S": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "a4531a64867218ba2b7f859ac3ab8e527941200d6aa7e0c67bef8094531944a0",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "SW": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "a4531a64867218ba2b7f859ac3ab8e527941200d6aa7e0c67bef8094531944a0",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "W": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "a4531a64867218ba2b7f859ac3ab8e527941200d6aa7e0c67bef8094531944a0",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      },
+      "NW": {
+        "current": "e6aa6e0e2926a972ed98884a86c769c55368c3ce1a2f6b151b4fb41a3fdca709",
+        "historical": "a4531a64867218ba2b7f859ac3ab8e527941200d6aa7e0c67bef8094531944a0",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          182,
+          184
+        ]
+      }
+    },
+    "funnel-rounded.red": {
+      "N": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "567c068c2e3e507e3f68916bdbf86712dd697e3756cdd7430d4889e5e81a0d16",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NE": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "567c068c2e3e507e3f68916bdbf86712dd697e3756cdd7430d4889e5e81a0d16",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "E": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "567c068c2e3e507e3f68916bdbf86712dd697e3756cdd7430d4889e5e81a0d16",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SE": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "567c068c2e3e507e3f68916bdbf86712dd697e3756cdd7430d4889e5e81a0d16",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "S": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "567c068c2e3e507e3f68916bdbf86712dd697e3756cdd7430d4889e5e81a0d16",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SW": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "567c068c2e3e507e3f68916bdbf86712dd697e3756cdd7430d4889e5e81a0d16",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "W": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "567c068c2e3e507e3f68916bdbf86712dd697e3756cdd7430d4889e5e81a0d16",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NW": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "567c068c2e3e507e3f68916bdbf86712dd697e3756cdd7430d4889e5e81a0d16",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      }
+    },
+    "funnel.buff": {
+      "N": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "a00c6e9a112045f92c7a0fa3233af60e9637d71e3cb95d4b77d6fd3675d7381e",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NE": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "a00c6e9a112045f92c7a0fa3233af60e9637d71e3cb95d4b77d6fd3675d7381e",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "E": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "a00c6e9a112045f92c7a0fa3233af60e9637d71e3cb95d4b77d6fd3675d7381e",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SE": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "a00c6e9a112045f92c7a0fa3233af60e9637d71e3cb95d4b77d6fd3675d7381e",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "S": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "a00c6e9a112045f92c7a0fa3233af60e9637d71e3cb95d4b77d6fd3675d7381e",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SW": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "a00c6e9a112045f92c7a0fa3233af60e9637d71e3cb95d4b77d6fd3675d7381e",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "W": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "a00c6e9a112045f92c7a0fa3233af60e9637d71e3cb95d4b77d6fd3675d7381e",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NW": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "a00c6e9a112045f92c7a0fa3233af60e9637d71e3cb95d4b77d6fd3675d7381e",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      }
+    },
+    "funnel-rounded.buff": {
+      "N": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "1cee6dee725a543025a1cc7232099bbc7c53cc0c3454f96c007381348eef7084",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NE": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "1cee6dee725a543025a1cc7232099bbc7c53cc0c3454f96c007381348eef7084",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "E": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "1cee6dee725a543025a1cc7232099bbc7c53cc0c3454f96c007381348eef7084",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SE": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "1cee6dee725a543025a1cc7232099bbc7c53cc0c3454f96c007381348eef7084",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "S": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "1cee6dee725a543025a1cc7232099bbc7c53cc0c3454f96c007381348eef7084",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SW": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "1cee6dee725a543025a1cc7232099bbc7c53cc0c3454f96c007381348eef7084",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "W": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "1cee6dee725a543025a1cc7232099bbc7c53cc0c3454f96c007381348eef7084",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NW": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "1cee6dee725a543025a1cc7232099bbc7c53cc0c3454f96c007381348eef7084",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      }
+    },
+    "funnel.generic": {
+      "N": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "569957d9330ccfd0ef0ebf5a6d3a428ad6e29a3daf41d0c3ae0b0d7e1f14e98c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NE": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "569957d9330ccfd0ef0ebf5a6d3a428ad6e29a3daf41d0c3ae0b0d7e1f14e98c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "E": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "569957d9330ccfd0ef0ebf5a6d3a428ad6e29a3daf41d0c3ae0b0d7e1f14e98c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SE": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "569957d9330ccfd0ef0ebf5a6d3a428ad6e29a3daf41d0c3ae0b0d7e1f14e98c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "S": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "569957d9330ccfd0ef0ebf5a6d3a428ad6e29a3daf41d0c3ae0b0d7e1f14e98c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SW": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "569957d9330ccfd0ef0ebf5a6d3a428ad6e29a3daf41d0c3ae0b0d7e1f14e98c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "W": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "569957d9330ccfd0ef0ebf5a6d3a428ad6e29a3daf41d0c3ae0b0d7e1f14e98c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NW": {
+        "current": "0750bf50f40080f5646f1e732983da8ed9d8294ccfc6c53a0e270694569fc426",
+        "historical": "569957d9330ccfd0ef0ebf5a6d3a428ad6e29a3daf41d0c3ae0b0d7e1f14e98c",
+        "roles": "20c5349efd40cafab3dbf3a2ec472440b3f7986c6e4eed924dc28c788ded3f09",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      }
+    },
+    "funnel-rounded.generic": {
+      "N": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "be4bd59d2ac2221cc87050a0e8f23da527560fa2b6072d3ce2a75e5a1603db1c",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NE": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "be4bd59d2ac2221cc87050a0e8f23da527560fa2b6072d3ce2a75e5a1603db1c",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "E": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "be4bd59d2ac2221cc87050a0e8f23da527560fa2b6072d3ce2a75e5a1603db1c",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SE": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "be4bd59d2ac2221cc87050a0e8f23da527560fa2b6072d3ce2a75e5a1603db1c",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "S": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "be4bd59d2ac2221cc87050a0e8f23da527560fa2b6072d3ce2a75e5a1603db1c",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "SW": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "be4bd59d2ac2221cc87050a0e8f23da527560fa2b6072d3ce2a75e5a1603db1c",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "W": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "be4bd59d2ac2221cc87050a0e8f23da527560fa2b6072d3ce2a75e5a1603db1c",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      },
+      "NW": {
+        "current": "71d8feecef6be793f7be13de98dfa45e944131da7ef8ba02a1dd71f051e21305",
+        "historical": "be4bd59d2ac2221cc87050a0e8f23da527560fa2b6072d3ce2a75e5a1603db1c",
+        "roles": "55f684e8f2db38d5467a3db9caa900029b0681aa589bc0b78ea7326c1a621faa",
+        "body": [
+          180,
+          181,
+          182,
+          184
+        ]
+      }
+    }
+  },
+  "current_equal_groups": [
+    [
+      "funnel.ochre"
+    ],
+    [
+      "funnel-rounded.ochre"
+    ],
+    [
+      "funnel.black",
+      "funnel.red"
+    ],
+    [
+      "funnel-rounded.black",
+      "funnel-rounded.red",
+      "funnel-rounded.buff",
+      "funnel-rounded.generic"
+    ],
+    [
+      "funnel.buff",
+      "funnel.generic"
+    ]
+  ],
+  "roof_trial": {
+    "mapping": {
+      "41": 162,
+      "42": 163,
+      "43": 164,
+      "44": 165
+    },
+    "approved": false,
+    "headings": {
+      "N": {
+        "changed": 220,
+        "indices": [
+          162,
+          163,
+          164,
+          165
+        ]
+      },
+      "NE": {
+        "changed": 224,
+        "indices": [
+          162,
+          163,
+          164,
+          165
+        ]
+      },
+      "E": {
+        "changed": 220,
+        "indices": [
+          162,
+          163,
+          164,
+          165
+        ]
+      },
+      "SE": {
+        "changed": 224,
+        "indices": [
+          162,
+          163,
+          164,
+          165
+        ]
+      },
+      "S": {
+        "changed": 220,
+        "indices": [
+          162,
+          163,
+          164,
+          165
+        ]
+      },
+      "SW": {
+        "changed": 224,
+        "indices": [
+          162,
+          163,
+          164,
+          165
+        ]
+      },
+      "W": {
+        "changed": 220,
+        "indices": [
+          162,
+          163,
+          164,
+          165
+        ]
+      },
+      "NW": {
+        "changed": 224,
+        "indices": [
+          162,
+          163,
+          164,
+          165
+        ]
+      }
+    }
+  }
+}

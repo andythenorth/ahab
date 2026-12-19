@@ -94,8 +94,8 @@ def build_parts(hull, graph):
             if b-a < width or lo > y-radius+1e-6 or hi < y+radius-1e-6:
                 raise ValueError(f'{name}: funnel does not fit its support')
             x = (a+b)/2
-            part = dict(name=part_name(node), cylinder=[x,y,bottom,radius,height],
-                        segments=24, fixed=False, smooth=True, window=False)
+            from ..composition.funnel_meshes import cylinder_part
+            part = cylinder_part(part_name(node),(x,y,bottom),radius,height,window=False)
             funnels.append(x)
         else:
             part = dict(name=part_name(node),

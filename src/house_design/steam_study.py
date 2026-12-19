@@ -2,6 +2,7 @@
 import numpy as np
 from shapely.geometry import Polygon, Point, box
 from .operations import rng, footprint, top, bottom
+from ..composition.funnel_meshes import cylinder_part
 from ..component_geometry import shell
 from .resolved import graph_from_parts
 from ..hull import hull_rings, SCALE, native_deck_profile
@@ -24,7 +25,7 @@ def compose_study(h,f,seed,index,mode):
         p=shell(name,[a,a+c,b-c,b],np.array([width/2-c*.65,width/2,width/2,width/2-c*.65]),cy,z0,z1)
         p['house_decals']=decals; return add(p,parent)
     def funnel(parent,x,rad,height,name):
-        return add(dict(name=name,cylinder=[x,cy,top(parent)-.1,rad,height],segments=24,fixed=False,smooth=True,steam_funnel=True),parent['name'])
+        return add(cylinder_part(name,(x,cy,top(parent)-.1),rad,height,steam_funnel=True),parent['name'])
     if f=='pax':
         # Two layout topologies. The first deck is enclosed almost to the ends,
         # the upper deck provides a stepped, narrower silhouette and terraces.

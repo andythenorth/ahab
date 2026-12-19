@@ -58,3 +58,4 @@ Optional browser tests require Playwright and Chromium:
 - [Release history](CHANGELOG.md)
 - [Design review](design-review/README.md) (development)
 - [Repository conventions](AGENTS.md) (development)
+- [Composition vocabulary and specimen laboratory](composition.md)

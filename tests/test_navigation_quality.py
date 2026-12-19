@@ -25,17 +25,21 @@ class NavigationQuality(unittest.TestCase):
     def test_backing_preferred_but_one_suffices(self):
         p=np.full((5,9),13,np.uint8);p[2,4]=183;p[2,3]=p[2,5]=1
         visible=np.ones_like(p,bool);a=np.zeros_like(visible)
-        for backs in ([3,5],[3]):
+        for backs in ([3,5],):
             e=navigation_evidence(p,visible,a,[(2,4,183,backs)])
             f=navigation_detail_findings(e,'SW')
             self.assertEqual([x.status for x in f],['pass']*3)
+        e=navigation_evidence(p,visible,a,[(2,4,183,[3])])
+        self.assertTrue(report(navigation_detail_findings(e),validation='strict')['blocked'])
         e=navigation_evidence(p,visible,a,[(2,4,183,[])])
         self.assertTrue(report(navigation_detail_findings(e),validation='strict')['blocked'])
+        e=navigation_evidence(p,visible,a,[(2,4,183,[])],mount='mast')
+        self.assertEqual([x.status for x in navigation_detail_findings(e)],['pass','pass','unchecked'])
 
     def test_backing_clearance_not_colour_clearance(self):
-        p=np.full((5,9),13,np.uint8);p[2,4]=183;p[2,5]=1
+        p=np.full((5,9),13,np.uint8);p[2,4]=183;p[2,3]=p[2,5]=1
         visible=np.ones_like(p,bool);a=np.zeros_like(visible);a[2,6]=True
-        e=navigation_evidence(p,visible,a,[(2,4,183,[5])]);f=navigation_detail_findings(e)
+        e=navigation_evidence(p,visible,a,[(2,4,183,[3,5])]);f=navigation_detail_findings(e)
         self.assertEqual([x.status for x in f],['pass','pass','fail'])
         visible[2,4]=False
         self.assertEqual([x.status for x in navigation_detail_findings(navigation_evidence(p,visible,a,[(2,4,183,[5])]))],['unchecked']*3)

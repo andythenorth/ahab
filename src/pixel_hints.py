@@ -118,16 +118,11 @@ def paint(ids, normals, loc, draft, deck_height, parts=(), grey=False, *,
     cap = ids == 5
     x, y, z = loc.transpose(2, 0, 1)
     parity = (checkerboard(ids.shape)).astype(np.uint8)
-    horizontal = normals.copy()
-    horizontal[..., 2] = 0
-    horizontal /= np.maximum(np.linalg.norm(horizontal, axis=-1, keepdims=True), 1e-8)
-    light = horizontal @ np.array([.72, -.33, 0.])
+    from .composition.hull_shader import light_levels
+    light, levels = light_levels(normals, z, draft, deck_height)
     bottom = visible & ~np.pad(visible, ((0, 1), (0, 0)))[1:]
     boot = side & ((z < draft * .64) | (bottom & (z < draft + .25)))
     tops = side & ~boot
-    height = np.clip((z - draft * .64) / max(deck_height - draft * .64, .1), 0, 1.3)
-    levels = np.clip(np.floor(.75 + 2.65 * height + 1.65 * light + .15), 0, 6).astype(np.uint8)
-
     paint = np.zeros(ids.shape, np.uint8)
     paint[tops] = 136 + levels[tops]
     paint[boot] = np.where((bottom | (light < -.05))[boot], 178, 179)
@@ -164,7 +159,7 @@ def paint(ids, normals, loc, draft, deck_height, parts=(), grey=False, *,
     else:
         if generation == 2:
             diagonal = heading in ('N', 'E', 'S', 'W')
-            paint[boot] = np.where(diagonal & (light[boot] >= -.05), 42, 41)
+            paint[boot] = np.where(diagonal & (light[boot] >= -.05), 179, 178)
         if generation in (2, 3):
             stripe = boot & eligible
             lower = stripe & _shift(stripe, -1, 0) & ~_shift(stripe, 1, 0)

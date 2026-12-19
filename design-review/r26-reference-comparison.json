@@ -1,0 +1,2164 @@
+{
+  "base": "ahab-0.8.05-composition-candidate.zip",
+  "cases": [
+    {
+      "hull": "collier-g2-80-r20-e",
+      "seed": 42,
+      "ordinal": 0,
+      "strength": 1,
+      "label": "E / 80-F3-white-2-barge/80-B5",
+      "geometry": [
+        7.34,
+        10.05114,
+        4.2
+      ],
+      "wall": "white",
+      "component": {
+        "geometry": "80-compact",
+        "material": "house.white",
+        "grey_roof": false,
+        "aperture_mode": "D",
+        "mast_height": 5.4
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "8e55157db7d00e06819c1c97e127e5cb1b342107b26a88c5ce5904bd81ce4dc4",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "8e55157db7d00e06819c1c97e127e5cb1b342107b26a88c5ce5904bd81ce4dc4",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "b138a5432e95d72a6cf0a62e63b3632014e0df68202ecc9797884640503eec83",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "b138a5432e95d72a6cf0a62e63b3632014e0df68202ecc9797884640503eec83",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "67ca40b584de96d50d9fe3d5cdb587a9172d6c74b5301cbbb03e7b8730bc3788",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "67ca40b584de96d50d9fe3d5cdb587a9172d6c74b5301cbbb03e7b8730bc3788",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "65ee56e168ef54cc30904ca162c2ad74aa3b8db7b28da1793ed93068132ac3f0",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "65ee56e168ef54cc30904ca162c2ad74aa3b8db7b28da1793ed93068132ac3f0",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "73a7cf83641723b1caf440a8fe484b8122bef24abdbf2362ff080b28ed6a55ca",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "73a7cf83641723b1caf440a8fe484b8122bef24abdbf2362ff080b28ed6a55ca",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "9a1c7124d72e72368c747168be8e93833630a7beaa31864d01bde467b38773a7",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "9a1c7124d72e72368c747168be8e93833630a7beaa31864d01bde467b38773a7",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "cc62c12758970949cd52ad5c2156c0d4630b09b9a75043a9cee0cf15a6ec7e5a",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "cc62c12758970949cd52ad5c2156c0d4630b09b9a75043a9cee0cf15a6ec7e5a",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "370fcca744829debd587421273c91f18435a11a7d5d9642844fac77ed34af0c1",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "370fcca744829debd587421273c91f18435a11a7d5d9642844fac77ed34af0c1",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-80-r20-e",
+      "seed": 42,
+      "ordinal": 2,
+      "strength": 1,
+      "label": "E / 80-F1-timber-2/80-B3",
+      "geometry": [
+        7.34,
+        10.05114,
+        4.2
+      ],
+      "wall": "timber",
+      "component": {
+        "geometry": "80-compact",
+        "material": "house.timber",
+        "grey_roof": false,
+        "aperture_mode": "D",
+        "mast_height": 5.4
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "97e6bf1cbef6b542f2f2fade0df6e029e6bdf1dfb42a4d628f7eb5455912df14",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "97e6bf1cbef6b542f2f2fade0df6e029e6bdf1dfb42a4d628f7eb5455912df14",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "bb8f45f5f2d51a891c305e6f51d3cdedf76578b4420a38263f87ba3275fafb20",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "bb8f45f5f2d51a891c305e6f51d3cdedf76578b4420a38263f87ba3275fafb20",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "632fe41a8363c925b27313144a4918a67470f6e8f3d87e052cd8d30782562765",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "632fe41a8363c925b27313144a4918a67470f6e8f3d87e052cd8d30782562765",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "3a538738ae83ee0f45474a1d7fc41bee618afd84b764c7e05fa888c4625342ef",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "3a538738ae83ee0f45474a1d7fc41bee618afd84b764c7e05fa888c4625342ef",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "ee6421f0014b6046ea91a68b9d6fd0f5d0b151e9a048c4c7e9b2b3c65da2d1d8",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "ee6421f0014b6046ea91a68b9d6fd0f5d0b151e9a048c4c7e9b2b3c65da2d1d8",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "1831479aad15facb1ee4959c26822481195ee9f5453356aeba85afc83d79ffeb",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "1831479aad15facb1ee4959c26822481195ee9f5453356aeba85afc83d79ffeb",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "3636d3d5c889d8f4681867d1aeec5c9d92dd8f3a1c30e6aa1e6958a2a264cb41",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "3636d3d5c889d8f4681867d1aeec5c9d92dd8f3a1c30e6aa1e6958a2a264cb41",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "b74eb7016daddc12fb1d974cf4139a28556fbc8cdb9dbd25be22b00678bed191",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "b74eb7016daddc12fb1d974cf4139a28556fbc8cdb9dbd25be22b00678bed191",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-80-r20-b",
+      "seed": 42,
+      "ordinal": 0,
+      "strength": 1,
+      "label": "B / 80-F3-white-2-barge/80-B5",
+      "geometry": [
+        7.34,
+        10.05114,
+        4.2
+      ],
+      "wall": "white",
+      "component": {
+        "geometry": "80-compact",
+        "material": "house.white",
+        "grey_roof": false,
+        "aperture_mode": "D",
+        "mast_height": 5.4
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "bcf03104e1acf13df661359b9308ab6624ec15357af538e90298cd4d0b18bf56",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "bcf03104e1acf13df661359b9308ab6624ec15357af538e90298cd4d0b18bf56",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "36b5d281bfa918126ce5da19cca9c39d65cac036e8b032004ae645008da77973",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "36b5d281bfa918126ce5da19cca9c39d65cac036e8b032004ae645008da77973",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "50e515ed0ee022bf7ccf32afe9cfcb7c51534950b8c74dc3c4d3ef704ef96442",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "50e515ed0ee022bf7ccf32afe9cfcb7c51534950b8c74dc3c4d3ef704ef96442",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "a52c1f532938b5272b5ec6825603d5ba51206853eaf179db21d15dfd0ad0ea27",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "a52c1f532938b5272b5ec6825603d5ba51206853eaf179db21d15dfd0ad0ea27",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "d6af89042b716600accae525fcfec1ebe1f4ac6fa0af5e7194ebefe85cbbad33",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "d6af89042b716600accae525fcfec1ebe1f4ac6fa0af5e7194ebefe85cbbad33",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "7f4f9939ccca6eeac5da014fbc07d65e1918efcce5c46bbfd49e74a2dabd72af",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "7f4f9939ccca6eeac5da014fbc07d65e1918efcce5c46bbfd49e74a2dabd72af",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "92c00679ca04af17e08ebd4f9207ae5184d8990871cd558ceec8cbf6a924f41d",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "92c00679ca04af17e08ebd4f9207ae5184d8990871cd558ceec8cbf6a924f41d",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "c8fe525f9828e1e26c0ce7f96e626e90cf5df843b92952c10d2673026b516dad",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "c8fe525f9828e1e26c0ce7f96e626e90cf5df843b92952c10d2673026b516dad",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-96-r20-e",
+      "seed": 42,
+      "ordinal": 0,
+      "strength": 1,
+      "label": "E / 96-F4-timber-3/96-B3",
+      "geometry": [
+        8.34,
+        12.3675,
+        4.55
+      ],
+      "wall": "timber",
+      "component": {
+        "geometry": "96-broad",
+        "material": "house.timber",
+        "grey_roof": true,
+        "aperture_mode": "D",
+        "mast_height": 9.5
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "a55d1218fe26f9b0c0280cf76152b2e99d811e47c04cc91f98260a46c00f4b82",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "a55d1218fe26f9b0c0280cf76152b2e99d811e47c04cc91f98260a46c00f4b82",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "0f04c9fcbb949964a846eb296f4ad1b505641fa4fa55c610b755fcc0a7b7caf1",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "0f04c9fcbb949964a846eb296f4ad1b505641fa4fa55c610b755fcc0a7b7caf1",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "b341d93a9abdc8c011c407c7f3726c8ce675e88cb3a62a4942fdc84d89237871",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "b341d93a9abdc8c011c407c7f3726c8ce675e88cb3a62a4942fdc84d89237871",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "66f39a6cf7aedb0ff292738d923415bd5a73c7882c46e4850294728dee8f6298",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "66f39a6cf7aedb0ff292738d923415bd5a73c7882c46e4850294728dee8f6298",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "64653b6a56b700f4fd97ac88994760ad8d52f4e05f157aaeff101e1a71a0c239",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "64653b6a56b700f4fd97ac88994760ad8d52f4e05f157aaeff101e1a71a0c239",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "b21c9af0de3603bc2bc4ff92183ca52e3e42acbe8bc4c856ac3b8a1cd101eacf",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "b21c9af0de3603bc2bc4ff92183ca52e3e42acbe8bc4c856ac3b8a1cd101eacf",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "51d38588dcdb563d8d863a17b601bd0a65a3af4319d30d92cde6bc5a071afafb",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "51d38588dcdb563d8d863a17b601bd0a65a3af4319d30d92cde6bc5a071afafb",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "85d5d1fe84fe9ed0395c6ba33852ef1f1eed4a23b8a5b1dbef60f1b01b6b1ec7",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "85d5d1fe84fe9ed0395c6ba33852ef1f1eed4a23b8a5b1dbef60f1b01b6b1ec7",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-96-r20-e",
+      "seed": 42,
+      "ordinal": 2,
+      "strength": 1,
+      "label": "E / 96-F1-timber-2/96-B3",
+      "geometry": [
+        8.34,
+        10.8834,
+        4.2
+      ],
+      "wall": "timber",
+      "component": {
+        "geometry": "96-standard",
+        "material": "house.timber",
+        "grey_roof": false,
+        "aperture_mode": "D",
+        "mast_height": 6.7
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "49743b70deaf8ff01b7994b5df9b30fba7b2825f5b79d053a568cf18ea828fee",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "49743b70deaf8ff01b7994b5df9b30fba7b2825f5b79d053a568cf18ea828fee",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "03dad9e83ac0b8b1c0140c5bcaa8a8a67e868b5741dbb35c46e283845c46725e",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "03dad9e83ac0b8b1c0140c5bcaa8a8a67e868b5741dbb35c46e283845c46725e",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "3e685b041ea5041fbd090ed7aab6eff445284c5d79741fedbd5866b5001d44f2",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "3e685b041ea5041fbd090ed7aab6eff445284c5d79741fedbd5866b5001d44f2",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "1af9e3e46fcfac9cdeb5008193d1abe10cfd6437f32ec3d7a5193a949039c835",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "1af9e3e46fcfac9cdeb5008193d1abe10cfd6437f32ec3d7a5193a949039c835",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "ffd92b7f02cac42f2c92edf0a477b589141ee5ed538bb55dcc1b6b137110d34c",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "ffd92b7f02cac42f2c92edf0a477b589141ee5ed538bb55dcc1b6b137110d34c",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "440bb22269853c0d08d5df70d3faa311c42d461d08e9e21f84e9700f209ee985",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "440bb22269853c0d08d5df70d3faa311c42d461d08e9e21f84e9700f209ee985",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "91d090fdedc42e160b9cd975614652c79e6c3f7b6b875632d6cad9b8d7de6bf9",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "91d090fdedc42e160b9cd975614652c79e6c3f7b6b875632d6cad9b8d7de6bf9",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "2b9c3a60ed17859c4bcfd733e7551ee8fc678dd4e2ae6755e2c7a033ea2ed539",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "2b9c3a60ed17859c4bcfd733e7551ee8fc678dd4e2ae6755e2c7a033ea2ed539",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-96-r20-a",
+      "seed": 42,
+      "ordinal": 0,
+      "strength": 1,
+      "label": "A / 96-F4-timber-3/96-B3",
+      "geometry": [
+        8.34,
+        12.3675,
+        4.55
+      ],
+      "wall": "timber",
+      "component": {
+        "geometry": "96-broad",
+        "material": "house.timber",
+        "grey_roof": true,
+        "aperture_mode": "D",
+        "mast_height": 9.5
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "daf3ab1575096d8f439ec5518bf753b5a7254144c8f727468b2dacdf6c9fa5aa",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "daf3ab1575096d8f439ec5518bf753b5a7254144c8f727468b2dacdf6c9fa5aa",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "5a85e325d42dd004db05ab19f7162973d34f05ea970923105ee96836a0682a00",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "5a85e325d42dd004db05ab19f7162973d34f05ea970923105ee96836a0682a00",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "ef343b860fc3cd61a318f5f273b3e1dd50d63291b19be77c8eb62b5ac64a3c15",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "ef343b860fc3cd61a318f5f273b3e1dd50d63291b19be77c8eb62b5ac64a3c15",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "5009699cdb1d239aed19451f57f88bffa19e343b63f8e61aa9741ed48e52ac8c",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "5009699cdb1d239aed19451f57f88bffa19e343b63f8e61aa9741ed48e52ac8c",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "a500b35db88bb262b95d111a4c1f174a9a1d4f56c7977e6fd13aeb0b38a6ee27",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "a500b35db88bb262b95d111a4c1f174a9a1d4f56c7977e6fd13aeb0b38a6ee27",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "a0a89b1a783e650e7855fde47328431cd564a60678947e727c0fb8df9da44467",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "a0a89b1a783e650e7855fde47328431cd564a60678947e727c0fb8df9da44467",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "3fe0f96b2abc3fb605103d71bb7613afec15a77a7640c1c9d2bb7597b40e2aea",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "3fe0f96b2abc3fb605103d71bb7613afec15a77a7640c1c9d2bb7597b40e2aea",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "13ffcd3d8c8fd7a75269f9a119b1efeeea6775a507e0d078b83580144b372290",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "13ffcd3d8c8fd7a75269f9a119b1efeeea6775a507e0d078b83580144b372290",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-112-r20-a",
+      "seed": 42,
+      "ordinal": 0,
+      "strength": 1,
+      "label": "A / 112-F4-timber-3/112-B4",
+      "geometry": [
+        9.14,
+        13.8225,
+        5.95
+      ],
+      "wall": "timber",
+      "component": {
+        "geometry": "112-broad",
+        "material": "house.timber",
+        "grey_roof": true,
+        "aperture_mode": "C",
+        "mast_height": 11.8
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "78d858b5037b9a439ee97b3511588cafd23c193c41db121f960a478c3d6741b3",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "78d858b5037b9a439ee97b3511588cafd23c193c41db121f960a478c3d6741b3",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "40d7c4a7b1b1d161e51b8d400a790e65ef89a20e390563e01ab3a5fc8aa34e1a",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "40d7c4a7b1b1d161e51b8d400a790e65ef89a20e390563e01ab3a5fc8aa34e1a",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "2903456e0e52ed7ec8911a612733e437bc04d23636e1930568aefb5d08ba3f39",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "2903456e0e52ed7ec8911a612733e437bc04d23636e1930568aefb5d08ba3f39",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "131d1eab5bba84f0717225751f4aa0f466c55065ea6bef7845a4f100fa0da767",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "131d1eab5bba84f0717225751f4aa0f466c55065ea6bef7845a4f100fa0da767",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "36901f06f424c82b6865b5797071fa516b9aa363a948c6454fc0e6fd731eb44f",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "36901f06f424c82b6865b5797071fa516b9aa363a948c6454fc0e6fd731eb44f",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "a10eb1dca5f2c1e52e60d247e4b499a1df8cf90cb57fe77c3dbd0978bea88f25",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "a10eb1dca5f2c1e52e60d247e4b499a1df8cf90cb57fe77c3dbd0978bea88f25",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "7c2c885da0f4c13bc2bdc5774aef621a6cd9b4a454c56009c8eaf1d3dce8fed9",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "7c2c885da0f4c13bc2bdc5774aef621a6cd9b4a454c56009c8eaf1d3dce8fed9",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "6764a86f6156aba322c5180ccfd25539e0692d9d00a0190145a69242fdd3789c",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "6764a86f6156aba322c5180ccfd25539e0692d9d00a0190145a69242fdd3789c",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-112-r20-a",
+      "seed": 42,
+      "ordinal": 1,
+      "strength": 1,
+      "label": "A / 112-F3-white-2-barge/112-B5",
+      "geometry": [
+        9.14,
+        12.1638,
+        5.6
+      ],
+      "wall": "white",
+      "component": {
+        "geometry": "112-standard",
+        "material": "house.white",
+        "grey_roof": true,
+        "aperture_mode": "C",
+        "mast_height": 11.8
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "1fb9946bf75fbde643f330dcfc6e1aa891c61a34371c1d22e165cce90fbbb851",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "1fb9946bf75fbde643f330dcfc6e1aa891c61a34371c1d22e165cce90fbbb851",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "209a5fb942ab4557b5aaaf14d3822d991d3986eab93e8bd9caaafe77384357a7",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "209a5fb942ab4557b5aaaf14d3822d991d3986eab93e8bd9caaafe77384357a7",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "71f4c7b34157edee273e87bfaac7b784395116f5a21377e36eb709a96644bc06",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "71f4c7b34157edee273e87bfaac7b784395116f5a21377e36eb709a96644bc06",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "3a27f6ac1b48c94222133c25395cce7d6201bbf7ef8a156901baa8eee032416e",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "3a27f6ac1b48c94222133c25395cce7d6201bbf7ef8a156901baa8eee032416e",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "5c3d230a83776ca58ff01bc97906d20f42044abc156b7ff3bdeee62d39f45786",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "5c3d230a83776ca58ff01bc97906d20f42044abc156b7ff3bdeee62d39f45786",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "1e337e0a89fababd65a239f29bc270340dab849816f35ad52439583e6e0f68e4",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "1e337e0a89fababd65a239f29bc270340dab849816f35ad52439583e6e0f68e4",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "cffff25b8595f0fa8d65e0a5acef3942a9025174604ff0cdeafde7221f096c08",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "cffff25b8595f0fa8d65e0a5acef3942a9025174604ff0cdeafde7221f096c08",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "b5f13d22bd156900f02f5cac94994d4668dce55fd4d0c9d78cacdee0166e30b5",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "b5f13d22bd156900f02f5cac94994d4668dce55fd4d0c9d78cacdee0166e30b5",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-112-r20-a",
+      "seed": 42,
+      "ordinal": 2,
+      "strength": 1,
+      "label": "A / 112-F1-timber-2/112-B4",
+      "geometry": [
+        9.14,
+        12.1638,
+        5.6
+      ],
+      "wall": "timber",
+      "component": {
+        "geometry": "112-standard",
+        "material": "house.timber",
+        "grey_roof": false,
+        "aperture_mode": "C",
+        "mast_height": 11.8
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "84aa3280386d503ddab64c8ac0468cc2d5a7f564b00f1aa40e73eb6d73908fd6",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "84aa3280386d503ddab64c8ac0468cc2d5a7f564b00f1aa40e73eb6d73908fd6",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "118d12e7b0c9ed8f5b86443c208ac08abdeac70412f80c2210b3a2d448c74d96",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "118d12e7b0c9ed8f5b86443c208ac08abdeac70412f80c2210b3a2d448c74d96",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "4f80d046890ed82b4fa2632a9fdbb247accef85bb56e600194b7a1da2edea3d8",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "4f80d046890ed82b4fa2632a9fdbb247accef85bb56e600194b7a1da2edea3d8",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "f5e1830420d92c5206d9cd4c16bae452c2a7491734c95d512d54a14d5befd084",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "f5e1830420d92c5206d9cd4c16bae452c2a7491734c95d512d54a14d5befd084",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "056543f5b30784bcd7c8e7f5d14915f1b2400bc6112389429dfd39c1483df00d",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "056543f5b30784bcd7c8e7f5d14915f1b2400bc6112389429dfd39c1483df00d",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "885df62337adf8250cc0ba684960f167ab3d440b7e1095130b70460561e84a98",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "885df62337adf8250cc0ba684960f167ab3d440b7e1095130b70460561e84a98",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "101aeaecb67d42518076334cbcb54182d48787c8517d190d771fd600bc41c63f",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "101aeaecb67d42518076334cbcb54182d48787c8517d190d771fd600bc41c63f",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "de36ebf12b55748d2fd7e2f6500cdaa23b2ad12f8f416f535a8ea704c063068b",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "de36ebf12b55748d2fd7e2f6500cdaa23b2ad12f8f416f535a8ea704c063068b",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-112-r20-e",
+      "seed": 42,
+      "ordinal": 0,
+      "strength": 1,
+      "label": "E / 112-F4-timber-3/112-B4",
+      "geometry": [
+        9.14,
+        13.8225,
+        5.95
+      ],
+      "wall": "timber",
+      "component": {
+        "geometry": "112-broad",
+        "material": "house.timber",
+        "grey_roof": true,
+        "aperture_mode": "C",
+        "mast_height": 11.8
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "dd6c221129f3d4b5ec64ac92fe9000e905a7a4fb263007a5a103ce7db59f0be6",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "dd6c221129f3d4b5ec64ac92fe9000e905a7a4fb263007a5a103ce7db59f0be6",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "66acb7688f3c8e68eccb08ecf4ed1bde7f6eee2ae4aa8679cb87a50507bd1465",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "66acb7688f3c8e68eccb08ecf4ed1bde7f6eee2ae4aa8679cb87a50507bd1465",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "8785ccdf24d99a8167c01ed25e50d6f3e4fb0d282debe2a7c05d47b2ab165dcd",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "8785ccdf24d99a8167c01ed25e50d6f3e4fb0d282debe2a7c05d47b2ab165dcd",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "6a9ef1ce8dabe0fde744952fab54e7522f12378ab879f0090b280b6aa6561a00",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "6a9ef1ce8dabe0fde744952fab54e7522f12378ab879f0090b280b6aa6561a00",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "e577e39ef310ed0069b8e38ea5773facfa8dfe74377d5fda3a10ca110c99d7de",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "e577e39ef310ed0069b8e38ea5773facfa8dfe74377d5fda3a10ca110c99d7de",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "114bc451e5783f9fa42456ade51b6ef8d9d97acd3ed0f8004c2bde418dac0069",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "114bc451e5783f9fa42456ade51b6ef8d9d97acd3ed0f8004c2bde418dac0069",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "add07f0591e4ecfdcd3fed3bb619d33209ee055b0861bb65e61b2f2aacfb6d07",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "add07f0591e4ecfdcd3fed3bb619d33209ee055b0861bb65e61b2f2aacfb6d07",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "0f864bcb64012ac2d7cd6f3143be7b3d6146ad87ae3b97cab4148b6f3ad863b1",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "0f864bcb64012ac2d7cd6f3143be7b3d6146ad87ae3b97cab4148b6f3ad863b1",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-128-r20-a",
+      "seed": 42,
+      "ordinal": 0,
+      "strength": 1,
+      "label": "A / D6-white-wide/128-B4",
+      "geometry": [
+        10.19,
+        12.804,
+        5.6
+      ],
+      "wall": "white",
+      "component": {
+        "geometry": "128-standard",
+        "material": "house.white",
+        "grey_roof": false,
+        "aperture_mode": "C",
+        "mast_height": 13.0
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "9d646c38956a3a56ec4a03d4ef93709022b8e67cef9291a519b3597ac959046f",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "9d646c38956a3a56ec4a03d4ef93709022b8e67cef9291a519b3597ac959046f",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "7e8868f5903a0f35959d59c7c674c9278bfdb265785c93ef74ded9dba3184e0f",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "7e8868f5903a0f35959d59c7c674c9278bfdb265785c93ef74ded9dba3184e0f",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "c4c3889e2e2de4f3bb995397e9039f0004597cafdc93e5e4e17b0fd848c39b3e",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "c4c3889e2e2de4f3bb995397e9039f0004597cafdc93e5e4e17b0fd848c39b3e",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "03a5fe9d2e0095af022e434227d7f97323381d1fa34e62463cdf138823ffd92e",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "03a5fe9d2e0095af022e434227d7f97323381d1fa34e62463cdf138823ffd92e",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "db1295de0ca45f170bf519d19fb04f171c2c2f8f6f571690e0327e8b5c6cd6b3",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "db1295de0ca45f170bf519d19fb04f171c2c2f8f6f571690e0327e8b5c6cd6b3",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "781a51f7fc3973ec64fea5f88d4bc40c14716f39b6833edcf370083c4b117d62",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "781a51f7fc3973ec64fea5f88d4bc40c14716f39b6833edcf370083c4b117d62",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "bffb92a0772df0307c5163bfcca79a339ca1d6810b259eff85f050c80987344d",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "bffb92a0772df0307c5163bfcca79a339ca1d6810b259eff85f050c80987344d",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "a47e1f155d9d3de09efcadf897eb5e9e2645774f152572713bc091fd122f112d",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "a47e1f155d9d3de09efcadf897eb5e9e2645774f152572713bc091fd122f112d",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-128-r20-a",
+      "seed": 42,
+      "ordinal": 1,
+      "strength": 1,
+      "label": "A / D4-timber-grey/128-B5",
+      "geometry": [
+        10.19,
+        12.804,
+        5.6
+      ],
+      "wall": "timber",
+      "component": {
+        "geometry": "128-standard",
+        "material": "house.timber",
+        "grey_roof": true,
+        "aperture_mode": "C",
+        "mast_height": 13.0
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "49d7a2509b7e53746b6f04b3f9d5725b403ea4bf0c601539ecdb101cd6083584",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "49d7a2509b7e53746b6f04b3f9d5725b403ea4bf0c601539ecdb101cd6083584",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "2248efbb34be4bbf97f74fe2dbe6d9bb3ba58afc87bd8c6a392e876b6c770229",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "2248efbb34be4bbf97f74fe2dbe6d9bb3ba58afc87bd8c6a392e876b6c770229",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "e13e553527cd50895b2838d911579e83834fde30f6d51a11eaf9e88a2d5de2bf",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "e13e553527cd50895b2838d911579e83834fde30f6d51a11eaf9e88a2d5de2bf",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "2dd579671564690ea9029ee8703da3dfcec66ad893e4681fc91685d040551191",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "2dd579671564690ea9029ee8703da3dfcec66ad893e4681fc91685d040551191",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "e18a0a8ce3de301c261a0c189579f9a4478da65b39e1f1ddb2b2792d1e3aec01",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "e18a0a8ce3de301c261a0c189579f9a4478da65b39e1f1ddb2b2792d1e3aec01",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "b1b65087e5410e58909e43abcc17c25f0cf58509c7f6ae167fc2bcec9fe6fd66",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "b1b65087e5410e58909e43abcc17c25f0cf58509c7f6ae167fc2bcec9fe6fd66",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "7d5a53d17b8598232a755cf3cfccfadd9f8faeaf5b96f2f1740fda80c3cec4ea",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "7d5a53d17b8598232a755cf3cfccfadd9f8faeaf5b96f2f1740fda80c3cec4ea",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "8a5bb34efaff2d8cea0eed72a9a77c2ba38e34ec4e7220f866f82ec2e40b691d",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "8a5bb34efaff2d8cea0eed72a9a77c2ba38e34ec4e7220f866f82ec2e40b691d",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    },
+    {
+      "hull": "collier-g2-128-r20-a",
+      "seed": 42,
+      "ordinal": 3,
+      "strength": 1,
+      "label": "A / D1-ochre-red/128-B5",
+      "geometry": [
+        10.19,
+        12.804,
+        5.6
+      ],
+      "wall": "ochre",
+      "component": {
+        "geometry": "128-standard",
+        "material": "house.ochre",
+        "grey_roof": false,
+        "aperture_mode": "C",
+        "mast_height": 13.0
+      },
+      "headings": {
+        "SE": {
+          "stock": {
+            "pixels": "944a88b4febf970e4aa37c10ccaa575f0d4e444843ef51e0029a1f5eae7ac643",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "944a88b4febf970e4aa37c10ccaa575f0d4e444843ef51e0029a1f5eae7ac643",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "N": {
+          "stock": {
+            "pixels": "1f2264f7a31e6a976052611c7d61ffa450f105d7916096668fafc013df077c92",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "1f2264f7a31e6a976052611c7d61ffa450f105d7916096668fafc013df077c92",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NE": {
+          "stock": {
+            "pixels": "5e13308f24d041c55e5f50687fb5dead0ef5cdb054a908925c94cc207a4dcf64",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "5e13308f24d041c55e5f50687fb5dead0ef5cdb054a908925c94cc207a4dcf64",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "E": {
+          "stock": {
+            "pixels": "36a92344f8fb2ca0941c8ca84d99a6de1d40062233e40404df126fbb9b59beb9",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "36a92344f8fb2ca0941c8ca84d99a6de1d40062233e40404df126fbb9b59beb9",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "NW": {
+          "stock": {
+            "pixels": "52106ca9669331a076b887a8a4e8150f17852b3753c6ebdcd0262cb2421e7e89",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "52106ca9669331a076b887a8a4e8150f17852b3753c6ebdcd0262cb2421e7e89",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "S": {
+          "stock": {
+            "pixels": "7e791465fb22d700588d73eb83d2ba31c907d077738add5eed1fa709e58ab128",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "7e791465fb22d700588d73eb83d2ba31c907d077738add5eed1fa709e58ab128",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "SW": {
+          "stock": {
+            "pixels": "de38ff5f7bf5ca6e59caf41d0df708dfda9151878b39eceb3f8d3f6e666a3b5c",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "de38ff5f7bf5ca6e59caf41d0df708dfda9151878b39eceb3f8d3f6e666a3b5c",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        },
+        "W": {
+          "stock": {
+            "pixels": "c125ee7c2f414689f7ce653762f0b1df65676896ca3eb9c77807843fd74f885f",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          },
+          "candidate": {
+            "pixels": "c125ee7c2f414689f7ce653762f0b1df65676896ca3eb9c77807843fd74f885f",
+            "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+            "size": [
+              128,
+              128
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "exact_pairs": 104
+}

@@ -1,7 +1,8 @@
 """Semantic ray hits for the authored, render-clipped RoPax hulls."""
 import math
 from types import SimpleNamespace
-from src.house_design.material_profiles import WHITE_HOUSE, checkerboard
+from src.house_design.material_profiles import checkerboard
+from ..composition import materials
 import numpy as np
 from .structure_shader import legacy_house_tones
 from ..hull import SCALE, W, H, HEADING_DEGREES
@@ -28,7 +29,7 @@ def trace_heading(s,m,idx,cfg,hd,cache_key=None):
  raw=np.zeros(ids.shape,np.uint8);raw[ids!=0]=np.clip(np.floor(7+3*(norm[ids!=0]@np.array([.4,-.3,.8]))),4,12).astype(np.uint8)
  bh=3.3+(n-64)*.9/64;forebh=1.9+(n-64)*.4/64
  bottom=cfg['TOP']-(forebh+(bh-forebh)*np.clip((x/n-.265)/.025,0,1));white=(ids==1)&(z>=bottom)&(z<=cfg['TOP']+.01)&(x<=cfg['START']*n+.01)&(abs(normlocal[...,2])<.75)
- sh=legacy_house_tones(normlocal);band=base.copy();band[white]=np.array(WHITE_HOUSE,np.uint8)[sh[white]]
+ sh=legacy_house_tones(normlocal);band=base.copy();materials.get("house.white").apply(band,white,normals=normlocal)
  side=white&(abs(normlocal[...,1])>.65)&(abs(normlocal[...,2])<.55)
  return dict(loc=loc,normlocal=normlocal,depth=depth,ids=ids,x=x,z=z,side=side,base=base,raw=raw,band=band)
 

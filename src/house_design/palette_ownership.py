@@ -77,11 +77,11 @@ def role_evidence(pixels, owned, roles):
 
 def combine_roles(rows):
     """Count cross-heading overlaps; never identify an unclassified hit as cap."""
-    from .material_profiles import FUNNEL_LIVERY
+    from .material_profiles import FUNNEL_RESERVED
     totals={name:Counter() for name in ('unclassified','body','cap','band','other')}
     for row in rows:
         for name,c in totals.items():c.update({int(i):n for i,n in row[name].items()})
-    other=set(totals['other']);body=set(totals['body']);reserved=set(FUNNEL_LIVERY)
+    other=set(totals['other']);body=set(totals['body']);reserved=set(FUNNEL_RESERVED)
     return dict(counts={k:dict(v) for k,v in totals.items()},
                 body_outside_reserved=sorted(body-reserved),body_shared=sorted(body&other),
                 reserved_outside_funnel=sorted(other&reserved),

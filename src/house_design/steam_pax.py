@@ -2,6 +2,7 @@
 import copy,random,json
 import numpy as np
 from shapely.geometry import Point
+from ..composition.funnel_meshes import cylinder_part
 from ..paths import APP_ROOT as ROOT
 from .resolved import graph_from_parts
 from .operations import footprint,top,bottom,rng, supported_on
@@ -35,7 +36,7 @@ def generate_parts(base,n,mode,seed,count):
   c=n*pick('pair-centre',[.53,.56,.59]);sep=n*pick('spacing',[.13,.18,.24]);pairs=((v,w) for v in slots for w in slots if w[0]-v[0]>=2*rad+2.2);chosen=min(pairs,key=lambda p:cost(p[0],c-sep/2)+cost(p[1],c+sep/2))
  ref=max(top(p) for x,p in chosen)+height
  for i,(x,p) in enumerate(chosen,1):
-  q=dict(name=f'funnel-{i}',cylinder=[x,cy,top(p)-.08,rad,ref-top(p)],fixed=False,segments=24,smooth=True,steam_funnel=True);parts.append(q);edges.append([p['name'],q['name']])
+  q=cylinder_part(f'funnel-{i}',(x,cy,top(p)-.08),rad,ref-top(p),steam_funnel=True);parts.append(q);edges.append([p['name'],q['name']])
  r.update(id=f'pax-{n}-{mode}-{seed}-{count}F',architecture=f'{mode} / {count} funnel',seed=seed,preview_parts=parts,steam_study=True,steam_iteration=True,mail_holds=[],overlays=dict(hatches=False,gear=False,masts=True),pixel_hints='semantic',deck_colour='warm',decal_style='grouped-bays');r['house_graph']=graph_from_parts(r,parts,dict(topology=mode,support=edges,hold_reservations=[],funnel_count=count));validate(r);return r
 
 def validate(r):

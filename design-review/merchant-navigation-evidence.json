@@ -1,0 +1,982 @@
+[
+  {
+    "length": 80,
+    "wings": true,
+    "plan": {
+      "component": "bridge-island",
+      "component_id": 1,
+      "x": 34.85094951849919,
+      "z": 13.330000000000005,
+      "locations": {
+        "E": [
+          [
+            80,
+            61,
+            94,
+            [
+              60
+            ]
+          ]
+        ],
+        "N": [
+          [
+            77,
+            71,
+            94,
+            []
+          ]
+        ],
+        "NE": [
+          [
+            80,
+            67,
+            94,
+            [
+              66
+            ]
+          ]
+        ],
+        "S": [
+          [
+            80,
+            66,
+            183,
+            [
+              67
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            80,
+            60,
+            183,
+            [
+              61
+            ]
+          ]
+        ],
+        "W": [
+          [
+            77,
+            56,
+            183,
+            []
+          ]
+        ]
+      },
+      "status": "placed",
+      "mount": "support",
+      "owners": {
+        "183": "bridge-island",
+        "94": "bridge-island"
+      }
+    },
+    "headings": {
+      "SW": {
+        "changed_pixels": 3,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NE": {
+        "changed_pixels": 3,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "N": {
+        "changed_pixels": 2,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "E": {
+        "changed_pixels": 2,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "S": {
+        "changed_pixels": 2,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "W": {
+        "changed_pixels": 2,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "SE": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NW": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      }
+    }
+  },
+  {
+    "length": 80,
+    "wings": false,
+    "plan": {
+      "component": "bridge-island",
+      "component_id": 1,
+      "x": 34.85094951849919,
+      "z": 13.330000000000005,
+      "locations": {
+        "E": [
+          [
+            80,
+            61,
+            94,
+            [
+              60
+            ]
+          ]
+        ],
+        "N": [
+          [
+            77,
+            71,
+            94,
+            []
+          ]
+        ],
+        "NE": [
+          [
+            80,
+            67,
+            94,
+            [
+              66
+            ]
+          ]
+        ],
+        "S": [
+          [
+            80,
+            66,
+            183,
+            [
+              67
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            80,
+            60,
+            183,
+            [
+              61
+            ]
+          ]
+        ],
+        "W": [
+          [
+            77,
+            56,
+            183,
+            []
+          ]
+        ]
+      },
+      "status": "placed",
+      "mount": "support",
+      "owners": {
+        "183": "bridge-island",
+        "94": "bridge-island"
+      }
+    },
+    "headings": {
+      "SW": {
+        "changed_pixels": 4,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NE": {
+        "changed_pixels": 4,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "N": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "E": {
+        "changed_pixels": 3,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "S": {
+        "changed_pixels": 3,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "W": {
+        "changed_pixels": 0,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "SE": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NW": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      }
+    }
+  },
+  {
+    "length": 96,
+    "wings": true,
+    "plan": {
+      "component": "bridge-wing-port",
+      "component_id": 6,
+      "x": 38.084224435576104,
+      "z": 16.585599999999996,
+      "locations": {
+        "E": [
+          [
+            79,
+            63,
+            94,
+            []
+          ]
+        ],
+        "N": [
+          [
+            73,
+            75,
+            94,
+            []
+          ]
+        ],
+        "NE": [
+          [
+            77,
+            73,
+            94,
+            [
+              74
+            ]
+          ]
+        ],
+        "S": [
+          [
+            79,
+            64,
+            183,
+            []
+          ]
+        ],
+        "SW": [
+          [
+            77,
+            54,
+            183,
+            [
+              53
+            ]
+          ]
+        ],
+        "W": [
+          [
+            73,
+            52,
+            183,
+            []
+          ]
+        ]
+      },
+      "status": "placed",
+      "mount": "wing",
+      "owners": {
+        "183": "bridge-wing-port",
+        "94": "bridge-wing-starboard"
+      }
+    },
+    "headings": {
+      "SW": {
+        "changed_pixels": 1,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NE": {
+        "changed_pixels": 1,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "N": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "E": {
+        "changed_pixels": 2,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "S": {
+        "changed_pixels": 2,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "W": {
+        "changed_pixels": 0,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "SE": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NW": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      }
+    }
+  },
+  {
+    "length": 96,
+    "wings": false,
+    "plan": {
+      "component": "bridge-island",
+      "component_id": 1,
+      "x": 41.42422443557615,
+      "z": 13.829999999999982,
+      "locations": {
+        "E": [
+          [
+            81,
+            62,
+            94,
+            []
+          ]
+        ],
+        "N": [
+          [
+            77,
+            72,
+            94,
+            [
+              71
+            ]
+          ]
+        ],
+        "NE": [
+          [
+            79,
+            70,
+            94,
+            [
+              71
+            ]
+          ]
+        ],
+        "S": [
+          [
+            81,
+            65,
+            183,
+            []
+          ]
+        ],
+        "SW": [
+          [
+            79,
+            57,
+            183,
+            [
+              56
+            ]
+          ]
+        ],
+        "W": [
+          [
+            77,
+            55,
+            183,
+            [
+              56
+            ]
+          ]
+        ]
+      },
+      "status": "placed",
+      "mount": "support",
+      "owners": {
+        "183": "bridge-island",
+        "94": "bridge-island"
+      }
+    },
+    "headings": {
+      "SW": {
+        "changed_pixels": 4,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NE": {
+        "changed_pixels": 4,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "N": {
+        "changed_pixels": 3,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "E": {
+        "changed_pixels": 2,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "S": {
+        "changed_pixels": 2,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "W": {
+        "changed_pixels": 3,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "SE": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NW": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      }
+    }
+  },
+  {
+    "length": 112,
+    "wings": true,
+    "plan": {
+      "component": "bridge-wing-port",
+      "component_id": 6,
+      "x": 37.28857427216586,
+      "z": 17.22470053837925,
+      "locations": {
+        "E": [
+          [
+            81,
+            67,
+            94,
+            []
+          ]
+        ],
+        "N": [
+          [
+            71,
+            80,
+            94,
+            []
+          ]
+        ],
+        "NE": [
+          [
+            77,
+            82,
+            94,
+            [
+              83
+            ]
+          ]
+        ],
+        "S": [
+          [
+            81,
+            60,
+            183,
+            []
+          ]
+        ],
+        "SW": [
+          [
+            77,
+            45,
+            183,
+            [
+              44
+            ]
+          ]
+        ],
+        "W": [
+          [
+            71,
+            47,
+            183,
+            []
+          ]
+        ]
+      },
+      "status": "placed",
+      "mount": "wing",
+      "owners": {
+        "183": "bridge-wing-port",
+        "94": "bridge-wing-starboard"
+      }
+    },
+    "headings": {
+      "SW": {
+        "changed_pixels": 1,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NE": {
+        "changed_pixels": 1,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "N": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "E": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "S": {
+        "changed_pixels": 0,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "W": {
+        "changed_pixels": 0,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "SE": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NW": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      }
+    }
+  },
+  {
+    "length": 112,
+    "wings": false,
+    "plan": {
+      "component": "bridge-island",
+      "component_id": 1,
+      "x": 38.82857427216588,
+      "z": 15.32999999999998,
+      "locations": {
+        "E": [
+          [
+            82,
+            66,
+            94,
+            [
+              67
+            ]
+          ]
+        ],
+        "N": [
+          [
+            73,
+            79,
+            94,
+            []
+          ]
+        ],
+        "NE": [
+          [
+            79,
+            79,
+            94,
+            [
+              78
+            ]
+          ]
+        ],
+        "S": [
+          [
+            82,
+            61,
+            183,
+            [
+              60
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            79,
+            48,
+            183,
+            [
+              49
+            ]
+          ]
+        ],
+        "W": [
+          [
+            72,
+            47,
+            183,
+            []
+          ]
+        ]
+      },
+      "status": "placed",
+      "mount": "support",
+      "owners": {
+        "183": "bridge-island",
+        "94": "bridge-island"
+      }
+    },
+    "headings": {
+      "SW": {
+        "changed_pixels": 4,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NE": {
+        "changed_pixels": 4,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "N": {
+        "changed_pixels": 2,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "E": {
+        "changed_pixels": 2,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "S": {
+        "changed_pixels": 2,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "W": {
+        "changed_pixels": 0,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "SE": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NW": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      }
+    }
+  },
+  {
+    "length": 128,
+    "wings": true,
+    "plan": {
+      "component": "bridge-wing-port",
+      "component_id": 6,
+      "x": 41.10865581315878,
+      "z": 18.12470053837925,
+      "locations": {
+        "E": [
+          [
+            81,
+            69,
+            94,
+            []
+          ]
+        ],
+        "N": [
+          [
+            69,
+            83,
+            94,
+            []
+          ]
+        ],
+        "NE": [
+          [
+            76,
+            86,
+            94,
+            [
+              87
+            ]
+          ]
+        ],
+        "S": [
+          [
+            81,
+            58,
+            183,
+            []
+          ]
+        ],
+        "SW": [
+          [
+            76,
+            41,
+            183,
+            [
+              40
+            ]
+          ]
+        ],
+        "W": [
+          [
+            69,
+            44,
+            183,
+            []
+          ]
+        ]
+      },
+      "status": "placed",
+      "mount": "wing",
+      "owners": {
+        "183": "bridge-wing-port",
+        "94": "bridge-wing-starboard"
+      }
+    },
+    "headings": {
+      "SW": {
+        "changed_pixels": 1,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NE": {
+        "changed_pixels": 1,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "N": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "E": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "S": {
+        "changed_pixels": 0,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "W": {
+        "changed_pixels": 0,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "SE": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NW": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      }
+    }
+  },
+  {
+    "length": 128,
+    "wings": false,
+    "plan": {
+      "component": "bridge-island",
+      "component_id": 1,
+      "x": 43.848655813158814,
+      "z": 15.629999999999983,
+      "locations": {
+        "E": [
+          [
+            82,
+            67,
+            94,
+            [
+              66
+            ]
+          ]
+        ],
+        "N": [
+          [
+            73,
+            81,
+            94,
+            []
+          ]
+        ],
+        "NE": [
+          [
+            79,
+            83,
+            94,
+            [
+              82
+            ]
+          ]
+        ],
+        "S": [
+          [
+            82,
+            60,
+            183,
+            [
+              61
+            ]
+          ]
+        ],
+        "SW": [
+          [
+            79,
+            44,
+            183,
+            [
+              45
+            ]
+          ]
+        ],
+        "W": [
+          [
+            71,
+            45,
+            183,
+            []
+          ]
+        ]
+      },
+      "status": "placed",
+      "mount": "support",
+      "owners": {
+        "183": "bridge-island",
+        "94": "bridge-island"
+      }
+    },
+    "headings": {
+      "SW": {
+        "changed_pixels": 4,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NE": {
+        "changed_pixels": 4,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "N": {
+        "changed_pixels": 2,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "E": {
+        "changed_pixels": 4,
+        "port": 0,
+        "starboard": 1,
+        "palette_identical": true
+      },
+      "S": {
+        "changed_pixels": 4,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "W": {
+        "changed_pixels": 2,
+        "port": 1,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "SE": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      },
+      "NW": {
+        "changed_pixels": 0,
+        "port": 0,
+        "starboard": 0,
+        "palette_identical": true
+      }
+    }
+  }
+]

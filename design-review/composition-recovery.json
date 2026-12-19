@@ -1,0 +1,353 @@
+{
+  "base": "0.8.03-development",
+  "base_zip_sha256": "40f01c9d5d3c3e6a89ffa91140c67bca98a44d7f2019790614cc6d31ed8ccae6",
+  "environment": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pillow": "12.3.0"
+  },
+  "before": [
+    {
+      "family": "gcv",
+      "length": 112,
+      "hull": "coastal-g2-112-v1",
+      "seed": 19,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "1f433fac63749e0b7438007054ba1527bbcc4afeb26d28a9d767007f6ff45490",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "a45d00658ae2460f9b3c6631eb1f4c98b4d25ba96200a8301acc72d3e8303ea8",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "bulker",
+      "length": 64,
+      "hull": "coastal-g2-64-v1",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "d93839b3e860a020e7c64637be6b8f93f75c0834ec1d459513533bddf665c8e2",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "e60c1d78b6d19b222fe94aeac52d497d3bed885826ce8f64cd215f2700d804ce",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "bulker",
+      "length": 96,
+      "hull": "collier-g2-96-r20-e",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "66f39a6cf7aedb0ff292738d923415bd5a73c7882c46e4850294728dee8f6298",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "51d38588dcdb563d8d863a17b601bd0a65a3af4319d30d92cde6bc5a071afafb",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "pax",
+      "length": 80,
+      "hull": "pax-g2-80-white-h",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "f99827961ed88a1e0e84a479ca1ab94d9e8bb1d6b6530e996e57d9da749c5ffc",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "36dc09127e232cf4c469980e30703a6cf0352880610220546e67c57b188b0b5e",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "mail",
+      "length": 80,
+      "hull": "mail-g2-80-packet",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "75700e92524f295c1359772f6781d19466be4974b1d7af72e3c5d4cc36031efb",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "3f8ffdd05f1ed2bf20a9876fd6ea71cb908dc44701bcddd90264ce6bfe258069",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "packet",
+      "length": 112,
+      "hull": "freight-g2-112-r99",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "fbd55a67c0ec04e07f1ee768d44b0e8374b390e15f844bdc606ea5825c7766b5",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "4bf48cf4187729ed2fd3860a2e79d47cf68f5647e53d417a11053d4c9f04837d",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "reefer",
+      "length": 112,
+      "hull": "freight-g2-112-r99",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "e7b0834afa5609a3c10d853a4dbeef8fa6f53b6517d27ba4556383b69b7765c8",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "ebe257bbf7096ab264288230150d5a399b1f14f05cfe073b5b7c2fa3ca98c467",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    }
+  ],
+  "after": [
+    {
+      "family": "gcv",
+      "length": 112,
+      "hull": "coastal-g2-112-v1",
+      "seed": 19,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "1f433fac63749e0b7438007054ba1527bbcc4afeb26d28a9d767007f6ff45490",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "a45d00658ae2460f9b3c6631eb1f4c98b4d25ba96200a8301acc72d3e8303ea8",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "bulker",
+      "length": 64,
+      "hull": "coastal-g2-64-v1",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "d93839b3e860a020e7c64637be6b8f93f75c0834ec1d459513533bddf665c8e2",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "e60c1d78b6d19b222fe94aeac52d497d3bed885826ce8f64cd215f2700d804ce",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "bulker",
+      "length": 96,
+      "hull": "collier-g2-96-r20-e",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "66f39a6cf7aedb0ff292738d923415bd5a73c7882c46e4850294728dee8f6298",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "51d38588dcdb563d8d863a17b601bd0a65a3af4319d30d92cde6bc5a071afafb",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "pax",
+      "length": 80,
+      "hull": "pax-g2-80-white-h",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "f99827961ed88a1e0e84a479ca1ab94d9e8bb1d6b6530e996e57d9da749c5ffc",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "36dc09127e232cf4c469980e30703a6cf0352880610220546e67c57b188b0b5e",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "mail",
+      "length": 80,
+      "hull": "mail-g2-80-packet",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "75700e92524f295c1359772f6781d19466be4974b1d7af72e3c5d4cc36031efb",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "3f8ffdd05f1ed2bf20a9876fd6ea71cb908dc44701bcddd90264ce6bfe258069",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "packet",
+      "length": 112,
+      "hull": "freight-g2-112-r99",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "fbd55a67c0ec04e07f1ee768d44b0e8374b390e15f844bdc606ea5825c7766b5",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "4bf48cf4187729ed2fd3860a2e79d47cf68f5647e53d417a11053d4c9f04837d",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "family": "reefer",
+      "length": 112,
+      "hull": "freight-g2-112-r99",
+      "seed": 42,
+      "ordinal": 0,
+      "hashes": {
+        "E": {
+          "pixels": "e7b0834afa5609a3c10d853a4dbeef8fa6f53b6517d27ba4556383b69b7765c8",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "ebe257bbf7096ab264288230150d5a399b1f14f05cfe073b5b7c2fa3ca98c467",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    }
+  ],
+  "probe": "tools/composition_recovery_probe.py",
+  "notes": "Same-environment before/after comparison; no new universal golden fixture.",
+  "component_replay": [
+    {
+      "component": "wheelhouse.gcv-white-112",
+      "reference": {
+        "base": "0.8.03-development",
+        "family": "gcv",
+        "length": 112,
+        "seed": 19,
+        "ordinal": 0,
+        "strength": 1,
+        "hull": "coastal-g2-112-v1",
+        "origin": [
+          78.25728314442823,
+          9.5,
+          18.68226720844476
+        ]
+      },
+      "matching_headings": [
+        "SE",
+        "N",
+        "NE",
+        "E",
+        "NW",
+        "S",
+        "SW",
+        "W"
+      ],
+      "different_headings": [],
+      "before": {
+        "SE": "ffceb800929d2c2788331ab65546411935649f4c056c656a0135ff67de7d4598",
+        "N": "40b6f7a6fbc8e8b487ff502fe90eda30e030663c9e5391148246b580a08d1120",
+        "NE": "359ce25c619072032dbcf440f7ce115bca37cccd4d39a075ced9341e945fc58b",
+        "E": "76ac0479a6e2275a1cc1f5d6c007e37f21e7f9311462798b814fb3faeee21fb8",
+        "NW": "c8b19ba3360aad1ac0584333cbe0269a36faeabf291b084a5df7553a242d9f16",
+        "S": "1e0bf54da90d6f61e69608d453379a5d5a07a7c295272f082a02714eafd2c52a",
+        "SW": "10e2250f62d28f4581a45f1c4e730357c5892cb42a3e1ab2c2f21f72f7680488",
+        "W": "f47335e1879d0a1b552cc8ffa7d8e62b9b6d9adcc684bdcde7dc47516d95b403"
+      },
+      "after": {
+        "SE": "ffceb800929d2c2788331ab65546411935649f4c056c656a0135ff67de7d4598",
+        "N": "40b6f7a6fbc8e8b487ff502fe90eda30e030663c9e5391148246b580a08d1120",
+        "NE": "359ce25c619072032dbcf440f7ce115bca37cccd4d39a075ced9341e945fc58b",
+        "E": "76ac0479a6e2275a1cc1f5d6c007e37f21e7f9311462798b814fb3faeee21fb8",
+        "NW": "c8b19ba3360aad1ac0584333cbe0269a36faeabf291b084a5df7553a242d9f16",
+        "S": "1e0bf54da90d6f61e69608d453379a5d5a07a7c295272f082a02714eafd2c52a",
+        "SW": "10e2250f62d28f4581a45f1c4e730357c5892cb42a3e1ab2c2f21f72f7680488",
+        "W": "f47335e1879d0a1b552cc8ffa7d8e62b9b6d9adcc684bdcde7dc47516d95b403"
+      }
+    },
+    {
+      "component": "wheelhouse.mail-timber-80",
+      "reference": {
+        "base": "0.8.03-development",
+        "family": "mail",
+        "length": 80,
+        "seed": 42,
+        "ordinal": 0,
+        "strength": 1,
+        "hull": "mail-g2-80-packet",
+        "origin": [
+          27.05,
+          6.85,
+          15.743488512018784
+        ]
+      },
+      "matching_headings": [
+        "SE",
+        "N",
+        "NE",
+        "E",
+        "NW",
+        "S",
+        "SW",
+        "W"
+      ],
+      "different_headings": [],
+      "before": {
+        "SE": "7498242ac8043fb780738990c9146f0d000c2240bf83c5118827dc544684fd43",
+        "N": "98ebb139aa937beda52d749033f3ffe5fa25bffd66dd035c0d8854dc215729ac",
+        "NE": "167dabd8531cefde6fab598ef2a57a940c19b9ccd2467d6593ed2ba098021b95",
+        "E": "60bf24ca69d31f1d57b3ec35e51dab154329ab9058d1b3dd2b4a2360f26b8636",
+        "NW": "e1e4380afac10c37bc4efaf00a28e648fa2bf7336d7066b40000090b70389cd7",
+        "S": "c968024b2c9234838ba7d06218326eeb2dbabc22cf1949471efb1361150b7022",
+        "SW": "f1f1d82d79c97808bae8013b080c75bc4055c6a635450e66232ad248b7ee2f38",
+        "W": "8793d0163e53659bed6f6ec7b7a0b886cba6a660522455cec15cc65184984053"
+      },
+      "after": {
+        "SE": "7498242ac8043fb780738990c9146f0d000c2240bf83c5118827dc544684fd43",
+        "N": "98ebb139aa937beda52d749033f3ffe5fa25bffd66dd035c0d8854dc215729ac",
+        "NE": "167dabd8531cefde6fab598ef2a57a940c19b9ccd2467d6593ed2ba098021b95",
+        "E": "60bf24ca69d31f1d57b3ec35e51dab154329ab9058d1b3dd2b4a2360f26b8636",
+        "NW": "e1e4380afac10c37bc4efaf00a28e648fa2bf7336d7066b40000090b70389cd7",
+        "S": "c968024b2c9234838ba7d06218326eeb2dbabc22cf1949471efb1361150b7022",
+        "SW": "f1f1d82d79c97808bae8013b080c75bc4055c6a635450e66232ad248b7ee2f38",
+        "W": "8793d0163e53659bed6f6ec7b7a0b886cba6a660522455cec15cc65184984053"
+      }
+    }
+  ]
+}

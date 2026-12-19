@@ -130,10 +130,10 @@ def make(s,r,parts):
    if n>=80:masts.append(([x,y-1.5,z+h*.73],[x,y+1.5,z+h*.73],1,65))
  return dict(hatches=hatch,gear_solids=solids,gear_lines=lines,mast_lines=masts,styles=descriptions)
 
-def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
+def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot,*,mast_evidence=None):
  """Return transparent, already-occluded overlays in compositing order."""
  depth=depth.copy()
- def solids(parts,ramps):
+ def solids(parts,ramps,evidence=None):
   out=np.zeros_like(base)
   if not parts:return out
   dd,nn,_,ids=tr(trans(mesh(parts,scale)));vis=dd<depth-1e-8
@@ -141,7 +141,9 @@ def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
   floor_boxes={tuple(p["hold_span"]):p["box"] for p in parts if p.get("hold_style")=="floor"}
   hold_tops={tuple(p["hold_span"]):p["box"][5] for p in parts if p.get("hold_style")=="port"}
   for j,p in enumerate(parts):
-   mask=vis&(ids==j+1);out[mask]=np.asarray(ramps(p))[shade[mask]]
+   mask=vis&(ids==j+1)
+   ramp=tuple(v+30 if 40<=v<=47 else v for v in ramps(p))
+   out[mask]=np.asarray(ramp)[shade[mask]]
    if spec.get('r18') and 'hold_style' in p:
     world=(origins-np.where(mask,dd,0)[...,None]*cam-centre)@rot+centre
     world[...,0]=centre[0]+(world[...,0]-centre[0])/scale
@@ -171,9 +173,13 @@ def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
       from .house_design.hold_shader import paint_interior
       paint_interior(out,inner,x,y,z,floor_boxes[tuple(p['hold_span'])],z1,(up@rot)*np.array([scale,1,1]),abs(right@rot[:,0])*scale,stiffeners=role in ('port','starboard'))
      if spec.get('r19'):
-      mode=spec['r19'];lip=wall&(z>z1-mode['lip']);out[top|lip]=mode['colour']
+      mode=spec['r19'];lip=wall&(z>z1-mode['lip']);out[top|lip]=mode['colour']+30 if 40<=mode['colour']<=47 else mode['colour']
+  if evidence is not None:
+   world=(origins-np.where(vis,dd,0)[...,None]*cam-centre)@rot
+   world[...,0]/=scale;world=(world+centre)*SCALE
+   evidence.update(ids=ids,world=world,visible=vis.copy(),parts=parts)
   depth[:]=np.minimum(depth,dd);return out
- def strokes(lines,out):
+ def strokes(lines,out,evidence=None):
   for A,B,width,col in lines:
    v=np.array([A,B],float)/SCALE;v[:,0]=centre[0]+(v[:,0]-centre[0])*scale;v=(v-centre)@rot.T+centre;q=v-origins[0,0]
    uv=np.column_stack([q@right*SCALE,-q@up*SCALE]);dd=-(q@cam);steps=max(1,int(np.ceil(np.max(np.abs(uv[1]-uv[0]))*3)))
@@ -182,7 +188,8 @@ def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
     for dx in range(width):
      xx=x+dx
      if 0<=xx<base.shape[1] and 0<=y<base.shape[0] and z<depth[y,xx]+.0005:
-      out[y,xx]=col if dx==0 else 64;depth[y,xx]=z
+      out[y,xx]=(col+30 if 40<=col<=47 else col) if dx==0 else 64;depth[y,xx]=z
+      if evidence is not None and "visible" in evidence:evidence["visible"][y,xx]=False
   return out
  ha=solids(spec['hatches'],lambda p:spec.get('hold_ramp',HOLD) if p['name'].startswith('hold') else spec.get('coaming_ramp',COAMING) if p['name'].startswith('coaming') else spec.get('hatch_ramp',HATCH))
  def gear_ramp(p):
@@ -192,7 +199,7 @@ def draw(spec,base,depth,trans,tr,mesh,scale,origins,cam,right,up,centre,rot):
   if name.startswith(('winch','paired-foot','mast-step')):return [3,5,7,8]
   if name.startswith(('paired-post','crosshead')):return [61,63,64,65]
   return GEAR
- ge=strokes(spec['gear_lines'],solids(spec['gear_solids'],gear_ramp));ma=strokes(spec['mast_lines'],solids(spec.get('mast_solids',[]),lambda p: {'solid-shaft':[64,65,66,67],'shaft':[63,64,65,66],'crossbar':[3,4,5,7],'head':[2,3,4,5]}.get(p.get('r23_role'),[61,63,65,66])))
+ ge=strokes(spec['gear_lines'],solids(spec['gear_solids'],gear_ramp));ma=strokes(spec['mast_lines'],solids(spec.get('mast_solids',[]),lambda p: {'solid-shaft':[64,65,66,67],'shaft':[63,64,65,66],'crossbar':[3,4,5,7],'head':[2,3,4,5]}.get(p.get('r23_role'),[61,63,65,66]),mast_evidence),mast_evidence)
  # If a nearer later layer occludes prior layers, painting in order is exact.
  return ha,ge,ma
 

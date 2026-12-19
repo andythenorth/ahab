@@ -4,6 +4,7 @@ Native-unit hull-following geometry, independent role streams, cargo reservation
 import copy
 import numpy as np
 from shapely.geometry import Polygon, box, Point
+from ..composition.funnel_meshes import cylinder_part
 from ..hull import SCALE, hull_rings, native_deck_profile
 from ..component_geometry import shell, span_stations
 from .resolved import graph_from_parts
@@ -18,19 +19,28 @@ STYLES={
  'D3':dict(lower_pitch=4.25,lower_width=1.55,lower_half=.76,upper_pitch=3.25,upper_width=1.95,upper_half=1.05,split=True,promenade=False),
 }
 STYLES['D4']=dict(STYLES['D2'])
-def mail_paint(pixels,visible,normals,world,part):
+def finish(pixels,visible,normals,world,part):
+ """Wall/roof/companionway finishing, not a glazing decal."""
+ d=part["house_decals"];sty=d.get("steam_glazing");role=d.get("facade")
+ if role=="wheelhouse" and sty in ("C1","C2","D4"):
+  from ..composition.materials import get
+  get("house.timber").apply(pixels,visible&(abs(normals[...,2])<.2),normals=normals)
+  get("roof.wheelhouse-tonal").apply(pixels,visible&(normals[...,2]>.9),world=world,bounds=part["box"])
+ elif role=="companionway" and sty in ("C1","C2"):
+  side=visible&(abs(normals[...,1])>.82)&(abs(normals[...,2])<.2)
+  pixels[side]=np.where(pixels[side]<8,5,np.where(pixels[side]<11,7,9))
+
+def mail_paint(pixels,visible,normals,world,part,*,heading=None):
+ from ..composition.decals import paint_glazing
  d=part['house_decals'];name=d.get('steam_glazing')
  if name not in STYLES:raise ValueError(name)
  style=STYLES[name];role=d['facade'];a,b,l,r,z0,z1=part['box'];x,y,z=world.transpose(2,0,1)
  side=visible&(abs(normals[...,1])>.83)&(abs(normals[...,2])<.2);span=b-a
  if role=='wheelhouse' and name=='D4':
   wall=visible&(abs(normals[...,2])<.2);roof=visible&(normals[...,2]>.9)
-  # Preserve per-face illumination in the existing grey ramp.
-  pixels[wall]=np.where(pixels[wall]<8,105,np.where(pixels[wall]<11,108,110))
-  pixels[roof]=9
   front=wall&(normals[...,0]<-.68)
   panes=(front&sg.row(y,l,r,2.65,1.65,.55)|side&sg.row(x,a,b,2.8,1.7,.6))&(abs(z-(z0+z1)/2)<min(1.02,(z1-z0)*.37))
-  pixels[panes]=2
+  paint_glazing(pixels,panes,normals,heading=heading,highlight=z>(z0+z1)/2)
   return panes
  if d.get('centred_storey'):
   profile=np.asarray(d['centred_storey']);z0=np.interp(x,profile[:,0],profile[:,1])
@@ -51,23 +61,23 @@ def mail_paint(pixels,visible,normals,world,part):
    mid=a+span*.58;bay=row(a,mid,style['upper_pitch'],style['upper_width'],1.1)|row(mid+.65,b,style['upper_pitch'],style['upper_width'],1.1)
   else:bay=row(a,b,style['upper_pitch'],style['upper_width'],1.05)
   panes=side&bay&(abs(z-centre)<np.minimum(style['upper_half'],h*.36))
- pixels[panes]=np.where(z[panes]>np.broadcast_to(centre,z.shape)[panes],17,16) if role!='lower-mail' else 17
+ paint_glazing(pixels,panes,normals,heading=heading,highlight=(z>centre) if role!='lower-mail' else False)
  return panes
 
-def paint(pixels,visible,normals,world,part):
+def paint(pixels,visible,normals,world,part,*,heading=None):
+ from ..composition.decals import paint_glazing
  d=part['house_decals'];sty=d.get('steam_glazing');role=d.get('facade')
- if sty not in ('C1','C2'):return mail_paint(pixels,visible,normals,world,part)
+ if sty not in ('C1','C2'):return mail_paint(pixels,visible,normals,world,part,heading=heading)
  if role in ('wheelhouse','saloon','lower-mail'):
-  q=copy.deepcopy(part);q['house_decals']['steam_glazing']='D4' if role=='wheelhouse' else ('D2' if sty=='C1' else 'D3');return mail_paint(pixels,visible,normals,world,q)
+  q=copy.deepcopy(part);q['house_decals']['steam_glazing']='D4' if role=='wheelhouse' else ('D2' if sty=='C1' else 'D3');return mail_paint(pixels,visible,normals,world,q,heading=heading)
  a,b,l,r,z0,z1=part['box'];x,y,z=world.transpose(2,0,1)
  if d.get('centred_storey'):
   prof=np.asarray(d['centred_storey']);z0=np.interp(x,prof[:,0],prof[:,1])
  side=visible&(abs(normals[...,1])>.82)&(abs(normals[...,2])<.2);h=z1-z0;ctr=(z0+z1)/2
  if role=='companionway':
-  pixels[side]=np.where(pixels[side]<8,5,np.where(pixels[side]<11,7,9))
   panes=side&sg.row(x,a,b,4.0 if sty=='C1' else 4.7,2.2 if sty=='C1' else 2.9,.7)&(abs(z-ctr)<np.minimum(1.12,h*.40))
  else:panes=side&sg.row(x,a,b,3.7 if sty=='C1' else 3.0,1.85,1.1)&(abs(z-ctr)<np.minimum(1.,h*.33))
- pixels[panes]=16;return panes
+ paint_glazing(pixels,panes,normals,heading=heading,highlight=z>ctr);return panes
 
 def _base_recipe(s,h,mode,seed,style='D1'):
  n=s['length_px'];xs,zs,width=native_deck_profile(s);hw=width/2;B=s['beam']*SCALE;cy=B/2
@@ -142,7 +152,7 @@ def _base_recipe(s,h,mode,seed,style='D1'):
    disk=Point(x,cy).buffer(rad,quad_segs=12)
    if fp.buffer(.015).covers(disk) and all(v.distance(disk)>.45 for v in block):slots.append((abs(x-(a+span*.63))+(1.8 if parent is main else 0),float(x),parent))
  if not slots:raise ValueError('funnel roof unavailable')
- _,x,parent=min(slots,key=lambda t:t[0]);add(dict(name='funnel-1',cylinder=[x,cy,top(parent)-.08,rad,fh],segments=24,fixed=False,smooth=True,steam_funnel=True),parent['name'])
+ _,x,parent=min(slots,key=lambda t:t[0]);add(cylinder_part('funnel-1',(x,cy,top(parent)-.08),rad,fh,steam_funnel=True),parent['name'])
  # Hull-coloured bulwarks only on exposed working decks; no purple strip across the white accommodation.
  edge=xs[(hw>1.0)&(xs>.3)&(xs<n-.3)];start,end=float(edge[0]),float(edge[-1]);gaps=[];cursor=start
  for aa,bb in spans:
@@ -263,7 +273,7 @@ def generate(s,h,mode,seed=42,style='C1'):
  lo=be+rad+.6;hi=cb-rad-.4;assert hi>lo,(mode,n,'funnel slot',lo,hi)
  x=lo+(hi-lo)*.54
  assert footprint(central).buffer(.025).covers(Point(x,cy).buffer(rad,quad_segs=12)),('funnel support',mode,n)
- add(dict(name='funnel-1',cylinder=[x,cy,top(central)-.08,rad,fh+(1.1 if mode in ('I','J') else 0)],segments=24,fixed=False,smooth=True,steam_funnel=True),central['name'])
+ add(cylinder_part('funnel-1',(x,cy,top(central)-.08),rad,fh+(1.1 if mode in ('I','J') else 0),steam_funnel=True),central['name'])
  if mode in ('I','J'):
   aa,bb=mid['box'][:2];length=(bb-aa)*.65
   if length>=4.:cabin('aft-saloon',mid,aa+.75,aa+.75+length,2.15 if n<=80 else 2.6,.78,'saloon')

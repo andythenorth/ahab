@@ -27,7 +27,7 @@ def apply(m, recipe, parts, heading, *, bow_taper=False, white_deck=False):
         # The lateral top surface is deck, not purple foundation. Preserve
         # existing white caps, cabin decals, and the non-flat sloping shoulders.
         deck=flat_roof&purple
-        out[deck]=(12 if white_deck else 42)+parity[deck]
+        out[deck]=(12 if white_deck else 71)+parity[deck]
         # Near rail from existing final white pixels on the actual outer wall.
         near=wall&((y-centre)*side>=0) if abs(side)>1e-6 else wall
         rail=near&(base==14);extra=near&purple&_shift(rail,-1,0)

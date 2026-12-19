@@ -1,3 +1,4 @@
+from .material_profiles import funnel_ramp
 """Bridge-led Gen 3 RoPax grammar. Coordinates are native sprite geometry units."""
 import math, random, copy, json
 from src.house_design.material_profiles import WHITE_HOUSE, checkerboard
@@ -78,7 +79,9 @@ def make(n,branch,c,hm,s,cfg):
  if mode=='split':
   fparent=room('aft-machinery-casing','service',fa-.75,fb+.05,B*.57,Z,ah*.62,ch=.12);fz=Z+ah*.62
  for j,y in enumerate(fy):
-  add(f'funnel-{j+1}','stack',outline(fa,fb,fw/2,y,.55),outline(fa+fl*.16,fb-fl*.06,fw*.40,y,.45),fz-.025,Z+fh,fparent)
+  from ..composition.funnel_meshes import ropax_stack
+  stack=ropax_stack(f'funnel-{j+1}',fa,fb,fw,y,fz-.025,Z+fh,length=fl)
+  add(stack['name'],'stack',[v[:2] for v in stack['sweep'][0]],[v[:2] for v in stack['sweep'][1]],fz-.025,Z+fh,fparent)
  def at(name,z):
   _,_,z0,z1,p,q=surfs[name];t=(z-z0)/(z1-z0);return Polygon(p*(1-t)+q*t)
  for parent,name in edges:
@@ -101,7 +104,7 @@ def basic_paint(rec,m,ids,normal,loc,visible,style,apertures=None):
  for i,name in enumerate(m.component_names,1):
   p=by[name];role=p['house_decals']['role'];a,b,l,rr,z0,zt=p['box'];vis=(ids==i)&visible;roof=vis&(normal[...,2]>.86);side=vis&(abs(normal[...,1])>.70)&(abs(normal[...,2])<.28);front=vis&(normal[...,0]<-.63)&(abs(normal[...,2])<.28)
   pix[vis]=white[vis];pix[roof]=(8+parity[roof] if style=='navigation' else 12) if role=='bridge' else (10+parity[roof]);mask=np.zeros_like(vis)
-  if role=='stack':pix[vis]=np.array([42,44,46],np.uint8)[sh[vis]];pix[vis&((z>zt-1.65)|roof)]=4;continue
+  if role=='stack':pix[vis]=np.array(funnel_ramp((42,44,46)),np.uint8)[sh[vis]];pix[vis&((z>zt-1.65)|roof)]=4;continue
   if style=='mass':continue
   if role=='bridge':
    mask=((side&(np.mod(x-a-.50,2.6)<1.9))|(front&(np.mod(y-l-.45,2.65)<1.95)))&(z>=zt-(3.35 if style=='navigation' else 3.2))&(z<zt-(.30 if style=='navigation' else .52));pix[mask]=3;stats[name]=int(mask.sum())
@@ -163,17 +166,10 @@ def funnel_variant(rec,shape):
  if shape=='original':return rec
  for p in rec['preview_parts']:
   if p['house_decals']['role']!='stack':continue
-  rings=np.array(p['sweep']);base=rings[0].copy();roof=rings[-1].copy();c=(base[:,:2].min(0)+base[:,:2].max(0))/2;span=np.ptp(base[:,:2],axis=0);height=roof[0,2]-base[0,2];bound=Polygon(base[:,:2])
-  if shape=='rounded':
-   th=np.arange(12)*2*np.pi/12;xy=c+np.c_[np.cos(th),np.sin(th)]*span*.46
-   while not bound.buffer(1e-7).covers(Polygon(xy)):xy=c+(xy-c)*.95
-   base=np.c_[xy,np.full(12,base[0,2])];top=c+(xy-c)*[.78,.85]+[span[0]*.045,0];roof=np.c_[top,np.full(12,base[0,2]+height*1.04)]
-  elif shape=='raked':
-   top=c+(base[:,:2]-c)*[.64,.78]+[span[0]*.13,0];roof=np.c_[top,np.full(len(base),base[0,2]+height*1.06)]
-  else:
-   top=c+(base[:,:2]-c)*[.94,.92]+[span[0]*.015,0];roof=np.c_[top,np.full(len(base),base[0,2]+height*.82)]
-  assert bound.buffer(1e-7).covers(Polygon(base[:,:2])) and bound.buffer(1e-7).covers(Polygon(roof[:,:2]))
-  p['sweep']=[base.tolist(),roof.tolist()];p['poly']=base[:,:2].tolist();allp=np.r_[base,roof];p['box']=sweep_bounds(allp)
+  from ..composition.funnel_meshes import ropax_stack
+  a,b,l,r,z0,z1=p['box']
+  stack=ropax_stack(p['name'],a,b,r-l,(l+r)/2,z0,z1,shape,limits=[l,r])
+  p.update({k:stack[k] for k in ('sweep','poly','box')})
  return rec
 
 def make_gear(n,s,cfg,hm,rec,density):

@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from ..component_geometry import box_plan
 import numpy as np
 from ..hull import HEADING_DEGREES
-from .material_profiles import STEAM_BLACK_BODY, STEAM_LIGHT_BAND, funnel_ramp, funnel_band_ramp
+from .material_profiles import STEAM_BLACK_BODY, STEAM_LIGHT_BAND, funnel_ramp, funnel_band_ramp, FUNNEL_LIVERY, canonical_funnel_enabled
 
 
 def heading_axes(heading):
@@ -86,6 +86,8 @@ def funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FU
     The caller owns the visibility/equipment mask. No topology or alpha edits.
     The default is exactly the R124 final funnel shader.
     """
+    if canonical_funnel_enabled():
+        return canonical_funnel(pixels, visible, normals, height, cylinder, heading, stripe=material.stripe, stripe_limits=material.stripe_limits, roles=roles)
     _, _, z0, _, h = cylinder
     side, top, q = _round_funnel_faces(visible, normals, heading, [-.65,-.15,.55])
     cap = side & (height > z0+h-min(2.6,h*.26))
@@ -103,8 +105,45 @@ def funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FU
     return side | top
 
 
+# Common R124 reflected-edge lighting. Tone order is lighting, not pigment.
+ROUND_FUNNEL_TONES = (0, 1, 3, 2)
+
+
+def paint_funnel_cap(pixels, cap, top, tones):
+    """Neutral R124 cap and actual top face, independent of the body material."""
+    pixels[cap] = np.asarray(R124_FUNNEL.cap)[tones[cap]]
+    pixels[top] = R124_FUNNEL.top
+
+
+def paint_funnel_band(pixels, body, height, cylinder, tones, stripe, limits):
+    """Applied band on body-owned hits only; never overwrite the cap."""
+    _, _, base, _, h = cylinder
+    lo, hi = limits
+    mask = body & (height > base+h*lo) & (height < base+h*hi)
+    pixels[mask] = np.asarray(funnel_band_ramp(stripe))[tones[mask]]
+    return mask
+
+
+def canonical_funnel(pixels, visible, normals, height, cylinder, heading, *, stripe=None, stripe_limits=(.54,.68), roles=None):
+    """Shared conventional cylinder lighting plus independent cap/band operations."""
+    _, _, base, _, h = cylinder
+    side, top, q = _round_funnel_faces(visible, normals, heading, [-.65,-.15,.55])
+    cap = side & (height > base+h-min(2.6,h*.26))
+    body = side & ~cap
+    pixels[body] = np.asarray(FUNNEL_LIVERY)[np.asarray(ROUND_FUNNEL_TONES)[q[body]]]
+    paint_funnel_cap(pixels, cap, top, q)
+    if roles is not None:
+        roles[body] = 1; roles[cap|top] = 2
+    if stripe is not None:
+        band = paint_funnel_band(pixels, body, height, cylinder, q, stripe, stripe_limits)
+        if roles is not None: roles[band] = 3
+    return side | top
+
+
 def rounded_funnel(pixels, visible, normals, height, cylinder, heading, material=R124_FUNNEL, *, roles=None):
     """Reviewed R21 H: face-local round barrel and deep black cap."""
+    if canonical_funnel_enabled():
+        return canonical_funnel(pixels, visible, normals, height, cylinder, heading, roles=roles)
     _, _, base, _, h = cylinder
     side, roof, q = _round_funnel_faces(visible, normals, heading, [-.67,-.18,.52])
     barrel = (2,4,7,5) if material.body==(2,4,6,4) else (40,42,44,43) if material.body==(40,42,44,42) else material.body
@@ -138,14 +177,23 @@ def legacy_collier_body(pixels, wall, height, part, shade):
     ramp={'black':STEAM_BLACK_BODY,'ochre':(62,63,64),'red':(42,43,44)}[part.get('collier_stack','ochre')]
     legacy_banded_body(pixels,wall,height,part['cylinder'],shade,ramp,STEAM_LIGHT_BAND,(.54,.68))
 
+def vessel_funnel_band(part, banded=False):
+    """Translate established livery marking intent independently of body paint."""
+    style = part.get('collier_stack') or part.get('stack_finish')
+    if banded and style:
+        stripe = (7,8,10,9) if style != 'buff' else (40,41,43,42)
+        limits = (.58,.71) if part.get('stack_finish') else (.54,.68)
+        return stripe, limits
+    return None, (.54,.68)
+
+
 def vessel_funnel_material(part, banded=False, default='ochre'):
-    """Adapter for the older steam stack grammars. Non-funnel cylinders excluded."""
+    """Replay adapter for older steam stack grammars."""
     from dataclasses import replace
     style = part.get('collier_stack') or part.get('stack_finish') or default
     material = MATERIALS[style]
-    if banded and (part.get('collier_stack') or part.get('stack_finish')):
-        stripe = (7,8,10,9) if style != 'buff' else (40,41,43,42)
-        limits = (.58,.71) if part.get('stack_finish') else (.54,.68)
+    stripe, limits = vessel_funnel_band(part, banded)
+    if stripe is not None:
         material = replace(material,stripe=stripe,stripe_limits=limits)
     return material
 
@@ -232,7 +280,7 @@ def _stack_support(parts, stack):
     return None
 
 def _deck_fallback(part, recipe):
-    if recipe.get('freight_layout'):return 5 if recipe.get('r89_kind')=='reefer' else 41
+    if recipe.get('freight_layout'):return 5 if recipe.get('r89_kind')=='reefer' else 71
     if part.get('collier_finish'):return 71 if part['collier_finish']=='deck' else 109
     if part.get('weather_finish'):return 71 if part['weather_finish']=='deck' else 109
     spec=part.get('house_decals',{}).get('roof')
@@ -250,7 +298,7 @@ def _local_deck_colour(pixels, support, distance, radius, part, recipe, palette)
 
 def darker_contact_colour(colour, palette, strength):
     rgb=np.asarray(palette,dtype=float).reshape(256,3)
-    lum=rgb@np.array([.2126,.7152,.0722]); candidates=np.array([*range(1,10),*range(40,45),*range(70,76),*range(104,112)])
+    lum=rgb@np.array([.2126,.7152,.0722]); candidates=np.array([*range(1,10),*range(70,76),*range(104,112)])
     candidates=candidates[lum[candidates]<lum[colour]]
     if not len(candidates):return colour
     return int(candidates[np.argmin(np.sum((rgb[candidates]-rgb[colour]*strength)**2,axis=1))])

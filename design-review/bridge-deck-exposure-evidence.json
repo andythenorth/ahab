@@ -1,0 +1,6793 @@
+{
+  "base": "0.8.09",
+  "current": "0.8.10",
+  "seed": 42,
+  "comparisons": [
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "SE",
+      "base": {
+        "pixels": "8e55157db7d00e06819c1c97e127e5cb1b342107b26a88c5ce5904bd81ce4dc4",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "8e55157db7d00e06819c1c97e127e5cb1b342107b26a88c5ce5904bd81ce4dc4",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "N",
+      "base": {
+        "pixels": "b138a5432e95d72a6cf0a62e63b3632014e0df68202ecc9797884640503eec83",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "b138a5432e95d72a6cf0a62e63b3632014e0df68202ecc9797884640503eec83",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "NE",
+      "base": {
+        "pixels": "67ca40b584de96d50d9fe3d5cdb587a9172d6c74b5301cbbb03e7b8730bc3788",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "67ca40b584de96d50d9fe3d5cdb587a9172d6c74b5301cbbb03e7b8730bc3788",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "E",
+      "base": {
+        "pixels": "65ee56e168ef54cc30904ca162c2ad74aa3b8db7b28da1793ed93068132ac3f0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "65ee56e168ef54cc30904ca162c2ad74aa3b8db7b28da1793ed93068132ac3f0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "NW",
+      "base": {
+        "pixels": "73a7cf83641723b1caf440a8fe484b8122bef24abdbf2362ff080b28ed6a55ca",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "73a7cf83641723b1caf440a8fe484b8122bef24abdbf2362ff080b28ed6a55ca",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "S",
+      "base": {
+        "pixels": "9a1c7124d72e72368c747168be8e93833630a7beaa31864d01bde467b38773a7",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "9a1c7124d72e72368c747168be8e93833630a7beaa31864d01bde467b38773a7",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "SW",
+      "base": {
+        "pixels": "cc62c12758970949cd52ad5c2156c0d4630b09b9a75043a9cee0cf15a6ec7e5a",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "cc62c12758970949cd52ad5c2156c0d4630b09b9a75043a9cee0cf15a6ec7e5a",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "on",
+      "heading": "W",
+      "base": {
+        "pixels": "370fcca744829debd587421273c91f18435a11a7d5d9642844fac77ed34af0c1",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "370fcca744829debd587421273c91f18435a11a7d5d9642844fac77ed34af0c1",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "SE",
+      "base": {
+        "pixels": "aec079c9773c7e73ecb09322048790c7d878305806a10a2254a89d4027744ac0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "32ff4347d9ecf8e460be1c8c6c44446f2573e42a5b6a703a22229c35f42295f8",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "N",
+      "base": {
+        "pixels": "933f6fb51f89bef759f6134a4b234663143959aa9561d116a030d6ed51f6f549",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "15dce615117707226db5533061ad78bb4c897dee515847bd3eed7dcf19dbcab6",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "NE",
+      "base": {
+        "pixels": "25653802a37114f948b64139cd3d28298531eff376506e833f8d7afdfbff3bb0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "48a5c2836187a26f3bf98d15539b30f1ff28fb9aa96ea290b0308affcb86345f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "E",
+      "base": {
+        "pixels": "336560e6307f6a70018149f7fbcbd29816c1be95bc34b63f4f0505c8ffaba5cf",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "4c87c59050aa85cd67aa57c3db6231a0fbe57205c4bf6831391a1b77f9f1e0bd",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "NW",
+      "base": {
+        "pixels": "99491e4df842c63b0af13daaa3a663a62181233a5d3945696b72edeb2e5431db",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "f59f79ef961ee368219b9fcc084378c0e3698540322a921e045086ba2324e174",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "S",
+      "base": {
+        "pixels": "b348fd00a6fe5ca129ee6452fbd5a1379618501dcede485a4d69111cf8443b76",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "31b34ad18b0c32333eb63010d02cbf73172226aa93d6f3c41989f8f15631e896",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "SW",
+      "base": {
+        "pixels": "b257684f59933fdbb7972ceefaef56db36c2244b8a0383347cf0f254150adcb0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "3e032ad2d6b5726c41732bbbc1e702845065e4252a0dfacaa63884730458f7a8",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 80,
+      "mode": "off",
+      "heading": "W",
+      "base": {
+        "pixels": "643b806565f2479051f4ed64f30f1c2119875a3566df16b792034ae0427d0ffd",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "8172121fe3acccac29608653dea86d532eeb7b181d4edabfc9a9ab1e65bf9fd1",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "SE",
+      "base": {
+        "pixels": "a3d76b5eb563f3e62b61454fa81e3f7ecd2cb59f711f30f52d32672fc501b342",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "a3d76b5eb563f3e62b61454fa81e3f7ecd2cb59f711f30f52d32672fc501b342",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "N",
+      "base": {
+        "pixels": "0f04c9fcbb949964a846eb296f4ad1b505641fa4fa55c610b755fcc0a7b7caf1",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "0f04c9fcbb949964a846eb296f4ad1b505641fa4fa55c610b755fcc0a7b7caf1",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "NE",
+      "base": {
+        "pixels": "b341d93a9abdc8c011c407c7f3726c8ce675e88cb3a62a4942fdc84d89237871",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "b341d93a9abdc8c011c407c7f3726c8ce675e88cb3a62a4942fdc84d89237871",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "E",
+      "base": {
+        "pixels": "66f39a6cf7aedb0ff292738d923415bd5a73c7882c46e4850294728dee8f6298",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "66f39a6cf7aedb0ff292738d923415bd5a73c7882c46e4850294728dee8f6298",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "NW",
+      "base": {
+        "pixels": "43c17d95c997f2703da6399be9209fe9230065a4344dc9dc7905852b57d365ac",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "43c17d95c997f2703da6399be9209fe9230065a4344dc9dc7905852b57d365ac",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "S",
+      "base": {
+        "pixels": "b21c9af0de3603bc2bc4ff92183ca52e3e42acbe8bc4c856ac3b8a1cd101eacf",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "b21c9af0de3603bc2bc4ff92183ca52e3e42acbe8bc4c856ac3b8a1cd101eacf",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "SW",
+      "base": {
+        "pixels": "51d38588dcdb563d8d863a17b601bd0a65a3af4319d30d92cde6bc5a071afafb",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "51d38588dcdb563d8d863a17b601bd0a65a3af4319d30d92cde6bc5a071afafb",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "on",
+      "heading": "W",
+      "base": {
+        "pixels": "85d5d1fe84fe9ed0395c6ba33852ef1f1eed4a23b8a5b1dbef60f1b01b6b1ec7",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "85d5d1fe84fe9ed0395c6ba33852ef1f1eed4a23b8a5b1dbef60f1b01b6b1ec7",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "SE",
+      "base": {
+        "pixels": "333978f4363c3a0e6d1ec9154f8db4741907ef2f7bee50f5fddf574cf7d504e3",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "20de791550dabc5b4f2f6bcf102fdca1b2bbf6d06a639996773bccf1f2bf6f2e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "N",
+      "base": {
+        "pixels": "d5831fde3142307e0fa3cc7d7f1ef69a59411eedcf17b67c16f9fe91669370a5",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "0e74c89c3e0673281f5798ab7411cd9fe8a8502fa4c05204bb9751f8c2f5b712",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "NE",
+      "base": {
+        "pixels": "5d79cb065836a1ac5fb1082ba6dcb0794665d6969576c8a7739ef6733000f5ad",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "9d25711e3670d82af8e25835dffe58e238d64da8de3c76dde85deaa84fe34878",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "E",
+      "base": {
+        "pixels": "2e7ba2dc3505c93049b3bc929909f23672c9cbdfda698e58d4a27450f61215a1",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "259ce595f3c8eccac7458fb3c5d28c0a6607f55834e06dce8bc2c96daf2f6037",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "NW",
+      "base": {
+        "pixels": "fc971bb3a3bf2cb7fd58e154f1c23e45568a956a8022ab031c5064624d891c21",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "b5d64f0e5316335401170f48d7b26e3dca3681ac9403cb4296a6d8cc049d867b",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "S",
+      "base": {
+        "pixels": "86f7de93cf8ba57d500ce7b9b5bdb9717034427d38a17ef05181fde361293cdc",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "64c96ed838c88fb6f425e2e1dafd91d656345be0e0f04ca391869072328481a4",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "SW",
+      "base": {
+        "pixels": "5ce8d04c3d6b945e28caf0b8c1ba41bdcfed26c87e102efabe8fb772a078a467",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "1f1ca99e25b55162ed3c690c9920e01f3662aceae62b72f22a1f1fa872dcb264",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 96,
+      "mode": "off",
+      "heading": "W",
+      "base": {
+        "pixels": "f6723d0ef83a9254c5aeab23b11a1878476bcdc0c84ecdd29a6eca4ab51b3ebd",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "44aa61781bbf8c8abfdd3fdeb32a478c391a28c740fd651966553b174351246e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "SE",
+      "base": {
+        "pixels": "147128fab3012a408e58f909078e046085de06559e890d6ebf9afe7998354f40",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "147128fab3012a408e58f909078e046085de06559e890d6ebf9afe7998354f40",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "N",
+      "base": {
+        "pixels": "40d7c4a7b1b1d161e51b8d400a790e65ef89a20e390563e01ab3a5fc8aa34e1a",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "40d7c4a7b1b1d161e51b8d400a790e65ef89a20e390563e01ab3a5fc8aa34e1a",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "NE",
+      "base": {
+        "pixels": "2903456e0e52ed7ec8911a612733e437bc04d23636e1930568aefb5d08ba3f39",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "2903456e0e52ed7ec8911a612733e437bc04d23636e1930568aefb5d08ba3f39",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "E",
+      "base": {
+        "pixels": "131d1eab5bba84f0717225751f4aa0f466c55065ea6bef7845a4f100fa0da767",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "131d1eab5bba84f0717225751f4aa0f466c55065ea6bef7845a4f100fa0da767",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "NW",
+      "base": {
+        "pixels": "36901f06f424c82b6865b5797071fa516b9aa363a948c6454fc0e6fd731eb44f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "36901f06f424c82b6865b5797071fa516b9aa363a948c6454fc0e6fd731eb44f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "S",
+      "base": {
+        "pixels": "a10eb1dca5f2c1e52e60d247e4b499a1df8cf90cb57fe77c3dbd0978bea88f25",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "a10eb1dca5f2c1e52e60d247e4b499a1df8cf90cb57fe77c3dbd0978bea88f25",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "SW",
+      "base": {
+        "pixels": "7c2c885da0f4c13bc2bdc5774aef621a6cd9b4a454c56009c8eaf1d3dce8fed9",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "7c2c885da0f4c13bc2bdc5774aef621a6cd9b4a454c56009c8eaf1d3dce8fed9",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "on",
+      "heading": "W",
+      "base": {
+        "pixels": "6764a86f6156aba322c5180ccfd25539e0692d9d00a0190145a69242fdd3789c",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "6764a86f6156aba322c5180ccfd25539e0692d9d00a0190145a69242fdd3789c",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "SE",
+      "base": {
+        "pixels": "63b3752fef5b9723e151c898be2be0de2353b28ab42246cb3ea759ef7a1fb73a",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "770e1f81fba0bfa0ff6070fe40ca48348d8543f84b88d930544cde0ab55155c0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "N",
+      "base": {
+        "pixels": "b9040b723a5e772de92aee27a98383c423f93ce1693950f3135c6ddc39038c5d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "d1e1bd6e067b11e2cec13e44f5a5ef591fd783684e0f010ce85763627fb1ee92",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "NE",
+      "base": {
+        "pixels": "b33ea75fbd64e16242c456ae7716afedd0c68832fa9a0a679908212db69e4453",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "78af1b533838519b5f6b79f74c683925141b72c8bbd7e3aa6925dd887d7f9b02",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "E",
+      "base": {
+        "pixels": "0e3168341a1ba4f6c72be9055ed3f60038043c120eb7725e19af19722295122d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "62c9113987c7edc0eb378e0fc33e1dc342238be906dee919ea55f259ce0a1bbd",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "NW",
+      "base": {
+        "pixels": "3c121dc1b7dd5d2693ee2d355b6e8816ce400cc8a0caf6f5c03213070439cb74",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "a148e980b435be8cd91578bcfedd2c0523a7fb1a9b83a318ad6abe145e85bf3c",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "S",
+      "base": {
+        "pixels": "9b0678c606deb7e1ed55547e2684af80d243992fba2ab10d375a57d345785aa7",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "2e55c269c1f26ee762c96c173828dc1ced2e8a1f524945944e5866586b500433",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "SW",
+      "base": {
+        "pixels": "260f63b0ccbe4e0480d0dd695edb57935a077f37fa857fd4fa906710f162bcc3",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "7131df34e1fdf6e644a4f25b8bee6e9be04c31321ae7689fa0e04a30dcab90d5",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 112,
+      "mode": "off",
+      "heading": "W",
+      "base": {
+        "pixels": "2bcf521da639bfccc936e60bc50aa18a14239344857ac483cc9c6671e35b9599",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "98328f274bf43d4a65e1765cb6875d5e535ba2e0b68c60fd64a503be7d497b5f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "SE",
+      "base": {
+        "pixels": "9d646c38956a3a56ec4a03d4ef93709022b8e67cef9291a519b3597ac959046f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "9d646c38956a3a56ec4a03d4ef93709022b8e67cef9291a519b3597ac959046f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "N",
+      "base": {
+        "pixels": "7e8868f5903a0f35959d59c7c674c9278bfdb265785c93ef74ded9dba3184e0f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "7e8868f5903a0f35959d59c7c674c9278bfdb265785c93ef74ded9dba3184e0f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "NE",
+      "base": {
+        "pixels": "c4c3889e2e2de4f3bb995397e9039f0004597cafdc93e5e4e17b0fd848c39b3e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "c4c3889e2e2de4f3bb995397e9039f0004597cafdc93e5e4e17b0fd848c39b3e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "E",
+      "base": {
+        "pixels": "03a5fe9d2e0095af022e434227d7f97323381d1fa34e62463cdf138823ffd92e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "03a5fe9d2e0095af022e434227d7f97323381d1fa34e62463cdf138823ffd92e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "NW",
+      "base": {
+        "pixels": "db1295de0ca45f170bf519d19fb04f171c2c2f8f6f571690e0327e8b5c6cd6b3",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "db1295de0ca45f170bf519d19fb04f171c2c2f8f6f571690e0327e8b5c6cd6b3",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "S",
+      "base": {
+        "pixels": "781a51f7fc3973ec64fea5f88d4bc40c14716f39b6833edcf370083c4b117d62",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "781a51f7fc3973ec64fea5f88d4bc40c14716f39b6833edcf370083c4b117d62",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "SW",
+      "base": {
+        "pixels": "bffb92a0772df0307c5163bfcca79a339ca1d6810b259eff85f050c80987344d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "bffb92a0772df0307c5163bfcca79a339ca1d6810b259eff85f050c80987344d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "on",
+      "heading": "W",
+      "base": {
+        "pixels": "a47e1f155d9d3de09efcadf897eb5e9e2645774f152572713bc091fd122f112d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "a47e1f155d9d3de09efcadf897eb5e9e2645774f152572713bc091fd122f112d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "SE",
+      "base": {
+        "pixels": "7f0073d00d87a893eeb554ca93ac0bd2ce4e9adfcf895368a7b229738ff907f9",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "cd7bc80a31f19697e9eb1b1b954ba3253e9b1dab164012a38cbd07ffbb5c5edc",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "N",
+      "base": {
+        "pixels": "36a954f0dfdcd0fabd7b1a4f35165dce78e1ea567ba7159f7ab6f143a89b0e7d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "3755752ecd606a6aa333200b79a11e34d779bc29059b2800a4e2e709752b753a",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "NE",
+      "base": {
+        "pixels": "d7d3a661548b700e4113f69094402fd2b626921fe03163dc2f724dc9e342419f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "b5d98d92f8add4a5b8496fcebeecf96f30ed805e08de1490e132a0f26c12dc47",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "E",
+      "base": {
+        "pixels": "89aa6f74f429e0e0f18be7f2b07e8882e294da599f07f180723714aaef48e80d",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      },
+      "current": {
+        "pixels": "8227c7761982f914abeac80c28d1e193b35363ef45b29623deb9c02c57c0521e",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 1
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "NW",
+      "base": {
+        "pixels": "3a55759cc4c12708eb40aec4b1840fb5c87f4492b2d1073014c9025dc9d3341a",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "d7450423b2d768ce8d8c803a2fb276317c45518df788bfbcf70c63a135c34fc0",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 0,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "S",
+      "base": {
+        "pixels": "220f4d521b6c6fc76ab38dd6fea24994527d1b1470125b0b9ab7e289dba2b28f",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "0650fc9e8226444eba25696d7674422d1f6e5a9ea26f56f67b48ad1fef3ce542",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "SW",
+      "base": {
+        "pixels": "163ccf726b2de95a3b46a95e3435dc860083ab743b58b350feac98362de721b6",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "fccbcaf5b54ae1dc76b299ee0f961bd640dfa45c2314cbc177279efb94ba8466",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    },
+    {
+      "length": 128,
+      "mode": "off",
+      "heading": "W",
+      "base": {
+        "pixels": "4ab216f4a4d4425df61d870e4231916d9b1c181178201b659299c4bd027cdebc",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      },
+      "current": {
+        "pixels": "29ea9e5cd07449487c86e89fe067aca7b8100503661e5d7356d47fde3aa5b896",
+        "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9",
+        "port": 1,
+        "starboard": 0
+      }
+    }
+  ],
+  "quality": {
+    "pass": 152,
+    "unchecked": 32
+  },
+  "timber_case": {
+    "before_recipe": {
+      "hull_id": "collier-g2-128-r20-a",
+      "family": "bulker",
+      "generation": 2,
+      "length_px": 128,
+      "house_graph": {
+        "version": 1,
+        "kind": "resolved-house",
+        "hull_id": "collier-g2-128-r20-a",
+        "family": "bulker",
+        "candidate": "g2-bulker-128-0001",
+        "layout": {
+          "branch": "dyna",
+          "plant": "stepped",
+          "zones": [
+            [
+              18.79107480012771,
+              39.24865581315876,
+              1
+            ],
+            [
+              50.99865581315876,
+              95.31381783922089,
+              2
+            ]
+          ],
+          "bridge_fraction": 0.3517473110403028,
+          "fore": 16.464767734136792,
+          "aft": 96.56381783922089,
+          "support": [
+            [
+              "hull",
+              "bridge-island"
+            ],
+            [
+              "bridge-island",
+              "wheelhouse"
+            ],
+            [
+              "hull",
+              "aft-machinery"
+            ],
+            [
+              "aft-machinery",
+              "boiler-casing"
+            ],
+            [
+              "boiler-casing",
+              "funnel-stack"
+            ],
+            [
+              "bridge-island",
+              "deck-rail-port"
+            ],
+            [
+              "bridge-island",
+              "deck-rail-starboard"
+            ],
+            [
+              "bridge-island",
+              "deck-rail-fore-port"
+            ],
+            [
+              "bridge-island",
+              "deck-rail-fore-starboard"
+            ],
+            [
+              "aft-machinery",
+              "aft-rail-port-0"
+            ],
+            [
+              "aft-machinery",
+              "aft-rail-starboard-0"
+            ],
+            [
+              "boiler-casing",
+              "aft-vent-port"
+            ],
+            [
+              "aft-vent-port",
+              "aft-vent-port-head"
+            ],
+            [
+              "boiler-casing",
+              "aft-vent-starboard"
+            ],
+            [
+              "aft-vent-starboard",
+              "aft-vent-starboard-head"
+            ],
+            [
+              "aft-machinery",
+              "aft-locker"
+            ]
+          ]
+        },
+        "nodes": [
+          {
+            "id": "bridge-island",
+            "on": "hull",
+            "part": {
+              "name": "bridge-island",
+              "box": [
+                39.89865581315876,
+                50.14865581315876,
+                0.3000000000000007,
+                19.7,
+                10.280000000000001,
+                17.254700538379254
+              ],
+              "ch": 0,
+              "window": false,
+              "house_decals": {
+                "roof": "deck"
+              },
+              "collier_finish": "deck",
+              "collier_style": "doors",
+              "collier_profile": [
+                [
+                  0.0,
+                  13.040000000000001
+                ],
+                [
+                  16.464767734136792,
+                  13.040000000000001
+                ],
+                [
+                  18.75107480012771,
+                  10.4
+                ],
+                [
+                  39.89865581315876,
+                  10.4
+                ],
+                [
+                  40.89865581315876,
+                  11.554700538379253
+                ],
+                [
+                  128.0,
+                  11.554700538379253
+                ]
+              ],
+              "stair_dir": 0,
+              "study_finish": "projected2",
+              "light_mount": "lower-house",
+              "r3": "brown",
+              "r13_stair": [
+                39.89865581315876,
+                50.14865581315876,
+                0.3000000000000007,
+                19.7,
+                11.554700538379253,
+                17.254700538379254
+              ]
+            },
+            "semantic_role": "island",
+            "storeys": [
+              {
+                "id": "occupied-level",
+                "z": [
+                  11.554700538379253,
+                  17.254700538379254
+                ]
+              }
+            ]
+          },
+          {
+            "id": "wheelhouse",
+            "on": "bridge-island",
+            "part": {
+              "name": "wheelhouse",
+              "box": [
+                39.958655813158764,
+                50.14865581315876,
+                3.598,
+                16.402,
+                17.174700538379255,
+                22.774700538379257
+              ],
+              "ch": 0,
+              "window": false,
+              "house_decals": {
+                "facade": "wheelhouse",
+                "roof": "steam-roof",
+                "lights": false
+              },
+              "collier_finish": "deck",
+              "collier_style": "doors",
+              "collier_profile": [
+                [
+                  0.0,
+                  13.040000000000001
+                ],
+                [
+                  16.464767734136792,
+                  13.040000000000001
+                ],
+                [
+                  18.75107480012771,
+                  10.4
+                ],
+                [
+                  39.89865581315876,
+                  10.4
+                ],
+                [
+                  40.89865581315876,
+                  11.554700538379253
+                ],
+                [
+                  128.0,
+                  11.554700538379253
+                ]
+              ],
+              "collier_roof": "grey",
+              "study_finish": "projected2",
+              "inset_glazing": true,
+              "r3": "split",
+              "r9_door": true,
+              "r9_roof": "red",
+              "r9_door_fraction": 0.82,
+              "r12_panes": 3,
+              "r12_side": true,
+              "r15_finish": "timber",
+              "r15_front": 3,
+              "r15_id": "D4-timber-grey",
+              "r23_roof": "tonal-grey",
+              "r26_mode": "C",
+              "r26_label": "A / D4-timber-grey/128-B5",
+              "reference_wheelhouse": {
+                "geometry": "128-standard",
+                "material": "house.timber",
+                "grey_roof": true,
+                "aperture_mode": "C",
+                "mast_height": 13.0
+              }
+            },
+            "semantic_role": "wheelhouse",
+            "storeys": [
+              {
+                "id": "occupied-level",
+                "z": [
+                  17.174700538379255,
+                  22.774700538379257
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aft-machinery",
+            "on": "hull",
+            "part": {
+              "name": "aft-machinery",
+              "box": [
+                96.56381783922089,
+                121.0,
+                1.753607699823828,
+                18.246392300176172,
+                11.434700538379253,
+                15.019572421179483
+              ],
+              "ch": 0,
+              "window": false,
+              "house_decals": {
+                "glazing": "cabin",
+                "door": "side",
+                "roof": "deck"
+              },
+              "poly": [
+                [
+                  96.56381783922089,
+                  1.753607699823828
+                ],
+                [
+                  96.59223347719762,
+                  1.753607699823828
+                ],
+                [
+                  97.66957481464352,
+                  1.753607699823828
+                ],
+                [
+                  98.08854089031695,
+                  1.753607699823828
+                ],
+                [
+                  98.50750696599036,
+                  1.753607699823828
+                ],
+                [
+                  99.58484830343627,
+                  1.753607699823828
+                ],
+                [
+                  100.00381437910967,
+                  1.753607699823828
+                ],
+                [
+                  100.80583515254163,
+                  1.753607699823828
+                ],
+                [
+                  101.500121792229,
+                  1.753607699823828
+                ],
+                [
+                  102.30214256566094,
+                  1.753607699823828
+                ],
+                [
+                  103.1041633390929,
+                  1.753607699823828
+                ],
+                [
+                  103.79844997878027,
+                  1.753607699823828
+                ],
+                [
+                  104.60047075221223,
+                  1.753607699823828
+                ],
+                [
+                  105.4024915256442,
+                  1.753607699823828
+                ],
+                [
+                  106.09677816533156,
+                  1.753607699823828
+                ],
+                [
+                  106.89879893876352,
+                  1.753607699823828
+                ],
+                [
+                  107.70081971219547,
+                  1.753607699823828
+                ],
+                [
+                  108.39510635188283,
+                  1.753607699823828
+                ],
+                [
+                  109.1971271253148,
+                  1.753607699823828
+                ],
+                [
+                  109.61609320098822,
+                  1.753607699823828
+                ],
+                [
+                  110.69343453843412,
+                  1.753607699823828
+                ],
+                [
+                  111.11240061410753,
+                  1.753607699823828
+                ],
+                [
+                  111.53136668978094,
+                  1.753607699823828
+                ],
+                [
+                  112.60870802722685,
+                  1.753607699823828
+                ],
+                [
+                  113.02767410290026,
+                  1.753607699823828
+                ],
+                [
+                  113.44664017857366,
+                  1.753607699823828
+                ],
+                [
+                  114.52398151601957,
+                  1.753607699823828
+                ],
+                [
+                  114.94294759169298,
+                  1.753607699823828
+                ],
+                [
+                  115.36191366736641,
+                  1.753607699823828
+                ],
+                [
+                  116.43925500481231,
+                  1.753607699823828
+                ],
+                [
+                  116.7026051095213,
+                  1.753607699823828
+                ],
+                [
+                  116.85822108048572,
+                  1.753607699823828
+                ],
+                [
+                  118.04329655167622,
+                  1.8562946851580673
+                ],
+                [
+                  118.19891252264063,
+                  1.887364120298444
+                ],
+                [
+                  118.35452849360505,
+                  1.9184335554388237
+                ],
+                [
+                  119.38398799383114,
+                  2.1239698186751674
+                ],
+                [
+                  119.53960396479555,
+                  2.1618126075789417
+                ],
+                [
+                  119.69521993575995,
+                  2.199655396482716
+                ],
+                [
+                  120.72467943598603,
+                  2.4499999999999993
+                ],
+                [
+                  120.88029540695047,
+                  2.4975003139074117
+                ],
+                [
+                  121.0,
+                  2.534039016913109
+                ],
+                [
+                  121.0,
+                  17.46596098308689
+                ],
+                [
+                  120.88029540695047,
+                  17.502499686092587
+                ],
+                [
+                  120.72467943598603,
+                  17.55
+                ],
+                [
+                  119.69521993575995,
+                  17.800344603517285
+                ],
+                [
+                  119.53960396479555,
+                  17.83818739242106
+                ],
+                [
+                  119.38398799383114,
+                  17.876030181324833
+                ],
+                [
+                  118.35452849360505,
+                  18.081566444561176
+                ],
+                [
+                  118.19891252264063,
+                  18.112635879701553
+                ],
+                [
+                  118.04329655167622,
+                  18.14370531484193
+                ],
+                [
+                  116.85822108048572,
+                  18.246392300176172
+                ],
+                [
+                  116.7026051095213,
+                  18.246392300176172
+                ],
+                [
+                  116.43925500481231,
+                  18.246392300176172
+                ],
+                [
+                  115.36191366736641,
+                  18.246392300176172
+                ],
+                [
+                  114.94294759169298,
+                  18.246392300176172
+                ],
+                [
+                  114.52398151601957,
+                  18.246392300176172
+                ],
+                [
+                  113.44664017857366,
+                  18.246392300176172
+                ],
+                [
+                  113.02767410290026,
+                  18.246392300176172
+                ],
+                [
+                  112.60870802722685,
+                  18.246392300176172
+                ],
+                [
+                  111.53136668978094,
+                  18.246392300176172
+                ],
+                [
+                  111.11240061410753,
+                  18.246392300176172
+                ],
+                [
+                  110.69343453843412,
+                  18.246392300176172
+                ],
+                [
+                  109.61609320098822,
+                  18.246392300176172
+                ],
+                [
+                  109.1971271253148,
+                  18.246392300176172
+                ],
+                [
+                  108.39510635188283,
+                  18.246392300176172
+                ],
+                [
+                  107.70081971219547,
+                  18.246392300176172
+                ],
+                [
+                  106.89879893876352,
+                  18.246392300176172
+                ],
+                [
+                  106.09677816533156,
+                  18.246392300176172
+                ],
+                [
+                  105.4024915256442,
+                  18.246392300176172
+                ],
+                [
+                  104.60047075221223,
+                  18.246392300176172
+                ],
+                [
+                  103.79844997878027,
+                  18.246392300176172
+                ],
+                [
+                  103.1041633390929,
+                  18.246392300176172
+                ],
+                [
+                  102.30214256566094,
+                  18.246392300176172
+                ],
+                [
+                  101.500121792229,
+                  18.246392300176172
+                ],
+                [
+                  100.80583515254163,
+                  18.246392300176172
+                ],
+                [
+                  100.00381437910967,
+                  18.246392300176172
+                ],
+                [
+                  99.58484830343627,
+                  18.246392300176172
+                ],
+                [
+                  98.50750696599036,
+                  18.246392300176172
+                ],
+                [
+                  98.08854089031695,
+                  18.246392300176172
+                ],
+                [
+                  97.66957481464352,
+                  18.246392300176172
+                ],
+                [
+                  96.59223347719762,
+                  18.246392300176172
+                ],
+                [
+                  96.56381783922089,
+                  18.246392300176172
+                ]
+              ],
+              "collier_finish": "deck",
+              "collier_style": "ports",
+              "collier_profile": [
+                [
+                  0.0,
+                  13.040000000000001
+                ],
+                [
+                  16.464767734136792,
+                  13.040000000000001
+                ],
+                [
+                  18.75107480012771,
+                  10.4
+                ],
+                [
+                  39.89865581315876,
+                  10.4
+                ],
+                [
+                  40.89865581315876,
+                  11.554700538379253
+                ],
+                [
+                  128.0,
+                  11.554700538379253
+                ]
+              ],
+              "study_finish": "projected2",
+              "industrial_stern": true,
+              "r3": "brown"
+            },
+            "semantic_role": "machinery"
+          },
+          {
+            "id": "boiler-casing",
+            "on": "aft-machinery",
+            "part": {
+              "name": "boiler-casing",
+              "box": [
+                97.31381783922089,
+                110.44515977106488,
+                5.052164619894297,
+                14.947835380105703,
+                14.939572421179484,
+                16.91957242117948
+              ],
+              "ch": 0.45,
+              "window": false,
+              "house_decals": {
+                "glazing": "cabin",
+                "door": "side",
+                "roof": "deck"
+              },
+              "collier_finish": "deck",
+              "collier_style": "ports",
+              "collier_profile": [
+                [
+                  0.0,
+                  13.040000000000001
+                ],
+                [
+                  16.464767734136792,
+                  13.040000000000001
+                ],
+                [
+                  18.75107480012771,
+                  10.4
+                ],
+                [
+                  39.89865581315876,
+                  10.4
+                ],
+                [
+                  40.89865581315876,
+                  11.554700538379253
+                ],
+                [
+                  128.0,
+                  11.554700538379253
+                ]
+              ],
+              "study_finish": "projected2",
+              "industrial_stern": true,
+              "r3": "red"
+            },
+            "semantic_role": "casing"
+          },
+          {
+            "id": "funnel-stack",
+            "on": "boiler-casing",
+            "part": {
+              "name": "funnel-stack",
+              "cylinder": [
+                104.77998173236661,
+                10.0,
+                16.839572421179483,
+                2.954329329330487,
+                7.935128117199774
+              ],
+              "segments": 24,
+              "fixed": false,
+              "smooth": true,
+              "window": false,
+              "steam_funnel": true,
+              "collier_stack": "red",
+              "study_finish": "projected2",
+              "funnel_finish": "r21-h"
+            },
+            "semantic_role": "funnel"
+          },
+          {
+            "id": "deck-rail-port",
+            "on": "bridge-island",
+            "part": {
+              "name": "deck-rail-port",
+              "box": [
+                39.958655813158764,
+                50.08865581315876,
+                0.3600000000000007,
+                1.1100000000000008,
+                17.174700538379255,
+                18.354700538379255
+              ],
+              "ch": 0,
+              "window": false,
+              "rail_colour": "white"
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "deck-rail-starboard",
+            "on": "bridge-island",
+            "part": {
+              "name": "deck-rail-starboard",
+              "box": [
+                39.958655813158764,
+                50.08865581315876,
+                18.89,
+                19.64,
+                17.174700538379255,
+                18.354700538379255
+              ],
+              "ch": 0,
+              "window": false,
+              "rail_colour": "white"
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "deck-rail-fore-port",
+            "on": "bridge-island",
+            "part": {
+              "name": "deck-rail-fore-port",
+              "box": [
+                39.958655813158764,
+                40.708655813158764,
+                1.1100000000000008,
+                3.598,
+                17.174700538379255,
+                18.354700538379255
+              ],
+              "ch": 0,
+              "window": false,
+              "rail_colour": "white"
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "deck-rail-fore-starboard",
+            "on": "bridge-island",
+            "part": {
+              "name": "deck-rail-fore-starboard",
+              "box": [
+                39.958655813158764,
+                40.708655813158764,
+                16.402,
+                18.89,
+                17.174700538379255,
+                18.354700538379255
+              ],
+              "ch": 0,
+              "window": false,
+              "rail_colour": "white"
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "aft-rail-port-0",
+            "on": "aft-machinery",
+            "part": {
+              "window": false,
+              "rail_colour": "white",
+              "name": "aft-rail-port-0",
+              "box": [
+                96.64381783922089,
+                120.92,
+                1.833607699823828,
+                10.0,
+                14.939572421179482,
+                15.819572421179481
+              ],
+              "poly": [
+                [
+                  120.92,
+                  2.5932636543910834
+                ],
+                [
+                  120.92,
+                  10.0
+                ],
+                [
+                  120.14,
+                  10.0
+                ],
+                [
+                  120.14,
+                  3.192880897301791
+                ],
+                [
+                  119.49200698255405,
+                  3.0353015510537356
+                ],
+                [
+                  119.19811168450786,
+                  2.9638319091214327
+                ],
+                [
+                  118.18614876642526,
+                  2.7617889179491146
+                ],
+                [
+                  118.03053279546086,
+                  2.730719482808735
+                ],
+                [
+                  117.92161427982845,
+                  2.7089734066440894
+                ],
+                [
+                  116.82103118667816,
+                  2.613607699823828
+                ],
+                [
+                  97.42381783922089,
+                  2.613607699823828
+                ],
+                [
+                  97.42381783922089,
+                  5.180032585538336
+                ],
+                [
+                  97.20775182204291,
+                  5.3960986027163145
+                ],
+                [
+                  97.19786627121648,
+                  5.407005627269749
+                ],
+                [
+                  97.1890973973755,
+                  5.418829084941356
+                ],
+                [
+                  97.18152964956863,
+                  5.431455109370397
+                ],
+                [
+                  97.1752359093442,
+                  5.4447621050395325
+                ],
+                [
+                  97.17027678886106,
+                  5.458621918306127
+                ],
+                [
+                  97.1667000471604,
+                  5.4729010715918776
+                ],
+                [
+                  97.16454013022006,
+                  5.487462048844863
+                ],
+                [
+                  97.16381783922088,
+                  5.502164619894297
+                ],
+                [
+                  97.16381783922088,
+                  9.1
+                ],
+                [
+                  96.64381783922089,
+                  9.1
+                ],
+                [
+                  96.64381783922089,
+                  1.833607699823828
+                ],
+                [
+                  116.85476155548037,
+                  1.833607699823828
+                ],
+                [
+                  118.03197727057412,
+                  1.9356136359939777
+                ],
+                [
+                  118.1832492922053,
+                  1.965815781927308
+                ],
+                [
+                  118.33886526316972,
+                  1.9968852170676878
+                ],
+                [
+                  119.3666971743592,
+                  2.2020965247631903
+                ],
+                [
+                  119.67631640522917,
+                  2.2773899224893226
+                ],
+                [
+                  120.70353234899659,
+                  2.527188936547293
+                ],
+                [
+                  120.85693996531498,
+                  2.574015170935386
+                ]
+              ],
+              "ch": 0
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "aft-rail-starboard-0",
+            "on": "aft-machinery",
+            "part": {
+              "window": false,
+              "rail_colour": "white",
+              "name": "aft-rail-starboard-0",
+              "box": [
+                96.64381783922089,
+                120.92,
+                10.0,
+                18.166392300176174,
+                14.939572421179482,
+                15.819572421179481
+              ],
+              "poly": [
+                [
+                  118.1832492922053,
+                  18.03418421807269
+                ],
+                [
+                  118.03197727057413,
+                  18.06438636400602
+                ],
+                [
+                  116.85476155548032,
+                  18.166392300176174
+                ],
+                [
+                  96.64381783922089,
+                  18.166392300176174
+                ],
+                [
+                  96.64381783922089,
+                  10.9
+                ],
+                [
+                  97.16381783922088,
+                  10.9
+                ],
+                [
+                  97.16381783922088,
+                  14.497835380105704
+                ],
+                [
+                  97.16454013022006,
+                  14.512537951155139
+                ],
+                [
+                  97.1667000471604,
+                  14.527098928408122
+                ],
+                [
+                  97.17027678886106,
+                  14.541378081693873
+                ],
+                [
+                  97.1752359093442,
+                  14.555237894960468
+                ],
+                [
+                  97.18152964956863,
+                  14.568544890629603
+                ],
+                [
+                  97.1890973973755,
+                  14.581170915058644
+                ],
+                [
+                  97.19786627121648,
+                  14.592994372730251
+                ],
+                [
+                  97.20775182204291,
+                  14.603901397283686
+                ],
+                [
+                  97.42381783922089,
+                  14.819967414461663
+                ],
+                [
+                  97.42381783922089,
+                  17.386392300176173
+                ],
+                [
+                  116.82103118667816,
+                  17.386392300176173
+                ],
+                [
+                  117.9216142798284,
+                  17.291026593355912
+                ],
+                [
+                  118.03053279546086,
+                  17.26928051719126
+                ],
+                [
+                  118.18614876642528,
+                  17.238211082050885
+                ],
+                [
+                  119.19811168450786,
+                  17.036168090878565
+                ],
+                [
+                  119.49200698255405,
+                  16.964698448946265
+                ],
+                [
+                  120.14,
+                  16.807119102698206
+                ],
+                [
+                  120.14,
+                  10.0
+                ],
+                [
+                  120.92,
+                  10.0
+                ],
+                [
+                  120.92,
+                  17.406736345608916
+                ],
+                [
+                  120.85693996531498,
+                  17.425984829064614
+                ],
+                [
+                  120.70353234899659,
+                  17.47281106345271
+                ],
+                [
+                  119.67631640522917,
+                  17.72261007751068
+                ],
+                [
+                  119.36669717435926,
+                  17.797903475236797
+                ],
+                [
+                  118.33886526316972,
+                  18.00311478293231
+                ]
+              ],
+              "ch": 0
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "aft-vent-port",
+            "on": "boiler-casing",
+            "part": {
+              "name": "aft-vent-port",
+              "box": [
+                107.63881783922095,
+                108.68881783922096,
+                5.802164619894297,
+                6.802164619894297,
+                16.839572421179483,
+                18.69957242117948
+              ],
+              "ch": 0,
+              "window": false,
+              "roof_style": "inland"
+            },
+            "semantic_role": "vent"
+          },
+          {
+            "id": "aft-vent-port-head",
+            "on": "aft-vent-port",
+            "part": {
+              "name": "aft-vent-port-head",
+              "box": [
+                107.63881783922095,
+                108.68881783922096,
+                5.802164619894297,
+                6.802164619894297,
+                18.61957242117948,
+                19.31957242117948
+              ],
+              "ch": 0,
+              "window": false
+            },
+            "semantic_role": "vent"
+          },
+          {
+            "id": "aft-vent-starboard",
+            "on": "boiler-casing",
+            "part": {
+              "name": "aft-vent-starboard",
+              "box": [
+                107.63881783922095,
+                108.68881783922096,
+                13.197835380105703,
+                14.197835380105703,
+                16.839572421179483,
+                18.69957242117948
+              ],
+              "ch": 0,
+              "window": false,
+              "roof_style": "inland"
+            },
+            "semantic_role": "vent"
+          },
+          {
+            "id": "aft-vent-starboard-head",
+            "on": "aft-vent-starboard",
+            "part": {
+              "name": "aft-vent-starboard-head",
+              "box": [
+                107.63881783922095,
+                108.68881783922096,
+                13.197835380105703,
+                14.197835380105703,
+                18.61957242117948,
+                19.31957242117948
+              ],
+              "ch": 0,
+              "window": false
+            },
+            "semantic_role": "vent"
+          },
+          {
+            "id": "aft-locker",
+            "on": "aft-machinery",
+            "part": {
+              "name": "aft-locker",
+              "box": [
+                117.45,
+                119.55,
+                8.65,
+                11.35,
+                14.939572421179482,
+                15.969572421179482
+              ],
+              "ch": 0,
+              "window": false,
+              "roof_style": "inland"
+            },
+            "semantic_role": "store"
+          }
+        ],
+        "hull_profile": {
+          "kind": "deck-transition",
+          "index": 3,
+          "owner": "bridge-island",
+          "edge": 0
+        },
+        "equal_hold_reservation": {
+          "banks": [
+            {
+              "holds": [
+                [
+                  18.79107480012771,
+                  39.24865581315876,
+                  17.2,
+                  2.65
+                ]
+              ],
+              "start": 18.79107480012771,
+              "end": {
+                "owner": "bridge-island",
+                "edge": 0,
+                "reference": 39.89865581315876,
+                "position": 39.24865581315876
+              }
+            },
+            {
+              "holds": [
+                [
+                  50.99865581315876,
+                  71.45623682618982,
+                  17.2,
+                  2.65
+                ],
+                [
+                  74.85623682618983,
+                  95.31381783922089,
+                  17.2,
+                  2.65
+                ]
+              ],
+              "start": {
+                "owner": "bridge-island",
+                "edge": 1,
+                "reference": 50.14865581315876,
+                "position": 50.99865581315876
+              },
+              "end": {
+                "owner": "aft-machinery",
+                "edge": 0,
+                "reference": 96.56381783922089,
+                "position": 95.31381783922089
+              }
+            }
+          ],
+          "cargo_mast": {
+            "reference_x": 73.15623682618983,
+            "between_holds": true,
+            "owner": "aft-machinery"
+          }
+        }
+      },
+      "collier_trial": "42:1",
+      "collier_layout": {
+        "branch": "dyna",
+        "plant": "stepped",
+        "zones": [
+          [
+            18.79107480012771,
+            39.24865581315876,
+            1
+          ],
+          [
+            50.99865581315876,
+            95.31381783922089,
+            2
+          ]
+        ],
+        "bridge_fraction": 0.3517473110403028,
+        "fore": 16.464767734136792,
+        "aft": 96.56381783922089
+      },
+      "overlays": {
+        "hatches": true,
+        "gear": true,
+        "masts": true
+      },
+      "deck_colour": "warm",
+      "pixel_hints": "semantic",
+      "collier_stern_clearance": 1.25,
+      "id": "g2-bulker-128-0001",
+      "seed": 42,
+      "ordinal": 1,
+      "strength": 1,
+      "hull_selection": "collier-g2-128-r20-a",
+      "variant": "generated",
+      "grammar_version": 20,
+      "collier_g2": true,
+      "freight_house": true,
+      "architecture_family": "bulker",
+      "architecture": "reviewed collier",
+      "label": "R20 / A / D4-timber-grey/128-B5 / wings: off",
+      "collier_retries": 0,
+      "primitive_ids": {
+        "arrangement": "A / D4-timber-grey/128-B5"
+      },
+      "structure_shader": {
+        "funnel_rail_clearance": "strict",
+        "funnel_contact": "deep",
+        "funnel": "plain",
+        "roof_edges": true,
+        "walls": true
+      },
+      "study_equal_holds": [
+        [
+          18.79107480012771,
+          39.24865581315876,
+          17.2,
+          2.65
+        ],
+        [
+          50.99865581315876,
+          71.45623682618982,
+          17.2,
+          2.65
+        ],
+        [
+          74.85623682618983,
+          95.31381783922089,
+          17.2,
+          2.65
+        ]
+      ],
+      "r18": {
+        "mast_height": 22.84,
+        "mast_width": 1,
+        "tapered": true
+      },
+      "r19": {
+        "lip": 0.65,
+        "colour": 150,
+        "thickness": 1.2
+      },
+      "collier_reviewed": true,
+      "reviewed_arrangement": "A / D4-timber-grey/128-B5",
+      "collier_layout_variant": "A",
+      "preview_parts": [
+        {
+          "name": "bridge-island",
+          "box": [
+            39.89865581315876,
+            50.14865581315876,
+            0.3000000000000007,
+            19.7,
+            10.280000000000001,
+            17.254700538379254
+          ],
+          "ch": 0,
+          "window": false,
+          "house_decals": {
+            "roof": "deck"
+          },
+          "collier_finish": "deck",
+          "collier_style": "doors",
+          "collier_profile": [
+            [
+              0.0,
+              13.040000000000001
+            ],
+            [
+              16.464767734136792,
+              13.040000000000001
+            ],
+            [
+              18.75107480012771,
+              10.4
+            ],
+            [
+              39.89865581315876,
+              10.4
+            ],
+            [
+              40.89865581315876,
+              11.554700538379253
+            ],
+            [
+              128.0,
+              11.554700538379253
+            ]
+          ],
+          "stair_dir": 0,
+          "study_finish": "projected2",
+          "light_mount": "lower-house",
+          "r3": "brown",
+          "r13_stair": [
+            39.89865581315876,
+            50.14865581315876,
+            0.3000000000000007,
+            19.7,
+            11.554700538379253,
+            17.254700538379254
+          ]
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            39.958655813158764,
+            50.14865581315876,
+            3.598,
+            16.402,
+            17.174700538379255,
+            22.774700538379257
+          ],
+          "ch": 0,
+          "window": false,
+          "house_decals": {
+            "facade": "wheelhouse",
+            "roof": "steam-roof",
+            "lights": false
+          },
+          "collier_finish": "deck",
+          "collier_style": "doors",
+          "collier_profile": [
+            [
+              0.0,
+              13.040000000000001
+            ],
+            [
+              16.464767734136792,
+              13.040000000000001
+            ],
+            [
+              18.75107480012771,
+              10.4
+            ],
+            [
+              39.89865581315876,
+              10.4
+            ],
+            [
+              40.89865581315876,
+              11.554700538379253
+            ],
+            [
+              128.0,
+              11.554700538379253
+            ]
+          ],
+          "collier_roof": "grey",
+          "study_finish": "projected2",
+          "inset_glazing": true,
+          "r3": "split",
+          "r9_door": true,
+          "r9_roof": "red",
+          "r9_door_fraction": 0.82,
+          "r12_panes": 3,
+          "r12_side": true,
+          "r15_finish": "timber",
+          "r15_front": 3,
+          "r15_id": "D4-timber-grey",
+          "r23_roof": "tonal-grey",
+          "r26_mode": "C",
+          "r26_label": "A / D4-timber-grey/128-B5",
+          "reference_wheelhouse": {
+            "geometry": "128-standard",
+            "material": "house.timber",
+            "grey_roof": true,
+            "aperture_mode": "C",
+            "mast_height": 13.0
+          }
+        },
+        {
+          "name": "aft-machinery",
+          "box": [
+            96.56381783922089,
+            121.0,
+            1.753607699823828,
+            18.246392300176172,
+            11.434700538379253,
+            15.019572421179483
+          ],
+          "ch": 0,
+          "window": false,
+          "house_decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          },
+          "poly": [
+            [
+              96.56381783922089,
+              1.753607699823828
+            ],
+            [
+              96.59223347719762,
+              1.753607699823828
+            ],
+            [
+              97.66957481464352,
+              1.753607699823828
+            ],
+            [
+              98.08854089031695,
+              1.753607699823828
+            ],
+            [
+              98.50750696599036,
+              1.753607699823828
+            ],
+            [
+              99.58484830343627,
+              1.753607699823828
+            ],
+            [
+              100.00381437910967,
+              1.753607699823828
+            ],
+            [
+              100.80583515254163,
+              1.753607699823828
+            ],
+            [
+              101.500121792229,
+              1.753607699823828
+            ],
+            [
+              102.30214256566094,
+              1.753607699823828
+            ],
+            [
+              103.1041633390929,
+              1.753607699823828
+            ],
+            [
+              103.79844997878027,
+              1.753607699823828
+            ],
+            [
+              104.60047075221223,
+              1.753607699823828
+            ],
+            [
+              105.4024915256442,
+              1.753607699823828
+            ],
+            [
+              106.09677816533156,
+              1.753607699823828
+            ],
+            [
+              106.89879893876352,
+              1.753607699823828
+            ],
+            [
+              107.70081971219547,
+              1.753607699823828
+            ],
+            [
+              108.39510635188283,
+              1.753607699823828
+            ],
+            [
+              109.1971271253148,
+              1.753607699823828
+            ],
+            [
+              109.61609320098822,
+              1.753607699823828
+            ],
+            [
+              110.69343453843412,
+              1.753607699823828
+            ],
+            [
+              111.11240061410753,
+              1.753607699823828
+            ],
+            [
+              111.53136668978094,
+              1.753607699823828
+            ],
+            [
+              112.60870802722685,
+              1.753607699823828
+            ],
+            [
+              113.02767410290026,
+              1.753607699823828
+            ],
+            [
+              113.44664017857366,
+              1.753607699823828
+            ],
+            [
+              114.52398151601957,
+              1.753607699823828
+            ],
+            [
+              114.94294759169298,
+              1.753607699823828
+            ],
+            [
+              115.36191366736641,
+              1.753607699823828
+            ],
+            [
+              116.43925500481231,
+              1.753607699823828
+            ],
+            [
+              116.7026051095213,
+              1.753607699823828
+            ],
+            [
+              116.85822108048572,
+              1.753607699823828
+            ],
+            [
+              118.04329655167622,
+              1.8562946851580673
+            ],
+            [
+              118.19891252264063,
+              1.887364120298444
+            ],
+            [
+              118.35452849360505,
+              1.9184335554388237
+            ],
+            [
+              119.38398799383114,
+              2.1239698186751674
+            ],
+            [
+              119.53960396479555,
+              2.1618126075789417
+            ],
+            [
+              119.69521993575995,
+              2.199655396482716
+            ],
+            [
+              120.72467943598603,
+              2.4499999999999993
+            ],
+            [
+              120.88029540695047,
+              2.4975003139074117
+            ],
+            [
+              121.0,
+              2.534039016913109
+            ],
+            [
+              121.0,
+              17.46596098308689
+            ],
+            [
+              120.88029540695047,
+              17.502499686092587
+            ],
+            [
+              120.72467943598603,
+              17.55
+            ],
+            [
+              119.69521993575995,
+              17.800344603517285
+            ],
+            [
+              119.53960396479555,
+              17.83818739242106
+            ],
+            [
+              119.38398799383114,
+              17.876030181324833
+            ],
+            [
+              118.35452849360505,
+              18.081566444561176
+            ],
+            [
+              118.19891252264063,
+              18.112635879701553
+            ],
+            [
+              118.04329655167622,
+              18.14370531484193
+            ],
+            [
+              116.85822108048572,
+              18.246392300176172
+            ],
+            [
+              116.7026051095213,
+              18.246392300176172
+            ],
+            [
+              116.43925500481231,
+              18.246392300176172
+            ],
+            [
+              115.36191366736641,
+              18.246392300176172
+            ],
+            [
+              114.94294759169298,
+              18.246392300176172
+            ],
+            [
+              114.52398151601957,
+              18.246392300176172
+            ],
+            [
+              113.44664017857366,
+              18.246392300176172
+            ],
+            [
+              113.02767410290026,
+              18.246392300176172
+            ],
+            [
+              112.60870802722685,
+              18.246392300176172
+            ],
+            [
+              111.53136668978094,
+              18.246392300176172
+            ],
+            [
+              111.11240061410753,
+              18.246392300176172
+            ],
+            [
+              110.69343453843412,
+              18.246392300176172
+            ],
+            [
+              109.61609320098822,
+              18.246392300176172
+            ],
+            [
+              109.1971271253148,
+              18.246392300176172
+            ],
+            [
+              108.39510635188283,
+              18.246392300176172
+            ],
+            [
+              107.70081971219547,
+              18.246392300176172
+            ],
+            [
+              106.89879893876352,
+              18.246392300176172
+            ],
+            [
+              106.09677816533156,
+              18.246392300176172
+            ],
+            [
+              105.4024915256442,
+              18.246392300176172
+            ],
+            [
+              104.60047075221223,
+              18.246392300176172
+            ],
+            [
+              103.79844997878027,
+              18.246392300176172
+            ],
+            [
+              103.1041633390929,
+              18.246392300176172
+            ],
+            [
+              102.30214256566094,
+              18.246392300176172
+            ],
+            [
+              101.500121792229,
+              18.246392300176172
+            ],
+            [
+              100.80583515254163,
+              18.246392300176172
+            ],
+            [
+              100.00381437910967,
+              18.246392300176172
+            ],
+            [
+              99.58484830343627,
+              18.246392300176172
+            ],
+            [
+              98.50750696599036,
+              18.246392300176172
+            ],
+            [
+              98.08854089031695,
+              18.246392300176172
+            ],
+            [
+              97.66957481464352,
+              18.246392300176172
+            ],
+            [
+              96.59223347719762,
+              18.246392300176172
+            ],
+            [
+              96.56381783922089,
+              18.246392300176172
+            ]
+          ],
+          "collier_finish": "deck",
+          "collier_style": "ports",
+          "collier_profile": [
+            [
+              0.0,
+              13.040000000000001
+            ],
+            [
+              16.464767734136792,
+              13.040000000000001
+            ],
+            [
+              18.75107480012771,
+              10.4
+            ],
+            [
+              39.89865581315876,
+              10.4
+            ],
+            [
+              40.89865581315876,
+              11.554700538379253
+            ],
+            [
+              128.0,
+              11.554700538379253
+            ]
+          ],
+          "study_finish": "projected2",
+          "industrial_stern": true,
+          "r3": "brown"
+        },
+        {
+          "name": "boiler-casing",
+          "box": [
+            97.31381783922089,
+            110.44515977106488,
+            5.052164619894297,
+            14.947835380105703,
+            14.939572421179484,
+            16.91957242117948
+          ],
+          "ch": 0.45,
+          "window": false,
+          "house_decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          },
+          "collier_finish": "deck",
+          "collier_style": "ports",
+          "collier_profile": [
+            [
+              0.0,
+              13.040000000000001
+            ],
+            [
+              16.464767734136792,
+              13.040000000000001
+            ],
+            [
+              18.75107480012771,
+              10.4
+            ],
+            [
+              39.89865581315876,
+              10.4
+            ],
+            [
+              40.89865581315876,
+              11.554700538379253
+            ],
+            [
+              128.0,
+              11.554700538379253
+            ]
+          ],
+          "study_finish": "projected2",
+          "industrial_stern": true,
+          "r3": "red"
+        },
+        {
+          "name": "funnel-stack",
+          "cylinder": [
+            104.77998173236661,
+            10.0,
+            16.839572421179483,
+            2.954329329330487,
+            7.935128117199774
+          ],
+          "segments": 24,
+          "fixed": false,
+          "smooth": true,
+          "window": false,
+          "steam_funnel": true,
+          "collier_stack": "red",
+          "study_finish": "projected2",
+          "funnel_finish": "r21-h"
+        },
+        {
+          "name": "deck-rail-port",
+          "box": [
+            39.958655813158764,
+            50.08865581315876,
+            0.3600000000000007,
+            1.1100000000000008,
+            17.174700538379255,
+            18.354700538379255
+          ],
+          "ch": 0,
+          "window": false,
+          "rail_colour": "white"
+        },
+        {
+          "name": "deck-rail-starboard",
+          "box": [
+            39.958655813158764,
+            50.08865581315876,
+            18.89,
+            19.64,
+            17.174700538379255,
+            18.354700538379255
+          ],
+          "ch": 0,
+          "window": false,
+          "rail_colour": "white"
+        },
+        {
+          "name": "deck-rail-fore-port",
+          "box": [
+            39.958655813158764,
+            40.708655813158764,
+            1.1100000000000008,
+            3.598,
+            17.174700538379255,
+            18.354700538379255
+          ],
+          "ch": 0,
+          "window": false,
+          "rail_colour": "white"
+        },
+        {
+          "name": "deck-rail-fore-starboard",
+          "box": [
+            39.958655813158764,
+            40.708655813158764,
+            16.402,
+            18.89,
+            17.174700538379255,
+            18.354700538379255
+          ],
+          "ch": 0,
+          "window": false,
+          "rail_colour": "white"
+        },
+        {
+          "window": false,
+          "rail_colour": "white",
+          "name": "aft-rail-port-0",
+          "box": [
+            96.64381783922089,
+            120.92,
+            1.833607699823828,
+            10.0,
+            14.939572421179482,
+            15.819572421179481
+          ],
+          "poly": [
+            [
+              120.92,
+              2.5932636543910834
+            ],
+            [
+              120.92,
+              10.0
+            ],
+            [
+              120.14,
+              10.0
+            ],
+            [
+              120.14,
+              3.192880897301791
+            ],
+            [
+              119.49200698255405,
+              3.0353015510537356
+            ],
+            [
+              119.19811168450786,
+              2.9638319091214327
+            ],
+            [
+              118.18614876642526,
+              2.7617889179491146
+            ],
+            [
+              118.03053279546086,
+              2.730719482808735
+            ],
+            [
+              117.92161427982845,
+              2.7089734066440894
+            ],
+            [
+              116.82103118667816,
+              2.613607699823828
+            ],
+            [
+              97.42381783922089,
+              2.613607699823828
+            ],
+            [
+              97.42381783922089,
+              5.180032585538336
+            ],
+            [
+              97.20775182204291,
+              5.3960986027163145
+            ],
+            [
+              97.19786627121648,
+              5.407005627269749
+            ],
+            [
+              97.1890973973755,
+              5.418829084941356
+            ],
+            [
+              97.18152964956863,
+              5.431455109370397
+            ],
+            [
+              97.1752359093442,
+              5.4447621050395325
+            ],
+            [
+              97.17027678886106,
+              5.458621918306127
+            ],
+            [
+              97.1667000471604,
+              5.4729010715918776
+            ],
+            [
+              97.16454013022006,
+              5.487462048844863
+            ],
+            [
+              97.16381783922088,
+              5.502164619894297
+            ],
+            [
+              97.16381783922088,
+              9.1
+            ],
+            [
+              96.64381783922089,
+              9.1
+            ],
+            [
+              96.64381783922089,
+              1.833607699823828
+            ],
+            [
+              116.85476155548037,
+              1.833607699823828
+            ],
+            [
+              118.03197727057412,
+              1.9356136359939777
+            ],
+            [
+              118.1832492922053,
+              1.965815781927308
+            ],
+            [
+              118.33886526316972,
+              1.9968852170676878
+            ],
+            [
+              119.3666971743592,
+              2.2020965247631903
+            ],
+            [
+              119.67631640522917,
+              2.2773899224893226
+            ],
+            [
+              120.70353234899659,
+              2.527188936547293
+            ],
+            [
+              120.85693996531498,
+              2.574015170935386
+            ]
+          ],
+          "ch": 0
+        },
+        {
+          "window": false,
+          "rail_colour": "white",
+          "name": "aft-rail-starboard-0",
+          "box": [
+            96.64381783922089,
+            120.92,
+            10.0,
+            18.166392300176174,
+            14.939572421179482,
+            15.819572421179481
+          ],
+          "poly": [
+            [
+              118.1832492922053,
+              18.03418421807269
+            ],
+            [
+              118.03197727057413,
+              18.06438636400602
+            ],
+            [
+              116.85476155548032,
+              18.166392300176174
+            ],
+            [
+              96.64381783922089,
+              18.166392300176174
+            ],
+            [
+              96.64381783922089,
+              10.9
+            ],
+            [
+              97.16381783922088,
+              10.9
+            ],
+            [
+              97.16381783922088,
+              14.497835380105704
+            ],
+            [
+              97.16454013022006,
+              14.512537951155139
+            ],
+            [
+              97.1667000471604,
+              14.527098928408122
+            ],
+            [
+              97.17027678886106,
+              14.541378081693873
+            ],
+            [
+              97.1752359093442,
+              14.555237894960468
+            ],
+            [
+              97.18152964956863,
+              14.568544890629603
+            ],
+            [
+              97.1890973973755,
+              14.581170915058644
+            ],
+            [
+              97.19786627121648,
+              14.592994372730251
+            ],
+            [
+              97.20775182204291,
+              14.603901397283686
+            ],
+            [
+              97.42381783922089,
+              14.819967414461663
+            ],
+            [
+              97.42381783922089,
+              17.386392300176173
+            ],
+            [
+              116.82103118667816,
+              17.386392300176173
+            ],
+            [
+              117.9216142798284,
+              17.291026593355912
+            ],
+            [
+              118.03053279546086,
+              17.26928051719126
+            ],
+            [
+              118.18614876642528,
+              17.238211082050885
+            ],
+            [
+              119.19811168450786,
+              17.036168090878565
+            ],
+            [
+              119.49200698255405,
+              16.964698448946265
+            ],
+            [
+              120.14,
+              16.807119102698206
+            ],
+            [
+              120.14,
+              10.0
+            ],
+            [
+              120.92,
+              10.0
+            ],
+            [
+              120.92,
+              17.406736345608916
+            ],
+            [
+              120.85693996531498,
+              17.425984829064614
+            ],
+            [
+              120.70353234899659,
+              17.47281106345271
+            ],
+            [
+              119.67631640522917,
+              17.72261007751068
+            ],
+            [
+              119.36669717435926,
+              17.797903475236797
+            ],
+            [
+              118.33886526316972,
+              18.00311478293231
+            ]
+          ],
+          "ch": 0
+        },
+        {
+          "name": "aft-vent-port",
+          "box": [
+            107.63881783922095,
+            108.68881783922096,
+            5.802164619894297,
+            6.802164619894297,
+            16.839572421179483,
+            18.69957242117948
+          ],
+          "ch": 0,
+          "window": false,
+          "roof_style": "inland"
+        },
+        {
+          "name": "aft-vent-port-head",
+          "box": [
+            107.63881783922095,
+            108.68881783922096,
+            5.802164619894297,
+            6.802164619894297,
+            18.61957242117948,
+            19.31957242117948
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "aft-vent-starboard",
+          "box": [
+            107.63881783922095,
+            108.68881783922096,
+            13.197835380105703,
+            14.197835380105703,
+            16.839572421179483,
+            18.69957242117948
+          ],
+          "ch": 0,
+          "window": false,
+          "roof_style": "inland"
+        },
+        {
+          "name": "aft-vent-starboard-head",
+          "box": [
+            107.63881783922095,
+            108.68881783922096,
+            13.197835380105703,
+            14.197835380105703,
+            18.61957242117948,
+            19.31957242117948
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "aft-locker",
+          "box": [
+            117.45,
+            119.55,
+            8.65,
+            11.35,
+            14.939572421179482,
+            15.969572421179482
+          ],
+          "ch": 0,
+          "window": false,
+          "roof_style": "inland"
+        }
+      ],
+      "geometry_source": "house_graph",
+      "r23_mode": "T-charcoal",
+      "r23_size": 128,
+      "r26_mode": "C",
+      "wing_policy": false,
+      "wing_configuration": false,
+      "wing_mesh": "wing.merchant-panelled",
+      "r23_cargo_x": 73.15623682618983,
+      "hatch_seed": 0,
+      "gear_seed": 0,
+      "mast_seed": 0
+    },
+    "after_recipe": {
+      "hull_id": "collier-g2-128-r20-a",
+      "family": "bulker",
+      "generation": 2,
+      "length_px": 128,
+      "house_graph": {
+        "version": 1,
+        "kind": "resolved-house",
+        "hull_id": "collier-g2-128-r20-a",
+        "family": "bulker",
+        "candidate": "g2-bulker-128-0001",
+        "layout": {
+          "branch": "dyna",
+          "plant": "stepped",
+          "zones": [
+            [
+              18.79107480012771,
+              39.24865581315876,
+              1
+            ],
+            [
+              50.99865581315876,
+              95.31381783922089,
+              2
+            ]
+          ],
+          "bridge_fraction": 0.3517473110403028,
+          "fore": 16.464767734136792,
+          "aft": 96.56381783922089,
+          "support": [
+            [
+              "hull",
+              "bridge-island"
+            ],
+            [
+              "bridge-island",
+              "wheelhouse"
+            ],
+            [
+              "hull",
+              "aft-machinery"
+            ],
+            [
+              "aft-machinery",
+              "boiler-casing"
+            ],
+            [
+              "boiler-casing",
+              "funnel-stack"
+            ],
+            [
+              "bridge-island",
+              "deck-rail-port"
+            ],
+            [
+              "bridge-island",
+              "deck-rail-starboard"
+            ],
+            [
+              "bridge-island",
+              "deck-rail-fore-port"
+            ],
+            [
+              "bridge-island",
+              "deck-rail-fore-starboard"
+            ],
+            [
+              "aft-machinery",
+              "aft-rail-port-0"
+            ],
+            [
+              "aft-machinery",
+              "aft-rail-starboard-0"
+            ],
+            [
+              "boiler-casing",
+              "aft-vent-port"
+            ],
+            [
+              "aft-vent-port",
+              "aft-vent-port-head"
+            ],
+            [
+              "boiler-casing",
+              "aft-vent-starboard"
+            ],
+            [
+              "aft-vent-starboard",
+              "aft-vent-starboard-head"
+            ],
+            [
+              "aft-machinery",
+              "aft-locker"
+            ]
+          ]
+        },
+        "nodes": [
+          {
+            "id": "bridge-island",
+            "on": "hull",
+            "part": {
+              "name": "bridge-island",
+              "box": [
+                39.89865581315876,
+                50.14865581315876,
+                0.3000000000000007,
+                19.7,
+                10.280000000000001,
+                17.254700538379254
+              ],
+              "ch": 0,
+              "window": false,
+              "house_decals": {
+                "roof": "deck"
+              },
+              "collier_finish": "deck",
+              "collier_style": "doors",
+              "collier_profile": [
+                [
+                  0.0,
+                  13.040000000000001
+                ],
+                [
+                  16.464767734136792,
+                  13.040000000000001
+                ],
+                [
+                  18.75107480012771,
+                  10.4
+                ],
+                [
+                  39.89865581315876,
+                  10.4
+                ],
+                [
+                  40.89865581315876,
+                  11.554700538379253
+                ],
+                [
+                  128.0,
+                  11.554700538379253
+                ]
+              ],
+              "stair_dir": 0,
+              "study_finish": "projected2",
+              "light_mount": "lower-house",
+              "r3": "brown",
+              "r13_stair": [
+                39.89865581315876,
+                50.14865581315876,
+                0.3000000000000007,
+                19.7,
+                11.554700538379253,
+                17.254700538379254
+              ],
+              "open_bridge_deck": true
+            },
+            "semantic_role": "island",
+            "storeys": [
+              {
+                "id": "occupied-level",
+                "z": [
+                  11.554700538379253,
+                  17.254700538379254
+                ]
+              }
+            ]
+          },
+          {
+            "id": "wheelhouse",
+            "on": "bridge-island",
+            "part": {
+              "name": "wheelhouse",
+              "box": [
+                39.958655813158764,
+                50.14865581315876,
+                3.598,
+                16.402,
+                17.174700538379255,
+                22.774700538379257
+              ],
+              "ch": 0,
+              "window": false,
+              "house_decals": {
+                "facade": "wheelhouse",
+                "roof": "steam-roof",
+                "lights": false
+              },
+              "collier_finish": "deck",
+              "collier_style": "doors",
+              "collier_profile": [
+                [
+                  0.0,
+                  13.040000000000001
+                ],
+                [
+                  16.464767734136792,
+                  13.040000000000001
+                ],
+                [
+                  18.75107480012771,
+                  10.4
+                ],
+                [
+                  39.89865581315876,
+                  10.4
+                ],
+                [
+                  40.89865581315876,
+                  11.554700538379253
+                ],
+                [
+                  128.0,
+                  11.554700538379253
+                ]
+              ],
+              "collier_roof": "grey",
+              "study_finish": "projected2",
+              "inset_glazing": true,
+              "r3": "split",
+              "r9_door": true,
+              "r9_roof": "red",
+              "r9_door_fraction": 0.82,
+              "r12_panes": 3,
+              "r12_side": true,
+              "r15_finish": "timber",
+              "r15_front": 3,
+              "r15_id": "D4-timber-grey",
+              "r23_roof": "tonal-grey",
+              "r26_mode": "C",
+              "r26_label": "A / D4-timber-grey/128-B5",
+              "reference_wheelhouse": {
+                "geometry": "128-standard",
+                "material": "house.timber",
+                "grey_roof": true,
+                "aperture_mode": "C",
+                "mast_height": 13.0
+              }
+            },
+            "semantic_role": "wheelhouse",
+            "storeys": [
+              {
+                "id": "occupied-level",
+                "z": [
+                  17.174700538379255,
+                  22.774700538379257
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aft-machinery",
+            "on": "hull",
+            "part": {
+              "name": "aft-machinery",
+              "box": [
+                96.56381783922089,
+                121.0,
+                1.753607699823828,
+                18.246392300176172,
+                11.434700538379253,
+                15.019572421179483
+              ],
+              "ch": 0,
+              "window": false,
+              "house_decals": {
+                "glazing": "cabin",
+                "door": "side",
+                "roof": "deck"
+              },
+              "poly": [
+                [
+                  96.56381783922089,
+                  1.753607699823828
+                ],
+                [
+                  96.59223347719762,
+                  1.753607699823828
+                ],
+                [
+                  97.66957481464352,
+                  1.753607699823828
+                ],
+                [
+                  98.08854089031695,
+                  1.753607699823828
+                ],
+                [
+                  98.50750696599036,
+                  1.753607699823828
+                ],
+                [
+                  99.58484830343627,
+                  1.753607699823828
+                ],
+                [
+                  100.00381437910967,
+                  1.753607699823828
+                ],
+                [
+                  100.80583515254163,
+                  1.753607699823828
+                ],
+                [
+                  101.500121792229,
+                  1.753607699823828
+                ],
+                [
+                  102.30214256566094,
+                  1.753607699823828
+                ],
+                [
+                  103.1041633390929,
+                  1.753607699823828
+                ],
+                [
+                  103.79844997878027,
+                  1.753607699823828
+                ],
+                [
+                  104.60047075221223,
+                  1.753607699823828
+                ],
+                [
+                  105.4024915256442,
+                  1.753607699823828
+                ],
+                [
+                  106.09677816533156,
+                  1.753607699823828
+                ],
+                [
+                  106.89879893876352,
+                  1.753607699823828
+                ],
+                [
+                  107.70081971219547,
+                  1.753607699823828
+                ],
+                [
+                  108.39510635188283,
+                  1.753607699823828
+                ],
+                [
+                  109.1971271253148,
+                  1.753607699823828
+                ],
+                [
+                  109.61609320098822,
+                  1.753607699823828
+                ],
+                [
+                  110.69343453843412,
+                  1.753607699823828
+                ],
+                [
+                  111.11240061410753,
+                  1.753607699823828
+                ],
+                [
+                  111.53136668978094,
+                  1.753607699823828
+                ],
+                [
+                  112.60870802722685,
+                  1.753607699823828
+                ],
+                [
+                  113.02767410290026,
+                  1.753607699823828
+                ],
+                [
+                  113.44664017857366,
+                  1.753607699823828
+                ],
+                [
+                  114.52398151601957,
+                  1.753607699823828
+                ],
+                [
+                  114.94294759169298,
+                  1.753607699823828
+                ],
+                [
+                  115.36191366736641,
+                  1.753607699823828
+                ],
+                [
+                  116.43925500481231,
+                  1.753607699823828
+                ],
+                [
+                  116.7026051095213,
+                  1.753607699823828
+                ],
+                [
+                  116.85822108048572,
+                  1.753607699823828
+                ],
+                [
+                  118.04329655167622,
+                  1.8562946851580673
+                ],
+                [
+                  118.19891252264063,
+                  1.887364120298444
+                ],
+                [
+                  118.35452849360505,
+                  1.9184335554388237
+                ],
+                [
+                  119.38398799383114,
+                  2.1239698186751674
+                ],
+                [
+                  119.53960396479555,
+                  2.1618126075789417
+                ],
+                [
+                  119.69521993575995,
+                  2.199655396482716
+                ],
+                [
+                  120.72467943598603,
+                  2.4499999999999993
+                ],
+                [
+                  120.88029540695047,
+                  2.4975003139074117
+                ],
+                [
+                  121.0,
+                  2.534039016913109
+                ],
+                [
+                  121.0,
+                  17.46596098308689
+                ],
+                [
+                  120.88029540695047,
+                  17.502499686092587
+                ],
+                [
+                  120.72467943598603,
+                  17.55
+                ],
+                [
+                  119.69521993575995,
+                  17.800344603517285
+                ],
+                [
+                  119.53960396479555,
+                  17.83818739242106
+                ],
+                [
+                  119.38398799383114,
+                  17.876030181324833
+                ],
+                [
+                  118.35452849360505,
+                  18.081566444561176
+                ],
+                [
+                  118.19891252264063,
+                  18.112635879701553
+                ],
+                [
+                  118.04329655167622,
+                  18.14370531484193
+                ],
+                [
+                  116.85822108048572,
+                  18.246392300176172
+                ],
+                [
+                  116.7026051095213,
+                  18.246392300176172
+                ],
+                [
+                  116.43925500481231,
+                  18.246392300176172
+                ],
+                [
+                  115.36191366736641,
+                  18.246392300176172
+                ],
+                [
+                  114.94294759169298,
+                  18.246392300176172
+                ],
+                [
+                  114.52398151601957,
+                  18.246392300176172
+                ],
+                [
+                  113.44664017857366,
+                  18.246392300176172
+                ],
+                [
+                  113.02767410290026,
+                  18.246392300176172
+                ],
+                [
+                  112.60870802722685,
+                  18.246392300176172
+                ],
+                [
+                  111.53136668978094,
+                  18.246392300176172
+                ],
+                [
+                  111.11240061410753,
+                  18.246392300176172
+                ],
+                [
+                  110.69343453843412,
+                  18.246392300176172
+                ],
+                [
+                  109.61609320098822,
+                  18.246392300176172
+                ],
+                [
+                  109.1971271253148,
+                  18.246392300176172
+                ],
+                [
+                  108.39510635188283,
+                  18.246392300176172
+                ],
+                [
+                  107.70081971219547,
+                  18.246392300176172
+                ],
+                [
+                  106.89879893876352,
+                  18.246392300176172
+                ],
+                [
+                  106.09677816533156,
+                  18.246392300176172
+                ],
+                [
+                  105.4024915256442,
+                  18.246392300176172
+                ],
+                [
+                  104.60047075221223,
+                  18.246392300176172
+                ],
+                [
+                  103.79844997878027,
+                  18.246392300176172
+                ],
+                [
+                  103.1041633390929,
+                  18.246392300176172
+                ],
+                [
+                  102.30214256566094,
+                  18.246392300176172
+                ],
+                [
+                  101.500121792229,
+                  18.246392300176172
+                ],
+                [
+                  100.80583515254163,
+                  18.246392300176172
+                ],
+                [
+                  100.00381437910967,
+                  18.246392300176172
+                ],
+                [
+                  99.58484830343627,
+                  18.246392300176172
+                ],
+                [
+                  98.50750696599036,
+                  18.246392300176172
+                ],
+                [
+                  98.08854089031695,
+                  18.246392300176172
+                ],
+                [
+                  97.66957481464352,
+                  18.246392300176172
+                ],
+                [
+                  96.59223347719762,
+                  18.246392300176172
+                ],
+                [
+                  96.56381783922089,
+                  18.246392300176172
+                ]
+              ],
+              "collier_finish": "deck",
+              "collier_style": "ports",
+              "collier_profile": [
+                [
+                  0.0,
+                  13.040000000000001
+                ],
+                [
+                  16.464767734136792,
+                  13.040000000000001
+                ],
+                [
+                  18.75107480012771,
+                  10.4
+                ],
+                [
+                  39.89865581315876,
+                  10.4
+                ],
+                [
+                  40.89865581315876,
+                  11.554700538379253
+                ],
+                [
+                  128.0,
+                  11.554700538379253
+                ]
+              ],
+              "study_finish": "projected2",
+              "industrial_stern": true,
+              "r3": "brown"
+            },
+            "semantic_role": "machinery"
+          },
+          {
+            "id": "boiler-casing",
+            "on": "aft-machinery",
+            "part": {
+              "name": "boiler-casing",
+              "box": [
+                97.31381783922089,
+                110.44515977106488,
+                5.052164619894297,
+                14.947835380105703,
+                14.939572421179484,
+                16.91957242117948
+              ],
+              "ch": 0.45,
+              "window": false,
+              "house_decals": {
+                "glazing": "cabin",
+                "door": "side",
+                "roof": "deck"
+              },
+              "collier_finish": "deck",
+              "collier_style": "ports",
+              "collier_profile": [
+                [
+                  0.0,
+                  13.040000000000001
+                ],
+                [
+                  16.464767734136792,
+                  13.040000000000001
+                ],
+                [
+                  18.75107480012771,
+                  10.4
+                ],
+                [
+                  39.89865581315876,
+                  10.4
+                ],
+                [
+                  40.89865581315876,
+                  11.554700538379253
+                ],
+                [
+                  128.0,
+                  11.554700538379253
+                ]
+              ],
+              "study_finish": "projected2",
+              "industrial_stern": true,
+              "r3": "red"
+            },
+            "semantic_role": "casing"
+          },
+          {
+            "id": "funnel-stack",
+            "on": "boiler-casing",
+            "part": {
+              "name": "funnel-stack",
+              "cylinder": [
+                104.77998173236661,
+                10.0,
+                16.839572421179483,
+                2.954329329330487,
+                7.935128117199774
+              ],
+              "segments": 24,
+              "fixed": false,
+              "smooth": true,
+              "window": false,
+              "steam_funnel": true,
+              "collier_stack": "red",
+              "study_finish": "projected2",
+              "funnel_finish": "r21-h"
+            },
+            "semantic_role": "funnel"
+          },
+          {
+            "id": "deck-rail-port",
+            "on": "bridge-island",
+            "part": {
+              "name": "deck-rail-port",
+              "box": [
+                39.958655813158764,
+                50.08865581315876,
+                0.3600000000000007,
+                0.8100000000000007,
+                17.174700538379255,
+                17.704700538379253
+              ],
+              "ch": 0,
+              "window": false,
+              "rail_colour": "white"
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "deck-rail-starboard",
+            "on": "bridge-island",
+            "part": {
+              "name": "deck-rail-starboard",
+              "box": [
+                39.958655813158764,
+                50.08865581315876,
+                19.19,
+                19.64,
+                17.174700538379255,
+                17.704700538379253
+              ],
+              "ch": 0,
+              "window": false,
+              "rail_colour": "white"
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "deck-rail-fore-port",
+            "on": "bridge-island",
+            "part": {
+              "name": "deck-rail-fore-port",
+              "box": [
+                39.958655813158764,
+                40.40865581315877,
+                0.8100000000000007,
+                3.598,
+                17.174700538379255,
+                17.704700538379253
+              ],
+              "ch": 0,
+              "window": false,
+              "rail_colour": "white"
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "deck-rail-fore-starboard",
+            "on": "bridge-island",
+            "part": {
+              "name": "deck-rail-fore-starboard",
+              "box": [
+                39.958655813158764,
+                40.40865581315877,
+                16.402,
+                19.19,
+                17.174700538379255,
+                17.704700538379253
+              ],
+              "ch": 0,
+              "window": false,
+              "rail_colour": "white"
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "aft-rail-port-0",
+            "on": "aft-machinery",
+            "part": {
+              "window": false,
+              "rail_colour": "white",
+              "name": "aft-rail-port-0",
+              "box": [
+                96.64381783922089,
+                120.92,
+                1.833607699823828,
+                10.0,
+                14.939572421179482,
+                15.819572421179481
+              ],
+              "poly": [
+                [
+                  120.92,
+                  2.5932636543910834
+                ],
+                [
+                  120.92,
+                  10.0
+                ],
+                [
+                  120.14,
+                  10.0
+                ],
+                [
+                  120.14,
+                  3.192880897301791
+                ],
+                [
+                  119.49200698255405,
+                  3.0353015510537356
+                ],
+                [
+                  119.19811168450786,
+                  2.9638319091214327
+                ],
+                [
+                  118.18614876642526,
+                  2.7617889179491146
+                ],
+                [
+                  118.03053279546086,
+                  2.730719482808735
+                ],
+                [
+                  117.92161427982845,
+                  2.7089734066440894
+                ],
+                [
+                  116.82103118667816,
+                  2.613607699823828
+                ],
+                [
+                  97.42381783922089,
+                  2.613607699823828
+                ],
+                [
+                  97.42381783922089,
+                  5.180032585538336
+                ],
+                [
+                  97.20775182204291,
+                  5.3960986027163145
+                ],
+                [
+                  97.19786627121648,
+                  5.407005627269749
+                ],
+                [
+                  97.1890973973755,
+                  5.418829084941356
+                ],
+                [
+                  97.18152964956863,
+                  5.431455109370397
+                ],
+                [
+                  97.1752359093442,
+                  5.4447621050395325
+                ],
+                [
+                  97.17027678886106,
+                  5.458621918306127
+                ],
+                [
+                  97.1667000471604,
+                  5.4729010715918776
+                ],
+                [
+                  97.16454013022006,
+                  5.487462048844863
+                ],
+                [
+                  97.16381783922088,
+                  5.502164619894297
+                ],
+                [
+                  97.16381783922088,
+                  9.1
+                ],
+                [
+                  96.64381783922089,
+                  9.1
+                ],
+                [
+                  96.64381783922089,
+                  1.833607699823828
+                ],
+                [
+                  116.85476155548037,
+                  1.833607699823828
+                ],
+                [
+                  118.03197727057412,
+                  1.9356136359939777
+                ],
+                [
+                  118.1832492922053,
+                  1.965815781927308
+                ],
+                [
+                  118.33886526316972,
+                  1.9968852170676878
+                ],
+                [
+                  119.3666971743592,
+                  2.2020965247631903
+                ],
+                [
+                  119.67631640522917,
+                  2.2773899224893226
+                ],
+                [
+                  120.70353234899659,
+                  2.527188936547293
+                ],
+                [
+                  120.85693996531498,
+                  2.574015170935386
+                ]
+              ],
+              "ch": 0
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "aft-rail-starboard-0",
+            "on": "aft-machinery",
+            "part": {
+              "window": false,
+              "rail_colour": "white",
+              "name": "aft-rail-starboard-0",
+              "box": [
+                96.64381783922089,
+                120.92,
+                10.0,
+                18.166392300176174,
+                14.939572421179482,
+                15.819572421179481
+              ],
+              "poly": [
+                [
+                  118.1832492922053,
+                  18.03418421807269
+                ],
+                [
+                  118.03197727057413,
+                  18.06438636400602
+                ],
+                [
+                  116.85476155548032,
+                  18.166392300176174
+                ],
+                [
+                  96.64381783922089,
+                  18.166392300176174
+                ],
+                [
+                  96.64381783922089,
+                  10.9
+                ],
+                [
+                  97.16381783922088,
+                  10.9
+                ],
+                [
+                  97.16381783922088,
+                  14.497835380105704
+                ],
+                [
+                  97.16454013022006,
+                  14.512537951155139
+                ],
+                [
+                  97.1667000471604,
+                  14.527098928408122
+                ],
+                [
+                  97.17027678886106,
+                  14.541378081693873
+                ],
+                [
+                  97.1752359093442,
+                  14.555237894960468
+                ],
+                [
+                  97.18152964956863,
+                  14.568544890629603
+                ],
+                [
+                  97.1890973973755,
+                  14.581170915058644
+                ],
+                [
+                  97.19786627121648,
+                  14.592994372730251
+                ],
+                [
+                  97.20775182204291,
+                  14.603901397283686
+                ],
+                [
+                  97.42381783922089,
+                  14.819967414461663
+                ],
+                [
+                  97.42381783922089,
+                  17.386392300176173
+                ],
+                [
+                  116.82103118667816,
+                  17.386392300176173
+                ],
+                [
+                  117.9216142798284,
+                  17.291026593355912
+                ],
+                [
+                  118.03053279546086,
+                  17.26928051719126
+                ],
+                [
+                  118.18614876642528,
+                  17.238211082050885
+                ],
+                [
+                  119.19811168450786,
+                  17.036168090878565
+                ],
+                [
+                  119.49200698255405,
+                  16.964698448946265
+                ],
+                [
+                  120.14,
+                  16.807119102698206
+                ],
+                [
+                  120.14,
+                  10.0
+                ],
+                [
+                  120.92,
+                  10.0
+                ],
+                [
+                  120.92,
+                  17.406736345608916
+                ],
+                [
+                  120.85693996531498,
+                  17.425984829064614
+                ],
+                [
+                  120.70353234899659,
+                  17.47281106345271
+                ],
+                [
+                  119.67631640522917,
+                  17.72261007751068
+                ],
+                [
+                  119.36669717435926,
+                  17.797903475236797
+                ],
+                [
+                  118.33886526316972,
+                  18.00311478293231
+                ]
+              ],
+              "ch": 0
+            },
+            "semantic_role": "rail"
+          },
+          {
+            "id": "aft-vent-port",
+            "on": "boiler-casing",
+            "part": {
+              "name": "aft-vent-port",
+              "box": [
+                107.63881783922095,
+                108.68881783922096,
+                5.802164619894297,
+                6.802164619894297,
+                16.839572421179483,
+                18.69957242117948
+              ],
+              "ch": 0,
+              "window": false,
+              "roof_style": "inland"
+            },
+            "semantic_role": "vent"
+          },
+          {
+            "id": "aft-vent-port-head",
+            "on": "aft-vent-port",
+            "part": {
+              "name": "aft-vent-port-head",
+              "box": [
+                107.63881783922095,
+                108.68881783922096,
+                5.802164619894297,
+                6.802164619894297,
+                18.61957242117948,
+                19.31957242117948
+              ],
+              "ch": 0,
+              "window": false
+            },
+            "semantic_role": "vent"
+          },
+          {
+            "id": "aft-vent-starboard",
+            "on": "boiler-casing",
+            "part": {
+              "name": "aft-vent-starboard",
+              "box": [
+                107.63881783922095,
+                108.68881783922096,
+                13.197835380105703,
+                14.197835380105703,
+                16.839572421179483,
+                18.69957242117948
+              ],
+              "ch": 0,
+              "window": false,
+              "roof_style": "inland"
+            },
+            "semantic_role": "vent"
+          },
+          {
+            "id": "aft-vent-starboard-head",
+            "on": "aft-vent-starboard",
+            "part": {
+              "name": "aft-vent-starboard-head",
+              "box": [
+                107.63881783922095,
+                108.68881783922096,
+                13.197835380105703,
+                14.197835380105703,
+                18.61957242117948,
+                19.31957242117948
+              ],
+              "ch": 0,
+              "window": false
+            },
+            "semantic_role": "vent"
+          },
+          {
+            "id": "aft-locker",
+            "on": "aft-machinery",
+            "part": {
+              "name": "aft-locker",
+              "box": [
+                117.45,
+                119.55,
+                8.65,
+                11.35,
+                14.939572421179482,
+                15.969572421179482
+              ],
+              "ch": 0,
+              "window": false,
+              "roof_style": "inland"
+            },
+            "semantic_role": "store"
+          }
+        ],
+        "hull_profile": {
+          "kind": "deck-transition",
+          "index": 3,
+          "owner": "bridge-island",
+          "edge": 0
+        },
+        "equal_hold_reservation": {
+          "banks": [
+            {
+              "holds": [
+                [
+                  18.79107480012771,
+                  39.24865581315876,
+                  17.2,
+                  2.65
+                ]
+              ],
+              "start": 18.79107480012771,
+              "end": {
+                "owner": "bridge-island",
+                "edge": 0,
+                "reference": 39.89865581315876,
+                "position": 39.24865581315876
+              }
+            },
+            {
+              "holds": [
+                [
+                  50.99865581315876,
+                  71.45623682618982,
+                  17.2,
+                  2.65
+                ],
+                [
+                  74.85623682618983,
+                  95.31381783922089,
+                  17.2,
+                  2.65
+                ]
+              ],
+              "start": {
+                "owner": "bridge-island",
+                "edge": 1,
+                "reference": 50.14865581315876,
+                "position": 50.99865581315876
+              },
+              "end": {
+                "owner": "aft-machinery",
+                "edge": 0,
+                "reference": 96.56381783922089,
+                "position": 95.31381783922089
+              }
+            }
+          ],
+          "cargo_mast": {
+            "reference_x": 73.15623682618983,
+            "between_holds": true,
+            "owner": "aft-machinery"
+          }
+        }
+      },
+      "collier_trial": "42:1",
+      "collier_layout": {
+        "branch": "dyna",
+        "plant": "stepped",
+        "zones": [
+          [
+            18.79107480012771,
+            39.24865581315876,
+            1
+          ],
+          [
+            50.99865581315876,
+            95.31381783922089,
+            2
+          ]
+        ],
+        "bridge_fraction": 0.3517473110403028,
+        "fore": 16.464767734136792,
+        "aft": 96.56381783922089
+      },
+      "overlays": {
+        "hatches": true,
+        "gear": true,
+        "masts": true
+      },
+      "deck_colour": "warm",
+      "pixel_hints": "semantic",
+      "collier_stern_clearance": 1.25,
+      "id": "g2-bulker-128-0001",
+      "seed": 42,
+      "ordinal": 1,
+      "strength": 1,
+      "hull_selection": "collier-g2-128-r20-a",
+      "variant": "generated",
+      "grammar_version": 20,
+      "collier_g2": true,
+      "freight_house": true,
+      "architecture_family": "bulker",
+      "architecture": "reviewed collier",
+      "label": "R20 / A / D4-timber-grey/128-B5 / wings: off",
+      "collier_retries": 0,
+      "primitive_ids": {
+        "arrangement": "A / D4-timber-grey/128-B5"
+      },
+      "structure_shader": {
+        "funnel_rail_clearance": "strict",
+        "funnel_contact": "deep",
+        "funnel": "plain",
+        "roof_edges": true,
+        "walls": true
+      },
+      "study_equal_holds": [
+        [
+          18.79107480012771,
+          39.24865581315876,
+          17.2,
+          2.65
+        ],
+        [
+          50.99865581315876,
+          71.45623682618982,
+          17.2,
+          2.65
+        ],
+        [
+          74.85623682618983,
+          95.31381783922089,
+          17.2,
+          2.65
+        ]
+      ],
+      "r18": {
+        "mast_height": 22.84,
+        "mast_width": 1,
+        "tapered": true
+      },
+      "r19": {
+        "lip": 0.65,
+        "colour": 150,
+        "thickness": 1.2
+      },
+      "collier_reviewed": true,
+      "reviewed_arrangement": "A / D4-timber-grey/128-B5",
+      "collier_layout_variant": "A",
+      "preview_parts": [
+        {
+          "name": "bridge-island",
+          "box": [
+            39.89865581315876,
+            50.14865581315876,
+            0.3000000000000007,
+            19.7,
+            10.280000000000001,
+            17.254700538379254
+          ],
+          "ch": 0,
+          "window": false,
+          "house_decals": {
+            "roof": "deck"
+          },
+          "collier_finish": "deck",
+          "collier_style": "doors",
+          "collier_profile": [
+            [
+              0.0,
+              13.040000000000001
+            ],
+            [
+              16.464767734136792,
+              13.040000000000001
+            ],
+            [
+              18.75107480012771,
+              10.4
+            ],
+            [
+              39.89865581315876,
+              10.4
+            ],
+            [
+              40.89865581315876,
+              11.554700538379253
+            ],
+            [
+              128.0,
+              11.554700538379253
+            ]
+          ],
+          "stair_dir": 0,
+          "study_finish": "projected2",
+          "light_mount": "lower-house",
+          "r3": "brown",
+          "r13_stair": [
+            39.89865581315876,
+            50.14865581315876,
+            0.3000000000000007,
+            19.7,
+            11.554700538379253,
+            17.254700538379254
+          ],
+          "open_bridge_deck": true
+        },
+        {
+          "name": "wheelhouse",
+          "box": [
+            39.958655813158764,
+            50.14865581315876,
+            3.598,
+            16.402,
+            17.174700538379255,
+            22.774700538379257
+          ],
+          "ch": 0,
+          "window": false,
+          "house_decals": {
+            "facade": "wheelhouse",
+            "roof": "steam-roof",
+            "lights": false
+          },
+          "collier_finish": "deck",
+          "collier_style": "doors",
+          "collier_profile": [
+            [
+              0.0,
+              13.040000000000001
+            ],
+            [
+              16.464767734136792,
+              13.040000000000001
+            ],
+            [
+              18.75107480012771,
+              10.4
+            ],
+            [
+              39.89865581315876,
+              10.4
+            ],
+            [
+              40.89865581315876,
+              11.554700538379253
+            ],
+            [
+              128.0,
+              11.554700538379253
+            ]
+          ],
+          "collier_roof": "grey",
+          "study_finish": "projected2",
+          "inset_glazing": true,
+          "r3": "split",
+          "r9_door": true,
+          "r9_roof": "red",
+          "r9_door_fraction": 0.82,
+          "r12_panes": 3,
+          "r12_side": true,
+          "r15_finish": "timber",
+          "r15_front": 3,
+          "r15_id": "D4-timber-grey",
+          "r23_roof": "tonal-grey",
+          "r26_mode": "C",
+          "r26_label": "A / D4-timber-grey/128-B5",
+          "reference_wheelhouse": {
+            "geometry": "128-standard",
+            "material": "house.timber",
+            "grey_roof": true,
+            "aperture_mode": "C",
+            "mast_height": 13.0
+          }
+        },
+        {
+          "name": "aft-machinery",
+          "box": [
+            96.56381783922089,
+            121.0,
+            1.753607699823828,
+            18.246392300176172,
+            11.434700538379253,
+            15.019572421179483
+          ],
+          "ch": 0,
+          "window": false,
+          "house_decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          },
+          "poly": [
+            [
+              96.56381783922089,
+              1.753607699823828
+            ],
+            [
+              96.59223347719762,
+              1.753607699823828
+            ],
+            [
+              97.66957481464352,
+              1.753607699823828
+            ],
+            [
+              98.08854089031695,
+              1.753607699823828
+            ],
+            [
+              98.50750696599036,
+              1.753607699823828
+            ],
+            [
+              99.58484830343627,
+              1.753607699823828
+            ],
+            [
+              100.00381437910967,
+              1.753607699823828
+            ],
+            [
+              100.80583515254163,
+              1.753607699823828
+            ],
+            [
+              101.500121792229,
+              1.753607699823828
+            ],
+            [
+              102.30214256566094,
+              1.753607699823828
+            ],
+            [
+              103.1041633390929,
+              1.753607699823828
+            ],
+            [
+              103.79844997878027,
+              1.753607699823828
+            ],
+            [
+              104.60047075221223,
+              1.753607699823828
+            ],
+            [
+              105.4024915256442,
+              1.753607699823828
+            ],
+            [
+              106.09677816533156,
+              1.753607699823828
+            ],
+            [
+              106.89879893876352,
+              1.753607699823828
+            ],
+            [
+              107.70081971219547,
+              1.753607699823828
+            ],
+            [
+              108.39510635188283,
+              1.753607699823828
+            ],
+            [
+              109.1971271253148,
+              1.753607699823828
+            ],
+            [
+              109.61609320098822,
+              1.753607699823828
+            ],
+            [
+              110.69343453843412,
+              1.753607699823828
+            ],
+            [
+              111.11240061410753,
+              1.753607699823828
+            ],
+            [
+              111.53136668978094,
+              1.753607699823828
+            ],
+            [
+              112.60870802722685,
+              1.753607699823828
+            ],
+            [
+              113.02767410290026,
+              1.753607699823828
+            ],
+            [
+              113.44664017857366,
+              1.753607699823828
+            ],
+            [
+              114.52398151601957,
+              1.753607699823828
+            ],
+            [
+              114.94294759169298,
+              1.753607699823828
+            ],
+            [
+              115.36191366736641,
+              1.753607699823828
+            ],
+            [
+              116.43925500481231,
+              1.753607699823828
+            ],
+            [
+              116.7026051095213,
+              1.753607699823828
+            ],
+            [
+              116.85822108048572,
+              1.753607699823828
+            ],
+            [
+              118.04329655167622,
+              1.8562946851580673
+            ],
+            [
+              118.19891252264063,
+              1.887364120298444
+            ],
+            [
+              118.35452849360505,
+              1.9184335554388237
+            ],
+            [
+              119.38398799383114,
+              2.1239698186751674
+            ],
+            [
+              119.53960396479555,
+              2.1618126075789417
+            ],
+            [
+              119.69521993575995,
+              2.199655396482716
+            ],
+            [
+              120.72467943598603,
+              2.4499999999999993
+            ],
+            [
+              120.88029540695047,
+              2.4975003139074117
+            ],
+            [
+              121.0,
+              2.534039016913109
+            ],
+            [
+              121.0,
+              17.46596098308689
+            ],
+            [
+              120.88029540695047,
+              17.502499686092587
+            ],
+            [
+              120.72467943598603,
+              17.55
+            ],
+            [
+              119.69521993575995,
+              17.800344603517285
+            ],
+            [
+              119.53960396479555,
+              17.83818739242106
+            ],
+            [
+              119.38398799383114,
+              17.876030181324833
+            ],
+            [
+              118.35452849360505,
+              18.081566444561176
+            ],
+            [
+              118.19891252264063,
+              18.112635879701553
+            ],
+            [
+              118.04329655167622,
+              18.14370531484193
+            ],
+            [
+              116.85822108048572,
+              18.246392300176172
+            ],
+            [
+              116.7026051095213,
+              18.246392300176172
+            ],
+            [
+              116.43925500481231,
+              18.246392300176172
+            ],
+            [
+              115.36191366736641,
+              18.246392300176172
+            ],
+            [
+              114.94294759169298,
+              18.246392300176172
+            ],
+            [
+              114.52398151601957,
+              18.246392300176172
+            ],
+            [
+              113.44664017857366,
+              18.246392300176172
+            ],
+            [
+              113.02767410290026,
+              18.246392300176172
+            ],
+            [
+              112.60870802722685,
+              18.246392300176172
+            ],
+            [
+              111.53136668978094,
+              18.246392300176172
+            ],
+            [
+              111.11240061410753,
+              18.246392300176172
+            ],
+            [
+              110.69343453843412,
+              18.246392300176172
+            ],
+            [
+              109.61609320098822,
+              18.246392300176172
+            ],
+            [
+              109.1971271253148,
+              18.246392300176172
+            ],
+            [
+              108.39510635188283,
+              18.246392300176172
+            ],
+            [
+              107.70081971219547,
+              18.246392300176172
+            ],
+            [
+              106.89879893876352,
+              18.246392300176172
+            ],
+            [
+              106.09677816533156,
+              18.246392300176172
+            ],
+            [
+              105.4024915256442,
+              18.246392300176172
+            ],
+            [
+              104.60047075221223,
+              18.246392300176172
+            ],
+            [
+              103.79844997878027,
+              18.246392300176172
+            ],
+            [
+              103.1041633390929,
+              18.246392300176172
+            ],
+            [
+              102.30214256566094,
+              18.246392300176172
+            ],
+            [
+              101.500121792229,
+              18.246392300176172
+            ],
+            [
+              100.80583515254163,
+              18.246392300176172
+            ],
+            [
+              100.00381437910967,
+              18.246392300176172
+            ],
+            [
+              99.58484830343627,
+              18.246392300176172
+            ],
+            [
+              98.50750696599036,
+              18.246392300176172
+            ],
+            [
+              98.08854089031695,
+              18.246392300176172
+            ],
+            [
+              97.66957481464352,
+              18.246392300176172
+            ],
+            [
+              96.59223347719762,
+              18.246392300176172
+            ],
+            [
+              96.56381783922089,
+              18.246392300176172
+            ]
+          ],
+          "collier_finish": "deck",
+          "collier_style": "ports",
+          "collier_profile": [
+            [
+              0.0,
+              13.040000000000001
+            ],
+            [
+              16.464767734136792,
+              13.040000000000001
+            ],
+            [
+              18.75107480012771,
+              10.4
+            ],
+            [
+              39.89865581315876,
+              10.4
+            ],
+            [
+              40.89865581315876,
+              11.554700538379253
+            ],
+            [
+              128.0,
+              11.554700538379253
+            ]
+          ],
+          "study_finish": "projected2",
+          "industrial_stern": true,
+          "r3": "brown"
+        },
+        {
+          "name": "boiler-casing",
+          "box": [
+            97.31381783922089,
+            110.44515977106488,
+            5.052164619894297,
+            14.947835380105703,
+            14.939572421179484,
+            16.91957242117948
+          ],
+          "ch": 0.45,
+          "window": false,
+          "house_decals": {
+            "glazing": "cabin",
+            "door": "side",
+            "roof": "deck"
+          },
+          "collier_finish": "deck",
+          "collier_style": "ports",
+          "collier_profile": [
+            [
+              0.0,
+              13.040000000000001
+            ],
+            [
+              16.464767734136792,
+              13.040000000000001
+            ],
+            [
+              18.75107480012771,
+              10.4
+            ],
+            [
+              39.89865581315876,
+              10.4
+            ],
+            [
+              40.89865581315876,
+              11.554700538379253
+            ],
+            [
+              128.0,
+              11.554700538379253
+            ]
+          ],
+          "study_finish": "projected2",
+          "industrial_stern": true,
+          "r3": "red"
+        },
+        {
+          "name": "funnel-stack",
+          "cylinder": [
+            104.77998173236661,
+            10.0,
+            16.839572421179483,
+            2.954329329330487,
+            7.935128117199774
+          ],
+          "segments": 24,
+          "fixed": false,
+          "smooth": true,
+          "window": false,
+          "steam_funnel": true,
+          "collier_stack": "red",
+          "study_finish": "projected2",
+          "funnel_finish": "r21-h"
+        },
+        {
+          "name": "deck-rail-port",
+          "box": [
+            39.958655813158764,
+            50.08865581315876,
+            0.3600000000000007,
+            0.8100000000000007,
+            17.174700538379255,
+            17.704700538379253
+          ],
+          "ch": 0,
+          "window": false,
+          "rail_colour": "white"
+        },
+        {
+          "name": "deck-rail-starboard",
+          "box": [
+            39.958655813158764,
+            50.08865581315876,
+            19.19,
+            19.64,
+            17.174700538379255,
+            17.704700538379253
+          ],
+          "ch": 0,
+          "window": false,
+          "rail_colour": "white"
+        },
+        {
+          "name": "deck-rail-fore-port",
+          "box": [
+            39.958655813158764,
+            40.40865581315877,
+            0.8100000000000007,
+            3.598,
+            17.174700538379255,
+            17.704700538379253
+          ],
+          "ch": 0,
+          "window": false,
+          "rail_colour": "white"
+        },
+        {
+          "name": "deck-rail-fore-starboard",
+          "box": [
+            39.958655813158764,
+            40.40865581315877,
+            16.402,
+            19.19,
+            17.174700538379255,
+            17.704700538379253
+          ],
+          "ch": 0,
+          "window": false,
+          "rail_colour": "white"
+        },
+        {
+          "window": false,
+          "rail_colour": "white",
+          "name": "aft-rail-port-0",
+          "box": [
+            96.64381783922089,
+            120.92,
+            1.833607699823828,
+            10.0,
+            14.939572421179482,
+            15.819572421179481
+          ],
+          "poly": [
+            [
+              120.92,
+              2.5932636543910834
+            ],
+            [
+              120.92,
+              10.0
+            ],
+            [
+              120.14,
+              10.0
+            ],
+            [
+              120.14,
+              3.192880897301791
+            ],
+            [
+              119.49200698255405,
+              3.0353015510537356
+            ],
+            [
+              119.19811168450786,
+              2.9638319091214327
+            ],
+            [
+              118.18614876642526,
+              2.7617889179491146
+            ],
+            [
+              118.03053279546086,
+              2.730719482808735
+            ],
+            [
+              117.92161427982845,
+              2.7089734066440894
+            ],
+            [
+              116.82103118667816,
+              2.613607699823828
+            ],
+            [
+              97.42381783922089,
+              2.613607699823828
+            ],
+            [
+              97.42381783922089,
+              5.180032585538336
+            ],
+            [
+              97.20775182204291,
+              5.3960986027163145
+            ],
+            [
+              97.19786627121648,
+              5.407005627269749
+            ],
+            [
+              97.1890973973755,
+              5.418829084941356
+            ],
+            [
+              97.18152964956863,
+              5.431455109370397
+            ],
+            [
+              97.1752359093442,
+              5.4447621050395325
+            ],
+            [
+              97.17027678886106,
+              5.458621918306127
+            ],
+            [
+              97.1667000471604,
+              5.4729010715918776
+            ],
+            [
+              97.16454013022006,
+              5.487462048844863
+            ],
+            [
+              97.16381783922088,
+              5.502164619894297
+            ],
+            [
+              97.16381783922088,
+              9.1
+            ],
+            [
+              96.64381783922089,
+              9.1
+            ],
+            [
+              96.64381783922089,
+              1.833607699823828
+            ],
+            [
+              116.85476155548037,
+              1.833607699823828
+            ],
+            [
+              118.03197727057412,
+              1.9356136359939777
+            ],
+            [
+              118.1832492922053,
+              1.965815781927308
+            ],
+            [
+              118.33886526316972,
+              1.9968852170676878
+            ],
+            [
+              119.3666971743592,
+              2.2020965247631903
+            ],
+            [
+              119.67631640522917,
+              2.2773899224893226
+            ],
+            [
+              120.70353234899659,
+              2.527188936547293
+            ],
+            [
+              120.85693996531498,
+              2.574015170935386
+            ]
+          ],
+          "ch": 0
+        },
+        {
+          "window": false,
+          "rail_colour": "white",
+          "name": "aft-rail-starboard-0",
+          "box": [
+            96.64381783922089,
+            120.92,
+            10.0,
+            18.166392300176174,
+            14.939572421179482,
+            15.819572421179481
+          ],
+          "poly": [
+            [
+              118.1832492922053,
+              18.03418421807269
+            ],
+            [
+              118.03197727057413,
+              18.06438636400602
+            ],
+            [
+              116.85476155548032,
+              18.166392300176174
+            ],
+            [
+              96.64381783922089,
+              18.166392300176174
+            ],
+            [
+              96.64381783922089,
+              10.9
+            ],
+            [
+              97.16381783922088,
+              10.9
+            ],
+            [
+              97.16381783922088,
+              14.497835380105704
+            ],
+            [
+              97.16454013022006,
+              14.512537951155139
+            ],
+            [
+              97.1667000471604,
+              14.527098928408122
+            ],
+            [
+              97.17027678886106,
+              14.541378081693873
+            ],
+            [
+              97.1752359093442,
+              14.555237894960468
+            ],
+            [
+              97.18152964956863,
+              14.568544890629603
+            ],
+            [
+              97.1890973973755,
+              14.581170915058644
+            ],
+            [
+              97.19786627121648,
+              14.592994372730251
+            ],
+            [
+              97.20775182204291,
+              14.603901397283686
+            ],
+            [
+              97.42381783922089,
+              14.819967414461663
+            ],
+            [
+              97.42381783922089,
+              17.386392300176173
+            ],
+            [
+              116.82103118667816,
+              17.386392300176173
+            ],
+            [
+              117.9216142798284,
+              17.291026593355912
+            ],
+            [
+              118.03053279546086,
+              17.26928051719126
+            ],
+            [
+              118.18614876642528,
+              17.238211082050885
+            ],
+            [
+              119.19811168450786,
+              17.036168090878565
+            ],
+            [
+              119.49200698255405,
+              16.964698448946265
+            ],
+            [
+              120.14,
+              16.807119102698206
+            ],
+            [
+              120.14,
+              10.0
+            ],
+            [
+              120.92,
+              10.0
+            ],
+            [
+              120.92,
+              17.406736345608916
+            ],
+            [
+              120.85693996531498,
+              17.425984829064614
+            ],
+            [
+              120.70353234899659,
+              17.47281106345271
+            ],
+            [
+              119.67631640522917,
+              17.72261007751068
+            ],
+            [
+              119.36669717435926,
+              17.797903475236797
+            ],
+            [
+              118.33886526316972,
+              18.00311478293231
+            ]
+          ],
+          "ch": 0
+        },
+        {
+          "name": "aft-vent-port",
+          "box": [
+            107.63881783922095,
+            108.68881783922096,
+            5.802164619894297,
+            6.802164619894297,
+            16.839572421179483,
+            18.69957242117948
+          ],
+          "ch": 0,
+          "window": false,
+          "roof_style": "inland"
+        },
+        {
+          "name": "aft-vent-port-head",
+          "box": [
+            107.63881783922095,
+            108.68881783922096,
+            5.802164619894297,
+            6.802164619894297,
+            18.61957242117948,
+            19.31957242117948
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "aft-vent-starboard",
+          "box": [
+            107.63881783922095,
+            108.68881783922096,
+            13.197835380105703,
+            14.197835380105703,
+            16.839572421179483,
+            18.69957242117948
+          ],
+          "ch": 0,
+          "window": false,
+          "roof_style": "inland"
+        },
+        {
+          "name": "aft-vent-starboard-head",
+          "box": [
+            107.63881783922095,
+            108.68881783922096,
+            13.197835380105703,
+            14.197835380105703,
+            18.61957242117948,
+            19.31957242117948
+          ],
+          "ch": 0,
+          "window": false
+        },
+        {
+          "name": "aft-locker",
+          "box": [
+            117.45,
+            119.55,
+            8.65,
+            11.35,
+            14.939572421179482,
+            15.969572421179482
+          ],
+          "ch": 0,
+          "window": false,
+          "roof_style": "inland"
+        }
+      ],
+      "geometry_source": "house_graph",
+      "r23_mode": "T-charcoal",
+      "r23_size": 128,
+      "r26_mode": "C",
+      "wing_policy": false,
+      "wing_configuration": false,
+      "wing_mesh": "wing.merchant-panelled",
+      "r23_cargo_x": 73.15623682618983,
+      "hatch_seed": 0,
+      "gear_seed": 0,
+      "mast_seed": 0
+    },
+    "comparisons": {
+      "SE": {
+        "before": "15f6eaec0289b2ffe4f82db7fc15c2d493457efdcb3e5538487b64d61a0eece3",
+        "after": "d489c7792a6b3dd82a7bbc9b0ba98bce14c36bd3c4427ee87e0b1d08e6b5a703",
+        "changed": 20
+      },
+      "N": {
+        "before": "ef92f58a4ea456d4acbb571c3beb744d723697eb113111332bc50c94f12c56e1",
+        "after": "f7a707206ed360cdf43c4089c1849a9b39064abaa506a1a61218e9f3f1ac7edd",
+        "changed": 14
+      },
+      "NE": {
+        "before": "2f735c6958bc87e311b7341988e8e0dc766e9f4541bfac4bc9e6cfe84a174c11",
+        "after": "8c88950bf37938db3730e24555a9f35e9937372bc623c0644f92a640804bec4f",
+        "changed": 11
+      },
+      "E": {
+        "before": "bdfde19947bbff77e19a807885674d9720a82722a6fc63b40bdbe4a63205749e",
+        "after": "a279998db8377088d0f20582c41454d0ae1b816798afb564cf81b31d9bf0ff1b",
+        "changed": 14
+      },
+      "NW": {
+        "before": "c2a7a95aa3395da02507772551abcecb8ae1f6802ae707058d9723a2fa748eea",
+        "after": "6ba62b6231cc686db9901db1c9364776a26a2b369b557df0d2fb2c9f970d542f",
+        "changed": 30
+      },
+      "S": {
+        "before": "ed3cab462c16d36ffe86cbb083befdec5be2b042ddcee3bd1359827da3bfc579",
+        "after": "75af928c47630c32fabd764e90e44ed9eca10a09e17ac1eb3b14b2b600b8e455",
+        "changed": 14
+      },
+      "SW": {
+        "before": "57ec8a307fd2c950e4ac12e2271dad1c5efff05100f8081ffcc4cbcc6cd15d81",
+        "after": "aa3059e5f20625932e6bf4bae87f82984ca827d4432c41ea3df157e23baf3cf1",
+        "changed": 11
+      },
+      "W": {
+        "before": "1ffb003725fdd14037bfef0c0c026615a63a5a3414b60df8d3ed147c06cccd7b",
+        "after": "1674376fb72c4d31858565c572e64d12c642180b6c0611b2c00b1c3005264819",
+        "changed": 14
+      }
+    }
+  },
+  "sweep": [
+    {
+      "hull": "collier-g2-80-r20-e",
+      "ordinal": 0,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-80-r20-e",
+      "ordinal": 0,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-80-r20-e",
+      "ordinal": 0,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-80-r20-e",
+      "ordinal": 2,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-80-r20-e",
+      "ordinal": 2,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-80-r20-e",
+      "ordinal": 2,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-80-r20-b",
+      "ordinal": 0,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-80-r20-b",
+      "ordinal": 0,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-80-r20-b",
+      "ordinal": 0,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-80-r20-b",
+      "ordinal": 2,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-80-r20-b",
+      "ordinal": 2,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-80-r20-b",
+      "ordinal": 2,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-e",
+      "ordinal": 0,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-e",
+      "ordinal": 0,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-e",
+      "ordinal": 0,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-e",
+      "ordinal": 2,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-e",
+      "ordinal": 2,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-e",
+      "ordinal": 2,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-a",
+      "ordinal": 0,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-a",
+      "ordinal": 0,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-a",
+      "ordinal": 0,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-a",
+      "ordinal": 2,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-a",
+      "ordinal": 2,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-96-r20-a",
+      "ordinal": 2,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-a",
+      "ordinal": 0,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-a",
+      "ordinal": 0,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-a",
+      "ordinal": 0,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-a",
+      "ordinal": 2,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-a",
+      "ordinal": 2,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          2
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-a",
+      "ordinal": 2,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-e",
+      "ordinal": 0,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-e",
+      "ordinal": 0,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-e",
+      "ordinal": 0,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-e",
+      "ordinal": 2,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-e",
+      "ordinal": 2,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-112-r20-e",
+      "ordinal": 2,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-128-r20-a",
+      "ordinal": 0,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-128-r20-a",
+      "ordinal": 0,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-128-r20-a",
+      "ordinal": 0,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-128-r20-a",
+      "ordinal": 1,
+      "ht": 0.7,
+      "wd": 0.5,
+      "log": [
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-128-r20-a",
+      "ordinal": 1,
+      "ht": 0.45,
+      "wd": 0.45,
+      "log": [
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    },
+    {
+      "hull": "collier-g2-128-r20-a",
+      "ordinal": 1,
+      "ht": 0.3,
+      "wd": 0.35,
+      "log": [
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    }
+  ]
+}

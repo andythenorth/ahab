@@ -1,6 +1,8 @@
-from src.house_design.structure_shader import wall_tones
+from src.house_design.structure_shader import wall_tones, canonical_funnel
+from src.house_design.material_profiles import canonical_funnel_enabled
 from src.house_design.aperture_layout import native_group
 import numpy as np
+from src.composition.decals import paint_window,paint_recess,paint_fitted,get as decal
 from src import pixel_hints as ph
 from src.hull import HEADING_DEGREES
 from src.house_design.surface_geometry import distpoly
@@ -22,8 +24,10 @@ def stages(m,r,parts,heading,base):
    else:out[roof]=np.asarray((6,7) if reefer else (42,43))[par[roof]];out[roof&(d<.70)]=12
    foot=body&(z<z0+.85);out[foot]=np.maximum(7,out[foot].astype(int)-1);masks[i]=(wall,roof,glass)
   elif name.startswith('funnel') and 'cylinder' in p:
+   if canonical_funnel_enabled():
+    canonical_funnel(out,v,n,z,p['cylinder'],heading);continue
    cx,cy,z0,rad,h=p['cylinder'];side=v&(abs(n[...,2])<.6);top=v&(n[...,2]>.7);dx=x-cx;dy=y-cy;t=(dx*(co+si)+dy*(co-si))/np.sqrt(2)/np.maximum(np.hypot(dx,dy),1e-6);q=np.digitize(t,[-.60,-.12,.55]);cap=side&(z>=z0+h-min(2.6,max(1.8,h*.25)));body=side&~cap;out[body]=np.array([61,63,65,62])[q[body]];out[cap]=np.array([2,3,5,3])[q[cap]];out[top]=3;out[side&(z>z0+h-.65)]=2
- deck=(hits==0)&m['eligible']&safe&np.isin(m['hids'],[2,6])&(m['hnormals'][...,2]>.85)&np.isin(base,[4,5,6,7,40,41,42,43,44,45,106,108,109,110]);out[deck]=np.asarray([5,6] if reefer else [41,42])[par[deck]]
+ deck=(hits==0)&m['eligible']&safe&np.isin(m['hids'],[2,6])&(m['hnormals'][...,2]>.85)&np.isin(base,[4,5,6,7,40,41,42,43,44,45,70,71,72,73,74,75,106,108,109,110]);out[deck]=np.asarray([5,6] if reefer else [71,72])[par[deck]]
  audit['R101']={'changed':int((out!=base).sum())};r101=out.copy();dec=np.zeros_like(safe);aps=[];faces=[]
  for i,p in enumerate(parts,1):
   if i not in masks:continue
@@ -44,8 +48,7 @@ def stages(m,r,parts,heading,base):
      placed=[q[:4] for q in fitted]
      if placed:chosen=placed;break
     for row,col,w,h in chosen:
-     out[row:row+h,col:col+w]=17
-     if h==2:out[row+1,col:col+w]=16
+     paint_window(out,row,col,w,h,face=interior,normals=n,heading=heading)
      dec[row:row+h,col:col+w]=True;assert interior[row:row+h,col:col+w].all();aps.append([name,ax,sign,int(row),int(col),w,h])
     if bridge:faces.append([ax,sign,len(chosen),[chosen[0][2],chosen[0][3]] if chosen else None])
  audit['R102']={'changed':int((out!=r101).sum()),'apertures':aps,'bridge_faces':faces};r102=out.copy();detail=np.zeros_like(safe)
@@ -56,11 +59,11 @@ def stages(m,r,parts,heading,base):
    for sign in (-1,1):
     face=wall&(n[...,1]*sign>.83);free=_interior(face)&~dec&~ph._near4(dec)
     if name=='fore-cold-store-crane-house' or (reefer and name.startswith('after-store')):
-     vent=free&(abs(z-(z0+height*.55))<.7)&(abs(x-(lo+hi)/2)<min(1.8,(hi-lo)*.25));out[vent]=6;detail|=vent
+     vent=free&(abs(z-(z0+height*.55))<.7)&(abs(x-(lo+hi)/2)<min(1.8,(hi-lo)*.25));paint_recess(out,vent,legacy_index=6);detail|=vent
     elif height>=3.0:
      valid=free&ph._shift(free,1,0)&(x<lo+min(3.0,(hi-lo)*.45))
      if valid.any():
-      cost=(x-lo-1.7)**2+(z-z0-1.7)**2;row,col=np.unravel_index(np.where(valid,cost,np.inf).argmin(),cost.shape);out[row:row+2,col]=5;detail[row:row+2,col]=True
+      cost=(x-lo-1.7)**2+(z-z0-1.7)**2;row,col=np.unravel_index(np.where(valid,cost,np.inf).argmin(),cost.shape);paint_fitted(decal("door.solid-1x2"),out,int(row),int(col),face=free);detail[row:row+2,col]=True
   if name=='wheelhouse':
    before=out.copy();running_lights(p,i,(hits,n,m['world'],wall),out,dec|~safe,strict=True);detail|=out!=before
  contact=deck&ph._near4((hits>0)|m['equipment']);out[contact]=np.maximum(1,out[contact].astype(int)-1);audit['R103']={'changed':int((out!=r102).sum()),'detail_pixels':int(detail.sum()),'contact_pixels':int(contact.sum())}
@@ -100,8 +103,7 @@ def refined(m,r,parts,heading,base,rounds,audit):
      score=3*len(placed)+sum(w*hh for _,_,w,hh in placed)-.25*costsum
      if best is None or score>best[0]:best=(score,placed)
     for row,col,w,hh in best[1]:
-     assert usable[row:row+hh,col:col+w].all();out[row:row+hh,col:col+w]=17
-     if hh==2:out[row+1,col:col+w]=16
+     assert usable[row:row+hh,col:col+w].all();paint_window(out,row,col,w,hh,face=usable,normals=n,heading=heading)
      occ[row:row+hh,col:col+w]=True;ap.append([ax,sign,int(row),int(col),w,hh])
   lights.extend(running_lights(p,i,(hits,n,m['world'],wall),out,occ|~safe,strict=True).values())
  # A low-contrast, short physical plating line on straight shell sections only.

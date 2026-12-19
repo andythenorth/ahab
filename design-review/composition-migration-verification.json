@@ -1,0 +1,1902 @@
+{
+  "base_archive": "ahab-0.8.04-recovery-candidate.zip",
+  "base_sha256": "e9ce0348dfdf8405d1162e7f0acf95176f7eec1538de0b76332c1b7d97f30d9e",
+  "before": [
+    {
+      "generation": 2,
+      "family": "barge",
+      "length": 80,
+      "seed": 631,
+      "ordinal": 0,
+      "hull": "barge-reviewed-g2-80-v1",
+      "hashes": {
+        "SE": {
+          "pixels": "d3497d50f85ff630cb01911f17e6f6254e45683d215bacec7d940ef3849cb9e2",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "N": {
+          "pixels": "d397f1e43b9e07cbbce45063d60182d9db582996cd8e3c37ad251d1d61e2726c",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NE": {
+          "pixels": "c0741b7c3c93f54b6dafd7e52f7ef258791f151443d65ad7b469970b438dc06f",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "E": {
+          "pixels": "afaddb74486bf823acdb9c88be8a2c57df5c9c4a7690e303d69372b42ecf663b",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NW": {
+          "pixels": "7f70fbbd3c311c49cc7632bd0ff39e0fa93ded7aa269a2eadc81714a6348f9a6",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "S": {
+          "pixels": "8e608256134f6bb3378fd2063e80bf7f07acf7bb56144fdd91330bcf3f00fe75",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "077f4397f3ab17901347cdcba59ece89e788bd8a6ed69e16c8ce15b9dd976eb5",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "W": {
+          "pixels": "c857623161d19c2df0e557d74b36129bcb206c2867fccd7d3a42b62aaff49e1e",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "generation": 3,
+      "family": "barge",
+      "length": 80,
+      "seed": 631,
+      "ordinal": 0,
+      "hull": "barge-reviewed-g3-80-v1",
+      "hashes": {
+        "SE": {
+          "pixels": "bcb552ff290caef886f0a266250894a2a18318e76a6faa91af77851ef5e315f6",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "N": {
+          "pixels": "101fb6354b5a445a3faa0ce4c8764a31b6e7949d98f3c9dfebf6bc51745c26c6",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NE": {
+          "pixels": "df53da1e7add14e544bd1014aa89d11dc425b5391e1c62ed36675bc49d735081",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "E": {
+          "pixels": "8a01864cdcf4fdeb8b917c80851d739d58970bdc399a36a01268b92a4481989b",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NW": {
+          "pixels": "213d92ed3827c09cf44dd3f083703c00db8625ea5209f0081991a73905d45dcc",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "S": {
+          "pixels": "f5145a79b196760860b1c3a5559e63893ca301c506e7223c0ce0d874d97c43a8",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "69c4b9a47424a27985fc75586501712e2c10b35e95e9e318959b6dda24e7feb9",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "W": {
+          "pixels": "a33cb7088f44a239d35542835d763440d58467962c3c03ddc6e1ec2a3aacdcdb",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "generation": 2,
+      "family": "bulker",
+      "length": 96,
+      "seed": 42,
+      "ordinal": 0,
+      "hull": "collier-g2-96-r20-e",
+      "hashes": {
+        "SE": {
+          "pixels": "a3d76b5eb563f3e62b61454fa81e3f7ecd2cb59f711f30f52d32672fc501b342",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "N": {
+          "pixels": "0f04c9fcbb949964a846eb296f4ad1b505641fa4fa55c610b755fcc0a7b7caf1",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NE": {
+          "pixels": "b341d93a9abdc8c011c407c7f3726c8ce675e88cb3a62a4942fdc84d89237871",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "E": {
+          "pixels": "66f39a6cf7aedb0ff292738d923415bd5a73c7882c46e4850294728dee8f6298",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NW": {
+          "pixels": "43c17d95c997f2703da6399be9209fe9230065a4344dc9dc7905852b57d365ac",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "S": {
+          "pixels": "b21c9af0de3603bc2bc4ff92183ca52e3e42acbe8bc4c856ac3b8a1cd101eacf",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "51d38588dcdb563d8d863a17b601bd0a65a3af4319d30d92cde6bc5a071afafb",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "W": {
+          "pixels": "85d5d1fe84fe9ed0395c6ba33852ef1f1eed4a23b8a5b1dbef60f1b01b6b1ec7",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "generation": 2,
+      "family": "bulker",
+      "length": 112,
+      "seed": 42,
+      "ordinal": 0,
+      "hull": "collier-g2-112-r20-a",
+      "hashes": {
+        "SE": {
+          "pixels": "147128fab3012a408e58f909078e046085de06559e890d6ebf9afe7998354f40",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "N": {
+          "pixels": "40d7c4a7b1b1d161e51b8d400a790e65ef89a20e390563e01ab3a5fc8aa34e1a",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NE": {
+          "pixels": "2903456e0e52ed7ec8911a612733e437bc04d23636e1930568aefb5d08ba3f39",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "E": {
+          "pixels": "131d1eab5bba84f0717225751f4aa0f466c55065ea6bef7845a4f100fa0da767",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NW": {
+          "pixels": "36901f06f424c82b6865b5797071fa516b9aa363a948c6454fc0e6fd731eb44f",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "S": {
+          "pixels": "a10eb1dca5f2c1e52e60d247e4b499a1df8cf90cb57fe77c3dbd0978bea88f25",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "7c2c885da0f4c13bc2bdc5774aef621a6cd9b4a454c56009c8eaf1d3dce8fed9",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "W": {
+          "pixels": "6764a86f6156aba322c5180ccfd25539e0692d9d00a0190145a69242fdd3789c",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "generation": 3,
+      "family": "ropax",
+      "length": 80,
+      "seed": 1024,
+      "ordinal": 0,
+      "hull": "ropax-g3-80-b3",
+      "hashes": {
+        "NE": {
+          "pixels": "1df6b0cc0268620f490d7655cb056bdefd6ee5e78999d73fe2c56065ec9a8cbb",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "N": {
+          "pixels": "78d06e37045b6e33f59d23a12bfff9d87a6afb3c4faab8e3e1409483e76f4c8d",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SE": {
+          "pixels": "c37d90633a3dde6da032f6e9a7086d2badfcd0c9f9bafda2d179aec5cfee4a1b",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "E": {
+          "pixels": "b6e12063a06b04648006195aad1099cdb4d15103947ac9bf8fd8e68600f52539",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "78c6758d57a7fbed422b2cb106d4037c635a878c6c82cd931e456a71404a7344",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "S": {
+          "pixels": "fa271e00ccf83807155c9740535c6758b7c6245318c8a51fd1d6949acbf073e8",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NW": {
+          "pixels": "95f96c7fc46d80d2b9888c0ff6563b112c23aad3e5b09e10638307e9e9a929d5",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "W": {
+          "pixels": "863b3351e20bf003dbf2f524766bde6ed0956e73e0d9bba7483d920b64187b9f",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    }
+  ],
+  "after": [
+    {
+      "generation": 2,
+      "family": "barge",
+      "length": 80,
+      "seed": 631,
+      "ordinal": 0,
+      "hull": "barge-reviewed-g2-80-v1",
+      "hashes": {
+        "SE": {
+          "pixels": "d3497d50f85ff630cb01911f17e6f6254e45683d215bacec7d940ef3849cb9e2",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "N": {
+          "pixels": "d397f1e43b9e07cbbce45063d60182d9db582996cd8e3c37ad251d1d61e2726c",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NE": {
+          "pixels": "c0741b7c3c93f54b6dafd7e52f7ef258791f151443d65ad7b469970b438dc06f",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "E": {
+          "pixels": "afaddb74486bf823acdb9c88be8a2c57df5c9c4a7690e303d69372b42ecf663b",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NW": {
+          "pixels": "7f70fbbd3c311c49cc7632bd0ff39e0fa93ded7aa269a2eadc81714a6348f9a6",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "S": {
+          "pixels": "8e608256134f6bb3378fd2063e80bf7f07acf7bb56144fdd91330bcf3f00fe75",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "077f4397f3ab17901347cdcba59ece89e788bd8a6ed69e16c8ce15b9dd976eb5",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "W": {
+          "pixels": "c857623161d19c2df0e557d74b36129bcb206c2867fccd7d3a42b62aaff49e1e",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "generation": 3,
+      "family": "barge",
+      "length": 80,
+      "seed": 631,
+      "ordinal": 0,
+      "hull": "barge-reviewed-g3-80-v1",
+      "hashes": {
+        "SE": {
+          "pixels": "bcb552ff290caef886f0a266250894a2a18318e76a6faa91af77851ef5e315f6",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "N": {
+          "pixels": "101fb6354b5a445a3faa0ce4c8764a31b6e7949d98f3c9dfebf6bc51745c26c6",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NE": {
+          "pixels": "df53da1e7add14e544bd1014aa89d11dc425b5391e1c62ed36675bc49d735081",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "E": {
+          "pixels": "8a01864cdcf4fdeb8b917c80851d739d58970bdc399a36a01268b92a4481989b",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NW": {
+          "pixels": "213d92ed3827c09cf44dd3f083703c00db8625ea5209f0081991a73905d45dcc",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "S": {
+          "pixels": "f5145a79b196760860b1c3a5559e63893ca301c506e7223c0ce0d874d97c43a8",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "69c4b9a47424a27985fc75586501712e2c10b35e95e9e318959b6dda24e7feb9",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "W": {
+          "pixels": "a33cb7088f44a239d35542835d763440d58467962c3c03ddc6e1ec2a3aacdcdb",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "generation": 2,
+      "family": "bulker",
+      "length": 96,
+      "seed": 42,
+      "ordinal": 0,
+      "hull": "collier-g2-96-r20-e",
+      "hashes": {
+        "SE": {
+          "pixels": "a3d76b5eb563f3e62b61454fa81e3f7ecd2cb59f711f30f52d32672fc501b342",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "N": {
+          "pixels": "0f04c9fcbb949964a846eb296f4ad1b505641fa4fa55c610b755fcc0a7b7caf1",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NE": {
+          "pixels": "b341d93a9abdc8c011c407c7f3726c8ce675e88cb3a62a4942fdc84d89237871",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "E": {
+          "pixels": "66f39a6cf7aedb0ff292738d923415bd5a73c7882c46e4850294728dee8f6298",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NW": {
+          "pixels": "43c17d95c997f2703da6399be9209fe9230065a4344dc9dc7905852b57d365ac",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "S": {
+          "pixels": "b21c9af0de3603bc2bc4ff92183ca52e3e42acbe8bc4c856ac3b8a1cd101eacf",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "51d38588dcdb563d8d863a17b601bd0a65a3af4319d30d92cde6bc5a071afafb",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "W": {
+          "pixels": "85d5d1fe84fe9ed0395c6ba33852ef1f1eed4a23b8a5b1dbef60f1b01b6b1ec7",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "generation": 2,
+      "family": "bulker",
+      "length": 112,
+      "seed": 42,
+      "ordinal": 0,
+      "hull": "collier-g2-112-r20-a",
+      "hashes": {
+        "SE": {
+          "pixels": "147128fab3012a408e58f909078e046085de06559e890d6ebf9afe7998354f40",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "N": {
+          "pixels": "40d7c4a7b1b1d161e51b8d400a790e65ef89a20e390563e01ab3a5fc8aa34e1a",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NE": {
+          "pixels": "2903456e0e52ed7ec8911a612733e437bc04d23636e1930568aefb5d08ba3f39",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "E": {
+          "pixels": "131d1eab5bba84f0717225751f4aa0f466c55065ea6bef7845a4f100fa0da767",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NW": {
+          "pixels": "36901f06f424c82b6865b5797071fa516b9aa363a948c6454fc0e6fd731eb44f",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "S": {
+          "pixels": "a10eb1dca5f2c1e52e60d247e4b499a1df8cf90cb57fe77c3dbd0978bea88f25",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "7c2c885da0f4c13bc2bdc5774aef621a6cd9b4a454c56009c8eaf1d3dce8fed9",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "W": {
+          "pixels": "6764a86f6156aba322c5180ccfd25539e0692d9d00a0190145a69242fdd3789c",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    },
+    {
+      "generation": 3,
+      "family": "ropax",
+      "length": 80,
+      "seed": 1024,
+      "ordinal": 0,
+      "hull": "ropax-g3-80-b3",
+      "hashes": {
+        "NE": {
+          "pixels": "1df6b0cc0268620f490d7655cb056bdefd6ee5e78999d73fe2c56065ec9a8cbb",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "N": {
+          "pixels": "78d06e37045b6e33f59d23a12bfff9d87a6afb3c4faab8e3e1409483e76f4c8d",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SE": {
+          "pixels": "c37d90633a3dde6da032f6e9a7086d2badfcd0c9f9bafda2d179aec5cfee4a1b",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "E": {
+          "pixels": "b6e12063a06b04648006195aad1099cdb4d15103947ac9bf8fd8e68600f52539",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "SW": {
+          "pixels": "78c6758d57a7fbed422b2cb106d4037c635a878c6c82cd931e456a71404a7344",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "S": {
+          "pixels": "fa271e00ccf83807155c9740535c6758b7c6245318c8a51fd1d6949acbf073e8",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "NW": {
+          "pixels": "95f96c7fc46d80d2b9888c0ff6563b112c23aad3e5b09e10638307e9e9a929d5",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        },
+        "W": {
+          "pixels": "863b3351e20bf003dbf2f524766bde6ed0956e73e0d9bba7483d920b64187b9f",
+          "palette": "92c02d0a4e68560751fefb4acd939bf2641661e7c1e86f43a6e46b2e2d8094a9"
+        }
+      }
+    }
+  ],
+  "matching_indexed_rasters": 40,
+  "original_files_retained": 3536,
+  "changed_files": [
+    "CHANGELOG.md",
+    "composition.md",
+    "design-review/retained-files.txt",
+    "src/house_design/barge_gen2_decals.py",
+    "src/house_design/barge_reviewed_decals.py",
+    "src/house_design/collier_r26.py",
+    "src/house_design/collier_reviewed_base.py",
+    "src/house_design/ropax_decals.py",
+    "src/house_design/ropax_surfaces.py",
+    "ui/index.html"
+  ],
+  "new_files": [
+    "tools/composition_migration_probe.py",
+    "tools/review_composition_candidates.py",
+    "design-review/composition-migration-gate.md",
+    "design-review/composition-migration-verification.json",
+    "design-review/composition-candidates.png"
+  ],
+  "library_check": [
+    "Components     3 (+3)",
+    "WARNING  New component  mast.collier-t-solid",
+    "WARNING  New component  wheelhouse.gcv-white-112",
+    "WARNING  New component  wheelhouse.mail-timber-80",
+    "Decals        10 (+1)",
+    "WARNING  New decal  window.gcv-fitted",
+    "Materials     18 (+0)",
+    "WARNING  Changed material  funnel-rounded.black",
+    "WARNING  Changed material  funnel-rounded.buff",
+    "WARNING  Changed material  funnel-rounded.generic",
+    "WARNING  Changed material  funnel-rounded.ochre",
+    "WARNING  Changed material  funnel-rounded.red",
+    "WARNING  Changed material  funnel.black",
+    "WARNING  Changed material  funnel.buff",
+    "WARNING  Changed material  funnel.generic",
+    "WARNING  Changed material  funnel.ochre",
+    "WARNING  Changed material  funnel.red",
+    "Human approval required for library expansion; review removals and definition changes."
+  ],
+  "quality_counts": {
+    "unchecked": 36,
+    "pass": 59
+  },
+  "quality": [
+    {
+      "case": "2:barge:80",
+      "seed": 42,
+      "ordinal": 0,
+      "hull": "barge-reviewed-g2-80-v1",
+      "validation": "warn",
+      "findings": [
+        {
+          "precept": "P007",
+          "check": "P007.axis",
+          "status": "unchecked",
+          "detail": "No supported stack representation",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P008",
+          "check": "P008.bridge_fit",
+          "status": "unchecked",
+          "detail": "No supported aperture plan",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "unchecked",
+          "detail": "No supported contact-pass evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "unchecked",
+          "detail": "No supported contact-pass evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P026",
+          "check": "P026.chromatic_isolation",
+          "status": "unchecked",
+          "detail": "No visible supported funnel ownership evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P026",
+          "check": "P026.neutral_isolation",
+          "status": "unchecked",
+          "detail": "No visible supported funnel ownership evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        }
+      ],
+      "implemented_checks": {
+        "P007.axis": "P007",
+        "P008.bridge_fit": "P008",
+        "P017.window_clearance": "P017",
+        "P017.backing": "P017",
+        "P017.backing_clearance": "P017",
+        "P007.contact_surface": "P007",
+        "P007.contact_darkening": "P007",
+        "P026.chromatic_isolation": "P026",
+        "P026.neutral_isolation": "P026"
+      },
+      "suppression_policy": {
+        "P007.axis": [
+          "owner-approval"
+        ],
+        "P008.bridge_fit": [
+          "owner-approval",
+          "reviewed-exception"
+        ],
+        "P017.window_clearance": [
+          "owner-approval"
+        ],
+        "P017.backing": [
+          "owner-approval"
+        ],
+        "P017.backing_clearance": [
+          "owner-approval"
+        ],
+        "P007.contact_surface": [
+          "owner-approval"
+        ],
+        "P007.contact_darkening": [
+          "owner-approval"
+        ],
+        "P026.chromatic_isolation": [
+          "owner-approval"
+        ],
+        "P026.neutral_isolation": [
+          "owner-approval"
+        ]
+      },
+      "unchecked_precepts": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P009",
+        "P010",
+        "P011",
+        "P012",
+        "P013",
+        "P014",
+        "P015",
+        "P016",
+        "P018",
+        "P019",
+        "P020",
+        "P021",
+        "P022",
+        "P023",
+        "P024",
+        "P025",
+        "P027",
+        "P028",
+        "P029",
+        "P030",
+        "P031",
+        "P032",
+        "P033",
+        "P034",
+        "P035"
+      ],
+      "partial_precepts": [
+        "P007",
+        "P008",
+        "P017",
+        "P026"
+      ],
+      "suppressions": [],
+      "blocked": false
+    },
+    {
+      "case": "3:barge:80",
+      "seed": 42,
+      "ordinal": 0,
+      "hull": "barge-reviewed-g3-80-v1",
+      "validation": "warn",
+      "findings": [
+        {
+          "precept": "P007",
+          "check": "P007.axis",
+          "status": "unchecked",
+          "detail": "No supported stack representation",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P008",
+          "check": "P008.bridge_fit",
+          "status": "unchecked",
+          "detail": "No supported aperture plan",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "unchecked",
+          "detail": "No supported contact-pass evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "unchecked",
+          "detail": "No supported contact-pass evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P026",
+          "check": "P026.chromatic_isolation",
+          "status": "unchecked",
+          "detail": "No visible supported funnel ownership evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P026",
+          "check": "P026.neutral_isolation",
+          "status": "unchecked",
+          "detail": "No visible supported funnel ownership evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        }
+      ],
+      "implemented_checks": {
+        "P007.axis": "P007",
+        "P008.bridge_fit": "P008",
+        "P017.window_clearance": "P017",
+        "P017.backing": "P017",
+        "P017.backing_clearance": "P017",
+        "P007.contact_surface": "P007",
+        "P007.contact_darkening": "P007",
+        "P026.chromatic_isolation": "P026",
+        "P026.neutral_isolation": "P026"
+      },
+      "suppression_policy": {
+        "P007.axis": [
+          "owner-approval"
+        ],
+        "P008.bridge_fit": [
+          "owner-approval",
+          "reviewed-exception"
+        ],
+        "P017.window_clearance": [
+          "owner-approval"
+        ],
+        "P017.backing": [
+          "owner-approval"
+        ],
+        "P017.backing_clearance": [
+          "owner-approval"
+        ],
+        "P007.contact_surface": [
+          "owner-approval"
+        ],
+        "P007.contact_darkening": [
+          "owner-approval"
+        ],
+        "P026.chromatic_isolation": [
+          "owner-approval"
+        ],
+        "P026.neutral_isolation": [
+          "owner-approval"
+        ]
+      },
+      "unchecked_precepts": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P009",
+        "P010",
+        "P011",
+        "P012",
+        "P013",
+        "P014",
+        "P015",
+        "P016",
+        "P018",
+        "P019",
+        "P020",
+        "P021",
+        "P022",
+        "P023",
+        "P024",
+        "P025",
+        "P027",
+        "P028",
+        "P029",
+        "P030",
+        "P031",
+        "P032",
+        "P033",
+        "P034",
+        "P035"
+      ],
+      "partial_precepts": [
+        "P007",
+        "P008",
+        "P017",
+        "P026"
+      ],
+      "suppressions": [],
+      "blocked": false
+    },
+    {
+      "case": "2:bulker:96",
+      "seed": 42,
+      "ordinal": 0,
+      "hull": "collier-g2-96-r20-e",
+      "validation": "warn",
+      "findings": [
+        {
+          "precept": "P007",
+          "check": "P007.axis",
+          "status": "pass",
+          "detail": "Vertical cylinder extrusion",
+          "component": "funnel-stack",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P008",
+          "check": "P008.bridge_fit",
+          "status": "unchecked",
+          "detail": "No supported aperture plan",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "SE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+          "component": "",
+          "heading": "SE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "N",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+          "component": "",
+          "heading": "N",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "NE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "5 darkened, 0 lightened of 5 changed contact pixels",
+          "component": "",
+          "heading": "NE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "E",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+          "component": "",
+          "heading": "E",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "NW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+          "component": "",
+          "heading": "NW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "S",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+          "component": "",
+          "heading": "S",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "SW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "5 darkened, 0 lightened of 5 changed contact pixels",
+          "component": "",
+          "heading": "SW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "W",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+          "component": "",
+          "heading": "W",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P026",
+          "check": "P026.chromatic_isolation",
+          "status": "pass",
+          "detail": "Shared chromatic funnel indices across sampled headings: []",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P026",
+          "check": "P026.neutral_isolation",
+          "status": "pass",
+          "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [2, 3, 4]/[]",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        }
+      ],
+      "implemented_checks": {
+        "P007.axis": "P007",
+        "P008.bridge_fit": "P008",
+        "P017.window_clearance": "P017",
+        "P017.backing": "P017",
+        "P017.backing_clearance": "P017",
+        "P007.contact_surface": "P007",
+        "P007.contact_darkening": "P007",
+        "P026.chromatic_isolation": "P026",
+        "P026.neutral_isolation": "P026"
+      },
+      "suppression_policy": {
+        "P007.axis": [
+          "owner-approval"
+        ],
+        "P008.bridge_fit": [
+          "owner-approval",
+          "reviewed-exception"
+        ],
+        "P017.window_clearance": [
+          "owner-approval"
+        ],
+        "P017.backing": [
+          "owner-approval"
+        ],
+        "P017.backing_clearance": [
+          "owner-approval"
+        ],
+        "P007.contact_surface": [
+          "owner-approval"
+        ],
+        "P007.contact_darkening": [
+          "owner-approval"
+        ],
+        "P026.chromatic_isolation": [
+          "owner-approval"
+        ],
+        "P026.neutral_isolation": [
+          "owner-approval"
+        ]
+      },
+      "unchecked_precepts": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P009",
+        "P010",
+        "P011",
+        "P012",
+        "P013",
+        "P014",
+        "P015",
+        "P016",
+        "P018",
+        "P019",
+        "P020",
+        "P021",
+        "P022",
+        "P023",
+        "P024",
+        "P025",
+        "P027",
+        "P028",
+        "P029",
+        "P030",
+        "P031",
+        "P032",
+        "P033",
+        "P034",
+        "P035"
+      ],
+      "partial_precepts": [
+        "P007",
+        "P008",
+        "P017",
+        "P026"
+      ],
+      "suppressions": [],
+      "blocked": false
+    },
+    {
+      "case": "2:bulker:112",
+      "seed": 42,
+      "ordinal": 0,
+      "hull": "collier-g2-112-r20-a",
+      "validation": "warn",
+      "findings": [
+        {
+          "precept": "P007",
+          "check": "P007.axis",
+          "status": "pass",
+          "detail": "Vertical cylinder extrusion",
+          "component": "funnel-stack",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P008",
+          "check": "P008.bridge_fit",
+          "status": "unchecked",
+          "detail": "No supported aperture plan",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "SE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+          "component": "",
+          "heading": "SE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "N",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+          "component": "",
+          "heading": "N",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "NE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+          "component": "",
+          "heading": "NE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "E",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+          "component": "",
+          "heading": "E",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "NW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+          "component": "",
+          "heading": "NW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "S",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+          "component": "",
+          "heading": "S",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "SW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+          "component": "",
+          "heading": "SW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "pass",
+          "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+          "component": "",
+          "heading": "W",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "pass",
+          "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+          "component": "",
+          "heading": "W",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P026",
+          "check": "P026.chromatic_isolation",
+          "status": "pass",
+          "detail": "Shared chromatic funnel indices across sampled headings: []",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P026",
+          "check": "P026.neutral_isolation",
+          "status": "pass",
+          "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [2, 3, 4]/[]",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        }
+      ],
+      "implemented_checks": {
+        "P007.axis": "P007",
+        "P008.bridge_fit": "P008",
+        "P017.window_clearance": "P017",
+        "P017.backing": "P017",
+        "P017.backing_clearance": "P017",
+        "P007.contact_surface": "P007",
+        "P007.contact_darkening": "P007",
+        "P026.chromatic_isolation": "P026",
+        "P026.neutral_isolation": "P026"
+      },
+      "suppression_policy": {
+        "P007.axis": [
+          "owner-approval"
+        ],
+        "P008.bridge_fit": [
+          "owner-approval",
+          "reviewed-exception"
+        ],
+        "P017.window_clearance": [
+          "owner-approval"
+        ],
+        "P017.backing": [
+          "owner-approval"
+        ],
+        "P017.backing_clearance": [
+          "owner-approval"
+        ],
+        "P007.contact_surface": [
+          "owner-approval"
+        ],
+        "P007.contact_darkening": [
+          "owner-approval"
+        ],
+        "P026.chromatic_isolation": [
+          "owner-approval"
+        ],
+        "P026.neutral_isolation": [
+          "owner-approval"
+        ]
+      },
+      "unchecked_precepts": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P009",
+        "P010",
+        "P011",
+        "P012",
+        "P013",
+        "P014",
+        "P015",
+        "P016",
+        "P018",
+        "P019",
+        "P020",
+        "P021",
+        "P022",
+        "P023",
+        "P024",
+        "P025",
+        "P027",
+        "P028",
+        "P029",
+        "P030",
+        "P031",
+        "P032",
+        "P033",
+        "P034",
+        "P035"
+      ],
+      "partial_precepts": [
+        "P007",
+        "P008",
+        "P017",
+        "P026"
+      ],
+      "suppressions": [],
+      "blocked": false
+    },
+    {
+      "case": "3:ropax:80",
+      "seed": 42,
+      "ordinal": 0,
+      "hull": "ropax-g3-80-b3",
+      "validation": "warn",
+      "findings": [
+        {
+          "precept": "P007",
+          "check": "P007.axis",
+          "status": "unchecked",
+          "detail": "Arbitrary sweep/box: axis needs explicit design evidence",
+          "component": "funnel-1",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P008",
+          "check": "P008.bridge_fit",
+          "status": "pass",
+          "detail": "side: reported fit defect 0",
+          "component": "wheelhouse",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P008",
+          "check": "P008.bridge_fit",
+          "status": "pass",
+          "detail": "front: reported fit defect 0",
+          "component": "wheelhouse",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "pass",
+          "detail": "0 visible lights overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "NE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "pass",
+          "detail": "0 unbacked lights; 1/1 have two dark neighbours",
+          "component": "",
+          "heading": "NE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "pass",
+          "detail": "0 visible backing pixels overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "NE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "pass",
+          "detail": "0 visible lights overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "N",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "pass",
+          "detail": "0 unbacked lights; 1/1 have two dark neighbours",
+          "component": "",
+          "heading": "N",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "pass",
+          "detail": "0 visible backing pixels overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "N",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "SE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "SE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "SE",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "pass",
+          "detail": "0 visible lights overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "E",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "pass",
+          "detail": "0 unbacked lights; 1/1 have two dark neighbours",
+          "component": "",
+          "heading": "E",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "pass",
+          "detail": "0 visible backing pixels overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "E",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "pass",
+          "detail": "0 visible lights overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "SW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "pass",
+          "detail": "0 unbacked lights; 1/1 have two dark neighbours",
+          "component": "",
+          "heading": "SW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "pass",
+          "detail": "0 visible backing pixels overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "SW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "pass",
+          "detail": "0 visible lights overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "S",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "pass",
+          "detail": "0 unbacked lights; 1/1 have two dark neighbours",
+          "component": "",
+          "heading": "S",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "pass",
+          "detail": "0 visible backing pixels overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "S",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "NW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "NW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "unchecked",
+          "detail": "No visible light with explicit evidence",
+          "component": "",
+          "heading": "NW",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.window_clearance",
+          "status": "pass",
+          "detail": "0 visible lights overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "W",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing",
+          "status": "pass",
+          "detail": "0 unbacked lights; 1/1 have two dark neighbours",
+          "component": "",
+          "heading": "W",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P017",
+          "check": "P017.backing_clearance",
+          "status": "pass",
+          "detail": "0 visible backing pixels overlap or edge-abut known apertures",
+          "component": "",
+          "heading": "W",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_surface",
+          "status": "unchecked",
+          "detail": "No supported contact-pass evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P007",
+          "check": "P007.contact_darkening",
+          "status": "unchecked",
+          "detail": "No supported contact-pass evidence",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P026",
+          "check": "P026.chromatic_isolation",
+          "status": "pass",
+          "detail": "Shared chromatic funnel indices across sampled headings: []",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        },
+        {
+          "precept": "P026",
+          "check": "P026.neutral_isolation",
+          "status": "unchecked",
+          "detail": "Observed shared neutral indices: [1, 2, 3, 4]; cap/body/band roles not separately identified",
+          "component": "",
+          "heading": "",
+          "reason": "",
+          "reference": ""
+        }
+      ],
+      "implemented_checks": {
+        "P007.axis": "P007",
+        "P008.bridge_fit": "P008",
+        "P017.window_clearance": "P017",
+        "P017.backing": "P017",
+        "P017.backing_clearance": "P017",
+        "P007.contact_surface": "P007",
+        "P007.contact_darkening": "P007",
+        "P026.chromatic_isolation": "P026",
+        "P026.neutral_isolation": "P026"
+      },
+      "suppression_policy": {
+        "P007.axis": [
+          "owner-approval"
+        ],
+        "P008.bridge_fit": [
+          "owner-approval",
+          "reviewed-exception"
+        ],
+        "P017.window_clearance": [
+          "owner-approval"
+        ],
+        "P017.backing": [
+          "owner-approval"
+        ],
+        "P017.backing_clearance": [
+          "owner-approval"
+        ],
+        "P007.contact_surface": [
+          "owner-approval"
+        ],
+        "P007.contact_darkening": [
+          "owner-approval"
+        ],
+        "P026.chromatic_isolation": [
+          "owner-approval"
+        ],
+        "P026.neutral_isolation": [
+          "owner-approval"
+        ]
+      },
+      "unchecked_precepts": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P009",
+        "P010",
+        "P011",
+        "P012",
+        "P013",
+        "P014",
+        "P015",
+        "P016",
+        "P018",
+        "P019",
+        "P020",
+        "P021",
+        "P022",
+        "P023",
+        "P024",
+        "P025",
+        "P027",
+        "P028",
+        "P029",
+        "P030",
+        "P031",
+        "P032",
+        "P033",
+        "P034",
+        "P035"
+      ],
+      "partial_precepts": [
+        "P007",
+        "P008",
+        "P017",
+        "P026"
+      ],
+      "suppressions": [],
+      "blocked": false
+    }
+  ],
+  "tests": {
+    "routine": {
+      "command": "make test JOBS=0",
+      "passed": 186,
+      "deselected": 120,
+      "seconds": 286.69,
+      "exit": 0
+    },
+    "affected": {
+      "command": "python -m pytest -q tests/test_composition.py tests/test_collier_r26.py tests/test_0636_barge.py tests/test_0634_ropax.py tests/test_barge_graph_authority.py",
+      "passed": 18,
+      "subtests_passed": 113,
+      "seconds": 70.97,
+      "exit": 0
+    }
+  },
+  "limitations": [
+    "pytest-xdist unavailable; no parallel timing comparison",
+    "Full suite not rerun: local refactor, routine and affected machinery selected as required by AGENTS.md; known missing historical mesh fixture remains",
+    "Git HEAD not verified",
+    "No new approval or baseline update; candidate atlas illustrates current vessel applications, not finished isolated components"
+  ]
+}

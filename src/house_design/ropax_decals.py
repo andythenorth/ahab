@@ -1,6 +1,9 @@
 """Surface-native RoPax glazing, rail ownership, roof and funnel hint shaders."""
+from ..composition.decals import paint_access
 import math
-from src.house_design.material_profiles import WHITE_HOUSE, DECK_BROWN, DECK_TAN, DECK_NEUTRAL, checkerboard, funnel_ramp
+from src.house_design.material_profiles import checkerboard, funnel_ramp
+from ..composition import materials
+from ..composition.decals import paint_glazing
 import numpy as np
 from .structure_shader import legacy_or_view_tones
 from .structure_shader import legacy_house_tones
@@ -11,7 +14,8 @@ from .aperture_layout import row
 from .ropax import basic_paint
 from .navigation_lights import face_mask, running_lights
 Q=math.sqrt(.75)
-ROOFS={'tan':DECK_TAN,'gcv':DECK_BROWN,'neutral':DECK_NEUTRAL}
+ROOF_MATERIALS={'tan':'deck.brown','gcv':'deck.brown','neutral':'deck.neutral'}
+ROOFS={key:materials.get(identifier).palette for key,identifier in ROOF_MATERIALS.items()}
 RAMP={'grey':[(4,5),(5,6),(7,8),(8,9)],'green':[(96,97),(97,98),(98,99),(99,100)]}
 from .rail_ownership import MODES, shift, contacts, shared_rails
 
@@ -19,12 +23,12 @@ def base_hullpaint(ds,val,mode,rails):
  cfg=val['config'];p=r.apply(ds,val['minor'],val['major']);ids=ds['ids'];x,y,z=ds['loc'].transpose(2,0,1);par=checkerboard(ids.shape);rr=ids==6
  k=np.minimum(3,np.floor(np.clip((x-cfg['START']*cfg['N'])/(11*cfg['N']/128),0,1)*4).astype(int));p[rr]=np.array(RAMP[mode],np.uint8)[k[rr],par[rr]];p[ids==7]=137;p[ids==8]=142
  if rails:
-  p[ids==5]=13;fore=(ids==2)&(z<cfg['TOP']-.3)&(x<cfg['FORE']*cfg['N']+.05);p[fore]=np.array(DECK_NEUTRAL if rails=='neutral' else DECK_TAN,np.uint8)[par[fore]];p[(ids==4)&(x<cfg['FORE']*cfg['N']+.05)]=11
+  p[ids==5]=13;fore=(ids==2)&(z<cfg['TOP']-.3)&(x<cfg['FORE']*cfg['N']+.05);materials.get('deck.neutral' if rails=='neutral' else 'deck.brown').apply(p,fore,parity=par[fore]);p[(ids==4)&(x<cfg['FORE']*cfg['N']+.05)]=11
  assert np.array_equal(p[ids==1],r.apply(ds,val['minor'],val['major'])[ids==1]);assert np.array_equal(p!=0,ids!=0)
  return p
 
 def hullpaint(ds,val,ramp,deck):
- p=base_hullpaint(ds,val,ramp,'neutral');ids=ds['ids'];x,y,z=ds['loc'].transpose(2,0,1);cfg=val['config'];par=checkerboard(ids.shape);fore=(ids==2)&(z<cfg['TOP']-.3)&(x<cfg['FORE']*cfg['N']+.05);p[fore]=np.array(ROOFS[deck],np.uint8)[par[fore]]
+ p=base_hullpaint(ds,val,ramp,'neutral');ids=ds['ids'];x,y,z=ds['loc'].transpose(2,0,1);cfg=val['config'];par=checkerboard(ids.shape);fore=(ids==2)&(z<cfg['TOP']-.3)&(x<cfg['FORE']*cfg['N']+.05);materials.get(ROOF_MATERIALS[deck]).apply(p,fore,parity=par[fore])
  if ramp.startswith('green'):assert set(np.unique(p[ids==6])).issubset(set(range(96,104)))
  return p
 
@@ -89,28 +93,28 @@ def lateral_module_face(ids,norm,vis,i):
  return vis&(ids==i)&(abs(norm[...,1])>.85)&(abs(norm[...,2])<.22)
 
 
-def paint(rec,m,face,plan,deck,outline,glazing,roof_mode='selected',apertures=None):
- ids,norm,loc,vis=face;x,y,z=loc.transpose(2,0,1);par=checkerboard(ids.shape);pix,_=basic_paint(rec,m,ids,norm,loc,vis,'navigation',apertures);sh=legacy_house_tones(norm);white=np.array(WHITE_HOUSE,np.uint8)[sh];by={p['name']:p for p in rec['preview_parts']};stats={}
+def paint(rec,m,face,plan,deck,outline,glazing,roof_mode='selected',apertures=None,*,heading=None):
+ ids,norm,loc,vis=face;x,y,z=loc.transpose(2,0,1);par=checkerboard(ids.shape);pix,_=basic_paint(rec,m,ids,norm,loc,vis,'navigation',apertures);sh=legacy_house_tones(norm);white=materials.get("house.white");by={p['name']:p for p in rec['preview_parts']};stats={}
  eligible=[p for p in rec['preview_parts'] if p['house_decals']['role']=='saloon' and p['box'][1]-p['box'][0]>=8 and p['box'][3]-p['box'][2]>=5];weather={'forward-shoulder'};eligible.sort(key=lambda p:(p['box'][1]-p['box'][0])*(p['box'][3]-p['box'][2]),reverse=True);weather.update(p['name'] for p in eligible[:(2 if roof_mode=='extended' else 1)])
  if roof_mode=='fore-only':weather=set()
  for i,name in enumerate(m.component_names,1):
   p=by[name];a,b,l,rr,z0,zt=p['box'];role=p['house_decals']['role'];v=vis&(ids==i);roof=v&(norm[...,2]>.88);side=lateral_module_face(ids,norm,vis,i);front=v&(norm[...,0]<-.64)&(abs(norm[...,2])<.22)
   if role=='stack':
-   pix[v]=np.array([42,44,46],np.uint8)[sh[v]];pix[v&((z>zt-max(1.15,min(1.9,(zt-z0)*.20)))|roof)]=4;continue
-  palette=ROOFS[deck] if name in weather else DECK_NEUTRAL
+   pix[v]=np.array(funnel_ramp((42,44,46)),np.uint8)[sh[v]];pix[v&((z>zt-max(1.15,min(1.9,(zt-z0)*.20)))|roof)]=4;continue
+  material=materials.get(ROOF_MATERIALS[deck] if name in weather else "deck.neutral")
   if outline:
-   inside=roof&dec._interior((ids==i)&(norm[...,2]>.88));pix[roof]=13 if inside.any() else 10;pix[inside]=np.array(palette,np.uint8)[par[inside]]
-  else:pix[roof]=np.array(palette,np.uint8)[par[roof]]
+   inside=roof&dec._interior((ids==i)&(norm[...,2]>.88));pix[roof]=13 if inside.any() else 10;material.apply(pix,inside,parity=par[inside])
+  else:material.apply(pix,roof,parity=par[roof])
   if role=='bridge':
-   pix[v&~roof]=white[v&~roof]
+   white.apply(pix,v&~roof,normals=norm)
    if apertures is not None:apertures[v&~roof]=False
    if glazing=='period':
-    pp=dict(p,house_decals={'facade':'wheelhouse','lights':False});mask=dec.paint_faces(pix,np.where(v,1,0),norm,loc,[pp],np.zeros_like(vis))
+    pp=dict(p,house_decals={'facade':'wheelhouse','lights':False});mask=dec.paint_faces(pix,np.where(v,1,0),norm,loc,[pp],np.zeros_like(vis),decal_heading=heading)
    else:
-    pitch,width=(2.75,2.05) if glazing=='wide' else (3.,2.4);mask=((front&row(y,l,rr,pitch,width,.50))|(side&row(x,a,b,pitch,width,.55)))&(z>zt-(3.2 if glazing=='wide' else 3.45))&(z<zt-.4);pix[mask]=np.where(z[mask]>zt-1.7,18 if glazing=='wide' else 17,16)
+    pitch,width=(2.75,2.05) if glazing=='wide' else (3.,2.4);mask=((front&row(y,l,rr,pitch,width,.50))|(side&row(x,a,b,pitch,width,.55)))&(z>zt-(3.2 if glazing=='wide' else 3.45))&(z<zt-.4);paint_glazing(pix,mask,norm,heading=heading,highlight=z>zt-1.7)
    if apertures is not None:apertures|=mask
    stats[name]=int(mask.sum());continue
-  pix[side]=white[side]
+  white.apply(pix,side,normals=norm)
   if apertures is not None:apertures[side]=False
   if name not in plan:continue
   for sign in [-1,1]:
@@ -119,7 +123,7 @@ def paint(rec,m,face,plan,deck,outline,glazing,roof_mode='selected',apertures=No
    if apertures is not None:apertures|=mask
    stats[f'{name}:{sign}:window']=int(mask.sum())
    if frame is not None:
-    pix[frame]=12;pix[opening]=np.where(z[opening]<z0+.8,70,40);stats[f'{name}:{sign}:door']=int(opening.sum())
+    pix[frame]=12;paint_access(pix,opening,legacy_high=z>=z0+.8);stats[f'{name}:{sign}:door']=int(opening.sum())
     if apertures is not None:apertures|=frame
  return pix,stats
 
@@ -133,7 +137,7 @@ def gearpaint(bg,gt,ds,dep,parts,gm):
  return stats
 
 def paint_sheer(ds,val,meta,ramp="green",deck="gcv"):
- cfg=val['config'];x,y,z=ds['loc'].transpose(2,0,1);normal=ds['normlocal'];lift=np.interp(x,meta['stations'],meta['lift'],left=0,right=0);local=(ds['ids']==1)&(lift>1e-8);top=cfg['TOP'];bh=1.9+(cfg['N']-64)*.4/64;floor=top-cfg['RECESS'];zref=np.where(z>floor, floor+(z-floor)/(1+lift/cfg['RECESS']),z);white=local&(zref>=top-bh)&(zref<=top+.01)&(abs(normal[...,2])<.75);sh=legacy_house_tones(normal);ds['band'][local]=ds['base'][local];ds['band'][white]=np.array(WHITE_HOUSE,np.uint8)[sh[white]]
+ cfg=val['config'];x,y,z=ds['loc'].transpose(2,0,1);normal=ds['normlocal'];lift=np.interp(x,meta['stations'],meta['lift'],left=0,right=0);local=(ds['ids']==1)&(lift>1e-8);top=cfg['TOP'];bh=1.9+(cfg['N']-64)*.4/64;floor=top-cfg['RECESS'];zref=np.where(z>floor, floor+(z-floor)/(1+lift/cfg['RECESS']),z);white=local&(zref>=top-bh)&(zref<=top+.01)&(abs(normal[...,2])<.75);sh=legacy_house_tones(normal);ds['band'][local]=ds['base'][local];materials.get('house.white').apply(ds['band'],white,normals=normal)
  return hullpaint(ds,val,ramp,deck)
 
 def window_masks(face,i,axis,sign,q):

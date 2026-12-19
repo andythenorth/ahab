@@ -6,22 +6,25 @@ The family still chooses the profile and owns its surface visibility mask.
 """
 from contextlib import contextmanager
 from contextvars import ContextVar
-from functools import lru_cache
+from functools import lru_cache, wraps
 import numpy as np
 
 WHITE_HOUSE = (11, 13, 14)
-OCHRE_WHEELHOUSE = (105, 108, 110)
 TIMBER_WHEELHOUSE = (107, 109, 111)
 HOUSE_FINISHES = {
     'white': WHITE_HOUSE,
-    'ochre': OCHRE_WHEELHOUSE,
+    'ochre': TIMBER_WHEELHOUSE,
     'timber': TIMBER_WHEELHOUSE,
 }
 
 DECK_BROWN = (71, 72)
-DECK_TAN = (109, 110)
+DECK_TAN = DECK_BROWN
 DECK_NEUTRAL = (8, 9)
-DECK_BROWN_CONTRAST = (71, 73)
+DECK_BROWN_CONTRAST = DECK_BROWN
+STEAM_ROOF = DECK_NEUTRAL
+HOUSE_ROOF_RESERVED = tuple(range(40, 48))
+WHEELHOUSE_ROOF = (40, 42, 43, 44)
+HULL_PURPLE = tuple(range(136, 143))
 
 
 def checkerboard(shape):
@@ -45,9 +48,41 @@ ROPAX_FUNNEL_RANGE = tuple(range(170, 178))
 # P026: provisional globally reserved funnel-body indices. Do not use these
 # for waterlines, lights, equipment, roofs or other materials. Caps and
 # neutral bands are intentionally not part of the recolourable ramp.
-FUNNEL_LIVERY = (180, 181, 182, 184)
+FUNNEL_RESERVED = tuple(range(162, 170))
+# Experimental selection: keep the four darkest tones of the reserved ramp.
+FUNNEL_LIVERY = (162, 163, 164, 165)
 
 _historical_funnel = ContextVar('historical_funnel_livery', default=False)
+def canonical_funnel_enabled():
+    return not _historical_funnel.get()
+
+
+@contextmanager
+def funnel_render_policy(recipe):
+    """Canonical funnel rendering is unconditional outside explicit historical replay."""
+    ident = recipe.get('funnel_material')
+    if ident not in (None, 'funnel.painted-steel'):
+        raise ValueError(f'Unknown production funnel material: {ident}')
+    yield
+
+
+def recipe_funnel_policy(fn):
+    """Preserve the recipe-scoped wrapper used by existing painters."""
+    @wraps(fn)
+    def render(recipe, *args, **kwargs):
+        with funnel_render_policy(recipe):
+            return fn(recipe, *args, **kwargs)
+    return render
+
+
+@lru_cache(maxsize=None)
+def funnel_body_ramp(tone_count):
+    """One ordered paint ramp, sampled by the caller's lighting resolution."""
+    if tone_count < 1:
+        raise ValueError('Funnel lighting requires at least one tone')
+    slots = np.rint(np.linspace(0, len(FUNNEL_LIVERY)-1, tone_count)).astype(int) if tone_count>1 else [2]
+    return tuple(FUNNEL_LIVERY[i] for i in slots)
+
 
 @contextmanager
 def historical_funnel_livery():
@@ -70,7 +105,11 @@ def _reserved_ramp(legacy):
 def funnel_ramp(legacy):
     """Material selection at the funnel-body painter, never a sprite remap."""
     legacy = tuple(legacy)
-    return legacy if _historical_funnel.get() else _reserved_ramp(legacy)
+    if _historical_funnel.get():
+        return legacy
+    if canonical_funnel_enabled():
+        return funnel_body_ramp(len(legacy))
+    return _reserved_ramp(legacy)
 
 def funnel_band_ramp(legacy):
     """Keep neutral bands; chromatic bands use the lower red livery tones."""

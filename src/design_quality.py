@@ -121,7 +121,7 @@ def navigation_findings(lights=None, windows=None, heading=''):
 
 
 
-def navigation_evidence(pixels, unoccluded, apertures, locations):
+def navigation_evidence(pixels, unoccluded, apertures, locations, *, mount="wall"):
     """Actual painted light/backing positions, not a global colour search.
 
     locations: (row, col, palette index, list of backing columns). The caller
@@ -134,29 +134,27 @@ def navigation_evidence(pixels, unoccluded, apertures, locations):
         visible=bool(unoccluded[row,col] and pixels[row,col]==index)
         actual=[int(c) for c in backs if abs(c-col)==1 and unoccluded[row,c] and pixels[row,c]==1]
         evidence.append(dict(light=[int(row),int(col)],palette=int(index),visible=visible,
-                             backing=actual,light_conflict=bool(forbidden[row,col]),
+                             backing=actual,mount=mount,light_conflict=bool(forbidden[row,col]),
                              backing_conflicts=sum(bool(forbidden[row,c]) for c in actual)))
     return evidence
 
 
 def navigation_detail_findings(evidence=None, heading=''):
-    """Gen 3: visible coloured light needs at least one dark lateral neighbour.
+    """Wall/wing lights need both black neighbours; T-mast lights need neither.
 
-    Known aperture masks include frames and doors when the renderer supplies
-    them. Absence, occlusion, and unsupported paths stay unchecked. Two dark
-    neighbours are preferred, not a mandatory constraint.
+    Unknown or occluded evidence stays unchecked. Mount evidence is explicit.
     """
     keys=('P017.window_clearance','P017.backing','P017.backing_clearance')
     visible=[p for p in evidence or [] if p['visible']]
     if not visible:
         return [_finding(key,'unchecked','No visible light with explicit evidence',heading=heading) for key in keys]
     conflicts=sum(p['light_conflict'] for p in visible)
-    missing=sum(not p['backing'] for p in visible)
+    missing=sum(len(p['backing'])!=2 if p.get('mount','wall')!='mast' else bool(p['backing']) for p in visible)
     double=sum(len(p['backing'])==2 for p in visible)
     backing_conflicts=sum(p['backing_conflicts'] for p in visible)
     return [_finding(keys[0],'fail' if conflicts else 'pass',f'{conflicts} visible lights overlap or edge-abut known apertures',heading=heading),
-            _finding(keys[1],'fail' if missing else 'pass',f'{missing} unbacked lights; {double}/{len(visible)} have two dark neighbours',heading=heading),
-            _finding(keys[2],'fail' if backing_conflicts else 'unchecked' if missing==len(visible) else 'pass',f'{backing_conflicts} visible backing pixels overlap or edge-abut known apertures',heading=heading)]
+            _finding(keys[1],'fail' if missing else 'pass',f'{missing} incorrect mount footprints; {double}/{len(visible)} have two dark neighbours',heading=heading),
+            _finding(keys[2],'fail' if backing_conflicts else 'unchecked' if all(p.get('mount')=='mast' for p in visible) or missing==len(visible) else 'pass',f'{backing_conflicts} visible backing pixels overlap or edge-abut known apertures',heading=heading)]
 
 def contact_evidence(before, after, hits, normals, protected, palette):
     """Measure actual final contact-pass edits; no inference from palette IDs."""

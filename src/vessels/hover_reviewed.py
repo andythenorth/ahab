@@ -3,6 +3,7 @@ Dimensions in native sprite-space; assembly fractions match legacy hover recipes
 Freight reservation and payload coordinates are explicit sprite-space pixels.
 Reviewed studies: passenger R2, freight R7/R8/R10. No frozen hull mutation.
 """
+from src.composition.decals import paint_glazing, paint_access
 import json, math, random
 from pathlib import Path
 from src.house_design.material_profiles import checkerboard
@@ -191,7 +192,7 @@ def paint_freight(r,m,direction,*,audit=None):
             hint[mask]=np.where(light[mask]>.78,6,2)
         if k=='pylon':
             sel=mask&(abs(ln[...,1])>.75)&(z>lo[2]+h*.13)&(z<lo[2]+h*.34)&(dec==0)
-            dec[sel]=np.where(light[sel]>.55,165,163)
+            dec[sel]=np.where(light[sel]>.55,184,182)
 
         if k=='deck' and r['family']=='hover-freight':
             top=mask&(ln[...,2]>.9)
@@ -203,7 +204,7 @@ def paint_freight(r,m,direction,*,audit=None):
                     hint[cargo_top]=np.where(parity[cargo_top],8,9)
                     # longitud. panel breaks in cargo lane
                     seam=cargo_top&(((x-a)%9)<.6)
-                    dec[seam]=np.where(light[seam]>.58,165,163)
+                    dec[seam]=np.where(light[seam]>.58,184,182)
                     # non-cargo deck shoulders / service areas get calmer different texture
                     shoulder=top & ~cargo_top
                     hint[shoulder]=10
@@ -230,7 +231,7 @@ def paint_freight(r,m,direction,*,audit=None):
             top=mask&(ln[...,2]>.85)
             dec[top & ((((x-lo[0])+(y-lo[1]))%5)<1.0)] = 52
             side=mask&(abs(ln[...,1])>.75)&(z<hi[2]-.1)
-            dec[side]=np.where(light[side]>.55,165,163)
+            dec[side]=np.where(light[side]>.55,184,182)
 
         if n.startswith(('cabin','pilot')) or 'machine-house' in n:
             roof=mask&(ln[...,2]>.66)
@@ -256,28 +257,28 @@ def paint_freight(r,m,direction,*,audit=None):
                 grille=side&(u>1.8)&(u<span-2.0)&(z>lo[2]+.85)&(z<hi[2]-.9)&(((u-1.6)%13)<7.5)
                 dec[grille]=np.where(light[grille]>.55,6,3)
                 lowband=side&(z>lo[2]+.25)&(z<lo[2]+min(h*.24,1.1))
-                dec[lowband]=np.where(light[lowband]>.55,165,163)
+                dec[lowband]=np.where(light[lowband]>.55,184,182)
                 door=side&(u>span-3.4)&(u<span-1.7)&(z>lo[2]+.35)&(z<hi[2]-.75)
-                dec[door]=8
+                paint_access(dec,door,legacy_low=8)
             elif pilot:
                 win=(windows!=0)&mask
                 face=mask&(abs(ln[...,2])<.2)
                 # stronger grouped bridge glazing; front and partial side wrap.
                 glazing=face&((front&(u>0.8)&(u<span-.8)) | (side&(u<span*.62)))&(z>hi[2]-min(3.4,h-.45))&(z<hi[2]-.6)
                 win|=glazing
-                dec[win]=np.where(light[win]>.55,17,128)
+                paint_glazing(dec,win,ln,heading=direction)
                 # visor brow / framing on bigger bridges
                 brow=front&(z>hi[2]-min(4.0,h*.8))&(z<hi[2]-min(3.2,h*.6))&(u>1)&(u<span-1)
-                dec[brow]=165
+                dec[brow]=184
                 door=side&(u>span-2.3)&(u<span-.7)&(z>lo[2]+.35)&(z<hi[2]-.7)
-                dec[door]=8
+                paint_access(dec,door,legacy_low=8)
             else:
                 win=(windows!=0)&mask
-                dec[win]=np.where(light[win]>.55,19,17)
+                paint_glazing(dec,win,ln,heading=direction)
                 band=side&(z>lo[2]+.25)&(z<lo[2]+min(h*.28,1.3))
-                dec[band]=np.where(light[band]>.55,165,163)
+                dec[band]=np.where(light[band]>.55,184,182)
                 door=side&(u>span-4)&(u<span-2.2)&(z>lo[2]+.4)&(z<hi[2]-.55)
-                dec[door]=7
+                paint_access(dec,door,legacy_low=7)
     hint[dec!=0]=0
     comp=np.where(dec!=0,dec,p).astype(np.uint8)
     final=pixel_hints.apply_overlay(comp,hint)
@@ -296,7 +297,7 @@ def paint_passenger(r,m,direction,*,audit=None):
   if k=='blade':hint[mask]=np.where(light[mask]>.78,6,2)
   vv=m.vertices[m.component_ids==i].reshape(-1,3)*sprites.S;lo=vv.min(axis=0);hi=vv.max(axis=0);h=hi[2]-lo[2];u=(x-lo[0])*sc;span=(hi[0]-lo[0])*sc;uy=y-lo[1];width=hi[1]-lo[1]
   if k=='pylon':
-   sel=mask&(abs(ln[...,1])>.75)&(z>lo[2]+h*.13)&(z<lo[2]+h*.34)&(dec==0);dec[sel]=np.where(light[sel]>.55,165,163)
+   sel=mask&(abs(ln[...,1])>.75)&(z>lo[2]+h*.13)&(z<lo[2]+h*.34)&(dec==0);dec[sel]=np.where(light[sel]>.55,184,182)
   if k=='deck' and r['family']=='hover-freight':
    sel=mask&(ln[...,2]>.9);hint[sel]=np.where(parity[sel],8,9)
   if k=='ramp':
@@ -312,12 +313,12 @@ def paint_passenger(r,m,direction,*,audit=None):
    if machine:
     sel=side&(u>1.3)&(u<span-1)&(z>lo[2]+.8)&(z<hi[2]-.65)&((u-1.3)%6<3.7);dec[sel]=np.where(light[sel]>.55,6,4)
    elif pilot:
-    win=(windows!=0)&mask;dec[win]=np.where(light[win]>.55,19,17)
-    door=side&(u>span-2.2)&(u<span-.65)&(z>lo[2]+.35)&(z<hi[2]-.7);dec[door]=8
+    win=(windows!=0)&mask;paint_glazing(dec,win,ln,heading=direction)
+    door=side&(u>span-2.2)&(u<span-.65)&(z>lo[2]+.35)&(z<hi[2]-.7);paint_access(dec,door,legacy_low=8)
    else:
-    win=(windows!=0)&mask;dec[win]=np.where(light[win]>.55,19,17)
-    band=side&(z>lo[2]+.25)&(z<lo[2]+min(h*.28,1.3));dec[band]=np.where(light[band]>.55,165,163)
-    door=side&(u>span-4)&(u<span-2.2)&(z>lo[2]+.4)&(z<hi[2]-.55);dec[door]=7
+    win=(windows!=0)&mask;paint_glazing(dec,win,ln,heading=direction)
+    band=side&(z>lo[2]+.25)&(z<lo[2]+min(h*.28,1.3));dec[band]=np.where(light[band]>.55,184,182)
+    door=side&(u>span-4)&(u<span-2.2)&(z>lo[2]+.4)&(z<hi[2]-.55);paint_access(dec,door,legacy_low=7)
  hint[dec!=0]=0;comp=np.where(dec!=0,dec,p).astype(np.uint8);final=pixel_hints.apply_overlay(comp,hint);assert np.array_equal(final,np.where(hint!=0,hint,np.where(dec!=0,dec,p)))
  if audit is not None:audit.update(ids=ids,names=m.component_names)
  return p,dec,comp,hint,final
@@ -415,7 +416,7 @@ def render(r,headings,dest):
         assert np.array_equal(np.where(cargo_base!=0,cargo_base,empty),comp),'Removable cargo composite'
         assert np.array_equal(np.where(cargo_hint!=0,cargo_hint,empty_hinted),final),'Removable cargo hinted composite'
         ca=np.where(b!=a,b,0).astype(np.uint8);pr=np.where(c!=b,c,0).astype(np.uint8);cg=np.where(e!=c,e,0).astype(np.uint8)
-        wi=np.where(np.isin(dec,[17,19,128]),dec,0).astype(np.uint8);ve=np.where(wi==0,dec,0).astype(np.uint8);nd=np.where(ve!=0,ve,e).astype(np.uint8)
+        wi=np.where(np.isin(dec,[16,17,18,19]),dec,0).astype(np.uint8);ve=np.where(wi==0,dec,0).astype(np.uint8);nd=np.where(ve!=0,ve,e).astype(np.uint8)
         rebuilt=a.copy()
         for v in (ca,pr,cg,ve,wi):rebuilt=np.where(v!=0,v,rebuilt)
         assert np.array_equal(rebuilt,comp),'Reviewed hover layer reconstruction'

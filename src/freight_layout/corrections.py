@@ -1,6 +1,8 @@
+from src.house_design.navigation_lights import housed_centres, paint_lamp
 from src.house_design.structure_shader import wall_tones
 from src.house_design.aperture_layout import native_group
 import numpy as np
+from src.composition.decals import paint_window
 from src.house_design.aperture_layout import clearance8
 from src import pixel_hints as ph
 from src.house_design.surface_geometry import distpoly
@@ -42,8 +44,8 @@ def corrections(m,r,parts,heading,base,rounds,audit):
      score=3*len(placed)+sum(w*hh for _,_,w,hh in placed)-.3*costsum
      if score>best[0]:best=(score,placed)
     for row,col,w,hh in best[1]:
-     assert usable[row:row+hh,col:col+w].all();out[row:row+hh,col:col+w]=17 if isbridge else 7
-     if hh==2:out[row+1,col:col+w]=16
+     assert usable[row:row+hh,col:col+w].all()
+     paint_window(out,row,col,w,hh,face=usable,normals=n,heading=heading)
      glazing[row:row+hh,col:col+w]=True;ap.append([name,ax,sign,int(row),int(col),w,hh])
  # remove pre-existing lights on all structure hits, including wing, before new mounts
  for i,p in enumerate(parts,1):
@@ -52,7 +54,7 @@ def corrections(m,r,parts,heading,base,rounds,audit):
  rounds['R106']=out.copy();audit['R106']={'active_bridge':active,'apertures':ap}
  # R107: use physical wing edge or directly underlying accommodation upper wall.
  # Never use glazing wall. Reserve full 8-neighbour clearance to all existing windows.
- lights=[];window=glazing|((hits>0)&np.isin(out,[16,17,18,19]));blocked=clearance8(window)
+ lights=[];window=glazing|((hits>0)&np.isin(out,[16,17,18,19]));blocked=clearance8(window|((hits>0)&np.isin(out,[70,71])))
  if 'bridge-wing' in names:
   wi,wp=names['bridge-wing'];a0,b0,l0,r0,z0,z1=wp['box']
   for sign in (-1,1):
@@ -62,11 +64,11 @@ def corrections(m,r,parts,heading,base,rounds,audit):
     i,p=names[name];lo,hi,l,rr,zz,zt=p['box'];edge=l if sign<0 else rr;wingedge=l0 if sign<0 else r0
     if abs(edge-wingedge)>1.0:continue
     wall=mask(i)&(n[...,1]*sign>.83)&(abs(n[...,2])<.25);targetx=a0+1.15;targetz=(z0+z1)/2 if name=='bridge-wing' else zt-.72
-    avail=wall&~blocked&(abs(x-targetx)<1.9)&(abs(z-targetz)<(.6 if name=='bridge-wing' else .8))&(x>a0+.35)&(x<b0-.5)
+    owner=wall&~blocked;avail=housed_centres(owner)&(abs(x-targetx)<2.9)&(abs(z-targetz)<(.6 if name=='bridge-wing' else .8))&(x>a0+.35)&(x<b0-.5)
     if not avail.any():continue
     score=(x-targetx)**2+2*(z-targetz)**2;row,col=np.unravel_index(np.where(avail,score,np.inf).argmin(),score.shape)
-    # Single luminous pixel; no black backing where it would erase structural edge or glazing.
-    out[row,col]=183 if sign<0 else 94;lights.append([name,sign,int(row),int(col)]);placed=True;break
+    # Entire housed decal remains within owned unobstructed face.
+    paint_lamp(out,int(row),int(col),183 if sign<0 else 94,owner);lights.append([name,sign,int(row),int(col)]);placed=True;break
  rounds['R107']=out.copy();audit['R107']={'lights':lights,'window_adjacent':int((np.isin(out,[94,183])&(hits>0)&blocked&~np.isin(base,[94,183])).sum())}
  for key in ('R105','R106','R107'):
   assert np.array_equal(rounds[key]!=0,base!=0);assert np.array_equal(rounds[key][m['equipment']],base[m['equipment']])

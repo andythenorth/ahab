@@ -15,7 +15,7 @@ def r20_arrangements(n, layout):
     return load_arrangements(f'{n}-r20-{layout.lower()}.json')
 
 
-def compose(h,seed,index,strength,selection,arrangement_index=None):
+def compose(h,seed,index,strength,selection,arrangement_index=None, *, wing_policy="reviewed"):
     n=h['length_px']; layout=h['collier_layout_variant']
     ordinal=index if arrangement_index is None else arrangement_index
     r=select_arrangement(n,r20_arrangements(n,layout),20,seed,index,strength,selection,arrangement_index)
@@ -33,8 +33,15 @@ def compose(h,seed,index,strength,selection,arrangement_index=None):
         from .collier_r25 import prepare as prepare_poop
         prepare_poop(r, "G-low-cabin" if r["reviewed_arrangement"].endswith("/112-B4") else "H-open-poop")
     assert build_resolved_parts(r['house_graph'])==r['preview_parts']
-    from .collier_linked import allocate
-    allocate(h,r,cargo_mast)
+    from .collier_linked import allocate, frozen_hull_record
+    from .collier_topdown import compose_bridge
+    profile = frozen_hull_record(h, 'profile.json')
+    spec = frozen_hull_record(h, 'spec.json')
+    if wing_policy != "reviewed":r["wing_policy"]=wing_policy
+    compose_bridge(r,spec,profile)
+    # The linked cargo/hull constraints settle the final station of the whole
+    # bridge island, not a new independent wheelhouse position.
+    allocate(h,r,cargo_mast,meta=profile)
     from .steam_roles import collier
     collier(r['house_graph'], reviewed=True)
     return r

@@ -1,0 +1,1516 @@
+[
+  {
+    "id": "g2-bulker-80-42-0",
+    "case": [
+      2,
+      "bulker",
+      80,
+      42,
+      0
+    ],
+    "rows": {
+      "SE": {
+        "reviewed": "8e55157db7d00e06819c1c97e127e5cb1b342107b26a88c5ce5904bd81ce4dc4",
+        "canonical": "eef88e8b6819c6a439bd726a19467c8b9008545eb1b8975329c66f593432c8fc",
+        "changed": 5,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "b138a5432e95d72a6cf0a62e63b3632014e0df68202ecc9797884640503eec83",
+        "canonical": "f72fad76a9f9b4c6c15969872839b8ac5e2248316d42504749c8602c528b5cd3",
+        "changed": 5,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NE": {
+        "reviewed": "67ca40b584de96d50d9fe3d5cdb587a9172d6c74b5301cbbb03e7b8730bc3788",
+        "canonical": "5f97772ce8ea14e030eb045996ad2ad2c2991c45ff25eef93f4b250787fd6ad3",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "65ee56e168ef54cc30904ca162c2ad74aa3b8db7b28da1793ed93068132ac3f0",
+        "canonical": "af9539429ea0e03aefdf0b31f13c5a32b60439d9e209104b822290fd084355f8",
+        "changed": 4,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "73a7cf83641723b1caf440a8fe484b8122bef24abdbf2362ff080b28ed6a55ca",
+        "canonical": "2c02968e1308b70a8d6d2721f1f7c3d7b8272a52679050651864a9236cbda0bc",
+        "changed": 6,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "9a1c7124d72e72368c747168be8e93833630a7beaa31864d01bde467b38773a7",
+        "canonical": "e283fa1f4341feb79375339b3ee6b13a5422085b350703fb1031e67666ee076b",
+        "changed": 5,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "cc62c12758970949cd52ad5c2156c0d4630b09b9a75043a9cee0cf15a6ec7e5a",
+        "canonical": "aee1090414ea4f9a68540d1e76ac18916f2bc5aab7cbeeaaff94865a75d410d9",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "370fcca744829debd587421273c91f18435a11a7d5d9642844fac77ed34af0c1",
+        "canonical": "7a3d77bafb87684967a61e328afc8a83e5d0371dced22d7802fd3b2cba505aa9",
+        "changed": 4,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": {
+      "funnel_rail_clearance": "strict",
+      "funnel_contact": "deep",
+      "funnel": "plain",
+      "roof_edges": true,
+      "walls": true
+    }
+  },
+  {
+    "id": "g2-bulker-128-42-1",
+    "case": [
+      2,
+      "bulker",
+      128,
+      42,
+      1
+    ],
+    "rows": {
+      "SE": {
+        "reviewed": "49d7a2509b7e53746b6f04b3f9d5725b403ea4bf0c601539ecdb101cd6083584",
+        "canonical": "31cc9c20e0d5429fd157b2e7073cb83f3cfacc67c1ded655860e83431fca6602",
+        "changed": 8,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "2248efbb34be4bbf97f74fe2dbe6d9bb3ba58afc87bd8c6a392e876b6c770229",
+        "canonical": "f74484900e99325423e95931bed8043bb1482df6fb2b0fd9b294683263e313f3",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NE": {
+        "reviewed": "e13e553527cd50895b2838d911579e83834fde30f6d51a11eaf9e88a2d5de2bf",
+        "canonical": "38d346fffcd59afa50975a2b773ef9234fc9f1f7ce1e380e4ee094c4dd0465e3",
+        "changed": 7,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "2dd579671564690ea9029ee8703da3dfcec66ad893e4681fc91685d040551191",
+        "canonical": "15d656c393b73a9d867dbb25b574fdbad96803b1791f42df34a3e84b4614bcc2",
+        "changed": 8,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "e18a0a8ce3de301c261a0c189579f9a4478da65b39e1f1ddb2b2792d1e3aec01",
+        "canonical": "76a46d5ce26362813137f9705293059253c88060587875a255ab1087f90e1a61",
+        "changed": 6,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "b1b65087e5410e58909e43abcc17c25f0cf58509c7f6ae167fc2bcec9fe6fd66",
+        "canonical": "dee0affe8f0f9a0fb8f6cc1cff4b08ff7a87fae3ee9a34100c400a7cb7f1d40e",
+        "changed": 11,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "7d5a53d17b8598232a755cf3cfccfadd9f8faeaf5b96f2f1740fda80c3cec4ea",
+        "canonical": "6d2f9e4cdfb66f087df34c352e59375165eb86ca41893da09c71e4f5bdf7790a",
+        "changed": 7,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "8a5bb34efaff2d8cea0eed72a9a77c2ba38e34ec4e7220f866f82ec2e40b691d",
+        "canonical": "09e382cf7e1592cbd0d855ad7e4ff64923e68cf324e07a46a56a1db5b8a59b4d",
+        "changed": 8,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": {
+      "funnel_rail_clearance": "strict",
+      "funnel_contact": "deep",
+      "funnel": "plain",
+      "roof_edges": true,
+      "walls": true
+    }
+  },
+  {
+    "id": "g2-gcv-112-19-0",
+    "case": [
+      2,
+      "gcv",
+      112,
+      19,
+      0
+    ],
+    "rows": {
+      "SE": {
+        "reviewed": "0eb0073fd05115de7eaad23d0d26d94a40b8bb7821af1f5375d06c3fafc8d322",
+        "canonical": "12e0fd7590ff2e33b5b1096401510cd0dc0373c81f145c4301ced11736480cf8",
+        "changed": 21,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "83fedcff56f51b44e360fea223bfa47ef3a4eaf119302bd28ab41cc8c078b1c6",
+        "canonical": "32d7a4727d0637a9417c5dc3e4031bfabefa7956f2ff50c7ba8529fb6a61b8f7",
+        "changed": 26,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NE": {
+        "reviewed": "3a01a2f90e3cd30b8901feb3edef926301514a783b39a1f2915662e5ac15e828",
+        "canonical": "0d9a69b35562d688ce12b340d19a99420fe00fd7e6277d690290b670542de6f4",
+        "changed": 26,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "1f433fac63749e0b7438007054ba1527bbcc4afeb26d28a9d767007f6ff45490",
+        "canonical": "5c486da95f5d20efbe8ca726612f3bc4733697e7bcf275e38ba2f6be9f4d1235",
+        "changed": 29,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "4c9b226c959f8fc9efdfbc9f2e2b69283c2d0f01755cb41542aa85e4eca0259a",
+        "canonical": "a492c8d026cd3ce567fade5227f6641f7a4fdc7c57fdb86c46dc4a259f6016f0",
+        "changed": 26,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "7c64e793047123fed1a6a6ddd005565ad5bbe8c054b3d83cda49719ae4313ca9",
+        "canonical": "37ca00ac7216a01c00cc1dca068eb6415fe4180fc2a66569e81c23d44387ceb4",
+        "changed": 19,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "a45d00658ae2460f9b3c6631eb1f4c98b4d25ba96200a8301acc72d3e8303ea8",
+        "canonical": "0401dcedd691846dc6adf89c5d2aa2d8d29866edfa70d9c58f39695fb3d6595e",
+        "changed": 27,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "2dbda179a28f8cb760b77bb0ef1d51ae374867fed1a5186b7e36ffd68d622977",
+        "canonical": "b3f12fbe4877eb2a4fa8c154f81215854358945e92532d84b0ac557862256e59",
+        "changed": 24,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": {
+      "funnel_contact": "deep"
+    }
+  },
+  {
+    "id": "g2-packet-112-42-0",
+    "case": [
+      2,
+      "packet",
+      112,
+      42,
+      0
+    ],
+    "rows": {
+      "SE": {
+        "reviewed": "5b57989a795b4a0816059056dfc7cbe5783841c48b775c487caf046bceb969bf",
+        "canonical": "2b108acbf972846de8ba15f746a2fb413bd28b566ce859c615ef8e9baad16325",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "ca60b5dbc43ee8852996ef68d3d2bd3230601f65aed0f90db90adb3509e0c3f0",
+        "canonical": "ba316f6d09c40ead6e07d226314237c215d3f9bbeebcac402a7bd430fe620258",
+        "changed": 15,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NE": {
+        "reviewed": "16b59851f4ace60ff6b1efe4963d05c82b8996e3c81b9fe895598d15a0dc6105",
+        "canonical": "439e71d28cf039f4cf0d6e27d4daffa3188295577414c731586fc37d64093a03",
+        "changed": 16,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "fbd55a67c0ec04e07f1ee768d44b0e8374b390e15f844bdc606ea5825c7766b5",
+        "canonical": "9d556d6119c8f1ef6ecad532eceb259b06bfc4cbab0e098700b0d8c045653a70",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "efa810d9f5b4699c1120760da406b530be3d5e16f3daf944fb343a6b53f92986",
+        "canonical": "df5ffde89811876498228bf6929db2b8d748746fd7f61d369132c29c87fe6472",
+        "changed": 15,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "f33d038a6ffb9a56a24648545a108f255d43ae153137c06d6dcbdfc0bb58bdcb",
+        "canonical": "e5b7d55e8cebb55f21d0c7bd30760895c8acc68fdd798ecb85bb6c37c42eec77",
+        "changed": 12,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "4bf48cf4187729ed2fd3860a2e79d47cf68f5647e53d417a11053d4c9f04837d",
+        "canonical": "c25293d928ca1c2c12b843c38c577d55247e8924008ae66d2172289e770bf5ed",
+        "changed": 16,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "6ee7a0677f23ae2b3c55a78a45f462c4028d5fae6ea8019c9e1f32ad176468d5",
+        "canonical": "135dd9a4ce688b87a88635ebbaf49af0fba9a29e6cb47e3d8259ed4c05e9c708",
+        "changed": 15,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": {
+      "funnel_contact": "deep-monotone"
+    }
+  },
+  {
+    "id": "g2-reefer-112-42-0",
+    "case": [
+      2,
+      "reefer",
+      112,
+      42,
+      0
+    ],
+    "rows": {
+      "SE": {
+        "reviewed": "0be34042c553c619f3185ab22d26ee11ce8ed1a68027d02ea6b4b57cffb59d1c",
+        "canonical": "60d3a66d367930187c935da76e9d90430ec9117cf5190a905e4094dadc432480",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "df90cdce36f142abadb30c5462c4222556fde2008551ee237625ebf9d375f47e",
+        "canonical": "af7c52b42c3f1606c136a1f7d4123360eeaa5a6596a03bf478bc74603d5e4515",
+        "changed": 15,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NE": {
+        "reviewed": "f964f5cf89f63cf15d9187874997d345e96a2268587e87caaeb63f31116cf66b",
+        "canonical": "526e3841f8b2a8a51be1e57c65535cf7cd67a6406be10a46dfe4cc7142f345bc",
+        "changed": 16,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "e7b0834afa5609a3c10d853a4dbeef8fa6f53b6517d27ba4556383b69b7765c8",
+        "canonical": "08a265b3aa425b48554b22a098fa1a3c81039c15860cb56692ce4c8f122ba572",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "c0510f30dea9ea5ad447ff170c982153feeeba1ebdea759b093e95c54e774844",
+        "canonical": "c7ceac8c4738323aef4546c050926fe5997913ec73791e52351e4f7eadf5bfea",
+        "changed": 15,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "2b97a9084a31e91e1a89749d33cc1f77211296f6774f3aada40e495c16e104c0",
+        "canonical": "0498cfa6460ba659367d451d22345fd1d8567f8d0ebaf34f3df8eca8bb9a6bd2",
+        "changed": 12,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "ebe257bbf7096ab264288230150d5a399b1f14f05cfe073b5b7c2fa3ca98c467",
+        "canonical": "7748432570e182e6bfbde8d5cd2d9ca956690dbc8b7569b81c83f27c197af05e",
+        "changed": 16,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "cb707f990603dd583a92f6147ecb3f84514d7cbee57f40111e205285c81e0cf5",
+        "canonical": "c09459c74de2f7b5f70facfd0cf7aaf3a8478e69e6137ba72b32532f0157c6e5",
+        "changed": 15,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": {
+      "funnel_contact": "deep-monotone"
+    }
+  },
+  {
+    "id": "g2-tanker-96-42-0",
+    "case": [
+      2,
+      "tanker",
+      96,
+      42,
+      0
+    ],
+    "rows": {
+      "SE": {
+        "reviewed": "b7f9da830241a1122a0338e0f45bd581f0654fbf7bd0c31b51fc866570822f35",
+        "canonical": "f21639efc5b0e9bdcd55066b11e8a6fd656ed9940851e1fa9b221c39e51c7d4a",
+        "changed": 25,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "ae552805924fc20b09339a2a63678a2ba0b4fd63044e8178626b6698d4b04f26",
+        "canonical": "fb1444d6e236bbaf59dba0ec139006c72ca65d26131632ff67263f2195192a0e",
+        "changed": 20,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NE": {
+        "reviewed": "e824f77079aca136e53312195fc78c07cb9763ae213d0d5d77c8e0043dd739fa",
+        "canonical": "25e3434977e7c1ddd5d6ccea8c44b383e0a3f3c21c9dbe9e0cf8ece1eddfc9a8",
+        "changed": 20,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "d291743db83d05ac40754a56d2fac9ab728d86fec4b918a218138df942144ddd",
+        "canonical": "a2e5ba4121fe0975955e8b3d62979f89e12b6f5b835f612a8280f3b0a4633704",
+        "changed": 26,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "c7767d73b80989c7acb4952008171348d813b42eef16064755ef3d4bffc1398a",
+        "canonical": "d9489c11921bd34e61ceadae2947629597c9244f30895cd226436eda6220454d",
+        "changed": 19,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "2cb2be5259b998ab7a16d521ba8e05b82bf2d83c31d519d705b4fd085ecabcab",
+        "canonical": "f8c12d3382dca3a6674ebdf65fa70243d1eecb1eb9ae4cac1838fbc53c970232",
+        "changed": 17,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "72fe685591fa4e45d1ea0ae4ffeedd57e8d0bee4a89f4ba365a2bcbd255822cb",
+        "canonical": "203f2347a59e0835d60a13a1c2d9f5429dc81e2fb9c8ce0358a28cc84a87dc6d",
+        "changed": 17,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "2c4cbb0acb828500005f026823cdce4cdf90851e957741e1ed366f3808b919e8",
+        "canonical": "68c4f40d6899fb241df3437ffa48fd437f978c6e65491f3244dc872e4ee8c640",
+        "changed": 19,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": {
+      "funnel_contact": "deep-monotone"
+    }
+  },
+  {
+    "id": "g2-mail-80-42-0",
+    "case": [
+      2,
+      "mail",
+      80,
+      42,
+      0
+    ],
+    "rows": {
+      "SE": {
+        "reviewed": "60a034029742151aa828fe1ea1e775d24f1f261fe874887e69558934462daf05",
+        "canonical": "f61105216cb93b8e6114d0105b9256e53e163f930fe85a9552fedc6bd7607a7f",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "ed71e82b763018cef47d7c4c6f14f13b4c9170f727872f369632aa8953a18da0",
+        "canonical": "a9c0cc3d0961b9067aadaa5182c733bead534310898854bed43933d497168037",
+        "changed": 11,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NE": {
+        "reviewed": "f63ac4a61b835640a5468b0039db53268023df688f4c02e0ab8ac590e1d8d19c",
+        "canonical": "9f3df0dfa89e72df9b5713bda3e94ee164d61006f6b34ce9aaf028fb3f9ffe27",
+        "changed": 18,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "75700e92524f295c1359772f6781d19466be4974b1d7af72e3c5d4cc36031efb",
+        "canonical": "5cc4e5e2a347f361bccb648c77a8e0eeef91b2d1764ba15919ce1200885c0622",
+        "changed": 14,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "72f6e31f30004ba4c1065474be73900c32742be75fa05be707becfbabab7b552",
+        "canonical": "2180614a22e716a9fb0d38d7e9a350720f914f0ce5fcb79090f5f6728a937548",
+        "changed": 18,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "9f01fae1610a62aecb2b37e31ca7bc74b5ffed4f94155f57ae2e0a8871980d7d",
+        "canonical": "2e0acdc09edd7a39a6ac90e0946f0d7c46298403e029eb213d674d98a7ef7677",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "3f8ffdd05f1ed2bf20a9876fd6ea71cb908dc44701bcddd90264ce6bfe258069",
+        "canonical": "f984a625c382b79005a6a543aba3382974cd51d922cbb344e6b0e9c4cd413804",
+        "changed": 18,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "ecbf58a975f011625cd9bc27a94032cb665d2f19e24adb372ee6c8a507e7aaba",
+        "canonical": "6bbd88a0a9a8a4ab0ffb4aa92ece8699acdc4e29078b777883b9a64061880f7f",
+        "changed": 18,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": null
+  },
+  {
+    "id": "g2-pax-80-42-0",
+    "case": [
+      2,
+      "pax",
+      80,
+      42,
+      0
+    ],
+    "rows": {
+      "SE": {
+        "reviewed": "becc64aa7169da77c0790ba3b761e5d34ae28eda38237acbd4351afa28ffd017",
+        "canonical": "6b182b9784fd939a2fc73ce89f18bf4eb7dfee926ad0e4b265625f26f92b5e32",
+        "changed": 26,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "b99e938922a05bda2765a0dc532ae8e23a15c0cb90f84f7107bc253dd0b7c843",
+        "canonical": "49053b43d97fe07cf42475d06469150d1ed3cca7e057e5745acface0f80cb99f",
+        "changed": 19,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NE": {
+        "reviewed": "9992a46e156c7bb36d4c63f8042d25a4557f89fe5528b1d1bf97cf7998a652b0",
+        "canonical": "6b61e7d816bbc39dc51b9d220db328b18f631a11fc1e1f9423b5966769093413",
+        "changed": 32,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "f99827961ed88a1e0e84a479ca1ab94d9e8bb1d6b6530e996e57d9da749c5ffc",
+        "canonical": "33f9a2b59b4c348fe991a7e5937f19ee03dbe8c3a0c1abf353be21b4df530cb0",
+        "changed": 32,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "8176454b5053650337ffe29a52592b4c04577d9885630c6f2b16ec7d8e6397e9",
+        "canonical": "3adf22f04993f1b8b3320f249f618ac84281c264ef0c01742ad2819e991df8f7",
+        "changed": 26,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "7943b4fde1373998f515e4b8a738620cc972785458d18fa45449cd9bbff3eac0",
+        "canonical": "195738ae8f9e251ad8b0e7af1d1ec4d48fd2efd5030aaced0bf58809b254fecf",
+        "changed": 18,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "36dc09127e232cf4c469980e30703a6cf0352880610220546e67c57b188b0b5e",
+        "canonical": "88328bb48e8ee34e694a5ae859d22f5e5bc31a5b9429c24746938a0d3a320eac",
+        "changed": 32,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "6d61c44d45f19268a2493d701e4a1c8f8a30ca522cec6f0df3953d2f505e2ae9",
+        "canonical": "b3f587fad1076e4bff9897ab5880495aa598433dbb2db529fb743ef9857a6e70",
+        "changed": 32,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": null
+  },
+  {
+    "id": "g3-gcv-112-42-0",
+    "case": [
+      3,
+      "gcv",
+      112,
+      42,
+      0
+    ],
+    "rows": {
+      "SE": {
+        "reviewed": "b9c4969c0ebeb2be6822a8998961caaa75ec43105eecc54a2c9b9cb09d08b9f0",
+        "canonical": "ccf727fe261392451ab479ac4d361165ea4be510f9e847434284898674683668",
+        "changed": 3,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "c83989a0773d4d24b4977a82ab71d0c8159d2c5e539ba81ad2f690acb6987546",
+        "canonical": "c384b92f443b46691e9339c4349a6ca39e2bedb84b5d49c2f852803384342b67",
+        "changed": 5,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NE": {
+        "reviewed": "ae63da4c43694d5b909361d7963e3ec6a74ca16a194776e3fc2130cf5bd55c56",
+        "canonical": "c0e9c7ff31336b1595dc8696d1b7cf5e995b7efa69afe1cc4d5a5d611e563fb9",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "64e150eecd745d139d0650df073fb0e8899179db29fcadd327f112ab9662d578",
+        "canonical": "d4d3f79df247833ad036d6b10bbddf40aeb92d33c183b9859213f573e836e7c4",
+        "changed": 7,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "c853197bf1f46db22d9426e341698ab9e4557dbb21060b999d700949093005b4",
+        "canonical": "1d30c74a6870f8c1513854e50efcd4aad9710f074249dd5ec9d674b53a21dbcf",
+        "changed": 11,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "f94a2ae461699f19ce3e29019da576b7a384d1c76a8066e4e361d1a72ece7569",
+        "canonical": "856591b545f81a1d5037796f4c13193a3c0245b74655de8be643bc767bbb1dbc",
+        "changed": 5,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "accc18008d5f4516e0ed547c4a807febf3455f364b2bc9fc583f907e2bf3a3e6",
+        "canonical": "37417d27503a92dd38c594e2fdd3a828eb95624dac88552cae51ca39a820b8cc",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "5b9741b24b7231d985d20879edd44bbca9315bf1a09716f0f67519a17419e079",
+        "canonical": "cf18168608e81ffe212aef64d927592bb0d31f2737c85c56ab44f3129a06e95d",
+        "changed": 9,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": {
+      "physical_funnel_rails": true,
+      "funnel_contact": "deep-monotone"
+    }
+  },
+  {
+    "id": "g3-roro-96-42-0",
+    "case": [
+      3,
+      "roro",
+      96,
+      42,
+      0
+    ],
+    "rows": {
+      "SE": {
+        "reviewed": "8d65ec8383ea35afd3fd82b54ffcab3ff34e1a8a6de0f2153ac725c189c8a03a",
+        "canonical": "402be8d8d6907d4b301254735b7810a053a24cb72e40ecadf2e15f10da7fcb61",
+        "changed": 14,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "953565be7788561b12b583fbbdb53b3f066aba9f8c8fca6c3c40b9264dacbd57",
+        "canonical": "7f77048c167a9a3dabdf224f854fe571a1993064f4f6040fdf9a5cd20bae6b75",
+        "changed": 10,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NE": {
+        "reviewed": "2f46ddc9b6b7b01f3d14def6e9ade30f57bc250f9c0638331c1a3b13906ca434",
+        "canonical": "8a82f0a94bc4d3dac502da0238aa55b6cccb3a2208c3e03b47004fb851d93644",
+        "changed": 12,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "dbf8511a99558a7e719dc24006de1872a9dd22ae0d5eb4e911415443c988a380",
+        "canonical": "8e7bc8880a4c9be023d005b086e256b3f928920fe01b5803272e1c6ea900dec0",
+        "changed": 10,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "ea4560067b428f6060c7a5ac69908ba0a4a597c29482eec09454401ca2ed4c08",
+        "canonical": "51aa6ab46371684c74bf3de73c390c568ecddd1fde9bc983cec8a5505acd9cbe",
+        "changed": 13,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "bed4bf9c503e03896506f8890f89c23bc543f7b7e12e34ddec7811e2c9fbb533",
+        "canonical": "7e4e394095fafc218a6ea1a9c75c37ad178ba4562b3deb27f432f8e9fbe270fd",
+        "changed": 11,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "306f6e2de88be566245e955df24b6a8be102c3af94ba9a8d3fe31cfec8208eb8",
+        "canonical": "17725962cce87be26eb63fcd79bcf1faf53fd8934fd444f488c7754f286d5798",
+        "changed": 12,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "22aaabbe0fb51aec7388f21998e84dd609d137483a0b9c56f85dc76288cae7f7",
+        "canonical": "547e4bc70ed5543db54230f20b172b008576227a9db4e9b041f1f61d6a0807b9",
+        "changed": 10,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": null
+  },
+  {
+    "id": "g3-ropax-96-42-0",
+    "case": [
+      3,
+      "ropax",
+      96,
+      42,
+      0
+    ],
+    "rows": {
+      "NE": {
+        "reviewed": "6b20bfb78851af877d20168fefb4dfb123610d540c604f03cbc95c205921546b",
+        "canonical": "6b20bfb78851af877d20168fefb4dfb123610d540c604f03cbc95c205921546b",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "0382bfd1163aa53ccc383d5032afee60bb51c519e476237a55bd4990af0d50e3",
+        "canonical": "0382bfd1163aa53ccc383d5032afee60bb51c519e476237a55bd4990af0d50e3",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SE": {
+        "reviewed": "46bd4ccd037eb619395515bac8bcbb744ed8f8f11c3da49bbb12e98ed29ad1a9",
+        "canonical": "46bd4ccd037eb619395515bac8bcbb744ed8f8f11c3da49bbb12e98ed29ad1a9",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "e99c2496886febef656c88ddbf2f1e98728b32ed5eaa5d1752c2e3d949113092",
+        "canonical": "e99c2496886febef656c88ddbf2f1e98728b32ed5eaa5d1752c2e3d949113092",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "4bdaa9d7a3056ed978d9fdc86d7dab3cec4d73224becea74305e5bd76d6e17d9",
+        "canonical": "4bdaa9d7a3056ed978d9fdc86d7dab3cec4d73224becea74305e5bd76d6e17d9",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "f1126605ad46b1a3a07910f8a5ede0240f2c5033a3bbbbf44da7111f2bb4d992",
+        "canonical": "f1126605ad46b1a3a07910f8a5ede0240f2c5033a3bbbbf44da7111f2bb4d992",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "70cdf7be77d20c571f51596e03c3cce3e45783908041d0353910c1673b79a314",
+        "canonical": "70cdf7be77d20c571f51596e03c3cce3e45783908041d0353910c1673b79a314",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "b304a2728c391542b93c4fca41f554fa1d404a60f1e194e19ebecd34ef74c1b4",
+        "canonical": "b304a2728c391542b93c4fca41f554fa1d404a60f1e194e19ebecd34ef74c1b4",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": null
+  },
+  {
+    "id": "g4-gcv-112-42-0",
+    "case": [
+      4,
+      "gcv",
+      112,
+      42,
+      0
+    ],
+    "rows": {
+      "SE": {
+        "reviewed": "b4c7aaf2422b6ed9e6cab73ef79ac9df0c685e9a57f000966d7f46196685cc17",
+        "canonical": "b4c7aaf2422b6ed9e6cab73ef79ac9df0c685e9a57f000966d7f46196685cc17",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "9e7ea15571ffd703551216948697e52748eb99ae9e9faa988097a9e7a8a57430",
+        "canonical": "0266b086019ef6cfddbe6e2deff81b5bb47c0ea156e2cf78989e9a7b938453f3",
+        "changed": 5,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NE": {
+        "reviewed": "837002bbef5402b86e3237cbda61053ddcb3b9bdc76142d8e1b193fd96b64259",
+        "canonical": "1064658087c62905c268ad0c841a80489c4394937bea8ffa417f17376b86b752",
+        "changed": 5,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "ae5b0ca7e7ca85f924546647b2dfc6947e84a7dcb01f734cec446a4f86c6b088",
+        "canonical": "94122878f0d39eddee7f5f179adeb67309f61bdc13fe65f5166773bdb2f86092",
+        "changed": 3,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "da13b0caede5332d32e2e3b6102a7039b8afae75be902723ad28ee38d8a0fb7a",
+        "canonical": "1d3598eac6ee3df3c59574237703711e1773486c42e7bc93a94b870f9ba9fc8e",
+        "changed": 4,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "e16c0c97fb2a2d7eee7cb7d05a064f3e9aa33200a31b07e29b505ead52a51631",
+        "canonical": "e29d5f8c0d7aa362c130861257b0afa6f0bbeb2cf3a8cb853c100d6a4e521f92",
+        "changed": 4,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "077fd857ae0b8a5dd2fb379f60c9f81cbd64ab4c5842c9bb5fbc1776068d3a13",
+        "canonical": "9a9be420dcad335236839da9790e0ffe64455356935f2a3888caf1c84fdd9040",
+        "changed": 5,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "625b59de00c984706da415c2a81fab20d6a16a37319fc77fa3376aed596bab2f",
+        "canonical": "471b075a8a8de3f11a609a4cb0ccdfec1050b8025f28715588fb302a94a22652",
+        "changed": 5,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": {
+      "physical_roof_perimeters": true,
+      "funnel_contact": "deep-monotone"
+    }
+  },
+  {
+    "id": "g2-trawler-96-19-0",
+    "case": [
+      2,
+      "trawler",
+      96,
+      19,
+      0
+    ],
+    "rows": {
+      "NE": {
+        "reviewed": "5389953548dd2331f2e6825067708c7ad505184c5050b965045c30b675d9e667",
+        "canonical": "5389953548dd2331f2e6825067708c7ad505184c5050b965045c30b675d9e667",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "ceb39654465215f091ce4805e2cace2f3cbea85133520a273cd1763204476441",
+        "canonical": "ceb39654465215f091ce4805e2cace2f3cbea85133520a273cd1763204476441",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SE": {
+        "reviewed": "9f0d5cfbcb3ef6fc353752287a7f5d0b41247a74ecf1bf1b6116d9932674e5e2",
+        "canonical": "9f0d5cfbcb3ef6fc353752287a7f5d0b41247a74ecf1bf1b6116d9932674e5e2",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "991f86950bad4e4bfc4b2162b63caea9737a684c78577ab4212017d40feee49f",
+        "canonical": "991f86950bad4e4bfc4b2162b63caea9737a684c78577ab4212017d40feee49f",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "344066c8a5d0820770bcee363b33bfa57930f5a47d4d67844361ebda643e81d8",
+        "canonical": "344066c8a5d0820770bcee363b33bfa57930f5a47d4d67844361ebda643e81d8",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "e02bb9dd55f40a172c444b7a4b2d6050ee5300bc6aa5d6eb13f3012e557d9bf8",
+        "canonical": "e02bb9dd55f40a172c444b7a4b2d6050ee5300bc6aa5d6eb13f3012e557d9bf8",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "28b7cb11cfac2b8590bc3f1ed4313631651e6642c040ba05eec99f7e08c3a03b",
+        "canonical": "28b7cb11cfac2b8590bc3f1ed4313631651e6642c040ba05eec99f7e08c3a03b",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "e17f02230d250f21ad5efa37369712ed3bb7c3839469257b91b5e33e8ac29cd0",
+        "canonical": "e17f02230d250f21ad5efa37369712ed3bb7c3839469257b91b5e33e8ac29cd0",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": null
+  },
+  {
+    "id": "g2-deck-cargo-64-19-0",
+    "case": [
+      2,
+      "deck-cargo",
+      64,
+      19,
+      0
+    ],
+    "rows": {
+      "NE": {
+        "reviewed": "def78f652d7edd26a7a5ef0bd75771c67a88ce321e3389a8861e5d8f199d1741",
+        "canonical": "def78f652d7edd26a7a5ef0bd75771c67a88ce321e3389a8861e5d8f199d1741",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "3dd0d3edeabbea377e445b60f1c028a3947c60bc80ed0c88e37ebf2b95d84b63",
+        "canonical": "3dd0d3edeabbea377e445b60f1c028a3947c60bc80ed0c88e37ebf2b95d84b63",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SE": {
+        "reviewed": "6f1c7f8dc137e140078b223d4bc3abf49a005c81c061fb3e3c39442680ce9e81",
+        "canonical": "6f1c7f8dc137e140078b223d4bc3abf49a005c81c061fb3e3c39442680ce9e81",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "dc4d380d962da5ee1250fbea065a0b1ce347f05501058814c6a69551f53d2d96",
+        "canonical": "dc4d380d962da5ee1250fbea065a0b1ce347f05501058814c6a69551f53d2d96",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "1c6247401ed70e713b12b41d638faa47072b3e336226bcc35b3af9d0a22fecdc",
+        "canonical": "1c6247401ed70e713b12b41d638faa47072b3e336226bcc35b3af9d0a22fecdc",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "b3af0ea13d2b91d031278c30a527af55e7a3cb1fd2641e93ae2517a26b4e98a9",
+        "canonical": "b3af0ea13d2b91d031278c30a527af55e7a3cb1fd2641e93ae2517a26b4e98a9",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "f34118599c9f6415dc877301a516e396b96543a510e4fa9b30a0976158812d95",
+        "canonical": "f34118599c9f6415dc877301a516e396b96543a510e4fa9b30a0976158812d95",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "98e0f958e8d5eab1dfbb04417b5d7874ccab8b74d54ba4ced5cea9383fbbe839",
+        "canonical": "98e0f958e8d5eab1dfbb04417b5d7874ccab8b74d54ba4ced5cea9383fbbe839",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": null
+  },
+  {
+    "id": "g3-trawler-80-19-0",
+    "case": [
+      3,
+      "trawler",
+      80,
+      19,
+      0
+    ],
+    "rows": {
+      "NE": {
+        "reviewed": "2d70b0b9d971cab719a7ca19af2df1b843616eba14148c9f4a3ed5c7a44e80bc",
+        "canonical": "2d70b0b9d971cab719a7ca19af2df1b843616eba14148c9f4a3ed5c7a44e80bc",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "28fccece4c4f577390cd4238cba307eb8b87b257d421058fa243295d31a9b922",
+        "canonical": "28fccece4c4f577390cd4238cba307eb8b87b257d421058fa243295d31a9b922",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SE": {
+        "reviewed": "390ab818aced55eea831e429f5eb1b9da8df82534c5ce34dd5194d2a28e4336d",
+        "canonical": "390ab818aced55eea831e429f5eb1b9da8df82534c5ce34dd5194d2a28e4336d",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "a75669d2e6f8addd6733241060627da1b172b0accc1f3001e85a8863e181cfd1",
+        "canonical": "a75669d2e6f8addd6733241060627da1b172b0accc1f3001e85a8863e181cfd1",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "9735ae2292f6d20d2f8af4580a7bfab0403be394d7442ce03b72531287e51811",
+        "canonical": "9735ae2292f6d20d2f8af4580a7bfab0403be394d7442ce03b72531287e51811",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "36e9cf202807434374ca9ad40c153b57323eb1038b29930e0bcc78ee2e7c96aa",
+        "canonical": "36e9cf202807434374ca9ad40c153b57323eb1038b29930e0bcc78ee2e7c96aa",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "0799173aa17be5a68bc2e0ef2564798ea0dc7f39f6d7b003422081ab0e82f6af",
+        "canonical": "0799173aa17be5a68bc2e0ef2564798ea0dc7f39f6d7b003422081ab0e82f6af",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "05c0917505b4feb8dcb8d227bd8c6575808cb08311e4cc32c93aa7e9536b2b52",
+        "canonical": "05c0917505b4feb8dcb8d227bd8c6575808cb08311e4cc32c93aa7e9536b2b52",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": null
+  },
+  {
+    "id": "g4-deck-cargo-128-19-0",
+    "case": [
+      4,
+      "deck-cargo",
+      128,
+      19,
+      0
+    ],
+    "rows": {
+      "NE": {
+        "reviewed": "d53f15113d6216a6c3b78acd18baf671a98b449e22e918352ec99d1e74b24c6c",
+        "canonical": "d53f15113d6216a6c3b78acd18baf671a98b449e22e918352ec99d1e74b24c6c",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "N": {
+        "reviewed": "efef1ab66cddf4ef3262a90d97e3195fc765299fcefcae367f5ee0d16684856e",
+        "canonical": "efef1ab66cddf4ef3262a90d97e3195fc765299fcefcae367f5ee0d16684856e",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SE": {
+        "reviewed": "07e0e8745c34ea2cc54e5cb27017a6d7634a7fceb2d751f732a02850b8d25ab7",
+        "canonical": "07e0e8745c34ea2cc54e5cb27017a6d7634a7fceb2d751f732a02850b8d25ab7",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "E": {
+        "reviewed": "d36aa998efec601919000992f980bd600a7cc3a1cbf723ab11b28a059e73455b",
+        "canonical": "d36aa998efec601919000992f980bd600a7cc3a1cbf723ab11b28a059e73455b",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "SW": {
+        "reviewed": "3dc3867d214ef8e2796d75d6323530d169a9803c58f4b6ac9ba6d15c121c7a41",
+        "canonical": "3dc3867d214ef8e2796d75d6323530d169a9803c58f4b6ac9ba6d15c121c7a41",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "S": {
+        "reviewed": "3cd857dd5406a6c9a12fe5436e5436c76b19cc16f5c1ae006c2ebf3ece475b72",
+        "canonical": "3cd857dd5406a6c9a12fe5436e5436c76b19cc16f5c1ae006c2ebf3ece475b72",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "NW": {
+        "reviewed": "9d7033abf5d3df5912eb7353860ef630377f64827f7fa64be36d914a2bc9ecb7",
+        "canonical": "9d7033abf5d3df5912eb7353860ef630377f64827f7fa64be36d914a2bc9ecb7",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      },
+      "W": {
+        "reviewed": "e1ad514954516f1d9953807973726bdbafde9ecaef2f0da3d3f67e6729647ec8",
+        "canonical": "e1ad514954516f1d9953807973726bdbafde9ecaef2f0da3d3f67e6729647ec8",
+        "changed": 0,
+        "changed_outside": 0,
+        "base_changed_outside": 0,
+        "silhouette": 0,
+        "owner_delta": 0,
+        "reserved_outside": 0
+      }
+    },
+    "shader": null
+  }
+]

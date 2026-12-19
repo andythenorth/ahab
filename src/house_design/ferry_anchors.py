@@ -1,5 +1,6 @@
 """Reviewed Gen 3 ferry anchor massing; no renderer or process side effects."""
 import numpy as np
+from ..composition.funnel_meshes import cylinder_part
 from ..composer import HULLS,hull_input
 from ..hull import SCALE,hull_rings, native_deck_profile
 from ..render_variants import rect
@@ -39,7 +40,7 @@ def make(n,f,alt=False,hull=None):
   y=cy if y is None else y;return add(rv.rect(nm,a,b,y-hw,y+hw,z0,z1,min(ch,hw*.25,(b-a)*.15)),parent,role,roof,**ex)
  def shaped(nm,a,b,hw,z0,z1,parent='hull',role='saloon',roof='warm',fore=.78,aft=.82):
   c=min(2,(b-a)*.12);ss=[a,a+c,b-c,b];ww=np.minimum(np.interp(ss,xs,half)-.35,hw)*[fore,1,1,aft];return add(shell(nm,ss,ww,cy,z0,z1),parent,role,roof)
- def funnel(nm,x,y,z,r,h,parent):return add(dict(name='funnel-'+nm,cylinder=[x,y,z-.08,r,h],segments=24,fixed=False,smooth=True,window=False),parent,semantic_role='funnel')
+ def funnel(nm,x,y,z,r,h,parent):return add(cylinder_part('funnel-'+nm,(x,y,z-.08),r,h,window=False),parent,semantic_role='funnel')
  def bridge(nm,a,b,hw,z,parent,double=False,y=None):return box(nm,a,b,hw,z-.08,z+hbr,parent,'bridge','grey',y=y,ch=.65,double=double)
  lane=None
  roro_plan=roro_longitudinal_plan(n,alt) if f=='roro' else None

@@ -28,8 +28,13 @@ class FerryStoreyFinishing(unittest.TestCase):
         np.testing.assert_array_equal(base,one);np.testing.assert_array_equal(base_w,one_w)
         multi,multi_w=paint({'saloon':((0,4),(6,10))})
         self.assertTrue(multi_w[z<4].any());self.assertTrue(multi_w[z>6].any())
-        self.assertTrue((multi[z<4]==40).any());self.assertTrue((multi[z>6]==40).any())
-        self.assertTrue(np.all(multi[(z>=4)&(z<=6)]==9))
+        # All actual pane pixels must use the dedicated window colours, and
+        # no other pixels may be mistaken for glazing, including doors.
+        for raster,mask in ((base,base_w),(one,one_w),(multi,multi_w)):
+            np.testing.assert_array_equal(np.isin(raster,(16,17,18,19)),mask)
+        gap=(z>=4)&(z<=6)
+        self.assertFalse(multi_w[gap].any())
+        self.assertTrue(np.all(multi[gap]==9))
 
     def test_storey_graph_edit_changes_only_paint(self):
         r=generate(3,'roro',96,'auto',19,0,0)

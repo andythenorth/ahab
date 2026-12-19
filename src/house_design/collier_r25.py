@@ -1,5 +1,6 @@
 """Reviewed R25, face-owned upper poop materials."""
 import numpy as np
+from ..composition.decals import paint_fitted,get as decal
 from .structure_shader import legacy_or_view_tones
 
 def paint(pix,hits,norm,world,parts,heading=None):
@@ -22,7 +23,7 @@ def paint(pix,hits,norm,world,parts,heading=None):
     for sign in (-1,1):
      eligible=safe&(norm[...,1]*sign>.85)&(abs(x-t)<.9)
      if eligible.any():
-      rr,cc=np.unravel_index(np.where(eligible,abs(x-t)+abs(z-(z0+z1)/2),np.inf).argmin(),v.shape);pix[rr,cc]=16
+      rr,cc=np.unravel_index(np.where(eligible,abs(x-t)+abs(z-(z0+z1)/2),np.inf).argmin(),v.shape);paint_fitted(decal("porthole.single"),pix,int(rr),int(cc),face=eligible,normals=norm,heading=heading)
 
 
 def prepare(r, mode):

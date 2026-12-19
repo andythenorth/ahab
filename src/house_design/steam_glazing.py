@@ -13,11 +13,12 @@ def apply_style(parts,style):
 
 from .aperture_layout import row
 
-def paint(pixels,visible,normals,world,part):
+def paint(pixels,visible,normals,world,part,*,heading=None):
+ from ..composition.decals import paint_glazing
  d=part['house_decals']
  if d['steam_glazing'] in ('C1','C2','D1','D2','D3','D4'):
   from .steam_mail import paint as mail_paint
-  return mail_paint(pixels,visible,normals,world,part)
+  return mail_paint(pixels,visible,normals,world,part,heading=heading)
  style=STYLES[d['steam_glazing']];role=d['facade']
  x,y,z=world.transpose(2,0,1);a,b,l,r,base,top=part['box']
  side=visible&(abs(normals[...,1])>(.82 if role=='full-storey-bulwark' else .88))&(abs(normals[...,2])<.2)
@@ -27,14 +28,14 @@ def paint(pixels,visible,normals,world,part):
    profile=np.asarray(d['centred_storey']);base=np.interp(x,profile[:,0],profile[:,1])
   h=top-base;centre=(top+base)/2;half=np.minimum(style['lower_half'],h*.29)
   panes=side&row(x,a,b,style['lower_pitch'],style['lower_width'],2.4)&(abs(z-centre)<half)
-  pixels[panes]=17
+  paint_glazing(pixels,panes,normals,heading=heading)
  else:
   h=top-base;centre=(base+top)/2;half=min(1.35,h*style['upper_fraction']/2);span=b-a
   if style['grouped'] and span>=19:
    mid=(a+b)/2;bays=row(x,a,mid-.6,style['upper_pitch'],style['upper_width'],1.3)|row(x,mid+.6,b,style['upper_pitch'],style['upper_width'],1.3)
   else:bays=row(x,a,b,style['upper_pitch'],style['upper_width'],1.4)
   panes=side&bays&(abs(z-centre)<half)
-  pixels[panes]=np.where(z[panes]>centre,17,16)
+  paint_glazing(pixels,panes,normals,heading=heading,highlight=z>centre)
  return panes
 
 PRODUCTION_STYLES=('period-regular','period-grouped')

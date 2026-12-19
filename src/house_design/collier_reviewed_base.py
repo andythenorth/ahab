@@ -1,6 +1,7 @@
 """Face-local collier markings. No screen-space edits or cargo geometry."""
-from src.house_design.material_profiles import WHITE_HOUSE, DECK_BROWN, DECK_TAN
+from ..composition import materials
 import numpy as np
+from ..composition.decals import paint_glazing, paint_fitted, get as decal, paint_access
 from .aperture_layout import interior4 as inner
 from .companionways import stair_plan, projected_stair
 from .structure_shader import legacy_or_view_tones, legacy_collier_body, funnel_rail_exclusion
@@ -33,10 +34,10 @@ def _base_paint(pixels,hits,normals,world,parts,landing,**kw):
                     if not eligible.any():continue
                     rr,cc=np.unravel_index(np.where(eligible,cost,np.inf).argmin(),v.shape)
                     if windows[max(0,rr-1):rr+2,max(0,cc-1):cc+2].any():continue
-                    pixels[rr,cc]=16;windows[rr,cc]=True
+                    paint_fitted(decal("porthole.single"),pixels,int(rr),int(cc),face=face,normals=normals,heading=kw.get("decal_heading"));windows[rr,cc]=True
             continue
         if p['name']=='wheelhouse':
-            pixels[wall&~windows]=np.asarray(WHITE_HOUSE)[shade[wall&~windows]];pixels[windows&v]=2;pixels[roof]=8 if p.get('collier_roof')=='grey' else 42;continue
+            materials.get("house.white").apply(pixels,wall&~windows,normals=normals);pixels[roof]=8 if p.get('collier_roof')=='grey' else 42;continue
         side=wall&(abs(normals[...,1])>.76);front=wall&(normals[...,0]<-.76);service=p['name'] in ('aft-machinery','boiler-casing','bridge-island')
         if 'poly' in p:
             poly=np.asarray(p['poly']);half=len(poly)//2;edge=np.minimum(y-np.interp(x,poly[:half,0],poly[:half,1]),np.interp(x,poly[half:,0][::-1],poly[half:,1][::-1])-y)
@@ -47,16 +48,16 @@ def _base_paint(pixels,hits,normals,world,parts,landing,**kw):
             pixels[roof & ~clear]=rail[shade[roof & ~clear]]
         else:
             pixels[roof & ~clear]=13
-        colors=DECK_BROWN if p['collier_finish']=='deck' else DECK_TAN;pixels[inside]=np.asarray(colors)[(xx[inside]+yy[inside])%2]
+        materials.get('deck.brown' if p['collier_finish']=='deck' else 'deck.brown').apply(pixels,inside,parity=(xx[inside]+yy[inside])%2)
         pixels[wall]=np.asarray([9,11,13])[shade[wall]];windows[wall]=False
         crown=wall&(z>z1-.55)
         pixels[crown]=rail[shade[crown]] if service else 13
         profile=np.asarray(p['collier_profile']);floor=np.interp(x,profile[:,0],profile[:,1]);floor=np.maximum(floor,z0+.08);dz=z-floor;h=z1-floor;avail=wall&(h>2.1)&(dz>.04)&(z<z1-.55)
-        door=side&avail&(abs(x-(a+min(1.9,span*.28)))<.95)&(dz<np.minimum(3.4,h-.55));door|=front&avail&(abs(y-(l+r)/2)<.95)&(dz<np.minimum(3.4,h-.55));pixels[door]=3
+        door=side&avail&(abs(x-(a+min(1.9,span*.28)))<.95)&(dz<np.minimum(3.4,h-.55));door|=front&avail&(abs(y-(l+r)/2)<.95)&(dz<np.minimum(3.4,h-.55));paint_access(pixels,door,legacy_low=3)
         bay=np.zeros_like(v)
         if p['collier_style']=='bays' and span>10:
             begin=a+4;end=b-1.5;count=max(1,min(3,int((end-begin)/3.6)));pitch=(end-begin)/count;bay=side&avail&(x>begin)&(x<end)&(abs((x-begin)%pitch-pitch/2)<min(1.25,pitch*.30))&(dz<np.minimum(3.4,h-.55))&~door;pixels[bay]=2
-        port=side&avail&sg.row(x,a+3.3,b-1,5.2,1.1,.7)&(abs(dz-np.minimum(h*.65,2.55))<.6)&~door&~bay;pixels[port]=16;windows|=door|bay|port
+        port=side&avail&sg.row(x,a+3.3,b-1,5.2,1.1,.7)&(abs(dz-np.minimum(h*.65,2.55))<.6)&~door&~bay;paint_glazing(pixels,port,normals,heading=kw.get("decal_heading"));windows|=door|bay|port
     return windows
 
 def _foundation_paint(pixels,hits,normals,world,parts,landing,**kw):
@@ -64,21 +65,21 @@ def _foundation_paint(pixels,hits,normals,world,parts,landing,**kw):
  for i,p in enumerate(parts,1):
   if p['name']=='wheelhouse' and p.get('inset_glazing'):
    v=hits==i; wall=v&(abs(normals[...,2])<.2);a,b,l,r,z0,z1=p['box'];shade=legacy_or_view_tones(normals,kw.get('lighting_heading'))
-   pixels[wall]=np.asarray(WHITE_HOUSE)[shade[wall]];w[wall]=False
+   materials.get("house.white").apply(pixels,wall,normals=normals);w[wall]=False
    for axis in (0,1):
     for sign in (-1,1):
      face=wall&(normals[...,axis]*sign>.83);pad=np.pad(face,1);inner=face&pad[:-2,1:-1]&pad[2:,1:-1]&pad[1:-1,:-2]&pad[1:-1,2:]
      u=y if axis==0 else x;lo,hi=(l,r) if axis==0 else (a,b)
      # Native face-local bays; enforce a projected one-pixel wall surround.
      panes=inner&sg.row(u,lo,hi,3.1,1.6,1.1)&(abs(z-(z0+z1)/2)<1.30)
-     pixels[panes]=np.where(z[panes]>(z0+z1)/2,17,16);w|=panes
+     paint_glazing(pixels,panes,normals,heading=kw.get("decal_heading"),highlight=z>(z0+z1)/2);w|=panes
    continue
   if not p.get('island_foundation'):continue
   v=hits==i;roof=v&(normals[...,2]>.9);wall=v&~roof;a,b,l,r,z0,z1=p['box'];poly=np.asarray(p['poly']);half=len(poly)//2
   edge=np.minimum(y-np.interp(x,poly[:half,0],poly[:half,1]),np.interp(x,poly[half:,0][::-1],poly[half:,1][::-1])-y)
   shade=legacy_or_view_tones(normals)
   pixels[wall]=np.asarray([138,139,140])[shade[wall]];pixels[wall&(z>z1-.38)]=141;pixels[roof]=141
-  inner=roof&(edge>.68)&(x>a+.55)&(x<b-.55);pixels[inner]=np.asarray(DECK_BROWN)[(xx[inner]+yy[inner])%2];w[v]=False
+  inner=roof&(edge>.68)&(x>a+.55)&(x<b-.55);materials.get("deck.brown").apply(pixels,inner,parity=(xx[inner]+yy[inner])%2);w[v]=False
  return w
 
 
@@ -91,7 +92,7 @@ def paint_faces(pixels,hits,normals,world,parts,landing,**kw):
   if not style or 'box' not in p or p.get('industrial_stern'):continue
   a,b,l,r,z0,z1=p['box']
   if p['name']=='wheelhouse':
-   pixels[wall]=np.asarray(WHITE_HOUSE)[shade[wall]];w[v]=False
+   materials.get("house.white").apply(pixels,wall,normals=normals);w[v]=False
    for ax in (0,1):
     for sign in (-1,1):
      face=wall&(normals[...,ax]*sign>.83);safe=inner(face);u=y if ax==0 else x;lo,hi=(l,r) if ax==0 else (a,b)
@@ -114,7 +115,7 @@ def paint_faces(pixels,hits,normals,world,parts,landing,**kw):
          if other:panes[min(other,key=lambda j:abs(z[j,c]-(z0+z1)/2)),c]=True
      if not panes.any() and safe.any():
       cost=abs(u-(lo+hi)/2)+abs(z-(z0+z1)/2);rr,cc=np.unravel_index(np.where(safe,cost,np.inf).argmin(),safe.shape);panes[rr,cc]=True
-     pixels[panes]=np.where(z[panes]>(z0+z1)/2,19,17);w|=panes;assert not np.any(panes&~safe)
+     paint_glazing(pixels,panes,normals,heading=kw.get("decal_heading"),highlight=z>(z0+z1)/2);w|=panes;assert not np.any(panes&~safe)
    continue
   if p['name'] not in ('bridge-island','aft-machinery','boiler-casing'):continue
   for sign in (-1,1):
@@ -137,6 +138,6 @@ def paint_faces(pixels,hits,normals,world,parts,landing,**kw):
     for dx in range(3):near|=q[dy:dy+used.shape[0],dx:dx+used.shape[1]]
    options=safe&~near&(abs(z-(z0+z1)/2)<.8)
    if options.any():
-    cost=abs(x-(a+b)/2);rr,cc=np.unravel_index(np.where(options,cost,np.inf).argmin(),face.shape);pixels[rr,cc]=17;w[rr,cc]=True
+    cost=abs(x-(a+b)/2);rr,cc=np.unravel_index(np.where(options,cost,np.inf).argmin(),face.shape);paint_fitted(decal("porthole.single"),pixels,int(rr),int(cc),face=face,normals=normals,heading=kw.get("decal_heading"));w[rr,cc]=True
  return w
 

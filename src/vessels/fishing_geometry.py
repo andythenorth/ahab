@@ -1,4 +1,5 @@
 """Fishing hull, accommodation and working gear geometry."""
+from src.composition.decals import paint_glazing, paint_access, paint_recess
 from types import SimpleNamespace
 import math
 
@@ -148,7 +149,7 @@ def paint(r,m,d,*,surface_data=False,with_surface_data=False,frozen=None,extra_r
                 if r.get('steam_working'):h-=.06  # reviewed overlap beneath the occupied bridge
             else:a,b,w,h=r['helm'];zh=z+r['house'][3]+h
             front=ln[...,0]<-.5;back=ln[...,0]>.8;side=abs(ln[...,1])>.7;u=np.where(front|back,loc[...,1]+w/2,(loc[...,0]-a)*sc);span=np.where(front|back,w,(b-a)*sc)
-            sel=mask&(abs(ln[...,2])<.15)&(loc[...,2]>zh-min(3.5,h-.6))&(loc[...,2]<zh-.6)&(u>.65)&(u<span-.65)&((u-.65)%({'panes':3.6,'wide':5.2,'divided':2.8}.get(r.get('window_style'),3.6))<({'panes':2.75,'wide':4.2,'divided':1.9}.get(r.get('window_style'),2.75)))&(front|back|side);win[sel]=np.where(light[sel]>.5,130,128)
+            sel=mask&(abs(ln[...,2])<.15)&(loc[...,2]>zh-min(3.5,h-.6))&(loc[...,2]<zh-.6)&(u>.65)&(u<span-.65)&((u-.65)%({'panes':3.6,'wide':5.2,'divided':2.8}.get(r.get('window_style'),3.6))<({'panes':2.75,'wide':4.2,'divided':1.9}.get(r.get('window_style'),2.75)))&(front|back|side);paint_glazing(win,sel,ln,heading=d)
     assert np.array_equal(pix!=0,vis)
     return (pix,win,(ids,n,loc,m.component_names)) if with_surface_data else (pix,win)
 

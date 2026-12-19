@@ -1,16 +1,17 @@
 """Face-local shading for the reviewed motor barge structures."""
-from src.house_design.material_profiles import DECK_BROWN
+from ..composition import materials
+from ..composition.decals import paint_window, paint_glazing
 import numpy as np
 from .surface_geometry import distpoly
 from .aperture_layout import interior4 as erode, panes
 from .structure_shader import legacy_or_view_tones
 from .. import pixel_hints as ph
-from .navigation_lights import running_lights
+from .navigation_lights import paint_lamp
 
 
 
 
-def paint_accommodation(pix, ids, norm, loc, parts, *, large=False):
+def paint_accommodation(pix, ids, norm, loc, parts, *, large=False,heading=None):
     win = np.zeros_like(ids, dtype=bool)
     x, y, z = loc.transpose(2, 0, 1)
     yy, xx = np.indices(ids.shape)
@@ -39,7 +40,7 @@ def paint_accommodation(pix, ids, norm, loc, parts, *, large=False):
             if q.any():
                 pix.flat[np.where(q, (x - a - 2) ** 2 + (y - (l + r) / 2) ** 2, np.inf).argmin()] = 13
             continue
-        pix[roof] = np.array(DECK_BROWN)[(xx[roof] + yy[roof]) % 2]
+        materials.get("deck.brown").apply(pix, roof, parity=(xx[roof]+yy[roof])%2)
         pix[roof & (d < 0.85)] = 12
         helm = name == 'wheelhouse'
         occ = np.zeros_like(v)
@@ -70,8 +71,7 @@ def paint_accommodation(pix, ids, norm, loc, parts, *, large=False):
                             pix[iy:iy + 2, ix] = 53
                             occ[max(0, iy - 1):iy + 3, max(0, ix - 1):ix + 2] = True
                 for iy, ix, ww, hh, _ in panes(face, u, z, lo, hi, z0, z1, helm, occ, True):
-                    for dy in range(hh):
-                        pix[iy + dy, ix:ix + ww] = np.array([131 + dy, 132 + dy][:ww], dtype=np.uint8)
+                    paint_window(pix,iy,ix,ww,hh,face=face,normals=norm,heading=heading)
                     win[iy:iy + hh, ix:ix + ww] = True
                     occ[max(0, iy - 1):iy + hh + 1, max(0, ix - 1):ix + ww + 1] = True
         if name == 'aft-living-cabin' and (not (win & v).any()):
@@ -85,11 +85,9 @@ def paint_accommodation(pix, ids, norm, loc, parts, *, large=False):
                         continue
                     q = (x - target) ** 2 + (z - (z0 + 1.3)) ** 2
                     iy, ix = np.unravel_index(np.where(valid, q, np.inf).argmin(), q.shape)
-                    pix[iy, ix:ix + 2] = [131, 132]
+                    paint_window(pix,iy,ix,2,1,face=face,normals=norm,heading=heading)
                     win[iy, ix:ix + 2] = True
                     safe[iy, max(0, ix - 1):ix + 3] = False
-        if helm:
-            running_lights(p, i, (ids, norm, loc, v), pix, win, strict=True)
         px = a + (b - a) * (0.76 if name == 'aft-living-cabin' else 0.5)
         dist = (x - px) ** 2 + (y - (l + r) / 2) ** 2
         valid = roof & (d > 1.2) & (dist < 6)
@@ -97,9 +95,9 @@ def paint_accommodation(pix, ids, norm, loc, parts, *, large=False):
             pix.flat[np.where(valid, dist, np.inf).argmin()] = 75
     return win
 
-def paint_compact(pixels, ids, normals, local, parts):
+def paint_compact(pixels, ids, normals, local, parts, *,heading=None):
     house_ids = np.where(ids <= 4, ids, 0)
-    windows = paint_accommodation(pixels, house_ids, normals, local, parts[:4])
+    windows = paint_accommodation(pixels, house_ids, normals, local, parts[:4],heading=heading)
     x, y, z = local.transpose(2, 0, 1)
     bridge = parts[1]
     a, b, l, r, z0, z1 = bridge['box']
@@ -116,12 +114,12 @@ def paint_compact(pixels, ids, normals, local, parts):
         frame = band & (np.mod(u - lo, pane + 1) >= pane)
         glass = band & ~frame
         pixels[frame] = 1
-        pixels[glass] = np.where(z[glass] > (z0 + z1) / 2, 131, 132)
+        paint_glazing(pixels,glass,normals,heading=heading,highlight=z>(z0+z1)/2)
         windows[glass] = True
     return windows
 
-def paint_large(pix, ids, norm, loc, parts):
-    win = paint_accommodation(pix, ids, norm, loc, parts[:5], large=True)
+def paint_large(pix, ids, norm, loc, parts, *,heading=None):
+    win = paint_accommodation(pix, ids, norm, loc, parts[:5], large=True,heading=heading)
     x, y, z = loc.transpose(2, 0, 1)
     yy, xx = np.indices(ids.shape)
     fore = parts[4]
@@ -136,7 +134,7 @@ def paint_large(pix, ids, norm, loc, parts):
                 q = wall & ~win & (abs(x - target) < 0.85)
                 if q.any():
                     row, col = np.unravel_index(np.where(q, (x - target) ** 2, np.inf).argmin(), q.shape)
-                    pix[row, col] = 132
+                    paint_window(pix,int(row),int(col),1,1,face=wall,normals=norm,heading=heading)
                     win[row, col] = True
     bridge = parts[1]
     a, b, l, r, z0, z1 = bridge['box']
@@ -159,7 +157,7 @@ def paint_large(pix, ids, norm, loc, parts):
             mullion = band & (phase >= pane)
             glass = band & ~mullion
             pix[mullion] = 1
-            pix[glass] = np.where(z[glass] > (z0 + z1) / 2, 131, 132)
+            paint_glazing(pix,glass,norm,heading=heading,highlight=z>(z0+z1)/2)
             win[glass] = True
     return win
 
@@ -169,18 +167,19 @@ def paint_large_mast(pixels, ids, normals, local, p, mask, shade):
     center = (x0+x1)/2
     pixels[mask] = np.array([63,65,66])[shade[mask]]
     pixels.flat[np.where(mask,(z-top)**2+(x-center)**2+(local[...,1]-(y0+y1)/2)**2,np.inf).argmin()] = 13
-    for sign,colour in ((-1,183),(1,208)):
+    for sign,colour in ((-1,183),(1,94)):
         band = mask & (z<top-1.15) & (z>9.4)
         face = band & (normals[...,1]*sign>.65)
         if not face.any() and ((ids==2)&(normals[...,1]*sign>.9)).any():
             face = band
         if face.any():
-            pixels.flat[np.where(face,(z-12.8)**2+(x-center)**2,np.inf).argmin()] = colour
+            row,col=np.unravel_index(np.where(face,(z-12.8)**2+(x-center)**2,np.inf).argmin(),face.shape)
+            paint_lamp(pixels,int(row),int(col),colour,face,mast=True)
 
-def paint(pixels, ids, normals, local, parts, *, fore_roof=None):
+def paint(pixels, ids, normals, local, parts, *, fore_roof=None,heading=None):
     large = len(parts)>4 and parts[4]['name']=='fore-crew-cabin'
     if large:
-        windows = paint_large(pixels, ids, normals, local, parts)
+        windows = paint_large(pixels, ids, normals, local, parts,heading=heading)
         x,y,_ = local.transpose(2,0,1)
         yy,xx = np.indices(ids.shape)
         roof = (ids==5)&(normals[...,2]>.9)
@@ -191,7 +190,7 @@ def paint(pixels, ids, normals, local, parts, *, fore_roof=None):
         pixels[interior] = np.array([42,43,44,43])[(xx[interior]+yy[interior]*2)%4]
         pixels[edging] = 12
     else:
-        windows = paint_compact(pixels, ids, normals, local, parts)
+        windows = paint_compact(pixels, ids, normals, local, parts,heading=heading)
     shade = legacy_or_view_tones(normals)
     z = local[...,2]
     for component, p in enumerate(parts,1):
@@ -209,10 +208,11 @@ def paint(pixels, ids, normals, local, parts, *, fore_roof=None):
             pixels[mask] = np.array([63,65,66])[shade[mask]]
             ztop = p['box'][5]
             pixels.flat[np.where(mask,z,-np.inf).argmax()] = 13
-            for side, colour in ((-1,183),(1,208)):
+            for side, colour in ((-1,183),(1,94)):
                 face = mask & (normals[...,1]*side>.8) & (z<ztop-1.1)
                 if face.any():
-                    pixels.flat[np.where(face,(z-(ztop-2.7))**2,np.inf).argmin()] = colour
+                    row,col=np.unravel_index(np.where(face,(z-(ztop-2.7))**2,np.inf).argmin(),face.shape)
+                    paint_lamp(pixels,int(row),int(col),colour,face,mast=True)
         elif name in ('aft-flagstaff','cargo-boom'):
             pixels[mask] = np.array([63,65,67])[shade[mask]]
             if name == 'aft-flagstaff' and mask.any():

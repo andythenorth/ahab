@@ -1,0 +1,179 @@
+{
+  "base": "0.8.20",
+  "recipes": {
+    "2-gcv": {
+      "before": "72c8a0add4f9c9046e37e86a285083c6b60a2178ccd57bb0353b962535e93784",
+      "after": "72c8a0add4f9c9046e37e86a285083c6b60a2178ccd57bb0353b962535e93784"
+    },
+    "2-bulker": {
+      "before": "5662c1ade88faeb1703559af9d046fe581b18c04601af529ba18d8be0b6d0622",
+      "after": "5662c1ade88faeb1703559af9d046fe581b18c04601af529ba18d8be0b6d0622"
+    },
+    "2-packet": {
+      "before": "82e78629ae16c5a5a3b7bcab28a2aa6d171776c2f7321a080339be5b2546c4ec",
+      "after": "82e78629ae16c5a5a3b7bcab28a2aa6d171776c2f7321a080339be5b2546c4ec"
+    },
+    "2-mail": {
+      "before": "23df2e0de4ac3374443b797fa3e921d62ae67a4f524898072ea56639167849b8",
+      "after": "23df2e0de4ac3374443b797fa3e921d62ae67a4f524898072ea56639167849b8"
+    },
+    "2-pax": {
+      "before": "969751d1274c5cd00751dcbda463dbd4bb19f0aab20d0bae82cfcfcb1f22d8a0",
+      "after": "969751d1274c5cd00751dcbda463dbd4bb19f0aab20d0bae82cfcfcb1f22d8a0"
+    },
+    "2-barge": {
+      "before": "1bf21fa0fc02c96b8b7b1579e0c03a5fa0c74148c830a2d019a231c3693e81a6",
+      "after": "1bf21fa0fc02c96b8b7b1579e0c03a5fa0c74148c830a2d019a231c3693e81a6"
+    },
+    "2-trawler": {
+      "before": "dfac4bf4abb7f70320ed95711460ae2a9c51df14792dd2aa4c0570c5e36ca7f8",
+      "after": "dfac4bf4abb7f70320ed95711460ae2a9c51df14792dd2aa4c0570c5e36ca7f8"
+    },
+    "2-tanker": {
+      "before": "ebf96d989e387d72aad83cb0373f84160ef3ead29b6c71f5eb8f1d9d86bc20ec",
+      "after": "ebf96d989e387d72aad83cb0373f84160ef3ead29b6c71f5eb8f1d9d86bc20ec"
+    },
+    "2-deck-cargo": {
+      "before": "e2bbebd531fdcba0e53e96420b6fcc080180a84fe43941fd2424808b73ce84dc",
+      "after": "e2bbebd531fdcba0e53e96420b6fcc080180a84fe43941fd2424808b73ce84dc"
+    },
+    "2-reefer": {
+      "before": "8508031c61e36b82e1642e20909c484ee910f8582f249471a69321bfcd564861",
+      "after": "8508031c61e36b82e1642e20909c484ee910f8582f249471a69321bfcd564861"
+    },
+    "3-gcv": {
+      "before": "4ef5e7b2cf9734a711ffda13f184e5ca511d70ddbf6c66e5df9049e1225519ff",
+      "after": "4ef5e7b2cf9734a711ffda13f184e5ca511d70ddbf6c66e5df9049e1225519ff"
+    },
+    "3-bulker": {
+      "before": "07b1d593ddcc1e0de8850e3430c829dfc802405181d4751e53c53d0b54f1f6df",
+      "after": "07b1d593ddcc1e0de8850e3430c829dfc802405181d4751e53c53d0b54f1f6df"
+    },
+    "3-packet": {
+      "before": "9f021c13b8e2c2d868abbfd16d75033ff099dc7ff7ac4e58136bd0c0e4073f09",
+      "after": "9f021c13b8e2c2d868abbfd16d75033ff099dc7ff7ac4e58136bd0c0e4073f09"
+    },
+    "3-mail": {
+      "before": "b2f88f666b83c98e4613da07f11df94ec0d867fb971d3143f05a490d64fbbf7b",
+      "after": "b2f88f666b83c98e4613da07f11df94ec0d867fb971d3143f05a490d64fbbf7b"
+    },
+    "3-pax": {
+      "before": "9a3fb6717fc309127a762ad0c74d9f7ce480c8aa875bd4d63818fcdd9d405806",
+      "after": "9a3fb6717fc309127a762ad0c74d9f7ce480c8aa875bd4d63818fcdd9d405806"
+    },
+    "3-roro": {
+      "before": "12cc21ae80666fde0d53c3c5d189b7c7cbd1a7f4b93fd51fe7703be6fe1d08d4",
+      "after": "12cc21ae80666fde0d53c3c5d189b7c7cbd1a7f4b93fd51fe7703be6fe1d08d4"
+    },
+    "3-bidi": {
+      "before": "efa0aa6d57448e1a6d3cb3ff0def68873a8c9219e160601fce5f32cec0d0cd1e",
+      "after": "efa0aa6d57448e1a6d3cb3ff0def68873a8c9219e160601fce5f32cec0d0cd1e"
+    },
+    "3-barge": {
+      "before": "23d0ff873a051eab6f101ecfbb03a95dcb0d3f4072850ca5e88ac0b7785f8f7e",
+      "after": "23d0ff873a051eab6f101ecfbb03a95dcb0d3f4072850ca5e88ac0b7785f8f7e"
+    },
+    "3-trawler": {
+      "before": "bcfa3aa782262c703367bcb754d5a385ab4a4c25a867a5cbca961c605befc6eb",
+      "after": "bcfa3aa782262c703367bcb754d5a385ab4a4c25a867a5cbca961c605befc6eb"
+    },
+    "3-tanker": {
+      "before": "c968f2924c4ca86d7ec6422ac389977b5e358131918135800c27ca0906a43930",
+      "after": "c968f2924c4ca86d7ec6422ac389977b5e358131918135800c27ca0906a43930"
+    },
+    "3-hover-pax": {
+      "before": "c9cf6a9a851222d77daee246bccfb3b109e94c807aece3826b1e19ce89c83159",
+      "after": "c9cf6a9a851222d77daee246bccfb3b109e94c807aece3826b1e19ce89c83159"
+    },
+    "3-hover-utility": {
+      "before": "300d38eb332a822ad4a4da97a2123750c0785093541a182866424191175f817b",
+      "after": "300d38eb332a822ad4a4da97a2123750c0785093541a182866424191175f817b"
+    },
+    "3-hover-freight": {
+      "before": "bc8acb70fa4d0b915301f21562a4bf305a5b796fb63ad7e2e3c337fa500a5ef2",
+      "after": "bc8acb70fa4d0b915301f21562a4bf305a5b796fb63ad7e2e3c337fa500a5ef2"
+    },
+    "3-deck-cargo": {
+      "before": "a416f2662d4b22f88c2b67635a76cc365b87bbb232334c496d4d1bef451f5001",
+      "after": "a416f2662d4b22f88c2b67635a76cc365b87bbb232334c496d4d1bef451f5001"
+    },
+    "3-ropax": {
+      "before": "64b15c99b3e491320d2a1898d615bc8b968621c604bfd6e86806a1988e3c6bdc",
+      "after": "64b15c99b3e491320d2a1898d615bc8b968621c604bfd6e86806a1988e3c6bdc"
+    },
+    "4-gcv": {
+      "before": "0ec71d1b57fcaf17ecb77872779b10a51d24067cda561ae83cd7fe97f4b12d8a",
+      "after": "0ec71d1b57fcaf17ecb77872779b10a51d24067cda561ae83cd7fe97f4b12d8a"
+    },
+    "4-bulker": {
+      "before": "30a3242ed9aaa2012b32c7beebec201c0223eeddf6e8656da5c1cec11c37ace1",
+      "after": "30a3242ed9aaa2012b32c7beebec201c0223eeddf6e8656da5c1cec11c37ace1"
+    },
+    "4-deck-cargo": {
+      "before": "6edc423258ec977c0af156599987cf75082a34c8eb9156018d922b40c8f1a0da",
+      "after": "6edc423258ec977c0af156599987cf75082a34c8eb9156018d922b40c8f1a0da"
+    }
+  },
+  "views": [
+    {
+      "name": "2-bulker-E.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    },
+    {
+      "name": "2-bulker-SW.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    },
+    {
+      "name": "2-mail-E.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    },
+    {
+      "name": "2-mail-SW.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    },
+    {
+      "name": "3-gcv-E.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    },
+    {
+      "name": "3-gcv-SW.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    },
+    {
+      "name": "3-ropax-E.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    },
+    {
+      "name": "3-ropax-SW.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    },
+    {
+      "name": "3-trawler-E.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    },
+    {
+      "name": "3-trawler-SW.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    },
+    {
+      "name": "4-deck-cargo-E.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    },
+    {
+      "name": "4-deck-cargo-SW.png",
+      "changed_pixels": 0,
+      "palette_equal": true
+    }
+  ]
+}

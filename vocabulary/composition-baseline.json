@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "provenance": "Initial 0.6.64 production inventory; agent-established under the phase 1 commission, not independently owner-reviewed.",
+  "libraries": {
+    "materials": {
+      "house.white": "4cb7384e3a63e63f5ac6bb3729db595f9e0f32dfd79528b0e1683ce6f8994e66",
+      "house.ochre": "abb5ab0dde00f2d3935fb6087370c15849dd03ab96c9ae80c1de8c7374791362",
+      "house.timber": "1d07df4a54eec3b4d21967b1ffa2055ada2deedccd7afdc966b73e73e4ce1ffe",
+      "deck.brown": "3a60c434ac234bb07d4b686857977ceea394de4efa1b8f5d4131a1e3dee3d7f9",
+      "deck.tan": "4ddd0d229ad0cb3be9e20bd4710894f3d233b97c31d1251a28827a75ad4f5a7e",
+      "deck.neutral": "dda630669294170d837cbf96527b9260f309607630eb8107bd761fef9f74002a",
+      "deck.brown-contrast": "f3148dbd2325e9ea28232670f453e95c2abd0291fe2e1070200f47134bcdd0f0",
+      "roof.steam": "350be8f19f8bfce51d8732b61ec6c4fcaf1cc9c4adac64ec2831f1b359b092a9",
+      "funnel.ochre": "9209bdeafd7af1eac860224388bf82c1934dd8af3ce1ddf6605e8ecc6d7a2804",
+      "funnel-rounded.ochre": "7503e45c51c535ef87b8360953c10401c758c7232f33b49745ebdddb2640b854",
+      "funnel.black": "92cf994005bea83d17cab0e94e41814d5440ab1a0e315406c92e2a522419805e",
+      "funnel-rounded.black": "fba95b68ae5b13f1f09a025c635bed98ca0a297a169a99a5176d65a3b2c5e99d",
+      "funnel.red": "a051e5f76a3c10753fa680883078a55f29d748f5a0547bec6fe3b6c108d06c80",
+      "funnel-rounded.red": "6b63f740583b2f886e6740caf5a2d456f3356cccb8dce5f0c53d7c2998241a65",
+      "funnel.buff": "1efadcc480ed2737c92af9c875e629886687c21b521901adc98e5ab1357cf2d0",
+      "funnel-rounded.buff": "3f9b12ac3408013b922232b0c8013c06d457aab9ad0966358f4bff0a3fa4a3d8",
+      "funnel.generic": "bad3a4a4d96196b2e8e1a203d18afc45b99b5cac60682913e22fc8a8dd2e1596",
+      "funnel-rounded.generic": "2c82be446f0b6c240b01f4a31ce02edaefeb24df94f022c950a68355b8f24414"
+    },
+    "decals": {
+      "window.native-rectangle": "bc4d9b76e5cab8347c9b6a0dbf214cf79569e517df2854bfd4261a1080b8bae0",
+      "window.steam-passenger": "aa0641c06e7de45188d30ef29e1934000abbe64c276392fd4eb9a82eb1d0e020",
+      "window.steam-mail": "c0b9ee47ef444337da3ada95bb481110fcef1f9b745e2ecdb5923c8c470ad6f6",
+      "window.inland-wheelhouse": "cc651d372485be2fd087ede7804f0f2ea3aeb8b1c792484b3ff653f33e67506e",
+      "window.conventional-row": "959f6456219f6e114c7186ef22ccaa76e801d1c8c4e6698999a108ff48c94808",
+      "door.landing": "0a19948f88f6717f7c3107dca755e8cce74e10f1d9d2ad6862568335a28e21da",
+      "port.mail-end": "a9d7198f389d14d4e2753a817a1e5d2904c89df30c2255c19eeb6f3516661740",
+      "vent.ferry-vehicle": "af58c9f2a2549ab9bbf022860a83333006314185fb0a13e75d57a402f4e30286",
+      "light.running-local": "5a454d23789fed4168dd4062e07bec96ebb218744311848a5dbfdcc145b977f1"
+    }
+  }
+}

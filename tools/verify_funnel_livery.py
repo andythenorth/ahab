@@ -9,12 +9,12 @@ from PIL import Image
 from src.composer import generate,HULLS,hull_input
 from src.render_variants import task,DIRS
 from ui.__main__ import overlay_options
-from src.house_design.material_profiles import FUNNEL_LIVERY,historical_funnel_livery
+from src.house_design.material_profiles import FUNNEL_RESERVED,historical_funnel_livery
 from src.house_design.palette_ownership import rendered_ownership
 from src.vessels import fishing,deck_cargo,hovercraft,fishing_geometry,deck_cargo_geometry,steam_working
 from src.palette import load_palette
 from contextlib import nullcontext
-RANGE=FUNNEL_LIVERY;PAL=load_palette()
+RANGE=FUNNEL_RESERVED;PAL=load_palette()
 def arr(p):
  with Image.open(p) as im:
   assert im.mode=='P' and im.getpalette()[:768]==PAL and im.info.get('transparency',0)==0, str(p)

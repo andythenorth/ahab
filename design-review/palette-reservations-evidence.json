@@ -1,0 +1,170 @@
+[
+  {
+    "sample": "gcv",
+    "heading": "E",
+    "roof_owners": {
+      "wheelhouse": 27
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 17
+  },
+  {
+    "sample": "gcv",
+    "heading": "SW",
+    "roof_owners": {
+      "wheelhouse": 40
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 24
+  },
+  {
+    "sample": "reefer",
+    "heading": "E",
+    "roof_owners": {
+      "wheelhouse": 32
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 26
+  },
+  {
+    "sample": "reefer",
+    "heading": "SW",
+    "roof_owners": {
+      "wheelhouse": 35
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 40
+  },
+  {
+    "sample": "barge",
+    "heading": "E",
+    "status": "unchecked: no layer directory evidence"
+  },
+  {
+    "sample": "barge",
+    "heading": "SW",
+    "status": "unchecked: no layer directory evidence"
+  },
+  {
+    "sample": "packet",
+    "heading": "E",
+    "roof_owners": {
+      "wheelhouse": 32,
+      "after-store-low": 14,
+      "bow-service-locker": 4,
+      "aft-promenade-house": 8
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 26
+  },
+  {
+    "sample": "packet",
+    "heading": "SW",
+    "roof_owners": {
+      "wheelhouse": 35,
+      "bow-service-locker": 6
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 40
+  },
+  {
+    "sample": "bulker",
+    "heading": "E",
+    "roof_owners": {
+      "wheelhouse": 19
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 11
+  },
+  {
+    "sample": "bulker",
+    "heading": "SW",
+    "roof_owners": {
+      "wheelhouse": 22
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 10
+  },
+  {
+    "sample": "collier-r23",
+    "heading": "E",
+    "roof_owners": {
+      "wheelhouse": 23
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 17
+  },
+  {
+    "sample": "collier-r23",
+    "heading": "SW",
+    "roof_owners": {
+      "wheelhouse": 32
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 24
+  },
+  {
+    "sample": "pax",
+    "heading": "E",
+    "roof_owners": {
+      "wheelhouse": 37
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 32
+  },
+  {
+    "sample": "pax",
+    "heading": "SW",
+    "roof_owners": {
+      "wheelhouse": 50
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 30
+  },
+  {
+    "sample": "mail",
+    "heading": "E",
+    "roof_owners": {
+      "wheelhouse": 19
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 9
+  },
+  {
+    "sample": "mail",
+    "heading": "SW",
+    "roof_owners": {
+      "wheelhouse": 22
+    },
+    "roof_on_hull": 0,
+    "roof_on_equipment": 0,
+    "funnel_outside": 0,
+    "funnel_pixels": 17
+  }
+]

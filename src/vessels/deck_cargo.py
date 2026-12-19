@@ -47,6 +47,9 @@ def parts(r):
     fixed=[f for f in gear if f.part in ('coaming','deck-fixture')];moving=[f for f in gear if f.part not in ('coaming','deck-fixture')]
     opts=r.get('overlays',{});return body+fixed,moving if opts.get('gear') else [],cargo if opts.get('hatches') else []
 
+from ..house_design.material_profiles import recipe_funnel_policy
+
+@recipe_funnel_policy
 def render(r,headings,dest):
     root=ROOT/'vocabulary/hulls'/r['hull_id'];base=mesh_load(root/'mesh.npz');body,gear,cargo=parts(r)
     lut=np.arange(256,dtype=np.uint8)

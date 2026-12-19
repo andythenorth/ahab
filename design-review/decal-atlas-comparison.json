@@ -1,0 +1,230 @@
+[
+  {
+    "name": "g2-barge-96-0-E",
+    "changed": 14,
+    "alpha_changed": 0,
+    "pairs": {
+      "129->17": 2,
+      "129->19": 5,
+      "130->16": 2,
+      "130->18": 5
+    }
+  },
+  {
+    "name": "g2-barge-96-0-SW",
+    "changed": 8,
+    "alpha_changed": 0,
+    "pairs": {
+      "129->18": 4,
+      "130->17": 4
+    }
+  },
+  {
+    "name": "g2-bulker-80-0-E",
+    "changed": 0,
+    "alpha_changed": 0,
+    "pairs": {}
+  },
+  {
+    "name": "g2-bulker-80-0-SW",
+    "changed": 1,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->17": 1
+    }
+  },
+  {
+    "name": "g2-bulker-96-4-E",
+    "changed": 0,
+    "alpha_changed": 0,
+    "pairs": {}
+  },
+  {
+    "name": "g2-bulker-96-4-SW",
+    "changed": 1,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->17": 1
+    }
+  },
+  {
+    "name": "g2-gcv-112-0-E",
+    "changed": 3,
+    "alpha_changed": 0,
+    "pairs": {
+      "17->16": 1,
+      "17->18": 2
+    }
+  },
+  {
+    "name": "g2-gcv-112-0-SW",
+    "changed": 5,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->17": 2,
+      "17->18": 3
+    }
+  },
+  {
+    "name": "g2-gcv-80-0-E",
+    "changed": 2,
+    "alpha_changed": 0,
+    "pairs": {
+      "17->19": 2
+    }
+  },
+  {
+    "name": "g2-gcv-80-0-SW",
+    "changed": 2,
+    "alpha_changed": 0,
+    "pairs": {
+      "19->18": 2
+    }
+  },
+  {
+    "name": "g2-mail-80-0-E",
+    "changed": 17,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->18": 3,
+      "16->19": 1,
+      "17->16": 13
+    }
+  },
+  {
+    "name": "g2-mail-80-0-SW",
+    "changed": 16,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->17": 3,
+      "16->18": 3,
+      "17->18": 10
+    }
+  },
+  {
+    "name": "g2-packet-112-0-E",
+    "changed": 6,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->18": 3,
+      "17->19": 3
+    }
+  },
+  {
+    "name": "g2-packet-112-0-SW",
+    "changed": 8,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->17": 2,
+      "17->18": 6
+    }
+  },
+  {
+    "name": "g2-pax-80-0-E",
+    "changed": 13,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->18": 3,
+      "17->16": 7,
+      "17->19": 3
+    }
+  },
+  {
+    "name": "g2-pax-80-0-SW",
+    "changed": 64,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->17": 32,
+      "17->18": 32
+    }
+  },
+  {
+    "name": "g2-reefer-112-0-E",
+    "changed": 6,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->18": 3,
+      "17->19": 3
+    }
+  },
+  {
+    "name": "g2-reefer-112-0-SW",
+    "changed": 8,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->17": 2,
+      "17->18": 6
+    }
+  },
+  {
+    "name": "g2-tanker-80-0-E",
+    "changed": 1,
+    "alpha_changed": 0,
+    "pairs": {
+      "19->17": 1
+    }
+  },
+  {
+    "name": "g2-tanker-80-0-SW",
+    "changed": 0,
+    "alpha_changed": 0,
+    "pairs": {}
+  },
+  {
+    "name": "g3-barge-96-0-E",
+    "changed": 18,
+    "alpha_changed": 0,
+    "pairs": {
+      "131->17": 4,
+      "131->19": 5,
+      "132->16": 2,
+      "132->17": 2,
+      "132->18": 5
+    }
+  },
+  {
+    "name": "g3-barge-96-0-SW",
+    "changed": 16,
+    "alpha_changed": 0,
+    "pairs": {
+      "131->18": 8,
+      "132->17": 5,
+      "132->18": 3
+    }
+  },
+  {
+    "name": "g3-ropax-80-0-E",
+    "changed": 10,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->18": 4,
+      "18->17": 2,
+      "18->19": 4
+    }
+  },
+  {
+    "name": "g3-ropax-80-0-SW",
+    "changed": 4,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->17": 4
+    }
+  },
+  {
+    "name": "g3-roro-80-0-E",
+    "changed": 19,
+    "alpha_changed": 0,
+    "pairs": {
+      "16->18": 12,
+      "17->19": 7
+    }
+  },
+  {
+    "name": "g3-roro-80-0-SW",
+    "changed": 24,
+    "alpha_changed": 0,
+    "pairs": {
+      "17->18": 24
+    }
+  }
+]

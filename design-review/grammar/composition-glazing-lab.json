@@ -1,0 +1,108 @@
+{
+  "specimen": "specimen.wheelhouse",
+  "headings": [
+    "SW",
+    "E"
+  ],
+  "cases": [
+    {
+      "kind": "decal",
+      "id": "window.native-rectangle",
+      "params": {
+        "width": 1,
+        "height": 1
+      },
+      "label": "Native 1\u00d71"
+    },
+    {
+      "kind": "decal",
+      "id": "window.native-rectangle",
+      "params": {
+        "width": 2,
+        "height": 1
+      },
+      "label": "Native 2\u00d71"
+    },
+    {
+      "kind": "decal",
+      "id": "window.native-rectangle",
+      "params": {
+        "width": 1,
+        "height": 2
+      },
+      "label": "Native 1\u00d72"
+    },
+    {
+      "kind": "decal",
+      "id": "window.native-rectangle",
+      "params": {
+        "width": 2,
+        "height": 2
+      },
+      "label": "Native 2\u00d72"
+    },
+    {
+      "kind": "decal",
+      "id": "window.native-rectangle",
+      "params": {
+        "width": 2,
+        "height": 2,
+        "pitch": 5.5
+      },
+      "label": "Native 2\u00d72, pitch 5.5"
+    },
+    {
+      "kind": "decal",
+      "id": "window.conventional-row",
+      "params": {
+        "style": "bridge"
+      },
+      "label": "Conventional bridge"
+    },
+    {
+      "kind": "decal",
+      "id": "window.conventional-row",
+      "params": {
+        "style": "cabin"
+      },
+      "label": "Conventional cabin"
+    },
+    {
+      "kind": "decal",
+      "id": "window.inland-wheelhouse",
+      "params": {
+        "style": "small-panes"
+      },
+      "label": "Inland small-panes"
+    },
+    {
+      "kind": "decal",
+      "id": "window.inland-wheelhouse",
+      "params": {
+        "style": "divided-band"
+      },
+      "label": "Inland divided-band"
+    },
+    {
+      "kind": "decal",
+      "id": "window.inland-wheelhouse",
+      "params": {
+        "style": "narrow-glazing"
+      },
+      "label": "Inland narrow-glazing"
+    },
+    {
+      "kind": "decal",
+      "id": "window.inland-wheelhouse",
+      "params": {
+        "style": "broad-glazing"
+      },
+      "label": "Inland broad-glazing"
+    },
+    {
+      "kind": "decal",
+      "id": "window.gcv-fitted",
+      "label": "GCV fitted panes"
+    }
+  ]
+}

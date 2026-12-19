@@ -1,4 +1,4 @@
-"""Independent, face-local wheelhouse decal vocabulary for inland assemblies.
+"""Independent, face-local wheelhouse glazing layouts for inland assemblies.
 
 Coordinates are native sprite units (longitudinal coordinates already compressed
 by the heading). Decals are restricted to visible, near-axis-aligned walls.
@@ -40,7 +40,7 @@ def reroll(archetype, length, seed, old):
     rng = random.Random(f'{seed}:{archetype}:{length}:window-reroll:{old}')
     return rng.choices(styles, weights=[weights[s] for s in styles])[0]
 
-def decal(style, u, span, z, z0, z1):
+def layout_mask(style, u, span, z, z0, z1):
     # Centre windows on each wall, not from an arbitrary corner. The band is
     # deliberately only one or two native pixels tall on small wheelhouses.
     height = z1-z0

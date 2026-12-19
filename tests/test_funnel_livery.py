@@ -9,9 +9,9 @@ from src.palette import load_palette
 
 class FunnelLivery(unittest.TestCase):
     def test_reserved_red_ramp(self):
-        self.assertEqual(FUNNEL_LIVERY,(180,181,182,184))
+        self.assertEqual(FUNNEL_LIVERY,(162,163,164,165))
         self.assertEqual(funnel_ramp((40,42,43,44)),FUNNEL_LIVERY)
-        self.assertEqual(funnel_ramp((44,40,42,43)),(184,180,181,182))
+        self.assertEqual(funnel_ramp((44,40,42,43)),FUNNEL_LIVERY)
         for i in FUNNEL_LIVERY:
             r,g,b=load_palette()[3*i:3*i+3]
             self.assertGreater(r,max(g,b))

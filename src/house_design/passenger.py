@@ -5,6 +5,7 @@ from itertools import product
 
 import numpy as np
 
+from ..composition.funnel_meshes import cylinder_part
 from ..composer import generate
 from ..hull import SCALE, hull_rings, native_deck_profile
 from ..render_variants import design, rect
@@ -115,8 +116,7 @@ def passenger_variants(spec,f,g,n,combinations):
             home='aft-return'
             parts.append(aft)
             support.append(['lower-house','aft-return'])
-        stack=dict(name='funnel',cylinder=[sx,cy,sz-.12,radius,(3.6 if compact else 4.8)+(g==2)*.6],
-                   fixed=False,segments=24,smooth=True)
+        stack=cylinder_part('funnel',(sx,cy,sz-.12),radius,(3.6 if compact else 4.8)+(g==2)*.6)
         assert u<be<sx+radius and u<v<=b-.5
         parts.append(stack)
         support.append([home,'funnel'])

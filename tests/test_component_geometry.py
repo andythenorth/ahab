@@ -7,7 +7,7 @@ from src.component_geometry import chamfered_plan, box_plan, box_rings, coaming_
 from src.house_design.operations import footprint
 from src.house_design.structure_shader import roof_polygon
 from src.freight_layout.roof_rails import roof_sweep
-from src.house_design.material_profiles import HOUSE_FINISHES, DECK_BROWN, DECK_TAN, DECK_NEUTRAL, DECK_BROWN_CONTRAST, checkerboard
+from src.house_design.material_profiles import HOUSE_FINISHES, DECK_BROWN, DECK_TAN, DECK_NEUTRAL, DECK_BROWN_CONTRAST, HOUSE_ROOF_RESERVED, FUNNEL_RESERVED, FUNNEL_LIVERY, checkerboard
 from src.render_variants import mesh, coaming_parts
 from src.hull import SCALE
 
@@ -51,8 +51,14 @@ class ComponentGeometry(unittest.TestCase):
         self.assertEqual([p['box'] for p in ps],[list(q) for _,q in sections[1:]])
 
     def test_material_profiles_and_native_phase(self):
-        self.assertEqual(HOUSE_FINISHES,{'white':(11,13,14),'timber':(107,109,111),'ochre':(105,108,110)})
-        self.assertEqual((DECK_BROWN,DECK_TAN,DECK_NEUTRAL,DECK_BROWN_CONTRAST),((71,72),(109,110),(8,9),(71,73)))
+        # Current canonical materials; retained historical names are aliases,
+        # not independent ramps. Assert literal palette contracts.
+        self.assertEqual(HOUSE_FINISHES,{'white':(11,13,14),'timber':(107,109,111),'ochre':(107,109,111)})
+        self.assertEqual((DECK_BROWN,DECK_TAN,DECK_NEUTRAL,DECK_BROWN_CONTRAST),((71,72),(71,72),(8,9),(71,72)))
+        self.assertEqual(HOUSE_ROOF_RESERVED,tuple(range(40,48)))
+        self.assertEqual(FUNNEL_RESERVED,tuple(range(162,170)))
+        self.assertEqual(FUNNEL_LIVERY,(162,163,164,165))
+        self.assertNotIn(183,FUNNEL_RESERVED)
         for shape in ((0,3),(1,1),(5,7),(128,128)):
             np.testing.assert_array_equal(checkerboard(shape),np.indices(shape).sum(0)%2)
 

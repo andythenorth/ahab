@@ -1,0 +1,1286 @@
+[
+  {
+    "case": "2:bulker:80",
+    "seed": 42,
+    "ordinal": 0,
+    "hull": "collier-g2-80-r20-e",
+    "validation": "warn",
+    "findings": [
+      {
+        "precept": "P007",
+        "check": "P007.axis",
+        "status": "pass",
+        "detail": "Vertical cylinder extrusion",
+        "component": "funnel-stack",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P008",
+        "check": "P008.bridge_fit",
+        "status": "unchecked",
+        "detail": "No supported aperture plan",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.window_clearance",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.backing",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.backing_clearance",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "SE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "2 darkened, 0 lightened of 2 changed contact pixels",
+        "component": "",
+        "heading": "SE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "N",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+        "component": "",
+        "heading": "N",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "NE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+        "component": "",
+        "heading": "NE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "E",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+        "component": "",
+        "heading": "E",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "NW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+        "component": "",
+        "heading": "NW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "S",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+        "component": "",
+        "heading": "S",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "SW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+        "component": "",
+        "heading": "SW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "W",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+        "component": "",
+        "heading": "W",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P026",
+        "check": "P026.chromatic_isolation",
+        "status": "pass",
+        "detail": "Shared chromatic funnel indices across sampled headings: []",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P026",
+        "check": "P026.neutral_isolation",
+        "status": "pass",
+        "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [2, 3, 4]/[]",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      }
+    ],
+    "implemented_checks": {
+      "P007.axis": "P007",
+      "P008.bridge_fit": "P008",
+      "P017.window_clearance": "P017",
+      "P017.backing": "P017",
+      "P017.backing_clearance": "P017",
+      "P007.contact_surface": "P007",
+      "P007.contact_darkening": "P007",
+      "P026.chromatic_isolation": "P026",
+      "P026.neutral_isolation": "P026"
+    },
+    "suppression_policy": {
+      "P007.axis": [
+        "owner-approval"
+      ],
+      "P008.bridge_fit": [
+        "owner-approval",
+        "reviewed-exception"
+      ],
+      "P017.window_clearance": [
+        "owner-approval"
+      ],
+      "P017.backing": [
+        "owner-approval"
+      ],
+      "P017.backing_clearance": [
+        "owner-approval"
+      ],
+      "P007.contact_surface": [
+        "owner-approval"
+      ],
+      "P007.contact_darkening": [
+        "owner-approval"
+      ],
+      "P026.chromatic_isolation": [
+        "owner-approval"
+      ],
+      "P026.neutral_isolation": [
+        "owner-approval"
+      ]
+    },
+    "unchecked_precepts": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005",
+      "P006",
+      "P009",
+      "P010",
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P015",
+      "P016",
+      "P018",
+      "P019",
+      "P020",
+      "P021",
+      "P022",
+      "P023",
+      "P024",
+      "P025",
+      "P027",
+      "P028",
+      "P029",
+      "P030",
+      "P031",
+      "P032",
+      "P033",
+      "P034",
+      "P035"
+    ],
+    "partial_precepts": [
+      "P007",
+      "P008",
+      "P017",
+      "P026"
+    ],
+    "suppressions": [],
+    "blocked": false
+  },
+  {
+    "case": "2:bulker:96",
+    "seed": 42,
+    "ordinal": 0,
+    "hull": "collier-g2-96-r20-e",
+    "validation": "warn",
+    "findings": [
+      {
+        "precept": "P007",
+        "check": "P007.axis",
+        "status": "pass",
+        "detail": "Vertical cylinder extrusion",
+        "component": "funnel-stack",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P008",
+        "check": "P008.bridge_fit",
+        "status": "unchecked",
+        "detail": "No supported aperture plan",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.window_clearance",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.backing",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.backing_clearance",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "SE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+        "component": "",
+        "heading": "SE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "N",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+        "component": "",
+        "heading": "N",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "NE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "5 darkened, 0 lightened of 5 changed contact pixels",
+        "component": "",
+        "heading": "NE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "E",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+        "component": "",
+        "heading": "E",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "NW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+        "component": "",
+        "heading": "NW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "S",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+        "component": "",
+        "heading": "S",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "SW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "5 darkened, 0 lightened of 5 changed contact pixels",
+        "component": "",
+        "heading": "SW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "W",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+        "component": "",
+        "heading": "W",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P026",
+        "check": "P026.chromatic_isolation",
+        "status": "pass",
+        "detail": "Shared chromatic funnel indices across sampled headings: []",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P026",
+        "check": "P026.neutral_isolation",
+        "status": "pass",
+        "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [2, 3, 4]/[]",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      }
+    ],
+    "implemented_checks": {
+      "P007.axis": "P007",
+      "P008.bridge_fit": "P008",
+      "P017.window_clearance": "P017",
+      "P017.backing": "P017",
+      "P017.backing_clearance": "P017",
+      "P007.contact_surface": "P007",
+      "P007.contact_darkening": "P007",
+      "P026.chromatic_isolation": "P026",
+      "P026.neutral_isolation": "P026"
+    },
+    "suppression_policy": {
+      "P007.axis": [
+        "owner-approval"
+      ],
+      "P008.bridge_fit": [
+        "owner-approval",
+        "reviewed-exception"
+      ],
+      "P017.window_clearance": [
+        "owner-approval"
+      ],
+      "P017.backing": [
+        "owner-approval"
+      ],
+      "P017.backing_clearance": [
+        "owner-approval"
+      ],
+      "P007.contact_surface": [
+        "owner-approval"
+      ],
+      "P007.contact_darkening": [
+        "owner-approval"
+      ],
+      "P026.chromatic_isolation": [
+        "owner-approval"
+      ],
+      "P026.neutral_isolation": [
+        "owner-approval"
+      ]
+    },
+    "unchecked_precepts": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005",
+      "P006",
+      "P009",
+      "P010",
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P015",
+      "P016",
+      "P018",
+      "P019",
+      "P020",
+      "P021",
+      "P022",
+      "P023",
+      "P024",
+      "P025",
+      "P027",
+      "P028",
+      "P029",
+      "P030",
+      "P031",
+      "P032",
+      "P033",
+      "P034",
+      "P035"
+    ],
+    "partial_precepts": [
+      "P007",
+      "P008",
+      "P017",
+      "P026"
+    ],
+    "suppressions": [],
+    "blocked": false
+  },
+  {
+    "case": "2:bulker:112",
+    "seed": 42,
+    "ordinal": 0,
+    "hull": "collier-g2-112-r20-a",
+    "validation": "warn",
+    "findings": [
+      {
+        "precept": "P007",
+        "check": "P007.axis",
+        "status": "pass",
+        "detail": "Vertical cylinder extrusion",
+        "component": "funnel-stack",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P008",
+        "check": "P008.bridge_fit",
+        "status": "unchecked",
+        "detail": "No supported aperture plan",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.window_clearance",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.backing",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.backing_clearance",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "SE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+        "component": "",
+        "heading": "SE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "N",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+        "component": "",
+        "heading": "N",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "NE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+        "component": "",
+        "heading": "NE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "E",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+        "component": "",
+        "heading": "E",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "NW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+        "component": "",
+        "heading": "NW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "S",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+        "component": "",
+        "heading": "S",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "SW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "8 darkened, 0 lightened of 8 changed contact pixels",
+        "component": "",
+        "heading": "SW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "W",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "3 darkened, 0 lightened of 3 changed contact pixels",
+        "component": "",
+        "heading": "W",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P026",
+        "check": "P026.chromatic_isolation",
+        "status": "pass",
+        "detail": "Shared chromatic funnel indices across sampled headings: []",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P026",
+        "check": "P026.neutral_isolation",
+        "status": "pass",
+        "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [2, 3, 4]/[]",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      }
+    ],
+    "implemented_checks": {
+      "P007.axis": "P007",
+      "P008.bridge_fit": "P008",
+      "P017.window_clearance": "P017",
+      "P017.backing": "P017",
+      "P017.backing_clearance": "P017",
+      "P007.contact_surface": "P007",
+      "P007.contact_darkening": "P007",
+      "P026.chromatic_isolation": "P026",
+      "P026.neutral_isolation": "P026"
+    },
+    "suppression_policy": {
+      "P007.axis": [
+        "owner-approval"
+      ],
+      "P008.bridge_fit": [
+        "owner-approval",
+        "reviewed-exception"
+      ],
+      "P017.window_clearance": [
+        "owner-approval"
+      ],
+      "P017.backing": [
+        "owner-approval"
+      ],
+      "P017.backing_clearance": [
+        "owner-approval"
+      ],
+      "P007.contact_surface": [
+        "owner-approval"
+      ],
+      "P007.contact_darkening": [
+        "owner-approval"
+      ],
+      "P026.chromatic_isolation": [
+        "owner-approval"
+      ],
+      "P026.neutral_isolation": [
+        "owner-approval"
+      ]
+    },
+    "unchecked_precepts": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005",
+      "P006",
+      "P009",
+      "P010",
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P015",
+      "P016",
+      "P018",
+      "P019",
+      "P020",
+      "P021",
+      "P022",
+      "P023",
+      "P024",
+      "P025",
+      "P027",
+      "P028",
+      "P029",
+      "P030",
+      "P031",
+      "P032",
+      "P033",
+      "P034",
+      "P035"
+    ],
+    "partial_precepts": [
+      "P007",
+      "P008",
+      "P017",
+      "P026"
+    ],
+    "suppressions": [],
+    "blocked": false
+  },
+  {
+    "case": "2:bulker:128",
+    "seed": 42,
+    "ordinal": 0,
+    "hull": "collier-g2-128-r20-a",
+    "validation": "warn",
+    "findings": [
+      {
+        "precept": "P007",
+        "check": "P007.axis",
+        "status": "pass",
+        "detail": "Vertical cylinder extrusion",
+        "component": "funnel-stack",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P008",
+        "check": "P008.bridge_fit",
+        "status": "unchecked",
+        "detail": "No supported aperture plan",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.window_clearance",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.backing",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P017",
+        "check": "P017.backing_clearance",
+        "status": "unchecked",
+        "detail": "No visible light with explicit evidence",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "SE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+        "component": "",
+        "heading": "SE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "N",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+        "component": "",
+        "heading": "N",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "NE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "7 darkened, 0 lightened of 7 changed contact pixels",
+        "component": "",
+        "heading": "NE",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "E",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+        "component": "",
+        "heading": "E",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "NW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+        "component": "",
+        "heading": "NW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "S",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "6 darkened, 0 lightened of 6 changed contact pixels",
+        "component": "",
+        "heading": "S",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "SW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "7 darkened, 0 lightened of 7 changed contact pixels",
+        "component": "",
+        "heading": "SW",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_surface",
+        "status": "pass",
+        "detail": "0 changed pixels outside unprotected visible horizontal structure faces",
+        "component": "",
+        "heading": "W",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P007",
+        "check": "P007.contact_darkening",
+        "status": "pass",
+        "detail": "4 darkened, 0 lightened of 4 changed contact pixels",
+        "component": "",
+        "heading": "W",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P026",
+        "check": "P026.chromatic_isolation",
+        "status": "pass",
+        "detail": "Shared chromatic funnel indices across sampled headings: []",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      },
+      {
+        "precept": "P026",
+        "check": "P026.neutral_isolation",
+        "status": "pass",
+        "detail": "Body outside reserved ramp: []; shared body: []; reserved outside funnel: []; cap/band overlaps: [1, 2, 3, 4]/[]",
+        "component": "",
+        "heading": "",
+        "reason": "",
+        "reference": ""
+      }
+    ],
+    "implemented_checks": {
+      "P007.axis": "P007",
+      "P008.bridge_fit": "P008",
+      "P017.window_clearance": "P017",
+      "P017.backing": "P017",
+      "P017.backing_clearance": "P017",
+      "P007.contact_surface": "P007",
+      "P007.contact_darkening": "P007",
+      "P026.chromatic_isolation": "P026",
+      "P026.neutral_isolation": "P026"
+    },
+    "suppression_policy": {
+      "P007.axis": [
+        "owner-approval"
+      ],
+      "P008.bridge_fit": [
+        "owner-approval",
+        "reviewed-exception"
+      ],
+      "P017.window_clearance": [
+        "owner-approval"
+      ],
+      "P017.backing": [
+        "owner-approval"
+      ],
+      "P017.backing_clearance": [
+        "owner-approval"
+      ],
+      "P007.contact_surface": [
+        "owner-approval"
+      ],
+      "P007.contact_darkening": [
+        "owner-approval"
+      ],
+      "P026.chromatic_isolation": [
+        "owner-approval"
+      ],
+      "P026.neutral_isolation": [
+        "owner-approval"
+      ]
+    },
+    "unchecked_precepts": [
+      "P001",
+      "P002",
+      "P003",
+      "P004",
+      "P005",
+      "P006",
+      "P009",
+      "P010",
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P015",
+      "P016",
+      "P018",
+      "P019",
+      "P020",
+      "P021",
+      "P022",
+      "P023",
+      "P024",
+      "P025",
+      "P027",
+      "P028",
+      "P029",
+      "P030",
+      "P031",
+      "P032",
+      "P033",
+      "P034",
+      "P035"
+    ],
+    "partial_precepts": [
+      "P007",
+      "P008",
+      "P017",
+      "P026"
+    ],
+    "suppressions": [],
+    "blocked": false
+  }
+]

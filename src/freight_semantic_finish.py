@@ -1,6 +1,7 @@
 """R99 semantic finishing: native surface hits, no manual sprite edits."""
 import numpy as np
-from .house_design.material_profiles import funnel_ramp
+from .house_design.material_profiles import funnel_ramp, canonical_funnel_enabled
+from .house_design.structure_shader import canonical_funnel
 from .hull import HEADING_DEGREES
 from .cargo_liner_finish_r84 import apply
 
@@ -80,6 +81,9 @@ def funnel_finish(m,j,base,depth=2,ports='none',divider=False,funnel='original',
     out[row,col]=5 if ports=='in' else 136;placed.append((row,col))
    audit.update(band_pixels=int(band.sum()),portholes=len(placed),third_join_pixels=int((band&join).sum()))
   if name.startswith('funnel') and 'cylinder' in p and funnel!='original':
+   if canonical_funnel_enabled():
+    mask=canonical_funnel(out,v&actual,n,z,p['cylinder'],j['heading'])
+    audit['funnel_pixels']=int(mask.sum());continue
    cx,cy,zz,rad,h=p['cylinder']; side=v&actual&(abs(n[...,2])<.6); roof=v&actual&(n[...,2]>.7)
    # Stable screen-left to right radial lighting. The view horizontal axis is perpendicular to the near vector.
    ux=(np.cos(angle)+np.sin(angle))/np.sqrt(2);uy=(np.cos(angle)-np.sin(angle))/np.sqrt(2)
@@ -99,7 +103,7 @@ def funnel_finish(m,j,base,depth=2,ports='none',divider=False,funnel='original',
  if divider:
   # R78 break is authored at 13.7. Trace the last visible loft-deck column,
   # not an arbitrary image coordinate. The bulkhead itself is subpixel in SW.
-  cut=13.7; deck=(m['hids']==6)&eligible&(hn[...,2]>.88)&(hx<=cut+.001)&(hx>=cut-1.02)&np.isin(base,[40,41,42,43,44,45,109,110]);out[deck]=32;audit['divider_pixels']=int(deck.sum())
+  cut=13.7; deck=(m['hids']==6)&eligible&(hn[...,2]>.88)&(hx<=cut+.001)&(hx>=cut-1.02)&np.isin(base,[70,71,72,73,74,75,109,110]);out[deck]=32;audit['divider_pixels']=int(deck.sum())
  assert np.array_equal(out!=0,base!=0);assert not ((out!=base)&m['equipment']).any();audit['changed']=int((out!=base).sum());return out,audit
 
 def finish(m,recipe,parts,heading):
@@ -134,7 +138,7 @@ def finish(m,recipe,parts,heading):
    from src.house_design.surface_geometry import distpoly
    yy,xx=np.indices(b.shape)
    # Deck plane of the island is distinct from the raised side wall.
-   decktop=(hits==i)&actual&(m['normals'][...,2]>.88)&~equip&(x>=f)&(x<=a)&np.isin(o,[40,41,42,43,44,45]);o[decktop]=41+(xx[decktop]+yy[decktop])%2
+   decktop=(hits==i)&actual&(m['normals'][...,2]>.88)&~equip&(x>=f)&(x<=a)&np.isin(o,[40,41,42,43,44,45]);o[decktop]=71+(xx[decktop]+yy[decktop])%2
    has_crown=any(p['name']=='crown-bridge' for p in parts)
    for pi,part in enumerate(parts,1):
     if part['name']=='wheelhouse' and not has_crown:
@@ -160,7 +164,7 @@ def finish(m,recipe,parts,heading):
     for old,new in zip(range(136,143),[8,9,10,11,12,14,15]):o[safe&(prev==old)]=new
     # Deck and house-roof colours: only exposed roof/deck surfaces, not wall decals.
     deck=((hits==0)&np.isin(m['hids'],[2,6])&m['eligible'])|((hits>0)&actual&(m['normals'][...,2]>.88))
-    for old,new in [(40,4),(41,5),(42,6),(43,7),(44,6),(45,7),(106,5),(108,5),(109,6),(110,7)]:o[safe&(deck|(hits==i))&(prev==old)]=new
+    for old,new in [(40,4),(41,5),(42,6),(43,7),(44,6),(45,7),(70,4),(71,5),(72,6),(73,7),(74,6),(75,7),(106,5),(108,5),(109,6),(110,7)]:o[safe&(deck|(hits==i))&(prev==old)]=new
     for row,col in placed:o[row,col]=5 if depth==1 else 7
    assert np.array_equal(o!=0,m['hinted']!=0);assert not np.any((o!=m['hinted'])&equip)
    return o

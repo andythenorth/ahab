@@ -1,0 +1,1395 @@
+{
+  "previews": {
+    "hull.purple": [
+      {
+        "file": "hull.purple-E.png",
+        "label": "E",
+        "specimen": "specimen.deckhouse",
+        "heading": "E"
+      },
+      {
+        "file": "hull.purple-SW.png",
+        "label": "SW",
+        "specimen": "specimen.deckhouse",
+        "heading": "SW"
+      },
+      {
+        "file": "hull.purple-N.png",
+        "label": "N",
+        "specimen": "specimen.deckhouse",
+        "heading": "N"
+      },
+      {
+        "file": "hull.purple-NE.png",
+        "label": "NE",
+        "specimen": "specimen.deckhouse",
+        "heading": "NE"
+      }
+    ],
+    "house.white": [
+      {
+        "file": "house.white-E.png",
+        "label": "E \u00b7 view lighting",
+        "specimen": "specimen.deckhouse",
+        "heading": "E"
+      },
+      {
+        "file": "house.white-SW.png",
+        "label": "SW \u00b7 view lighting",
+        "specimen": "specimen.deckhouse",
+        "heading": "SW"
+      },
+      {
+        "file": "house.white-N.png",
+        "label": "N \u00b7 view lighting",
+        "specimen": "specimen.deckhouse",
+        "heading": "N"
+      },
+      {
+        "file": "house.white-NE.png",
+        "label": "NE \u00b7 view lighting",
+        "specimen": "specimen.deckhouse",
+        "heading": "NE"
+      }
+    ],
+    "house.timber": [
+      {
+        "file": "house.timber-E.png",
+        "label": "E \u00b7 view lighting",
+        "specimen": "specimen.deckhouse",
+        "heading": "E"
+      },
+      {
+        "file": "house.timber-SW.png",
+        "label": "SW \u00b7 view lighting",
+        "specimen": "specimen.deckhouse",
+        "heading": "SW"
+      },
+      {
+        "file": "house.timber-N.png",
+        "label": "N \u00b7 view lighting",
+        "specimen": "specimen.deckhouse",
+        "heading": "N"
+      },
+      {
+        "file": "house.timber-NE.png",
+        "label": "NE \u00b7 view lighting",
+        "specimen": "specimen.deckhouse",
+        "heading": "NE"
+      }
+    ],
+    "deck.brown": [
+      {
+        "file": "deck.brown-E.png",
+        "label": "E",
+        "specimen": "specimen.deck",
+        "heading": "E"
+      },
+      {
+        "file": "deck.brown-SW.png",
+        "label": "SW",
+        "specimen": "specimen.deck",
+        "heading": "SW"
+      },
+      {
+        "file": "deck.brown-N.png",
+        "label": "N",
+        "specimen": "specimen.deck",
+        "heading": "N"
+      },
+      {
+        "file": "deck.brown-NE.png",
+        "label": "NE",
+        "specimen": "specimen.deck",
+        "heading": "NE"
+      }
+    ],
+    "deck.neutral": [
+      {
+        "file": "deck.neutral-E.png",
+        "label": "E",
+        "specimen": "specimen.deck",
+        "heading": "E"
+      },
+      {
+        "file": "deck.neutral-SW.png",
+        "label": "SW",
+        "specimen": "specimen.deck",
+        "heading": "SW"
+      },
+      {
+        "file": "deck.neutral-N.png",
+        "label": "N",
+        "specimen": "specimen.deck",
+        "heading": "N"
+      },
+      {
+        "file": "deck.neutral-NE.png",
+        "label": "NE",
+        "specimen": "specimen.deck",
+        "heading": "NE"
+      }
+    ],
+    "roof.wheelhouse-tonal": [
+      {
+        "file": "roof.wheelhouse-tonal-E.png",
+        "label": "E",
+        "specimen": "specimen.deck",
+        "heading": "E"
+      },
+      {
+        "file": "roof.wheelhouse-tonal-SW.png",
+        "label": "SW",
+        "specimen": "specimen.deck",
+        "heading": "SW"
+      },
+      {
+        "file": "roof.wheelhouse-tonal-N.png",
+        "label": "N",
+        "specimen": "specimen.deck",
+        "heading": "N"
+      },
+      {
+        "file": "roof.wheelhouse-tonal-NE.png",
+        "label": "NE",
+        "specimen": "specimen.deck",
+        "heading": "NE"
+      }
+    ],
+    "funnel.painted-steel": [
+      {
+        "file": "funnel.painted-steel-E.png",
+        "label": "E",
+        "specimen": "specimen.funnel",
+        "heading": "E"
+      },
+      {
+        "file": "funnel.painted-steel-SW.png",
+        "label": "SW",
+        "specimen": "specimen.funnel",
+        "heading": "SW"
+      },
+      {
+        "file": "funnel.painted-steel-N.png",
+        "label": "N",
+        "specimen": "specimen.funnel",
+        "heading": "N"
+      },
+      {
+        "file": "funnel.painted-steel-NE.png",
+        "label": "NE",
+        "specimen": "specimen.funnel",
+        "heading": "NE"
+      }
+    ],
+    "window.rectangle-1x1": [
+      {
+        "file": "window.rectangle-1x1-E.png",
+        "label": "1\u00d71 \u00b7 E",
+        "specimen": "specimen.wheelhouse",
+        "heading": "E"
+      },
+      {
+        "file": "window.rectangle-1x1-SW.png",
+        "label": "1\u00d71 \u00b7 SW",
+        "specimen": "specimen.wheelhouse",
+        "heading": "SW"
+      }
+    ],
+    "window.rectangle-2x1": [
+      {
+        "file": "window.rectangle-2x1-E.png",
+        "label": "2\u00d71 \u00b7 E",
+        "specimen": "specimen.wheelhouse",
+        "heading": "E"
+      },
+      {
+        "file": "window.rectangle-2x1-SW.png",
+        "label": "2\u00d71 \u00b7 SW",
+        "specimen": "specimen.wheelhouse",
+        "heading": "SW"
+      }
+    ],
+    "window.rectangle-1x2": [
+      {
+        "file": "window.rectangle-1x2-E.png",
+        "label": "1\u00d72 \u00b7 E",
+        "specimen": "specimen.wheelhouse",
+        "heading": "E"
+      },
+      {
+        "file": "window.rectangle-1x2-SW.png",
+        "label": "1\u00d72 \u00b7 SW",
+        "specimen": "specimen.wheelhouse",
+        "heading": "SW"
+      }
+    ],
+    "window.rectangle-2x2": [
+      {
+        "file": "window.rectangle-2x2-E.png",
+        "label": "2\u00d72 \u00b7 E",
+        "specimen": "specimen.wheelhouse",
+        "heading": "E"
+      },
+      {
+        "file": "window.rectangle-2x2-SW.png",
+        "label": "2\u00d72 \u00b7 SW",
+        "specimen": "specimen.wheelhouse",
+        "heading": "SW"
+      }
+    ],
+    "porthole.single": [
+      {
+        "file": "porthole.single-E.png",
+        "label": "1\u00d71 \u00b7 E",
+        "specimen": "specimen.wheelhouse",
+        "heading": "E"
+      },
+      {
+        "file": "porthole.single-SW.png",
+        "label": "1\u00d71 \u00b7 SW",
+        "specimen": "specimen.wheelhouse",
+        "heading": "SW"
+      }
+    ],
+    "door.solid-1x2": [
+      {
+        "file": "door.solid-1x2-E.png",
+        "label": "1\u00d72 \u00b7 E",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "E"
+      },
+      {
+        "file": "door.solid-1x2-SW.png",
+        "label": "1\u00d72 \u00b7 SW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "SW"
+      },
+      {
+        "file": "door.solid-1x2-NE.png",
+        "label": "1\u00d72 \u00b7 NE",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NE"
+      },
+      {
+        "file": "door.solid-1x2-NW.png",
+        "label": "1\u00d72 \u00b7 NW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NW"
+      }
+    ],
+    "door.solid-1x3": [
+      {
+        "file": "door.solid-1x3-E.png",
+        "label": "1\u00d73 \u00b7 E",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "E"
+      },
+      {
+        "file": "door.solid-1x3-SW.png",
+        "label": "1\u00d73 \u00b7 SW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "SW"
+      },
+      {
+        "file": "door.solid-1x3-NE.png",
+        "label": "1\u00d73 \u00b7 NE",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NE"
+      },
+      {
+        "file": "door.solid-1x3-NW.png",
+        "label": "1\u00d73 \u00b7 NW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NW"
+      }
+    ],
+    "door.solid-2x2": [
+      {
+        "file": "door.solid-2x2-SW.png",
+        "label": "2\u00d72 \u00b7 SW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "SW"
+      },
+      {
+        "file": "door.solid-2x2-NE.png",
+        "label": "2\u00d72 \u00b7 NE",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NE"
+      },
+      {
+        "file": "door.solid-2x2-NW.png",
+        "label": "2\u00d72 \u00b7 NW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NW"
+      }
+    ],
+    "door.solid-2x3": [
+      {
+        "file": "door.solid-2x3-SW.png",
+        "label": "2\u00d73 \u00b7 SW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "SW"
+      },
+      {
+        "file": "door.solid-2x3-NE.png",
+        "label": "2\u00d73 \u00b7 NE",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NE"
+      },
+      {
+        "file": "door.solid-2x3-NW.png",
+        "label": "2\u00d73 \u00b7 NW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NW"
+      }
+    ],
+    "door.panelled-1x3": [
+      {
+        "file": "door.panelled-1x3-E.png",
+        "label": "1\u00d73 \u00b7 E",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "E"
+      },
+      {
+        "file": "door.panelled-1x3-SW.png",
+        "label": "1\u00d73 \u00b7 SW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "SW"
+      },
+      {
+        "file": "door.panelled-1x3-NE.png",
+        "label": "1\u00d73 \u00b7 NE",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NE"
+      },
+      {
+        "file": "door.panelled-1x3-NW.png",
+        "label": "1\u00d73 \u00b7 NW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NW"
+      }
+    ],
+    "vent.recess-1x1": [
+      {
+        "file": "vent.recess-1x1-E.png",
+        "label": "1\u00d71 \u00b7 E",
+        "specimen": "specimen.wheelhouse",
+        "heading": "E"
+      },
+      {
+        "file": "vent.recess-1x1-SW.png",
+        "label": "1\u00d71 \u00b7 SW",
+        "specimen": "specimen.wheelhouse",
+        "heading": "SW"
+      }
+    ],
+    "vent.recess-2x1": [
+      {
+        "file": "vent.recess-2x1-E.png",
+        "label": "2\u00d71 \u00b7 E",
+        "specimen": "specimen.wheelhouse",
+        "heading": "E"
+      },
+      {
+        "file": "vent.recess-2x1-SW.png",
+        "label": "2\u00d71 \u00b7 SW",
+        "specimen": "specimen.wheelhouse",
+        "heading": "SW"
+      }
+    ],
+    "light.port": [
+      {
+        "file": "light.port-NE.png",
+        "label": "1\u00d71 \u00b7 NE",
+        "specimen": "specimen.mast",
+        "heading": "NE"
+      },
+      {
+        "file": "light.port-SW.png",
+        "label": "1\u00d71 \u00b7 SW",
+        "specimen": "specimen.mast",
+        "heading": "SW"
+      }
+    ],
+    "light.starboard": [
+      {
+        "file": "light.starboard-NE.png",
+        "label": "1\u00d71 \u00b7 NE",
+        "specimen": "specimen.mast",
+        "heading": "NE"
+      },
+      {
+        "file": "light.starboard-SW.png",
+        "label": "1\u00d71 \u00b7 SW",
+        "specimen": "specimen.mast",
+        "heading": "SW"
+      }
+    ],
+    "light.port-housed": [
+      {
+        "file": "light.port-housed-SW.png",
+        "label": "3\u00d71 \u00b7 SW",
+        "specimen": "specimen.wheelhouse",
+        "heading": "SW"
+      }
+    ],
+    "light.starboard-housed": [
+      {
+        "file": "light.starboard-housed-NE.png",
+        "label": "3\u00d71 \u00b7 NE",
+        "specimen": "specimen.wheelhouse",
+        "heading": "NE"
+      }
+    ],
+    "wheelhouse.r26-reference": [
+      {
+        "file": "wheelhouse.r26-reference-80-compact-timber-mast-5.4-SW.png",
+        "label": "80-compact-timber-mast-5.4 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "80-compact-timber-mast-5.4"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-80-compact-timber-mast-5.4-E.png",
+        "label": "80-compact-timber-mast-5.4 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "80-compact-timber-mast-5.4"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-96-standard-timber-mast-6.7-SW.png",
+        "label": "96-standard-timber-mast-6.7 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "96-standard-timber-mast-6.7"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-96-standard-timber-mast-6.7-E.png",
+        "label": "96-standard-timber-mast-6.7 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "96-standard-timber-mast-6.7"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-96-broad-timber-mast-6.7-SW.png",
+        "label": "96-broad-timber-mast-6.7 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "96-broad-timber-mast-6.7"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-96-broad-timber-mast-6.7-E.png",
+        "label": "96-broad-timber-mast-6.7 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "96-broad-timber-mast-6.7"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-112-standard-timber-mast-11.8-SW.png",
+        "label": "112-standard-timber-mast-11.8 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "112-standard-timber-mast-11.8"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-112-standard-timber-mast-11.8-E.png",
+        "label": "112-standard-timber-mast-11.8 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "112-standard-timber-mast-11.8"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-112-broad-timber-mast-11.8-SW.png",
+        "label": "112-broad-timber-mast-11.8 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "112-broad-timber-mast-11.8"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-112-broad-timber-mast-11.8-E.png",
+        "label": "112-broad-timber-mast-11.8 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "112-broad-timber-mast-11.8"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-128-standard-timber-mast-13-SW.png",
+        "label": "128-standard-timber-mast-13 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "128-standard-timber-mast-13"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-128-standard-timber-mast-13-E.png",
+        "label": "128-standard-timber-mast-13 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "128-standard-timber-mast-13"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-112-standard-white-mast-11.8-SW.png",
+        "label": "112-standard-white-mast-11.8 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "112-standard-white-mast-11.8"
+        }
+      },
+      {
+        "file": "wheelhouse.r26-reference-112-standard-white-mast-11.8-E.png",
+        "label": "112-standard-white-mast-11.8 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "112-standard-white-mast-11.8"
+        }
+      }
+    ],
+    "wheelhouse.gcv-white-112": [
+      {
+        "file": "wheelhouse.gcv-white-112-SW.png",
+        "label": "SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "wheelhouse.gcv-white-112-NW.png",
+        "label": "NW",
+        "heading": "NW",
+        "parameters": {}
+      },
+      {
+        "file": "wheelhouse.gcv-white-112-E.png",
+        "label": "E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "wheelhouse.mail-timber-80": [
+      {
+        "file": "wheelhouse.mail-timber-80-SW.png",
+        "label": "SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "wheelhouse.mail-timber-80-SE.png",
+        "label": "SE",
+        "heading": "SE",
+        "parameters": {}
+      },
+      {
+        "file": "wheelhouse.mail-timber-80-E.png",
+        "label": "E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "mast.collier-t-solid": [
+      {
+        "file": "mast.collier-t-solid-5.4-NW.png",
+        "label": "5.4 \u00b7 NW",
+        "heading": "NW",
+        "parameters": {
+          "height": 5.4
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-5.4-E.png",
+        "label": "5.4 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "height": 5.4
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-5.4-SW.png",
+        "label": "5.4 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "height": 5.4
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-6.7-NW.png",
+        "label": "6.7 \u00b7 NW",
+        "heading": "NW",
+        "parameters": {
+          "height": 6.7
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-6.7-E.png",
+        "label": "6.7 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "height": 6.7
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-6.7-SW.png",
+        "label": "6.7 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "height": 6.7
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-9.5-NW.png",
+        "label": "9.5 \u00b7 NW",
+        "heading": "NW",
+        "parameters": {
+          "height": 9.5
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-9.5-E.png",
+        "label": "9.5 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "height": 9.5
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-9.5-SW.png",
+        "label": "9.5 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "height": 9.5
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-11.8-NW.png",
+        "label": "11.8 \u00b7 NW",
+        "heading": "NW",
+        "parameters": {
+          "height": 11.8
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-11.8-E.png",
+        "label": "11.8 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "height": 11.8
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-11.8-SW.png",
+        "label": "11.8 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "height": 11.8
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-13.0-NW.png",
+        "label": "13.0 \u00b7 NW",
+        "heading": "NW",
+        "parameters": {
+          "height": 13.0
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-13.0-E.png",
+        "label": "13.0 \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "height": 13.0
+        }
+      },
+      {
+        "file": "mast.collier-t-solid-13.0-SW.png",
+        "label": "13.0 \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "height": 13.0
+        }
+      }
+    ],
+    "specimen.mast": [
+      {
+        "file": "specimen.mast-NE.png",
+        "label": "Untreated \u00b7 NE",
+        "specimen": "specimen.mast",
+        "heading": "NE"
+      },
+      {
+        "file": "specimen.mast-SW.png",
+        "label": "Untreated \u00b7 SW",
+        "specimen": "specimen.mast",
+        "heading": "SW"
+      }
+    ],
+    "specimen.deckhouse": [
+      {
+        "file": "specimen.deckhouse-E.png",
+        "label": "Untreated \u00b7 E",
+        "specimen": "specimen.deckhouse",
+        "heading": "E"
+      },
+      {
+        "file": "specimen.deckhouse-SW.png",
+        "label": "Untreated \u00b7 SW",
+        "specimen": "specimen.deckhouse",
+        "heading": "SW"
+      },
+      {
+        "file": "specimen.deckhouse-N.png",
+        "label": "Untreated \u00b7 N",
+        "specimen": "specimen.deckhouse",
+        "heading": "N"
+      },
+      {
+        "file": "specimen.deckhouse-NE.png",
+        "label": "Untreated \u00b7 NE",
+        "specimen": "specimen.deckhouse",
+        "heading": "NE"
+      }
+    ],
+    "specimen.deck": [
+      {
+        "file": "specimen.deck-E.png",
+        "label": "Untreated \u00b7 E",
+        "specimen": "specimen.deck",
+        "heading": "E"
+      },
+      {
+        "file": "specimen.deck-SW.png",
+        "label": "Untreated \u00b7 SW",
+        "specimen": "specimen.deck",
+        "heading": "SW"
+      },
+      {
+        "file": "specimen.deck-N.png",
+        "label": "Untreated \u00b7 N",
+        "specimen": "specimen.deck",
+        "heading": "N"
+      },
+      {
+        "file": "specimen.deck-NE.png",
+        "label": "Untreated \u00b7 NE",
+        "specimen": "specimen.deck",
+        "heading": "NE"
+      }
+    ],
+    "specimen.wheelhouse": [
+      {
+        "file": "specimen.wheelhouse-E.png",
+        "label": "Untreated \u00b7 E",
+        "specimen": "specimen.wheelhouse",
+        "heading": "E"
+      },
+      {
+        "file": "specimen.wheelhouse-SW.png",
+        "label": "Untreated \u00b7 SW",
+        "specimen": "specimen.wheelhouse",
+        "heading": "SW"
+      },
+      {
+        "file": "specimen.wheelhouse-NE.png",
+        "label": "Untreated \u00b7 NE",
+        "specimen": "specimen.wheelhouse",
+        "heading": "NE"
+      },
+      {
+        "file": "specimen.wheelhouse-NW.png",
+        "label": "Untreated \u00b7 NW",
+        "specimen": "specimen.wheelhouse",
+        "heading": "NW"
+      }
+    ],
+    "specimen.wheelhouse-landing": [
+      {
+        "file": "specimen.wheelhouse-landing-E.png",
+        "label": "Untreated \u00b7 E",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "E"
+      },
+      {
+        "file": "specimen.wheelhouse-landing-SW.png",
+        "label": "Untreated \u00b7 SW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "SW"
+      },
+      {
+        "file": "specimen.wheelhouse-landing-NE.png",
+        "label": "Untreated \u00b7 NE",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NE"
+      },
+      {
+        "file": "specimen.wheelhouse-landing-SE.png",
+        "label": "Untreated \u00b7 SE",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "SE"
+      },
+      {
+        "file": "specimen.wheelhouse-landing-NW.png",
+        "label": "Untreated \u00b7 NW",
+        "specimen": "specimen.wheelhouse-landing",
+        "heading": "NW"
+      }
+    ],
+    "specimen.funnel": [
+      {
+        "file": "specimen.funnel-E.png",
+        "label": "Untreated \u00b7 E",
+        "specimen": "specimen.funnel",
+        "heading": "E"
+      },
+      {
+        "file": "specimen.funnel-SW.png",
+        "label": "Untreated \u00b7 SW",
+        "specimen": "specimen.funnel",
+        "heading": "SW"
+      },
+      {
+        "file": "specimen.funnel-N.png",
+        "label": "Untreated \u00b7 N",
+        "specimen": "specimen.funnel",
+        "heading": "N"
+      },
+      {
+        "file": "specimen.funnel-NE.png",
+        "label": "Untreated \u00b7 NE",
+        "specimen": "specimen.funnel",
+        "heading": "NE"
+      }
+    ],
+    "enclosure.r26-80-compact": [
+      {
+        "file": "enclosure.r26-80-compact-mesh-SW.png",
+        "label": "Neutral geometry \u00b7 SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "enclosure.r26-80-compact-mesh-E.png",
+        "label": "Neutral geometry \u00b7 E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "enclosure.r26-96-standard": [
+      {
+        "file": "enclosure.r26-96-standard-mesh-SW.png",
+        "label": "Neutral geometry \u00b7 SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "enclosure.r26-96-standard-mesh-E.png",
+        "label": "Neutral geometry \u00b7 E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "enclosure.r26-96-broad": [
+      {
+        "file": "enclosure.r26-96-broad-mesh-SW.png",
+        "label": "Neutral geometry \u00b7 SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "enclosure.r26-96-broad-mesh-E.png",
+        "label": "Neutral geometry \u00b7 E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "enclosure.r26-112-standard": [
+      {
+        "file": "enclosure.r26-112-standard-mesh-SW.png",
+        "label": "Neutral geometry \u00b7 SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "enclosure.r26-112-standard-mesh-E.png",
+        "label": "Neutral geometry \u00b7 E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "enclosure.r26-112-broad": [
+      {
+        "file": "enclosure.r26-112-broad-mesh-SW.png",
+        "label": "Neutral geometry \u00b7 SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "enclosure.r26-112-broad-mesh-E.png",
+        "label": "Neutral geometry \u00b7 E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "enclosure.r26-128-standard": [
+      {
+        "file": "enclosure.r26-128-standard-mesh-SW.png",
+        "label": "Neutral geometry \u00b7 SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "enclosure.r26-128-standard-mesh-E.png",
+        "label": "Neutral geometry \u00b7 E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "mast.solid-t": [
+      {
+        "file": "mast.solid-t-mesh-SW.png",
+        "label": "Neutral geometry \u00b7 SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "mast.solid-t-mesh-E.png",
+        "label": "Neutral geometry \u00b7 E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "fitting.roof-compass": [
+      {
+        "file": "fitting.roof-compass-mesh-SW.png",
+        "label": "Neutral geometry \u00b7 SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "fitting.roof-compass-mesh-E.png",
+        "label": "Neutral geometry \u00b7 E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "wing.merchant-panelled": [
+      {
+        "file": "wing.merchant-panelled-mesh-on-SW.png",
+        "label": "Neutral geometry \u00b7 on \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "enabled": true
+        }
+      },
+      {
+        "file": "wing.merchant-panelled-mesh-on-E.png",
+        "label": "Neutral geometry \u00b7 on \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "enabled": true
+        }
+      },
+      {
+        "file": "wing.merchant-panelled-mesh-off-SW.png",
+        "label": "Neutral geometry \u00b7 off \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "enabled": false
+        }
+      },
+      {
+        "file": "wing.merchant-panelled-mesh-off-E.png",
+        "label": "Neutral geometry \u00b7 off \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "enabled": false
+        }
+      }
+    ],
+    "fitting.roof-vent": [
+      {
+        "file": "fitting.roof-vent-mesh-SW.png",
+        "label": "Neutral geometry \u00b7 SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "fitting.roof-vent-mesh-E.png",
+        "label": "Neutral geometry \u00b7 E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "funnel.round": [
+      {
+        "file": "funnel.round-mesh-compact-SW.png",
+        "label": "Neutral geometry \u00b7 compact \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.round-mesh-compact-E.png",
+        "label": "Neutral geometry \u00b7 compact \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.round-mesh-standard-SW.png",
+        "label": "Neutral geometry \u00b7 standard \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.round-mesh-standard-E.png",
+        "label": "Neutral geometry \u00b7 standard \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.round-mesh-tall-SW.png",
+        "label": "Neutral geometry \u00b7 tall \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "tall"
+        }
+      },
+      {
+        "file": "funnel.round-mesh-tall-E.png",
+        "label": "Neutral geometry \u00b7 tall \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "tall"
+        }
+      }
+    ],
+    "funnel.oval": [
+      {
+        "file": "funnel.oval-mesh-compact-SW.png",
+        "label": "Neutral geometry \u00b7 compact \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.oval-mesh-compact-E.png",
+        "label": "Neutral geometry \u00b7 compact \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.oval-mesh-standard-SW.png",
+        "label": "Neutral geometry \u00b7 standard \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.oval-mesh-standard-E.png",
+        "label": "Neutral geometry \u00b7 standard \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.oval-mesh-large-SW.png",
+        "label": "Neutral geometry \u00b7 large \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "large"
+        }
+      },
+      {
+        "file": "funnel.oval-mesh-large-E.png",
+        "label": "Neutral geometry \u00b7 large \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "large"
+        }
+      },
+      {
+        "file": "funnel.oval-mesh-sloping-SW.png",
+        "label": "Neutral geometry \u00b7 sloping \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "sloping"
+        }
+      },
+      {
+        "file": "funnel.oval-mesh-sloping-E.png",
+        "label": "Neutral geometry \u00b7 sloping \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "sloping"
+        }
+      }
+    ],
+    "funnel.rounded-rectangle": [
+      {
+        "file": "funnel.rounded-rectangle-mesh-standard-SW.png",
+        "label": "Neutral geometry \u00b7 standard \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.rounded-rectangle-mesh-standard-E.png",
+        "label": "Neutral geometry \u00b7 standard \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.rounded-rectangle-mesh-sloping-SW.png",
+        "label": "Neutral geometry \u00b7 sloping \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "sloping"
+        }
+      },
+      {
+        "file": "funnel.rounded-rectangle-mesh-sloping-E.png",
+        "label": "Neutral geometry \u00b7 sloping \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "sloping"
+        }
+      },
+      {
+        "file": "funnel.rounded-rectangle-mesh-large-SW.png",
+        "label": "Neutral geometry \u00b7 large \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "large"
+        }
+      },
+      {
+        "file": "funnel.rounded-rectangle-mesh-large-E.png",
+        "label": "Neutral geometry \u00b7 large \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "large"
+        }
+      }
+    ],
+    "funnel.chamfered": [
+      {
+        "file": "funnel.chamfered-mesh-compact-SW.png",
+        "label": "Neutral geometry \u00b7 compact \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.chamfered-mesh-compact-E.png",
+        "label": "Neutral geometry \u00b7 compact \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.chamfered-mesh-standard-SW.png",
+        "label": "Neutral geometry \u00b7 standard \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.chamfered-mesh-standard-E.png",
+        "label": "Neutral geometry \u00b7 standard \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.chamfered-mesh-large-SW.png",
+        "label": "Neutral geometry \u00b7 large \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "large"
+        }
+      },
+      {
+        "file": "funnel.chamfered-mesh-large-E.png",
+        "label": "Neutral geometry \u00b7 large \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "large"
+        }
+      }
+    ],
+    "funnel.swept": [
+      {
+        "file": "funnel.swept-mesh-standard-SW.png",
+        "label": "Neutral geometry \u00b7 standard \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.swept-mesh-standard-E.png",
+        "label": "Neutral geometry \u00b7 standard \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.swept-mesh-large-SW.png",
+        "label": "Neutral geometry \u00b7 large \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "large"
+        }
+      },
+      {
+        "file": "funnel.swept-mesh-large-E.png",
+        "label": "Neutral geometry \u00b7 large \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "large"
+        }
+      }
+    ]
+  },
+  "applications": {
+    "gcv": {
+      "label": "Gen 2 gcv, 112px, seed 19, ordinal 0, coastal-g2-112-v1",
+      "images": [
+        {
+          "file": "application-gcv-E.png",
+          "label": "E"
+        },
+        {
+          "file": "application-gcv-SW.png",
+          "label": "SW"
+        }
+      ]
+    },
+    "bulker": {
+      "label": "Gen 2 bulker, 64px, seed 42, ordinal 0, coastal-g2-64-v1",
+      "images": [
+        {
+          "file": "application-bulker-E.png",
+          "label": "E"
+        },
+        {
+          "file": "application-bulker-SW.png",
+          "label": "SW"
+        }
+      ]
+    },
+    "pax": {
+      "label": "Gen 2 pax, 80px, seed 42, ordinal 0, pax-g2-80-white-h",
+      "images": [
+        {
+          "file": "application-pax-E.png",
+          "label": "E"
+        },
+        {
+          "file": "application-pax-SW.png",
+          "label": "SW"
+        }
+      ]
+    },
+    "mail": {
+      "label": "Gen 2 mail, 80px, seed 42, ordinal 0, mail-g2-80-packet",
+      "images": [
+        {
+          "file": "application-mail-E.png",
+          "label": "E"
+        },
+        {
+          "file": "application-mail-SW.png",
+          "label": "SW"
+        }
+      ]
+    },
+    "packet": {
+      "label": "Gen 2 packet, 112px, seed 42, ordinal 0, freight-g2-112-r99",
+      "images": [
+        {
+          "file": "application-packet-E.png",
+          "label": "E"
+        },
+        {
+          "file": "application-packet-SW.png",
+          "label": "SW"
+        }
+      ]
+    },
+    "reefer": {
+      "label": "Gen 2 reefer, 112px, seed 42, ordinal 0, freight-g2-112-r99",
+      "images": [
+        {
+          "file": "application-reefer-E.png",
+          "label": "E"
+        },
+        {
+          "file": "application-reefer-SW.png",
+          "label": "SW"
+        }
+      ]
+    },
+    "barge": {
+      "label": "Gen 2 barge, 96px, seed 42, ordinal 0, barge-reviewed-g2-96-v1",
+      "images": [
+        {
+          "file": "application-barge-E.png",
+          "label": "E"
+        },
+        {
+          "file": "application-barge-SW.png",
+          "label": "SW"
+        }
+      ]
+    },
+    "collier-r23": {
+      "label": "Gen 2 bulker, 96px, seed 42, ordinal 4, collier-g2-96-r20-e \u00b7 P-roof-mast",
+      "images": [
+        {
+          "file": "application-collier-r23-E.png",
+          "label": "E"
+        },
+        {
+          "file": "application-collier-r23-SW.png",
+          "label": "SW"
+        }
+      ]
+    }
+  },
+  "environment": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pillow": "12.3.0"
+  }
+}

@@ -1,3 +1,4 @@
+from src.composition.decals import paint_glazing
 from types import SimpleNamespace
 
 import numpy as np
@@ -123,7 +124,7 @@ def shade(r,m,heading,scale,*,paint=None,surface_data=False):
     sidewin=side&(u>.9)&(u<span-.9)&((u-.9)%3.8<2.4);endwin=(fore|back)&(uy>.8)&(uy<width-.8)&((uy-.8)%3.7<2.4)
    elif style=='ribbon':
     sidewin=side&(u>1.1)&(u<span-1.1)&((u-1.1)%7<5.5)
-   sel=wall&vertical&(loc[...,2]>zlo)&(loc[...,2]<zhi)&(sidewin|endwin);windows[sel]=np.where(light[sel]>.55,130,128)
+   sel=wall&vertical&(loc[...,2]>zlo)&(loc[...,2]<zhi)&(sidewin|endwin);paint_glazing(windows,sel,ln,heading=heading)
  assert np.array_equal(p!=0,vis)
  if surface_data:return p,ids,vents,windows,loc,ln,light
  return p,np.where(windows!=0,windows,np.where(vents!=0,vents,p)).astype(np.uint8),ids,vents,windows

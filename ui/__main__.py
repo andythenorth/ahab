@@ -97,6 +97,9 @@ def start_job(recipes,headings,export=False):
      dims=write_sheet(base_paths,sheet,layout=layout)
      public_recipe={k:v for k,v in r.items() if not k.startswith('_render_')}
      item=dict(recipe=public_recipe,images=paths,sheet='/runs/'+sheet.relative_to(RUNS).as_posix(),sheet_size=dims,geometry=result['geometry'][r['id']+'/P-adaptive'])
+     if candidate_records and 'navigation_plan' in candidate_records[0]:
+      item['navigation_plan']=candidate_records[0]['navigation_plan']
+      item['design_warnings']=sorted({w for rec in candidate_records for w in rec.get('design_warnings',[])})
      asset=result.get('hulls_by_recipe',{}).get(r['id'])
      if asset is not None and 'derived_asset_dir' in asset:
       relative=asset['derived_asset_dir']
@@ -186,12 +189,23 @@ class Handler(BaseHTTPRequestHandler):
   data=json.dumps(value).encode();self.send_response(status);self.send_header('Content-Type','application/json');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
  def serve(self,p):
   if not p.is_file():self.send_error(404);return
-  data=p.read_bytes();self.send_response(200);self.send_header('Content-Type',mimetypes.guess_type(str(p))[0] or 'application/octet-stream');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
+  data=p.read_bytes()
+  if p.parent==ROOT/'ui' and p.suffix=='.html':
+   from .navigation import with_navigation
+   data=with_navigation(data.decode('utf-8'),urlsplit(self.path).path).encode('utf-8')
+  self.send_response(200);self.send_header('Content-Type',mimetypes.guess_type(str(p))[0] or 'application/octet-stream');self.send_header('Content-Length',str(len(data)));self.end_headers();self.wfile.write(data)
  def do_GET(self):
   p=urlsplit(self.path).path
   if p=='/':return self.serve(ROOT/'ui/index.html')
   if p=='/primitives':return self.serve(ROOT/'ui/primitives.html')
   if p=='/equipment':return self.serve(ROOT/'ui/equipment.html')
+  if p in ('/materials','/decals','/components','/specimens','/meshes'):return self.serve(ROOT/'ui/composition.html')
+  if p in ('/api/composition/materials','/api/composition/decals','/api/composition/components','/api/composition/specimens','/api/composition/meshes'):
+   from src.composition.catalogue import catalogue
+   return self.send_json(catalogue(p.rsplit('/',1)[-1]))
+  if p.startswith('/composition-previews/'):
+   dest=(ROOT/'composition-previews'/p[len('/composition-previews/'):]).resolve()
+   if dest.is_relative_to((ROOT/'composition-previews').resolve()):return self.serve(dest)
   if p.startswith('/equipment-previews/'):
    dest=(ROOT/'equipment-previews'/p[len('/equipment-previews/'):]).resolve()
    if dest.is_relative_to((ROOT/'equipment-previews').resolve()):return self.serve(dest)
@@ -239,18 +253,18 @@ class Handler(BaseHTTPRequestHandler):
     if not ns:raise ValueError('No compatible sizes')
     if len(ns)>1 and count>8:raise ValueError('Full range: max 8 per size')
     if any(v not in SIZES for v in ns):raise ValueError('Invalid size')
-    rs=[overlay_options(generate(g,f,v,choice,seed,i,strength),q) for v in ns for i in range(count)]
+    rs=[overlay_options(generate(g,f,v,choice,seed,i,strength,wing_policy="mixed"),q) for v in ns for i in range(count)]
     headings=DIRS if q.get('all_headings') else PREVIEW_HEADINGS
     return self.send_json({'job':start_job(rs,headings)})
    if p=='/api/reroll':
-    old=read_recipe(q['run'],q['id']);seed=int(q['seed']);choice=old['hull_id'] if q.get('keep_hull',True) else (old['hull_selection'] if old.get('hull_selection','').startswith('archetype:') or old.get('hull_selection')=='continuous' else 'auto');r=generate(old['generation'],old['family'],old['length_px'],choice,seed,old['ordinal'],float(q.get('strength',1)));r['id']=old['id'];overlay_options(r,q,old);return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
+    old=read_recipe(q['run'],q['id']);seed=int(q['seed']);choice=old['hull_id'] if q.get('keep_hull',True) else (old['hull_selection'] if old.get('hull_selection','').startswith('archetype:') or old.get('hull_selection')=='continuous' else 'auto');r=generate(old['generation'],old['family'],old['length_px'],choice,seed,old['ordinal'],float(q.get('strength',1)),wing_policy="mixed");r['id']=old['id'];overlay_options(r,q,old);return self.send_json({'job':start_job([r],DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
    if p=='/api/reroll-batch':
     refs=q['items'];seed=int(q['seed']);strength=float(q.get('strength',1))
     if not 1<=len(refs)<=48 or not 0<=strength<=2:raise ValueError('Invalid reroll batch')
     rs=[]
     for x in refs:
      old=read_recipe(x['run'],x['id']);choice=old['hull_id'] if q.get('keep_hull',True) else (old['hull_selection'] if old.get('hull_selection','').startswith('archetype:') or old.get('hull_selection')=='continuous' else 'auto')
-     r=generate(old['generation'],old['family'],old['length_px'],choice,seed,old['ordinal'],strength);r['id']=old['id'];overlay_options(r,q,old);rs.append(r)
+     r=generate(old['generation'],old['family'],old['length_px'],choice,seed,old['ordinal'],strength,wing_policy="mixed");r['id']=old['id'];overlay_options(r,q,old);rs.append(r)
     return self.send_json({'job':start_job(rs,DIRS if q.get('all_headings') else PREVIEW_HEADINGS)})
    if p=='/api/reroll-overlay':
     r=read_recipe(q['run'],q['id']);layer=q['layer']
@@ -326,6 +340,8 @@ class Handler(BaseHTTPRequestHandler):
 def main():
  global WORKERS,BATCH_SIZE
  p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8765);p.add_argument('--workers',type=int,default=4);p.add_argument('--batch-size',type=int,default=2);p.add_argument('--no-browser',action='store_true');args=p.parse_args();WORKERS=max(1,args.workers);BATCH_SIZE=max(1,args.batch_size);url=f'http://127.0.0.1:{args.port}';server=ThreadingHTTPServer(('127.0.0.1',args.port),Handler);print('Ahab:',url,flush=True)
+ from src.composition.check import check
+ check()
  if not args.no_browser:webbrowser.open(url)
  try:server.serve_forever()
  except KeyboardInterrupt:pass

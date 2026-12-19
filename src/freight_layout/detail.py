@@ -19,7 +19,7 @@ def finish(m,r,parts,heading,out):
         if role in ('cold-store','crane-plinth'):
             lo,hi,l,rr,z0,z1=p['box']
             out[wall]=np.array([9,11,13] if role=='cold-store' else [8,10,12])[shade[wall]]
-            out[roof]=np.array([5,6] if role=='cold-store' else [41,42])[par[roof]]
+            out[roof]=np.array([5,6] if role=='cold-store' else [71,72])[par[roof]]
             if role=='cold-store':
                 full_roof=(hits==i)&actual&(n[...,2]>.88)
                 rim=full_roof&~_interior(full_roof)

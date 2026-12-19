@@ -68,6 +68,9 @@ def fit_frozen(r,spec):
     return r
 
 
+from ..house_design.material_profiles import recipe_funnel_policy
+
+@recipe_funnel_policy
 def render(r,headings,dest):
     source_recipe=r
     root=ROOT/'vocabulary/hulls'/r['hull_id'];base=mesh_load(root/'mesh.npz')
