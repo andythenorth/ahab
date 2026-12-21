@@ -718,6 +718,318 @@
         }
       }
     ],
+    "wing.merchant-panelled": [
+      {
+        "file": "wing.merchant-panelled-on-SW.png",
+        "label": "on \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "enabled": true
+        }
+      },
+      {
+        "file": "wing.merchant-panelled-on-E.png",
+        "label": "on \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "enabled": true
+        }
+      },
+      {
+        "file": "wing.merchant-panelled-off-SW.png",
+        "label": "off \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "enabled": false
+        }
+      },
+      {
+        "file": "wing.merchant-panelled-off-E.png",
+        "label": "off \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "enabled": false
+        }
+      }
+    ],
+    "fitting.roof-compass": [
+      {
+        "file": "fitting.roof-compass-SW.png",
+        "label": "SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "fitting.roof-compass-E.png",
+        "label": "E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "fitting.roof-vent": [
+      {
+        "file": "fitting.roof-vent-SW.png",
+        "label": "SW",
+        "heading": "SW",
+        "parameters": {}
+      },
+      {
+        "file": "fitting.roof-vent-E.png",
+        "label": "E",
+        "heading": "E",
+        "parameters": {}
+      }
+    ],
+    "funnel.round": [
+      {
+        "file": "funnel.round-compact-SW.png",
+        "label": "compact \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.round-compact-E.png",
+        "label": "compact \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.round-standard-SW.png",
+        "label": "standard \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.round-standard-E.png",
+        "label": "standard \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.round-tall-SW.png",
+        "label": "tall \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "tall"
+        }
+      },
+      {
+        "file": "funnel.round-tall-E.png",
+        "label": "tall \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "tall"
+        }
+      }
+    ],
+    "funnel.oval": [
+      {
+        "file": "funnel.oval-compact-SW.png",
+        "label": "compact \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.oval-compact-E.png",
+        "label": "compact \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.oval-standard-SW.png",
+        "label": "standard \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.oval-standard-E.png",
+        "label": "standard \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.oval-large-SW.png",
+        "label": "large \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "large"
+        }
+      },
+      {
+        "file": "funnel.oval-large-E.png",
+        "label": "large \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "large"
+        }
+      },
+      {
+        "file": "funnel.oval-sloping-SW.png",
+        "label": "sloping \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "sloping"
+        }
+      },
+      {
+        "file": "funnel.oval-sloping-E.png",
+        "label": "sloping \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "sloping"
+        }
+      }
+    ],
+    "funnel.rounded-rectangle": [
+      {
+        "file": "funnel.rounded-rectangle-standard-SW.png",
+        "label": "standard \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.rounded-rectangle-standard-E.png",
+        "label": "standard \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.rounded-rectangle-sloping-SW.png",
+        "label": "sloping \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "sloping"
+        }
+      },
+      {
+        "file": "funnel.rounded-rectangle-sloping-E.png",
+        "label": "sloping \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "sloping"
+        }
+      },
+      {
+        "file": "funnel.rounded-rectangle-large-SW.png",
+        "label": "large \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "large"
+        }
+      },
+      {
+        "file": "funnel.rounded-rectangle-large-E.png",
+        "label": "large \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "large"
+        }
+      }
+    ],
+    "funnel.chamfered": [
+      {
+        "file": "funnel.chamfered-compact-SW.png",
+        "label": "compact \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.chamfered-compact-E.png",
+        "label": "compact \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "compact"
+        }
+      },
+      {
+        "file": "funnel.chamfered-standard-SW.png",
+        "label": "standard \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.chamfered-standard-E.png",
+        "label": "standard \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.chamfered-large-SW.png",
+        "label": "large \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "large"
+        }
+      },
+      {
+        "file": "funnel.chamfered-large-E.png",
+        "label": "large \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "large"
+        }
+      }
+    ],
+    "funnel.swept": [
+      {
+        "file": "funnel.swept-standard-SW.png",
+        "label": "standard \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.swept-standard-E.png",
+        "label": "standard \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "standard"
+        }
+      },
+      {
+        "file": "funnel.swept-large-SW.png",
+        "label": "large \u00b7 SW",
+        "heading": "SW",
+        "parameters": {
+          "preset": "large"
+        }
+      },
+      {
+        "file": "funnel.swept-large-E.png",
+        "label": "large \u00b7 E",
+        "heading": "E",
+        "parameters": {
+          "preset": "large"
+        }
+      }
+    ],
     "specimen.mast": [
       {
         "file": "specimen.mast-NE.png",
@@ -867,416 +1179,6 @@
         "specimen": "specimen.funnel",
         "heading": "NE"
       }
-    ],
-    "enclosure.r26-80-compact": [
-      {
-        "file": "enclosure.r26-80-compact-mesh-SW.png",
-        "label": "Neutral geometry \u00b7 SW",
-        "heading": "SW",
-        "parameters": {}
-      },
-      {
-        "file": "enclosure.r26-80-compact-mesh-E.png",
-        "label": "Neutral geometry \u00b7 E",
-        "heading": "E",
-        "parameters": {}
-      }
-    ],
-    "enclosure.r26-96-standard": [
-      {
-        "file": "enclosure.r26-96-standard-mesh-SW.png",
-        "label": "Neutral geometry \u00b7 SW",
-        "heading": "SW",
-        "parameters": {}
-      },
-      {
-        "file": "enclosure.r26-96-standard-mesh-E.png",
-        "label": "Neutral geometry \u00b7 E",
-        "heading": "E",
-        "parameters": {}
-      }
-    ],
-    "enclosure.r26-96-broad": [
-      {
-        "file": "enclosure.r26-96-broad-mesh-SW.png",
-        "label": "Neutral geometry \u00b7 SW",
-        "heading": "SW",
-        "parameters": {}
-      },
-      {
-        "file": "enclosure.r26-96-broad-mesh-E.png",
-        "label": "Neutral geometry \u00b7 E",
-        "heading": "E",
-        "parameters": {}
-      }
-    ],
-    "enclosure.r26-112-standard": [
-      {
-        "file": "enclosure.r26-112-standard-mesh-SW.png",
-        "label": "Neutral geometry \u00b7 SW",
-        "heading": "SW",
-        "parameters": {}
-      },
-      {
-        "file": "enclosure.r26-112-standard-mesh-E.png",
-        "label": "Neutral geometry \u00b7 E",
-        "heading": "E",
-        "parameters": {}
-      }
-    ],
-    "enclosure.r26-112-broad": [
-      {
-        "file": "enclosure.r26-112-broad-mesh-SW.png",
-        "label": "Neutral geometry \u00b7 SW",
-        "heading": "SW",
-        "parameters": {}
-      },
-      {
-        "file": "enclosure.r26-112-broad-mesh-E.png",
-        "label": "Neutral geometry \u00b7 E",
-        "heading": "E",
-        "parameters": {}
-      }
-    ],
-    "enclosure.r26-128-standard": [
-      {
-        "file": "enclosure.r26-128-standard-mesh-SW.png",
-        "label": "Neutral geometry \u00b7 SW",
-        "heading": "SW",
-        "parameters": {}
-      },
-      {
-        "file": "enclosure.r26-128-standard-mesh-E.png",
-        "label": "Neutral geometry \u00b7 E",
-        "heading": "E",
-        "parameters": {}
-      }
-    ],
-    "mast.solid-t": [
-      {
-        "file": "mast.solid-t-mesh-SW.png",
-        "label": "Neutral geometry \u00b7 SW",
-        "heading": "SW",
-        "parameters": {}
-      },
-      {
-        "file": "mast.solid-t-mesh-E.png",
-        "label": "Neutral geometry \u00b7 E",
-        "heading": "E",
-        "parameters": {}
-      }
-    ],
-    "fitting.roof-compass": [
-      {
-        "file": "fitting.roof-compass-mesh-SW.png",
-        "label": "Neutral geometry \u00b7 SW",
-        "heading": "SW",
-        "parameters": {}
-      },
-      {
-        "file": "fitting.roof-compass-mesh-E.png",
-        "label": "Neutral geometry \u00b7 E",
-        "heading": "E",
-        "parameters": {}
-      }
-    ],
-    "wing.merchant-panelled": [
-      {
-        "file": "wing.merchant-panelled-mesh-on-SW.png",
-        "label": "Neutral geometry \u00b7 on \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "enabled": true
-        }
-      },
-      {
-        "file": "wing.merchant-panelled-mesh-on-E.png",
-        "label": "Neutral geometry \u00b7 on \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "enabled": true
-        }
-      },
-      {
-        "file": "wing.merchant-panelled-mesh-off-SW.png",
-        "label": "Neutral geometry \u00b7 off \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "enabled": false
-        }
-      },
-      {
-        "file": "wing.merchant-panelled-mesh-off-E.png",
-        "label": "Neutral geometry \u00b7 off \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "enabled": false
-        }
-      }
-    ],
-    "fitting.roof-vent": [
-      {
-        "file": "fitting.roof-vent-mesh-SW.png",
-        "label": "Neutral geometry \u00b7 SW",
-        "heading": "SW",
-        "parameters": {}
-      },
-      {
-        "file": "fitting.roof-vent-mesh-E.png",
-        "label": "Neutral geometry \u00b7 E",
-        "heading": "E",
-        "parameters": {}
-      }
-    ],
-    "funnel.round": [
-      {
-        "file": "funnel.round-mesh-compact-SW.png",
-        "label": "Neutral geometry \u00b7 compact \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "compact"
-        }
-      },
-      {
-        "file": "funnel.round-mesh-compact-E.png",
-        "label": "Neutral geometry \u00b7 compact \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "compact"
-        }
-      },
-      {
-        "file": "funnel.round-mesh-standard-SW.png",
-        "label": "Neutral geometry \u00b7 standard \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "standard"
-        }
-      },
-      {
-        "file": "funnel.round-mesh-standard-E.png",
-        "label": "Neutral geometry \u00b7 standard \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "standard"
-        }
-      },
-      {
-        "file": "funnel.round-mesh-tall-SW.png",
-        "label": "Neutral geometry \u00b7 tall \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "tall"
-        }
-      },
-      {
-        "file": "funnel.round-mesh-tall-E.png",
-        "label": "Neutral geometry \u00b7 tall \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "tall"
-        }
-      }
-    ],
-    "funnel.oval": [
-      {
-        "file": "funnel.oval-mesh-compact-SW.png",
-        "label": "Neutral geometry \u00b7 compact \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "compact"
-        }
-      },
-      {
-        "file": "funnel.oval-mesh-compact-E.png",
-        "label": "Neutral geometry \u00b7 compact \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "compact"
-        }
-      },
-      {
-        "file": "funnel.oval-mesh-standard-SW.png",
-        "label": "Neutral geometry \u00b7 standard \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "standard"
-        }
-      },
-      {
-        "file": "funnel.oval-mesh-standard-E.png",
-        "label": "Neutral geometry \u00b7 standard \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "standard"
-        }
-      },
-      {
-        "file": "funnel.oval-mesh-large-SW.png",
-        "label": "Neutral geometry \u00b7 large \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "large"
-        }
-      },
-      {
-        "file": "funnel.oval-mesh-large-E.png",
-        "label": "Neutral geometry \u00b7 large \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "large"
-        }
-      },
-      {
-        "file": "funnel.oval-mesh-sloping-SW.png",
-        "label": "Neutral geometry \u00b7 sloping \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "sloping"
-        }
-      },
-      {
-        "file": "funnel.oval-mesh-sloping-E.png",
-        "label": "Neutral geometry \u00b7 sloping \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "sloping"
-        }
-      }
-    ],
-    "funnel.rounded-rectangle": [
-      {
-        "file": "funnel.rounded-rectangle-mesh-standard-SW.png",
-        "label": "Neutral geometry \u00b7 standard \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "standard"
-        }
-      },
-      {
-        "file": "funnel.rounded-rectangle-mesh-standard-E.png",
-        "label": "Neutral geometry \u00b7 standard \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "standard"
-        }
-      },
-      {
-        "file": "funnel.rounded-rectangle-mesh-sloping-SW.png",
-        "label": "Neutral geometry \u00b7 sloping \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "sloping"
-        }
-      },
-      {
-        "file": "funnel.rounded-rectangle-mesh-sloping-E.png",
-        "label": "Neutral geometry \u00b7 sloping \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "sloping"
-        }
-      },
-      {
-        "file": "funnel.rounded-rectangle-mesh-large-SW.png",
-        "label": "Neutral geometry \u00b7 large \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "large"
-        }
-      },
-      {
-        "file": "funnel.rounded-rectangle-mesh-large-E.png",
-        "label": "Neutral geometry \u00b7 large \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "large"
-        }
-      }
-    ],
-    "funnel.chamfered": [
-      {
-        "file": "funnel.chamfered-mesh-compact-SW.png",
-        "label": "Neutral geometry \u00b7 compact \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "compact"
-        }
-      },
-      {
-        "file": "funnel.chamfered-mesh-compact-E.png",
-        "label": "Neutral geometry \u00b7 compact \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "compact"
-        }
-      },
-      {
-        "file": "funnel.chamfered-mesh-standard-SW.png",
-        "label": "Neutral geometry \u00b7 standard \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "standard"
-        }
-      },
-      {
-        "file": "funnel.chamfered-mesh-standard-E.png",
-        "label": "Neutral geometry \u00b7 standard \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "standard"
-        }
-      },
-      {
-        "file": "funnel.chamfered-mesh-large-SW.png",
-        "label": "Neutral geometry \u00b7 large \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "large"
-        }
-      },
-      {
-        "file": "funnel.chamfered-mesh-large-E.png",
-        "label": "Neutral geometry \u00b7 large \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "large"
-        }
-      }
-    ],
-    "funnel.swept": [
-      {
-        "file": "funnel.swept-mesh-standard-SW.png",
-        "label": "Neutral geometry \u00b7 standard \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "standard"
-        }
-      },
-      {
-        "file": "funnel.swept-mesh-standard-E.png",
-        "label": "Neutral geometry \u00b7 standard \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "standard"
-        }
-      },
-      {
-        "file": "funnel.swept-mesh-large-SW.png",
-        "label": "Neutral geometry \u00b7 large \u00b7 SW",
-        "heading": "SW",
-        "parameters": {
-          "preset": "large"
-        }
-      },
-      {
-        "file": "funnel.swept-mesh-large-E.png",
-        "label": "Neutral geometry \u00b7 large \u00b7 E",
-        "heading": "E",
-        "parameters": {
-          "preset": "large"
-        }
-      }
     ]
   },
   "applications": {
@@ -1388,8 +1290,8 @@
   "environment": {
     "system": "Linux",
     "machine": "x86_64",
-    "python": "3.13.5",
-    "numpy": "2.3.5",
-    "pillow": "12.3.0"
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0"
   }
 }

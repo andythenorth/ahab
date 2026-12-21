@@ -24,12 +24,18 @@ class Composition(unittest.TestCase):
         current=snapshot()
         baseline=json.loads(BASELINE.read_text())['libraries']
         self.assertTrue(current['materials']);self.assertTrue(current['decals'])
-        for kind,lib in [('materials',materials),('decals',decals),('components',components),('specimens',specimens),('meshes',mesh_geometry)]:
+        self.assertNotIn('meshes',current)
+        self.assertEqual(len(components.find('funnel')),5)
+        self.assertEqual(len(components.find('mast')),1)
+        self.assertNotIn('enclosure.r26-80-compact', current['components'])
+        self.assertIs(components.get('funnel.round'),mesh_geometry.get('funnel.round'))
+        with self.assertRaises(KeyError):catalogue('meshes')
+        for kind,lib in [('materials',materials),('decals',decals),('components',components),('specimens',specimens)]:
             data=catalogue(kind)
             self.assertEqual({d.id for d in lib.definitions()},{d['id'] for d in data['definitions']})
             for row in data['definitions']:
                 self.assertEqual(row['source'],lib.get(row['id']).metadata()['source'])
-                if kind in ('specimens','components','meshes','decals') or row['id'] in baseline.get(kind, {}):
+                if kind in ('specimens','components','decals') or row['id'] in baseline.get(kind, {}):
                     self.assertTrue(row['previews'])
                 self.assertIn(lib.get(row['id']),lib.find(*row['tags']))
                 for image in row['previews']:
@@ -43,10 +49,12 @@ class Composition(unittest.TestCase):
         from src.composition import mesh_instances
         from src.render_variants import mesh
         from src.component_geometry import sweep_bounds
-        for d in mesh_geometry.find('funnel'):
+        for d in components.find('funnel'):
             for preset in d.parameters['preset']:
-                record=dict(id='stack',kind='instance',mesh=d.id,origin=[12,0,4],parameters=dict(preset=preset))
+                record=dict(id='stack',kind='instance',component=d.id,origin=[12,0,4],parameters=dict(preset=preset))
                 part=mesh_instances.resolve(record)
+                legacy={k:v for k,v in record.items() if k!='component'};legacy['mesh']=d.id
+                self.assertEqual(part,mesh_instances.resolve(legacy))
                 self.assertEqual(part,d.instantiate([12,0,4],preset=preset,name='stack'))
                 self.assertTrue(len(mesh([part],1).vertices))
                 if 'sweep' in part:
@@ -55,13 +63,13 @@ class Composition(unittest.TestCase):
                 resolved=mesh_instances.resolve(owned)
                 self.assertEqual(resolved,part)
                 self.assertIsNot(resolved,part)
-        d=mesh_geometry.get('funnel.oval')
+        d=components.get('funnel.oval')
         p=d.instantiate(preset='sloping')
         rings=np.asarray(p['sweep'])
         np.testing.assert_array_equal(rings[0,:,:2],rings[1,:,:2])
         self.assertGreater(rings[1,np.argmin(rings[1,:,0]),2],rings[1,np.argmax(rings[1,:,0]),2])
         with self.assertRaises((KeyError,ValueError)):
-            mesh_instances.resolve(dict(id='stack',kind='instance',mesh=d.id,origin=[0,0,0],parameters=dict(preset='unknown')))
+            mesh_instances.resolve(dict(id='stack',kind='instance',component=d.id,origin=[0,0,0],parameters=dict(preset='unknown')))
 
     def test_production_funnel_library_consumption(self):
         from unittest.mock import patch
@@ -70,7 +78,7 @@ class Composition(unittest.TestCase):
         from src.composition import mesh_instances, funnel_meshes
         from src.primitives import cylinder_sections, box_sections
         record=funnel_meshes.round_record('funnel-test',[10,3,7],1.53,7.91,segments=16,fixed=True)
-        self.assertEqual(record['mesh'],'funnel.round')
+        self.assertEqual(record['component'],'funnel.round')
         self.assertEqual(mesh_instances.resolve(record)['cylinder'],[10,3,7,1.53,7.91])
         with self.assertRaises(ValueError):
             mesh_instances.resolve({**record,'parameters':{'preset':'standard','fit':{'vertices':[]}}})
@@ -83,7 +91,7 @@ class Composition(unittest.TestCase):
                 r=generate(g,f,80,'auto',19,0,0)
                 spec,_=hull_input(next(h for h in HULLS if h['id']==r['hull_id']))
                 mesh(design(spec,r),1)
-                self.assertIn(want,{c.args[0]['mesh'] for c in resolver.call_args_list})
+                self.assertIn(want,{c.args[0]['component'] for c in resolver.call_args_list})
 
     def test_deck_and_wall_equivalence(self):
         # Historical recipe aliases, including rail-join restoration, must
@@ -249,6 +257,10 @@ class Composition(unittest.TestCase):
                     self.assertEqual(selected(part),definition.resolve(preset))
                 for mesh_id in definition.mesh_ids:mesh_geometry.get(mesh_id)
                 with self.assertRaises(KeyError):definition.resolve('not-a-preset')
+                continue
+            if definition.operation in ('funnel','wing','fitting'):
+                self.assertTrue(definition.instantiate())
+                if definition.operation=='funnel':self.assertEqual(definition.material_ids,('funnel.painted-steel',))
                 continue
             ref=definition.metadata()['definition']['reference']
             r=generate(2,ref['family'],ref['length'],'auto',ref['seed'],ref['ordinal'],ref['strength'])

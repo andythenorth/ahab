@@ -2,6 +2,30 @@
 
 Historical release notes from the 0.6.35 README. Historical study outputs mentioned here may be available only in their original development archives.
 
+## 0.8.25-development-candidate — Retire unreachable primitive presets
+
+- Remove 77 of 132 legacy dimensional presets, their Studio rows and their
+  preview images; retain all 55 reachable presets in their original order.
+- Public generation dispatch across the frozen hull catalogue leaves only
+  legacy Gen 2/3 barge and trawler routes. Enumerate all 54 eligible layouts
+  across 20 generation/family/size combinations, including failed fits.
+  All 8,068 successful and 12 failed branches produce the identical digest
+  before and after removal (see `tools/audit_primitive_reachability.py`).
+  Scope is supported hull/grammar combinations, not invented internal layouts.
+- 128 explicit legacy recipe/part/vertex cases and 32 native final views
+  unchanged. Low-level geometric primitives and frozen fixtures are untouched.
+- Validation: `make test JOBS=8` 207 passed. Historical machinery suite not rerun.
+
+## 0.8.24-development-candidate — Unified component library
+
+- One public component catalogue (12 entries), including five funnel families,
+  bridge wings and roof fittings. Mesh factories remain internal implementation.
+- New single-solid authoring records refer to components; legacy mesh records
+  remain readable. Existing ship-specific placement and finishing are retained.
+- Regenerate native finished component specimens. No ship geometry or raster
+  changes: 636 automatic recipe/geometry cases and 288 native views match 0.8.23.
+- Validation: `make test JOBS=8` 207 passed. Historical machinery suite not rerun.
+
 ## 0.8.23-development-candidate — Test contract repair
 
 - Align specialist and role evidence controls with the reserved funnel range

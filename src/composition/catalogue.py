@@ -1,6 +1,6 @@
 """Catalogue metadata is derived from the executable definitions, not an inventory copy."""
 import json
-from . import materials, decals, components, specimens, mesh_geometry
+from . import materials, decals, components, specimens
 from ..palette import load_palette
 from ..paths import APP_ROOT
 
@@ -15,7 +15,7 @@ APPLICATIONS = {
 
 
 def catalogue(kind):
-    modules = {'materials': materials, 'decals': decals, 'components': components, 'specimens': specimens, 'meshes': mesh_geometry}
+    modules = {'materials': materials, 'decals': decals, 'components': components, 'specimens': specimens}
     module = modules[kind]
     palette = load_palette()
     path = APP_ROOT/'composition-previews'/'manifest.json'
@@ -35,9 +35,6 @@ def catalogue(kind):
         if kind=='components':
             row['links'] += [link('materials',ref) for ref in entry.material_ids]
             row['links'] += [link('decals',ref) for ref in entry.decal_ids]
-            row['links'] += [link('meshes',ref) for ref in getattr(entry,'mesh_ids',())]
-        elif kind=='meshes':
-            row['links'] += [link('components',c.id) for c in components.definitions() if entry.id in getattr(c,'mesh_ids',())]
         elif kind in ('materials','decals'):
             row['links'] += [link('components',c.id) for c in components.definitions()
                              if entry.id in (c.material_ids if kind=='materials' else c.decal_ids)]

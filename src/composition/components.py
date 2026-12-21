@@ -147,6 +147,29 @@ class ReferenceComponent:
         return dict(id=self.id,name=self.name,description=self.description,tags=self.tags,palette=self.palette,source=self.source,applications=self.applications,status=self.status,parameters=self.parameters,operation=self.operation,geometry=self.geometry,placement=self.placement,material_ids=self.material_ids,decal_ids=self.decal_ids,mesh_ids=self.mesh_ids,definition={k:asdict(v) for k,v in presets().items()})
 
 
+@dataclass(frozen=True)
+class GeometryComponent:
+    """Expose existing attached geometry once, with its established finish."""
+    geometry_definition: object
+    material_ids: tuple
+    palette: tuple
+    decal_ids: tuple = ()
+
+    def __getattr__(self,key):return getattr(self.geometry_definition,key)
+    def instantiate(self,*args,**kwargs):return self.geometry_definition.instantiate(*args,**kwargs)
+    def apply(self,pixels,*,part,visible,normals,world,heading=None):
+        if self.operation=='wing':
+            from ..house_design.structure_shader import legacy_or_view_tones
+            tones=legacy_or_view_tones(normals,heading)
+            pixels[visible]=np.asarray([11,14,14])[tones[visible]]
+            return visible
+        raise TypeError('Roof fittings use the existing deck_gear equipment finish')
+    def metadata(self):
+        return {**self.geometry_definition.metadata(),'palette':self.palette,
+                'material_ids':self.material_ids,'decal_ids':self.decal_ids,
+                'placement':'Graph-mounted; retain support and clearance rules'}
+
+
 _DEFINITIONS=(
     ReferenceComponent(),
     Component('wheelhouse.gcv-white-112','White coaster wheelhouse',
@@ -166,7 +189,16 @@ _DEFINITIONS=(
               'Flat roof; foot clearance of 1.7 × 1.7 plus existing 0.18 inset; check overhead and adjacent equipment. Foot follows gear layer.', 'generated / discrete existing height presets',(2,3,4,5,7,9,10,64,65,66,67)),
 )
 
-def definitions():return _DEFINITIONS
+# Enclosures are intrinsic wheelhouse geometry, not stand-alone ship parts.
+# The existing mast component already owns its T-mast mesh.
+_ATTACHMENTS=(
+    GeometryComponent(mesh_geometry.get('wing.merchant-panelled'),('house.white',),(11,14)),
+    GeometryComponent(mesh_geometry.get('fitting.roof-compass'),(),(3,4,5,7)),
+    GeometryComponent(mesh_geometry.get('fitting.roof-vent'),(),(7,9,11,12)),
+)
+from .funnel_meshes import DEFINITIONS as FUNNELS
+
+def definitions():return _DEFINITIONS+_ATTACHMENTS+FUNNELS
 
 def get(identifier):
     for d in definitions():
@@ -174,3 +206,9 @@ def get(identifier):
     raise KeyError(identifier)
 
 def find(*tags):return tuple(d for d in definitions() if set(tags).issubset(d.tags))
+
+
+def resolve(record):
+    """Resolve a single-solid authored component; legacy records remain readable."""
+    from .mesh_instances import resolve as resolve_instance
+    return resolve_instance(record)

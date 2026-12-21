@@ -199,8 +199,10 @@ class Handler(BaseHTTPRequestHandler):
   if p=='/':return self.serve(ROOT/'ui/index.html')
   if p=='/primitives':return self.serve(ROOT/'ui/primitives.html')
   if p=='/equipment':return self.serve(ROOT/'ui/equipment.html')
-  if p in ('/materials','/decals','/components','/specimens','/meshes'):return self.serve(ROOT/'ui/composition.html')
-  if p in ('/api/composition/materials','/api/composition/decals','/api/composition/components','/api/composition/specimens','/api/composition/meshes'):
+  if p=='/meshes':
+   self.send_response(302);self.send_header('Location','/components');self.end_headers();return
+  if p in ('/materials','/decals','/components','/specimens'):return self.serve(ROOT/'ui/composition.html')
+  if p in ('/api/composition/materials','/api/composition/decals','/api/composition/components','/api/composition/specimens'):
    from src.composition.catalogue import catalogue
    return self.send_json(catalogue(p.rsplit('/',1)[-1]))
   if p.startswith('/composition-previews/'):

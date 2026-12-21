@@ -86,9 +86,10 @@ def render_component(component_id, heading, **params):
     if definition.operation=='reference':
         from .reference_wheelhouse import render_isolated
         return render_isolated(definition.resolve(**params),heading)
-    if definition.operation=='mast':
+    if definition.operation in ('mast','fitting'):
         from src import deck_gear
-        eq=definition.equipment(**params)
+        eq=definition.equipment(**params) if definition.operation=='mast' else dict(
+            gear_solids=[definition.instantiate(**params)],mast_solids=[],hatches=[],gear_lines=[],mast_lines=[])
         parts=eq['gear_solids']+eq['mast_solids']
         hits=specimens.trace_scene(parts,heading)
         pixels=np.zeros(hits.ids.shape,np.uint8)
@@ -97,6 +98,13 @@ def render_component(component_id, heading, **params):
         for layer in layers:pixels[layer!=0]=layer[layer!=0]
         return pixels
     part=definition.instantiate(**params)
+    if definition.operation in ('funnel','wing'):
+        parts=part if definition.operation=='wing' else [part]
+        hits=specimens.trace_scene(parts,heading)
+        pixels=np.zeros(hits.ids.shape,np.uint8)
+        for i,p in enumerate(parts,1):
+            definition.apply(pixels,part=p,visible=hits.ids==i,normals=hits.normals,world=hits.world,heading=heading)
+        return pixels
     hits=specimens.trace_scene([part],heading)
     from src.render_variants import HOUSE
     from src.house_design.structure_shader import legacy_or_view_tones
@@ -156,21 +164,11 @@ def component_examples(definition,dest):
                 yield dict(file=save(pixels,definition.id+'-'+key+'-'+heading,dest=dest),label=key+' · '+heading,heading=heading,parameters={'preset':key})
         return
     variants=[('',{})] if definition.operation!='mast' else [(str(h),{'height':h}) for h in definition.parameters['height']]
+    if definition.operation=='funnel':variants=[(p,{'preset':p}) for p in definition.parameters['preset']]
+    if definition.operation=='wing':variants=[('on',{'enabled':True}),('off',{'enabled':False})]
     for label,params in variants:
-        for heading in (('NW','E','SW') if definition.operation=='mast' else ('SW','SE','E') if definition.operation=='mail' else ('SW','NW','E')):
+        for heading in (('NW','E','SW') if definition.operation=='mast' else ('SW','SE','E') if definition.operation=='mail' else ('SW','E') if definition.operation in ('funnel','wing','fitting') else ('SW','NW','E')):
             pixels=render_component(definition.id,heading,**params)
             yield dict(file=save(pixels,definition.id+('-'+label if label else '')+'-'+heading,dest=dest),label=(label+' · ' if label else '')+heading,heading=heading,parameters=params)
 
 
-def mesh_examples(definition,dest):
-    variants=[('on',{'enabled':True}),('off',{'enabled':False})] if definition.operation=='wing' else [('',{})]
-    if definition.operation=='funnel':variants=[(p,{'preset':p}) for p in definition.parameters['preset']]
-    for label,params in variants:
-        for heading in ('SW','E'):
-            geometry=definition.instantiate(**params)
-            parts=geometry['gear_solids']+geometry['mast_solids'] if definition.operation=='mast' else geometry if definition.operation=='wing' else [geometry]
-            hits=specimens.trace_scene(parts,heading)
-            a=np.zeros(hits.ids.shape,np.uint8)
-            materials.get('house.white').apply(a,hits.visible,normals=hits.normals,heading=heading)
-            materials.get('deck.neutral').apply(a,hits.visible&(hits.normals[...,2]>.88))
-            yield dict(file=save(a,definition.id+'-mesh-'+(label+'-' if label else '')+heading,dest=dest),label='Neutral geometry · '+(label+' · ' if label else '')+heading,heading=heading,parameters=params)

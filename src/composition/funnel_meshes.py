@@ -21,8 +21,8 @@ def cylinder_rings(part, scale):
 
 
 def _instance(key, name, origin, preset, fit):
-    from .mesh_instances import resolve
-    return resolve(dict(id=name,kind='instance',mesh='funnel.'+key,
+    from .components import resolve
+    return resolve(dict(id=name,kind='instance',component='funnel.'+key,
                         origin=list(origin),parameters=dict(preset=preset,fit=fit)))
 
 
@@ -33,13 +33,13 @@ def nearest_preset(key, length, beam, height):
 
 
 def round_record(name, origin, radius, height, *, segments=24, fixed=False):
-    return dict(id=name,kind='instance',mesh='funnel.round',origin=list(origin),
+    return dict(id=name,kind='instance',component='funnel.round',origin=list(origin),
                 parameters=dict(preset=nearest_preset('round',radius*2,radius*2,height),
                                 fit=dict(radius=radius,height=height,segments=segments,fixed=fixed)))
 
 
 def cylinder_part(name, origin, radius, height, *, segments=24, fixed=False, **extra):
-    from .mesh_instances import resolve
+    from .components import resolve
     part=resolve(round_record(name,origin,radius,height,segments=segments,fixed=fixed))
     part.update(extra)
     return part
@@ -114,14 +114,20 @@ def tapered_sections(base, crown, z0, z1):
 
 
 @dataclass(frozen=True)
-class FunnelMesh:
+class FunnelComponent:
     id: str
     name: str
     key: str
     description: str
     operation: str='funnel'
     status: str='experimental'
-    palette: tuple=()
+    material_ids: tuple=('funnel.painted-steel',)
+    decal_ids: tuple=()
+
+    @property
+    def palette(self):
+        from .materials import get
+        return get(self.material_ids[0]).palette
     tags: tuple=('funnel',)
     source: str='src/composition/funnel_meshes.py'
     applications: tuple=()
@@ -200,9 +206,16 @@ class FunnelMesh:
             return _swept_part(name,_ropax_sections(a,b,fit['beam'],y,z,fit['top'],fit['form'],fit['length'],fit['limits']))
         raise ValueError('Unsupported funnel fit parameters')
 
-    apply=instantiate
+    def apply(self,pixels,*,part,visible,normals,world,heading,**kwargs):
+        from .materials import get
+        cylinder=part.get('cylinder')
+        if cylinder is None:
+            a,b,l,r,z,t=part['box'];cylinder=[(a+b)/2,(l+r)/2,z,(r-l)/2,t-z]
+        return get(self.material_ids[0]).apply(pixels,visible,normals=normals,
+            height=world[...,2],cylinder=cylinder,heading=heading,**kwargs)
+
     def metadata(self):
-        return dict(id=self.id,name=self.name,description=self.description,operation=self.operation,status=self.status,palette=self.palette,tags=self.tags,source=self.source,applications=self.applications,dimensions=self.dimensions,parameters=self.parameters,geometry='Preset mesh factory')
+        return dict(id=self.id,name=self.name,description=self.description,operation=self.operation,status=self.status,palette=self.palette,tags=self.tags,source=self.source,applications=self.applications,dimensions=self.dimensions,parameters=self.parameters,geometry='Preset shape factory',material_ids=self.material_ids,decal_ids=self.decal_ids,placement='Supported base; vessel owns clearance and attachment')
 
 PRESETS={
  'round':{'compact':(2.5,2.5,3.5,0),'standard':(4,4,6,0),'tall':(5,5,9,0)},
@@ -211,7 +224,7 @@ PRESETS={
  'chamfered':{'compact':(3.3,3,4,0),'standard':(4.4,4,6,0),'large':(6.6,6,9,0)},
  'swept':{'standard':(6,4,6,0),'large':(8,5,8,0)},
 }
-DEFINITIONS=tuple(FunnelMesh('funnel.'+key,name,key,desc) for key,name,desc in (
+DEFINITIONS=tuple(FunnelComponent('funnel.'+key,name,key,desc) for key,name,desc in (
  ('round','Circular funnel','Conventional vertical cylinder.'),
  ('oval','Oval funnel','Vertical elliptical section, with flat or aft-sloping crown presets.'),
  ('rounded-rectangle','Rounded rectangular funnel','Straight sides and curved corners; includes an aft-sloping crown preset.'),

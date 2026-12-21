@@ -2,7 +2,7 @@
 import re
 from html import escape
 
-LINKS=(('/', 'Studio'),('/materials','Materials'),('/decals','Decals'),('/meshes','Meshes'),('/components','Components'),('/specimens','Specimens'),('/hulls','Hulls'),('/primitives','Primitives'),('/equipment','Equipment'),('/deck-cargo','Deck cargo'),('/fishing','Fishing'),('/hovercraft','Hoverzellepin'))
+LINKS=(('/', 'Studio'),('/materials','Materials'),('/decals','Decals'),('/components','Components'),('/specimens','Specimens'),('/hulls','Hulls'),('/primitives','Primitives'),('/equipment','Equipment'),('/deck-cargo','Deck cargo'),('/fishing','Fishing'),('/hovercraft','Hoverzellepin'))
 
 def with_navigation(html, path):
     links=' · '.join('<a href="'+url+'"'+(' aria-current="page"' if url==path else '')+'>'+escape(label)+'</a>' for url,label in LINKS)

@@ -8,7 +8,8 @@ unchanged. This is a family adapter, not a new global graph resolver.
 from math import isfinite
 from .collier_reference_adapter import from_recipe
 from .resolved import build_resolved_parts
-from ..composition.mesh_geometry import R26_ENCLOSURES, get
+from ..composition.mesh_geometry import R26_ENCLOSURES
+from ..composition.components import get
 from ..composition import bridge_wings
 from .operations import rng
 from ..hull import SCALE

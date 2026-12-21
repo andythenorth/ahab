@@ -3,8 +3,8 @@ import argparse
 import json
 import numpy as np
 from PIL import Image
-from src.composition import materials, decals, components, specimens, mesh_geometry
-from src.composition.laboratory import material_examples, decal_examples, component_examples, specimen_examples, mesh_examples, save, DEST, preview_environment
+from src.composition import materials, decals, components, specimens
+from src.composition.laboratory import material_examples, decal_examples, component_examples, specimen_examples, save, DEST, preview_environment
 from src.paths import APP_ROOT
 from src.render_variants import task
 
@@ -36,7 +36,7 @@ def build(dest=DEST, *, applications=True):
         previews[definition.id]=list(material_examples(definition,dest))
     for definition in decals.definitions():
         previews[definition.id]=list(decal_examples(definition,dest))
-    for module,fn in ((components,component_examples),(specimens,specimen_examples),(mesh_geometry,mesh_examples)):
+    for module,fn in ((components,component_examples),(specimens,specimen_examples)):
         for definition in module.definitions():previews[definition.id]=list(fn(definition,dest))
     manifest=dest/'manifest.json'
     examples=production_examples(dest) if applications else json.loads(manifest.read_text()).get('applications',{}) if manifest.exists() else {}

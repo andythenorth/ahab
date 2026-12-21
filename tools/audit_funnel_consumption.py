@@ -14,7 +14,7 @@ for g,f,n,hull in cases:
   try:
    calls=[];old=mesh_instances.resolve
    def watch(record):
-    calls.append(record['mesh']);return old(record)
+    calls.append(record.get('component',record.get('mesh')));return old(record)
    mesh_instances.resolve=watch
    recipe=generate(g,f,n,hull,19,ordinal,1)
    rec['hull']=recipe['hull_id'];rec['architecture']=recipe.get('architecture')

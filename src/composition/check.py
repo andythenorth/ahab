@@ -8,7 +8,7 @@ from ..paths import APP_ROOT
 from ..palette import load_palette
 
 BASELINE = APP_ROOT/'vocabulary'/'composition-baseline.json'
-LIBRARIES = {'materials': materials, 'decals': decals, 'components': components, 'meshes': mesh_geometry}
+LIBRARIES = {'materials': materials, 'decals': decals, 'components': components}
 
 
 def snapshot(libraries=LIBRARIES):
@@ -74,6 +74,7 @@ def differences(current, baseline):
 
 def check(baseline_path=BASELINE, *, output=print):
     current=snapshot()
+    snapshot({'meshes':mesh_geometry})  # internal geometry integrity, not public membership
     if not baseline_path.is_file():
         raise ValueError(f'Missing composition baseline: {baseline_path}')
     baseline=json.loads(baseline_path.read_text())['libraries']

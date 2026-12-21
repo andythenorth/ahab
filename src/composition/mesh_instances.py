@@ -11,8 +11,12 @@ def resolve(record):
     name=record['id']
     if not isinstance(name,str) or not name or name=='hull':raise ValueError('Invalid part ID')
     if record['kind']=='instance':
-        if set(record)-{'id','kind','mesh','origin','parameters'}:raise ValueError('Unexpected instance fields')
-        definition=mesh_geometry.get(record['mesh'])
+        if set(record)-{'id','kind','mesh','component','origin','parameters'}:raise ValueError('Unexpected instance fields')
+        if ('mesh' in record)==('component' in record):raise ValueError('Select one component or legacy mesh reference')
+        if 'component' in record:
+            from .components import get
+            definition=get(record['component'])
+        else:definition=mesh_geometry.get(record['mesh'])
         params=dict(record.get('parameters',{}))
         if 'name' in params or 'origin' in params:raise ValueError('Mount and identity are instance fields')
         # Assemblies use their existing specialised instantiation interfaces.
@@ -20,7 +24,9 @@ def resolve(record):
         return definition.instantiate(record['origin'],name=name,**params)
     if record['kind']=='singleton':
         if set(record)-{'id','kind','derived_from','part'}:raise ValueError('Unexpected singleton fields')
-        mesh_geometry.get(record['derived_from'])
+        from .components import get
+        try:get(record['derived_from'])
+        except KeyError:mesh_geometry.get(record['derived_from'])
         part=deepcopy(record['part'])
         if part.get('name')!=name:raise ValueError('Singleton identity mismatch')
         from ..render_variants import mesh

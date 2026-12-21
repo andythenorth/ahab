@@ -98,7 +98,7 @@ This is a first usable library, not an exhaustive extraction of every embedded v
 
 ## Production components and demonstration laboratory (phase 2)
 
-`/components` lists production vocabulary; `/specimens` lists demonstration-only scenes. The older primitive and equipment pages remain available as historical/authoring vocabularies, not an automatically approved production-component list. The composition catalogues cross-link actual material/decal dependencies, isolated specimens and representative family applications. A family image remains context rather than proof that a particular frozen exemplar or option is present. The fixed wheelhouse exemplars are extracted from the recorded source recipes, not newly designed. Existing grammars retain their own geometry and arrangement decisions while using the same component finishing or equipment interface.
+`/components` lists production vocabulary; `/specimens` lists demonstration-only scenes. The primitive page now contains only 55 reachable legacy barge/trawler dimensional presets; it is not a production-component library. Audit with `python -m tools.audit_primitive_reachability`. The older equipment page remains historical/authoring vocabulary. The composition catalogues cross-link actual material/decal dependencies, isolated specimens and representative family applications. A family image remains context rather than proof that a particular frozen exemplar or option is present. The fixed wheelhouse exemplars are extracted from the recorded source recipes, not newly designed. Existing grammars retain their own geometry and arrangement decisions while using the same component finishing or equipment interface.
 
 ```python
 from src.composition import components, specimens
@@ -159,21 +159,20 @@ The next adoption round uses existing definitions in reviewed collier, barge and
 
 ### Reference-component direction (experimental)
 
-Independent material shader, decal and mesh-geometry libraries are the foundation; finished components consume these libraries and ship grammars select and mount components. The R26 collier proof is documented in [R26 reference wheelhouse extraction](design-review/r26-reference-extraction.md). It is an opt-in study, not a new approved production component or mesh catalogue. Preserve existing visual references and keep the reviewed choice set bounded; do not expose arbitrary combinations as production options.
+Materials, decals and internal geometry support the component library; ship grammars select and mount components. The R26 collier proof is documented in [R26 reference wheelhouse extraction](design-review/r26-reference-extraction.md). It is an opt-in study, not a new approved production component or mesh catalogue. Preserve existing visual references and keep the reviewed choice set bounded; do not expose arbitrary combinations as production options.
 
 
 ## R26 modular wheelhouse experiment (0.8.06 candidate)
 
 The normal reviewed R26 collier path selects `wheelhouse.r26-reference`. This is an experimental component family, not an approval of new designs. Six frozen enclosure meshes and 11 deduplicated configurations cover existing 80–128px R26 arrangements; no new size or style combinations, no independent colour or randomisation axes. Other conventional wheelhouses use the same roof shader where integrated; specialist painters still require review. The component depends on independent material, decal and mesh definitions. Bridge wings, lights, landings, stairs, lower accommodation and cargo gear remain vessel-owned.
 
-All Studio pages share a sticky, native-link global navigation bar. `/meshes` shows independent geometry with neutral material, not finished components. `/components?id=wheelhouse.r26-reference` shows the intrinsic enclosure and roof fittings in isolation. The component is explicitly experimental. The underlying production vessel context is linked from the catalogue.
+All Studio pages share a sticky, native-link global navigation bar. `/components` is the only public ship-part catalogue; the former /meshes URL redirects there. `/components?id=wheelhouse.r26-reference` shows the intrinsic enclosure and roof fittings in isolation. The component is explicitly experimental. The underlying production vessel context is linked from the catalogue.
 
 ```python
-from src.composition import mesh_geometry, materials, decals, components
+from src.composition import materials, decals, components
 from src.composition.laboratory import render_component
 
-mesh_geometry.get('enclosure.r26-112-standard').instantiate((0, 0, 0))
-mesh_geometry.get('mast.solid-t').instantiate((0, 0, 0), height=11.8)
+components.get('mast.collier-t-solid').equipment((0, 0, 0), height=11.8)
 materials.get('roof.wheelhouse-tonal')
 decals.get('window.rectangle-2x2')
 wh = components.get('wheelhouse.r26-reference')
@@ -211,7 +210,7 @@ See [wheelhouse-first proof and verification](design-review/collier-topdown.md).
 ### API
 
 ```python
-from src.composition import components, mesh_geometry
+from src.composition import components
 from src.composer import generate
 
 wh = components.get('wheelhouse.r26-reference')
@@ -226,7 +225,7 @@ mixed = generate(2, 'bulker', 112, 'auto', 42, 0, 1, wing_policy='mixed')
 
 # Independent geometry operation on the resolved cab and supporting deck:
 parts = {p['name']: p for p in on['preview_parts']}
-perimeter = mesh_geometry.get('wing.merchant-panelled').instantiate(
+perimeter = components.get('wing.merchant-panelled').instantiate(
     cab=parts['wheelhouse'], deck=parts['bridge-island']['box'], enabled=False)
 ```
 
@@ -248,20 +247,20 @@ See [material library review](design-review/material-library-review.md) for the 
 
 ## Funnel mesh vocabulary and geometry ownership (0.8.21 experiment)
 
-`mesh_geometry.find('funnel')` lists the five experimental single-solid funnel definitions. Select a preset, not an arbitrary combination of dimensions. `parameters['preset']` exposes the dimensions and crown drop in native units. The origin is the base centre, x increases aft. Funnel material and cap/band treatments are separate from geometry. The existing production adapters still retain their reviewed dimensions.
+`components.find('funnel')` lists the five experimental single-solid funnel definitions. Select a preset, not an arbitrary combination of dimensions. `parameters['preset']` exposes the dimensions and crown drop in native units. The origin is the base centre, x increases aft. Funnel material and cap/band treatments are separate from geometry. The existing production adapters still retain their reviewed dimensions.
 
 ```python
-from src.composition import mesh_geometry, mesh_instances
+from src.composition import components
 
 # Authored instance: a live reference, resolved afresh at authoring time.
-record = dict(id='aft-stack', kind='instance', mesh='funnel.oval',
+record = dict(id='aft-stack', kind='instance', component='funnel.oval',
               origin=[70, 0, 8], parameters={'preset': 'sloping'})
-part = mesh_instances.resolve(record)
+part = components.resolve(record)
 
 # A context-owned singleton uses independent geometry, with provenance only.
 owned = dict(id='aft-stack', kind='singleton', derived_from='funnel.oval',
              part=part)
-local_part = mesh_instances.resolve(owned)
+local_part = components.resolve(owned)
 ```
 
 The resulting part uses the existing renderer format. Keep the authored record separate from the resolved graph; do not store a live reference beside independently editable geometry and pretend both are authoritative. `mesh_instances.resolve()` is an authoring API, not yet a universal replacement for the graph resolver. New oval and rounded-rectangle shapes are catalogue studies until their ship-specific mounting and finishing have been reviewed. See `design-review/funnel-mesh-consolidation.md`.
@@ -283,7 +282,7 @@ authority.
 
 ```python
 from src.composition.funnel_meshes import round_record
-from src.composition.mesh_instances import resolve
+from src.composition.components import resolve
 
 record = round_record('funnel-main', [70, 10, 8], radius=1.65, height=7.3)
 part = resolve(record)
@@ -296,3 +295,18 @@ beam, crown level, nominal length, lateral limits and reviewed form. No
 arbitrary rings can be supplied. New sloping crown and rounded-rectangle
 designs remain available as specimens, not silently imposed on existing ships.
 See [production funnel consumption](design-review/funnel-consumption.md).
+
+
+### Unified component catalogue (0.8.24)
+
+Select ship parts with `components.find(...)` / `components.get(id)`.
+The catalogue includes the five funnel families, wing perimeter, mast,
+roof fittings and existing wheelhouses. A component owns its shape factory
+and finishing contract; internal enclosure and mast geometry are not
+separate selectable parts. Materials and decals remain independent.
+For single-solid authoring use `components.resolve` with a `component`
+reference (legacy `mesh` references remain readable). Attachment,
+fit and resolved graph authority remain vessel-owned. Existing specialist
+funnel painters preserve their reviewed cap/lighting; isolated funnel
+previews use the common painted-steel material. No geometry or material
+redesign was undertaken.
